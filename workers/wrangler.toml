@@ -1,6 +1,7 @@
 name = "lumo-helper"
 main = "src/index.js"
 compatibility_date = "2025-01-01"
+workers_dev = true
 
 [vars]
 # Lock CORS to your site (no trailing slash), e.g. "https://YOUR-GITHUB-USER.github.io"
