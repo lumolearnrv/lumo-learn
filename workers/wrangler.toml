@@ -1,0 +1,16 @@
+name = "lumo-helper"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+# Lock CORS to your site (no trailing slash), e.g. "https://YOUR-GITHUB-USER.github.io"
+ALLOWED_ORIGIN = "https://YOUR-GITHUB-USER.github.io"
+GEMINI_MODEL = "gemini-flash-latest"
+
+# Optional per-client rate limit. Create with:  wrangler kv namespace create RATE_KV
+# then paste the id below and uncomment.
+# [[kv_namespaces]]
+# binding = "RATE_KV"
+# id = "PASTE_KV_ID"
+
+# Secret (never commit):  wrangler secret put GEMINI_API_KEY --config workers/wrangler.toml

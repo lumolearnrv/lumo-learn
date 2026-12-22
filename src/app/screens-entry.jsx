@@ -1,0 +1,121 @@
+import { h, Fragment } from 'preact';
+import { useState } from 'preact/hooks';
+import { Btn, Card, Logo, PinPad, setAuth, go, useStore } from './ui.jsx';
+import { Buddy } from './Buddy.jsx';
+import { SPECIES, SPECIES_IDS, freshBuddy } from '../shared/creature-data.js';
+import { createHousehold, addChild, addParent, childrenOf, importJson } from '../shared/store.js';
+import { makePin, checkPin } from '../shared/crypto.js';
+import { cloudEnabled, signInWithGoogle, signInWithEmail } from '../shared/cloud.js';
+
+function BuddyChooser({ value, onChange }) {
+  return (
+    <div class="species-grid" role="radiogroup" aria-label="Choose your buddy">
+      {SPECIES_IDS.map((id) => {
+        const sp = SPECIES[id]; const on = value === id;
+        return (
+          <button type="button" key={id} role="radio" aria-checked={on} class={`species ${on ? 'on' : ''}`} onClick={() => onChange(id)}>
+            <Buddy buddy={{ ...freshBuddy(id), stage: 2 }} equipped={{}} size={104} mood={on ? 'cheer' : 'happy'} />
+            <b>{sp.name}</b><small>{sp.blurb}</small>
+          </button>
+        );
+      })}
+    </div>
+  );
+}
+
+export function Setup() {
+  const [step, setStep] = useState(0);
+  const [f, setF] = useState({ household: '', parent: '', pin: '', pin2: '', child: '', species: 'fenn', buddy: '' });
+  const [err, setErr] = useState('');
+  const [pinStage, setPinStage] = useState(false);
+  const set = (k) => (e) => setF({ ...f, [k]: e.target.value });
+
+  async function finish() {
+    const pin = await makePin(f.pin);
+    const pid = createHousehold({ name: f.household || `${f.parent}'s family`, parentName: f.parent.trim(), parentPin: pin });
+    addChild({ name: f.child.trim(), species: f.species, buddyName: f.buddy.trim() || null, guardianIds: [pid] });
+    setAuth(null); go('/');
+  }
+  async function restore(e) {
+    const file = e.target.files?.[0]; if (!file) return;
+    try { importJson(await file.text()); go('/'); } catch (x) { setErr(x.message); }
+  }
+
+  return (
+    <main class="center-wrap">
+      <Card class="setup">
+        <div class="brand-row"><Logo size={44} /><div><h1>Lumo Learn</h1><p class="muted">Daily brain-building with a buddy that grows as you learn.</p></div></div>
+        {step === 0 && (
+          <>
+            <h2>Welcome! Let’s set up your family.</h2>
+            <p>You’ll create a parent profile (protected by a 4-digit PIN) and a profile for your learner. You can add more parents and children later.</p>
+            <label>Family name<input value={f.household} onInput={set('household')} placeholder="e.g. The Rodriguez family" /></label>
+            <label>Your name (parent)<input value={f.parent} onInput={set('parent')} placeholder="Your first name" autoComplete="given-name" /></label>
+            <div class="row"><Btn onClick={() => { if (!f.parent.trim()) return setErr('Please enter your name.'); setErr(''); setStep(1); }}>Continue</Btn>
+              <label class="btn btn-ghost file-btn">Restore a backup<input type="file" accept="application/json" onChange={restore} hidden /></label></div>
+            {err && <p class="err">{err}</p>}
+          </>
+        )}
+        {step === 1 && (
+          <>
+            {!pinStage ? <PinPad title="Choose your parent PIN" sub="4 digits. You will need it to open the parent area." onSubmit={(p) => { setF({ ...f, pin: p }); setPinStage(true); }} onCancel={() => setStep(0)} /> :
+              <PinPad title="Enter it again" sub="Just to be sure." error={err} onSubmit={(p) => { if (p === f.pin) { setErr(''); setStep(2); setPinStage(false); } else { setErr('Those did not match. Try again.'); setPinStage(false); setF({ ...f, pin: '' }); } }} onCancel={() => { setPinStage(false); }} />}
+          </>
+        )}
+        {step === 2 && (
+          <>
+            <h2>Who’s learning?</h2>
+            <label>Learner’s first name<input value={f.child} onInput={set('child')} placeholder="First name" /></label>
+            <h3>Pick a buddy</h3>
+            <BuddyChooser value={f.species} onChange={(s) => setF({ ...f, species: s })} />
+            <label>Name your buddy (optional)<input value={f.buddy} onInput={set('buddy')} placeholder={SPECIES[f.species].name} maxLength={16} /></label>
+            {err && <p class="err">{err}</p>}
+            <div class="row"><Btn kind="ghost" onClick={() => setStep(1)}>Back</Btn><Btn onClick={() => { if (!f.child.trim()) return setErr('Please enter a name.'); finish(); }}>Start learning ✨</Btn></div>
+          </>
+        )}
+      </Card>
+    </main>
+  );
+}
+
+export function Picker() {
+  const s = useStore();
+  const [parentPin, setParentPin] = useState(false);
+  const [pinFor, setPinFor] = useState(null);
+  const [err, setErr] = useState('');
+  const [pickParent, setPickParent] = useState(null);
+
+  async function tryParent(pin, p) {
+    if (await checkPin(pin, p.pin)) { setAuth({ role: 'parent', id: p.id }); go('/parent'); } else setErr('Wrong PIN. Try again.');
+  }
+  async function tryChild(pin, c) {
+    if (await checkPin(pin, c.pin)) { setAuth({ role: 'child', id: c.id }); go('/home'); } else setErr('Wrong PIN. Try again.');
+  }
+  function openChild(c) { if (c.pin) { setErr(''); setPinFor(c); } else { setAuth({ role: 'child', id: c.id }); go('/home'); } }
+
+  if (parentPin) {
+    const p = pickParent || (s.parents.length === 1 ? s.parents[0] : null);
+    if (!p) return (
+      <main class="center-wrap"><Card><h2>Which parent?</h2><div class="stack">{s.parents.map((x) => <Btn key={x.id} kind="soft" onClick={() => setPickParent(x)}>{x.name}</Btn>)}<Btn kind="ghost" onClick={() => setParentPin(false)}>Back</Btn></div></Card></main>
+    );
+    return <main class="center-wrap"><Card><PinPad title={`${p.name}, enter your PIN`} error={err} onSubmit={(pin) => tryParent(pin, p)} onCancel={() => { setParentPin(false); setPickParent(null); setErr(''); }} /></Card></main>;
+  }
+  if (pinFor) return <main class="center-wrap"><Card><PinPad title={`${pinFor.name}’s PIN`} error={err} onSubmit={(pin) => tryChild(pin, pinFor)} onCancel={() => { setPinFor(null); setErr(''); }} /></Card></main>;
+
+  return (
+    <main class="center-wrap">
+      <div class="picker">
+        <div class="brand-row"><Logo size={44} /><h1>Who’s learning today?</h1></div>
+        <div class="picker-grid">
+          {s.children.map((c) => (
+            <button type="button" class="profile" key={c.id} onClick={() => openChild(c)}>
+              <Buddy buddy={c.progress.buddy} size={132} mood="cheer" />
+              <b>{c.name}</b><small>{c.progress.buddy.name} · Lv {Math.floor(Math.sqrt(c.progress.xp / 50)) + 1}</small>
+            </button>
+          ))}
+        </div>
+        <Btn kind="ghost" onClick={() => { setErr(''); setParentPin(true); }}>🔒 Parent area</Btn>
+      </div>
+    </main>
+  );
+}

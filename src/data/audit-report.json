@@ -1,0 +1,156 @@
+{
+ "total": 1606,
+ "answered": 1606,
+ "mismatch": [],
+ "flaggedMatch": [
+  {
+   "id": "math-conceptual-0043",
+   "flag": "4s+3=8 gives non-whole s (1.25); story is odd but only matching equation"
+  },
+  {
+   "id": "math-conceptual-0092",
+   "flag": "Under inclusive definition parallelograms/rectangles/squares have at least one pair; 'exactly one' fits trapezoid only, so OK but definition-dependent"
+  },
+  {
+   "id": "math-conceptual-0177",
+   "flag": "Choice 2 'More than 3 laps in total' is also technically true (brother runs more than 12 laps in 4 days), so two defensible answers; intended answer likely index 3."
+  },
+  {
+   "id": "reading-a-0092",
+   "flag": "Inference about note contents is speculative, though B is the only plausible choice."
+  },
+  {
+   "id": "reading-a-0102",
+   "flag": "Passage only says it would not speak to just anyone; reason is inferred."
+  },
+  {
+   "id": "reading-b-0126",
+   "flag": "Choice 3 'The books can talk' is a literal-reading distractor; answer 1 is best but wording is somewhat subjective"
+  },
+  {
+   "id": "reading-c-0001",
+   "flag": "Organization is cause/effect explanation; wording of choice 0 is acceptable but slightly loose"
+  },
+  {
+   "id": "reading-c-0087",
+   "flag": "Real reason is inferred (tin sound); choice 2 (self-doubt about projects) is also partly supported by his own words, so somewhat ambiguous"
+  },
+  {
+   "id": "reading-c-0095",
+   "flag": "Choice 3 uses 'she' with no antecedent; acceptable but could also be 'he'/'they' in principle"
+  },
+  {
+   "id": "reading-c-0121",
+   "flag": "'I only borrowed his skateboard for a minute' is also an excuse; D is best but A is somewhat defensible"
+  },
+  {
+   "id": "reading-d-0097",
+   "flag": "Passage says wound too tightly but Abara fixes it by loosening a screw and says spring is fine; slightly inconsistent mechanics, but stated reason is choice A"
+  },
+  {
+   "id": "reasoning-verbal-0028",
+   "flag": "inches is a unit of length; 'length' is best but 'inches' somewhat defensible"
+  },
+  {
+   "id": "reasoning-verbal-0031",
+   "flag": "water and tank also loosely defensible; fish is best"
+  },
+  {
+   "id": "reasoning-verbal-0046",
+   "flag": "'fire' also loosely defensible"
+  },
+  {
+   "id": "reasoning-verbal-0050",
+   "flag": "'travel' also defensible"
+  },
+  {
+   "id": "reasoning-verbal-0056",
+   "flag": "cloth (product) vs yarn (material); relationship type mixed with loom/basket, moderately ambiguous"
+  },
+  {
+   "id": "reasoning-verbal-0066",
+   "flag": "analogy relation (surrounded by contrasting terrain) is subtle for 4th grade; 'spring' somewhat defensible"
+  },
+  {
+   "id": "reasoning-verbal-0093",
+   "flag": "lens could also magnify; focus is best but magnify defensible"
+  },
+  {
+   "id": "reasoning-verbal-0096",
+   "flag": "menu represents meal vs restaurant; moderately ambiguous"
+  },
+  {
+   "id": "reasoning-verbal-0154",
+   "flag": "rule unclear (measured in degrees?); not confident"
+  },
+  {
+   "id": "reasoning-verbal-0156",
+   "flag": "rule unclear (hollow/ring shapes); pipe vs coin ambiguous"
+  },
+  {
+   "id": "reasoning-verbal-0160",
+   "flag": "pattern is silent first letter; no choice fits (castle has silent t mid-word); no correct choice"
+  },
+  {
+   "id": "reasoning-verbal-0168",
+   "flag": "above 4th grade vocabulary maybe; fine otherwise"
+  },
+  {
+   "id": "reasoning-verbal-0169",
+   "flag": "portal/portion/portrait also contain 'port'; export best by meaning"
+  },
+  {
+   "id": "reasoning-verbal-0174",
+   "flag": "rule unclear (invisible things?); not confident"
+  },
+  {
+   "id": "reasoning-verbal-0175",
+   "flag": "apology/anthology/trilogy also end in -logy; sciences rule makes zoology best"
+  },
+  {
+   "id": "reasoning-verbal-0179",
+   "flag": "nucleus is not a particle; rule ambiguous"
+  },
+  {
+   "id": "reasoning-verbal-0225",
+   "flag": "'available' is also somewhat defensible; 'restricted' is best"
+  },
+  {
+   "id": "science-a-0100",
+   "flag": "Key should be most water (shortest air column = highest pitch); common misconception makes 'least water' tempting, verify key"
+  },
+  {
+   "id": "science-a-0152",
+   "flag": "Choice A (add water and filter, then magnet on residue, then evaporate) can also work; arguably more than one defensible order"
+  },
+  {
+   "id": "science-a-0161",
+   "flag": "Ambiguous: total mass of whole mixture is 140 g but 'solution' mass would be 136 g (choice C)"
+  },
+  {
+   "id": "science-b-0054",
+   "flag": "minor: option 3 also varies shape-independent factors, but 2 is clearly best"
+  },
+  {
+   "id": "science-b-0084",
+   "flag": "minor: adult wood frogs also return to pools to breed, but egg and tadpole is best"
+  },
+  {
+   "id": "science-b-0099",
+   "flag": "awkward wording ('grew less as a larva'); answer is best but stem is confusing for grade 4"
+  },
+  {
+   "id": "science-c-0165",
+   "flag": "Simplified model (dew point constant); assumes 10 C gap / 1 C per 100 m"
+  },
+  {
+   "id": "science-d-0052",
+   "flag": "Choice 1 (smaller than real school) is also arguably a limit/difference of a model; 2 is the best answer"
+  },
+  {
+   "id": "science-d-0062",
+   "flag": "Triangle-support design (9 books) already meets the 8-book goal, so 'improve first' is odd; also no cost data so 'cheapest' option is unsupported. Answer 1 is only a best guess"
+  }
+ ],
+ "missing": []
+}

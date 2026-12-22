@@ -1,0 +1,3995 @@
+{
+ "passages": {},
+ "items": [
+  {
+   "id": "math-conceptual-0001",
+   "skill": "math.data",
+   "diff": 8,
+   "stem": "Five children have different heights. Asha is taller than Ben. Cho is shorter than Ben. Dev is taller than Asha. Eli is taller than Cho but shorter than Ben. Who is in the middle (third tallest)?",
+   "choices": [
+    "Asha",
+    "Cho",
+    "Ben",
+    "Eli"
+   ],
+   "answer": 2,
+   "rationale": "Order from tallest: Dev, Asha, Ben, Eli, Cho. The third tallest is Ben.",
+   "notes": [
+    "Asha is second tallest.",
+    "Cho is the shortest.",
+    "",
+    "Eli is fourth."
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-0002",
+   "skill": "math.word-problems",
+   "diff": 9,
+   "stem": "A farm has chickens and goats. Together they have 20 heads and 56 legs. How many goats are on the farm?",
+   "choices": [
+    "8",
+    "12",
+    "14",
+    "6"
+   ],
+   "answer": 0,
+   "rationale": "If all 20 animals were chickens there would be 40 legs. Each goat adds 2 more legs. 56 - 40 = 16 extra legs, so 16 ÷ 2 = 8 goats. Check: 12 chickens have 24 legs, 8 goats have 32 legs, total 56.",
+   "notes": [
+    "",
+    "12 is the number of chickens.",
+    "14 goats and 6 chickens would have 56 + 12 = 68 legs.",
+    "6 goats and 14 chickens have 24 + 28 = 52 legs."
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-0003",
+   "skill": "math.word-problems",
+   "diff": 5,
+   "stem": "A bus starts empty. At the first stop 12 people get on. At the second stop 7 get off and 9 get on. The bus has 40 seats. How many people are on the bus after the second stop?",
+   "choices": [
+    "40",
+    "28",
+    "21",
+    "14"
+   ],
+   "answer": 3,
+   "rationale": "12 - 7 = 5 left, then 5 + 9 = 14. The 40 seats are extra information that does not change how many riders there are.",
+   "notes": [
+    "40 is the number of seats, not the number of people.",
+    "28 adds all the numbers together instead of subtracting those who got off.",
+    "21 counts the people who got off as if they were riders.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0004",
+   "skill": "math.patterns",
+   "diff": 4,
+   "stem": "What number makes this true? __ ÷ 4 = 9",
+   "choices": [
+    "5",
+    "36",
+    "13",
+    "32"
+   ],
+   "answer": 1,
+   "rationale": "Division and multiplication undo each other. __ ÷ 4 = 9 means __ = 9 × 4 = 36.",
+   "notes": [
+    "5 comes from 9 - 4.",
+    "",
+    "13 comes from 9 + 4.",
+    "32 is 8 × 4, a multiplication slip."
+   ],
+   "time": 35
+  },
+  {
+   "id": "math-conceptual-0005",
+   "skill": "math.geometry",
+   "diff": 3,
+   "stem": "How many lines of symmetry does a square have?",
+   "choices": [
+    "2",
+    "1",
+    "8",
+    "4"
+   ],
+   "answer": 3,
+   "rationale": "A square can be folded onto itself along 2 lines through opposite sides' midpoints and 2 diagonals, making 4 in all.",
+   "notes": [
+    "2 forgets the diagonals or the middle lines.",
+    "1 is too few; a square has many ways to fold evenly.",
+    "8 counts each line twice.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "math-conceptual-0006",
+   "skill": "math.word-problems",
+   "diff": 6,
+   "stem": "A recipe for 4 servings uses 2 eggs and 3 cups of flour. Dani cooks the recipe for 12 servings. How many cups of flour does she need?",
+   "choices": [
+    "9",
+    "11",
+    "12",
+    "36"
+   ],
+   "answer": 0,
+   "rationale": "12 servings is 3 times as many as 4 servings. So she needs 3 × 3 = 9 cups of flour. Scale every ingredient by the same number.",
+   "notes": [
+    "",
+    "11 comes from adding 8 more servings to 3 cups, which does not scale correctly.",
+    "12 is the number of servings, not cups.",
+    "36 multiplies 3 cups by 12 servings, which counts the recipe once per serving."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0007",
+   "skill": "math.word-problems",
+   "diff": 9,
+   "stem": "Zuri buys 8 items, pens at $3 each and markers at $5 each, and spends $34 in all. How many markers does she buy?",
+   "choices": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 2,
+   "rationale": "If all 8 items were pens, the cost would be 8 × 3 = $24. Each marker adds $2 more. 34 - 24 = 10, and 10 ÷ 2 = 5 markers. Check: 3 pens = 9, 5 markers = 25, total 34.",
+   "notes": [
+    "3 is the number of pens.",
+    "4 markers and 4 pens cost 20 + 12 = $32.",
+    "",
+    "6 markers and 2 pens cost 30 + 6 = $36."
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-0008",
+   "skill": "math.patterns",
+   "diff": 4,
+   "stem": "Which expression means '3 more than 5 times a number n'?",
+   "choices": [
+    "5 + n + 3",
+    "5 × n + 3",
+    "3 × n + 5",
+    "5 × (n + 3)"
+   ],
+   "answer": 1,
+   "rationale": "'5 times n' is 5 × n. '3 more than' means add 3 to that result: 5 × n + 3.",
+   "notes": [
+    "This adds 5 to n instead of multiplying.",
+    "",
+    "This is 3 times n plus 5, which swaps the numbers.",
+    "This multiplies the sum of n and 3, not just n."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-0009",
+   "skill": "math.geometry",
+   "diff": 10,
+   "stem": "How many diagonals does a hexagon have? (A diagonal joins two corners that are not next to each other.)",
+   "choices": [
+    "6",
+    "9",
+    "12",
+    "15"
+   ],
+   "answer": 1,
+   "rationale": "Each corner connects to 3 non-neighbors: 6 × 3 = 18, which counts each diagonal twice. 18 ÷ 2 = 9.",
+   "notes": [
+    "6 is the number of corners.",
+    "",
+    "12 counts too many.",
+    "15 is the number of all lines between corners including the sides."
+   ],
+   "time": 80
+  },
+  {
+   "id": "math-conceptual-0010",
+   "skill": "math.data",
+   "diff": 2,
+   "stem": "A bar graph shows votes for favorite fruit: apple 7, banana 4, grape 9, pear 5. How many more students voted for grape than for banana?",
+   "choices": [
+    "4",
+    "13",
+    "2",
+    "5"
+   ],
+   "answer": 3,
+   "rationale": "Grape has 9 votes and banana has 4. The difference is 9 - 4 = 5. 'How many more' means subtract.",
+   "notes": [
+    "4 is the number of banana votes.",
+    "13 adds the two numbers instead of finding the difference.",
+    "2 is the difference between grape and apple (9 - 7).",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "math-conceptual-0011",
+   "skill": "math.word-problems",
+   "diff": 3,
+   "stem": "Dev plants 36 flowers in rows of 9. Then he plants 2 more rows of 9. How many rows of flowers are there now?",
+   "choices": [
+    "6",
+    "4",
+    "8",
+    "11"
+   ],
+   "answer": 0,
+   "rationale": "36 ÷ 9 = 4 rows to start. Two more rows make 4 + 2 = 6 rows.",
+   "notes": [
+    "",
+    "4 is the number of rows before the extra rows were added.",
+    "8 doubles the original 4 rows.",
+    "11 comes from adding 9 + 2, mixing up the row size with the number of rows."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-0012",
+   "skill": "math.word-problems",
+   "diff": 3,
+   "stem": "A train leaves at 2:45 pm. The trip takes 1 hour 50 minutes. When does the train arrive?",
+   "choices": [
+    "4:25 pm",
+    "3:95 pm",
+    "4:35 pm",
+    "4:45 pm"
+   ],
+   "answer": 2,
+   "rationale": "2:45 + 1 hour = 3:45. Adding 50 more minutes: 3:45 + 15 min = 4:00, then 35 more minutes = 4:35 pm.",
+   "notes": [
+    "4:25 pm comes from taking away 10 minutes when carrying over the hour.",
+    "Minutes only go up to 59, so 3:95 is not a real time.",
+    "",
+    "4:45 pm treats the trip as a full 2 hours, but it is 10 minutes shorter."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-0013",
+   "skill": "math.word-problems",
+   "diff": 4,
+   "stem": "A shirt costs $9 more than a hat. Together they cost $25. How much does the shirt cost?",
+   "choices": [
+    "$16",
+    "$8",
+    "$17",
+    "$34"
+   ],
+   "answer": 2,
+   "rationale": "Take off the extra $9: 25 - 9 = 16, and the two items would cost the same, $8 each. So the hat is $8 and the shirt is 8 + 9 = $17. Check: 17 + 8 = 25.",
+   "notes": [
+    "$16 is the total minus $9, which is the cost of two hats, not the shirt.",
+    "$8 is the hat's price.",
+    "",
+    "$34 comes from 25 + 9, which adds the difference instead of splitting."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0014",
+   "skill": "math.geometry",
+   "diff": 6,
+   "stem": "A square has a side of 6 cm. A rectangle with a length of 8 cm has the same perimeter as the square. What is the width of the rectangle?",
+   "choices": [
+    "6 cm",
+    "4 cm",
+    "2 cm",
+    "8 cm"
+   ],
+   "answer": 1,
+   "rationale": "The square's perimeter is 4 × 6 = 24 cm. Half of 24 is 12, so length + width = 12. 12 - 8 = 4 cm.",
+   "notes": [
+    "6 cm would make the rectangle a perimeter of 28 cm.",
+    "",
+    "2 cm would make a perimeter of 20 cm.",
+    "8 cm would make a perimeter of 32 cm."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0015",
+   "skill": "math.word-problems",
+   "diff": 4,
+   "stem": "Seven friends share the cost of a $91 gift equally. How much does each friend pay?",
+   "choices": [
+    "$14",
+    "$12",
+    "$84",
+    "$13"
+   ],
+   "answer": 3,
+   "rationale": "91 ÷ 7 = 13 because 7 × 13 = 91. Check it by multiplying back.",
+   "notes": [
+    "7 × 14 = 98, which is more than $91.",
+    "7 × 12 = 84, which is less than $91.",
+    "$84 is 91 - 7, which does not split the cost.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0016",
+   "skill": "math.word-problems",
+   "diff": 7,
+   "stem": "Elena buys 2 pens and 3 notebooks. Each pen costs $1. How much does she spend in all?",
+   "choices": [
+    "It cannot be determined because we do not know the price of a notebook.",
+    "$5",
+    "$2",
+    "$11"
+   ],
+   "answer": 0,
+   "rationale": "The pens cost 2 × 1 = $2, but the notebook price is missing. Without it, the total cannot be found.",
+   "notes": [
+    "",
+    "$5 treats each notebook as costing $1 without being told.",
+    "$2 is only the pens.",
+    "$11 is a guess that each notebook costs $3; the story never says."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0017",
+   "skill": "math.patterns",
+   "diff": 5,
+   "stem": "If ★ + ★ = 14 and ★ + ◆ = 10, what is the value of ◆?",
+   "choices": [
+    "7",
+    "3",
+    "4",
+    "10"
+   ],
+   "answer": 1,
+   "rationale": "★ + ★ = 14 means ★ = 7. Then 7 + ◆ = 10, so ◆ = 3.",
+   "notes": [
+    "7 is the value of ★.",
+    "",
+    "4 comes from subtracting wrongly (14 - 10).",
+    "10 is the total of ★ and ◆."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0018",
+   "skill": "math.patterns",
+   "diff": 7,
+   "stem": "A pattern: 2, 5, 11, 23, ... Each number is double the one before it plus 1. What is the next number?",
+   "choices": [
+    "35",
+    "46",
+    "49",
+    "47"
+   ],
+   "answer": 3,
+   "rationale": "Double 23 is 46, then add 1 to get 47. The earlier steps work too: 2 × 2 + 1 = 5, 5 × 2 + 1 = 11, 11 × 2 + 1 = 23.",
+   "notes": [
+    "35 adds 12 to 23 using the previous jump.",
+    "46 forgets the + 1.",
+    "49 adds 2 instead of 1.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0019",
+   "skill": "math.data",
+   "diff": 7,
+   "stem": "Bag A has 3 red marbles out of 4. Bag B has 5 red marbles out of 8. Without looking, you pick one marble from a bag. Which bag gives the better chance of red?",
+   "choices": [
+    "Bag A",
+    "Bag B",
+    "They are equal.",
+    "It cannot be determined."
+   ],
+   "answer": 0,
+   "rationale": "Compare 3/4 and 5/8. 3/4 = 6/8, which is more than 5/8. Bag A gives the better chance.",
+   "notes": [
+    "",
+    "Bag B has more red marbles, but also more marbles overall.",
+    "3/4 = 6/8, which is not equal to 5/8.",
+    "The fractions can be compared, so it can be determined."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0020",
+   "skill": "math.word-problems",
+   "diff": 6,
+   "stem": "A water tank holds 120 liters. It drains 8 liters every minute. Which expression shows how many liters are in the tank after m minutes?",
+   "choices": [
+    "(120 - 8) × m",
+    "120 - 8 + m",
+    "120 - 8 × m",
+    "120 ÷ 8 × m"
+   ],
+   "answer": 2,
+   "rationale": "In m minutes the tank loses 8 × m liters. Subtract that from the start: 120 - 8 × m.",
+   "notes": [
+    "(120 - 8) × m treats 112 liters as being multiplied by minutes.",
+    "Adding m makes the water increase.",
+    "",
+    "Dividing 120 by 8 does not model draining."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0021",
+   "skill": "math.word-problems",
+   "diff": 3,
+   "stem": "Egg cartons hold 12 eggs. A shop has 4 full cartons, but 9 eggs break. How many unbroken eggs are there?",
+   "choices": [
+    "48",
+    "57",
+    "39",
+    "36"
+   ],
+   "answer": 2,
+   "rationale": "4 × 12 = 48 eggs. Subtract the broken ones: 48 - 9 = 39.",
+   "notes": [
+    "48 is the number before the broken eggs are removed.",
+    "57 adds the broken eggs instead of subtracting.",
+    "",
+    "36 subtracts 12 instead of 9."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-0022",
+   "skill": "math.geometry",
+   "diff": 8,
+   "stem": "A regular hexagon has 6 equal sides and 6 equal angles. The angles of a hexagon add up to 720°. What is each angle?",
+   "choices": [
+    "120°",
+    "108°",
+    "135°",
+    "60°"
+   ],
+   "answer": 0,
+   "rationale": "Equal angles share the total evenly, so divide the total by the number of angles: 720 ÷ 6 = 120°.",
+   "notes": [
+    "",
+    "108° is each angle of a regular pentagon.",
+    "135° is each angle of a regular octagon.",
+    "60° is each angle of an equilateral triangle."
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-0023",
+   "skill": "math.word-problems",
+   "diff": 3,
+   "stem": "Lena earns $6 an hour. She works 3 hours on Saturday and 2 hours on Sunday, then spends $9 on lunch. How much money from this work does she have left?",
+   "choices": [
+    "$15",
+    "$21",
+    "$39",
+    "$11"
+   ],
+   "answer": 1,
+   "rationale": "She works 3 + 2 = 5 hours, so she earns 5 × 6 = $30. After lunch: 30 - 9 = $21.",
+   "notes": [
+    "$15 comes from counting only 4 hours of work (24) and then subtracting 9.",
+    "",
+    "$39 adds the lunch money instead of subtracting it.",
+    "$11 comes from 5 + 6 = 11 and ignores the lunch."
+   ],
+   "time": 35
+  },
+  {
+   "id": "math-conceptual-0024",
+   "skill": "math.patterns",
+   "diff": 5,
+   "stem": "A pattern starts at 100 and subtracts 9 each time: 100, 91, 82, 73, ... What is the 8th number?",
+   "choices": [
+    "28",
+    "46",
+    "64",
+    "37"
+   ],
+   "answer": 3,
+   "rationale": "From the 1st to the 8th there are 7 jumps. 7 × 9 = 63 and 100 - 63 = 37.",
+   "notes": [
+    "28 is the 9th number.",
+    "46 is the 7th number.",
+    "64 is the 5th number.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0025",
+   "skill": "math.patterns",
+   "diff": 8,
+   "stem": "Hexagons are placed in a row, each touching the next one along a full side. One hexagon has a perimeter of 6. Two hexagons have a perimeter of 10. Three have a perimeter of 14. What is the perimeter of 10 hexagons in a row?",
+   "choices": [
+    "60",
+    "40",
+    "22",
+    "42"
+   ],
+   "answer": 3,
+   "rationale": "Each new hexagon adds 4 to the perimeter. Rule: perimeter = 4 × n + 2. For n = 10: 4 × 10 + 2 = 42.",
+   "notes": [
+    "60 is 6 × 10, which counts every side even though shared sides are hidden.",
+    "40 forgets the + 2.",
+    "22 is the perimeter of 5 hexagons.",
+    ""
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-0026",
+   "skill": "math.data",
+   "diff": 7,
+   "stem": "A coin is flipped 3 times. In how many of the 8 possible outcomes do exactly 2 heads appear?",
+   "choices": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": 1,
+   "rationale": "The outcomes with exactly 2 heads are HHT, HTH, and THH. That is 3.",
+   "notes": [
+    "2 misses one arrangement.",
+    "",
+    "4 includes HHH, which has 3 heads.",
+    "6 counts too many."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0027",
+   "skill": "math.patterns",
+   "diff": 6,
+   "stem": "Which rule fits this table? x: 1, 2, 3, 4  and  y: 7, 9, 11, 13",
+   "choices": [
+    "y = 2 × x + 5",
+    "y = x + 6",
+    "y = 5 × x + 2",
+    "y = 2 × x + 3"
+   ],
+   "answer": 0,
+   "rationale": "y goes up by 2 when x goes up by 1, so the rule starts with 2 × x. For x = 1, 2 × 1 = 2 and y is 7, so add 5. Check x = 4: 8 + 5 = 13.",
+   "notes": [
+    "",
+    "y = x + 6 fits x = 1 only; x = 2 would give 8.",
+    "y = 5 × x + 2 fits x = 1 only; x = 2 would give 12.",
+    "y = 2 × x + 3 has the right slope, but gives 5 for x = 1."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0028",
+   "skill": "math.word-problems",
+   "diff": 6,
+   "stem": "Dad bakes 5 batches of 24 cookies. He gives away 2 dozen cookies. The rest are shared equally among 8 kids. How many cookies does each kid get?",
+   "choices": [
+    "15",
+    "9",
+    "12",
+    "18"
+   ],
+   "answer": 2,
+   "rationale": "5 × 24 = 120 cookies. Two dozen is 24, so 120 - 24 = 96 are left. 96 ÷ 8 = 12.",
+   "notes": [
+    "15 is 120 ÷ 8, which forgets the cookies given away.",
+    "9 would be the answer for 72 cookies, which subtracts 48 instead of 24.",
+    "",
+    "18 comes from adding the 24 given away (144 ÷ 8) instead of subtracting."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0029",
+   "skill": "math.word-problems",
+   "diff": 2,
+   "stem": "A book costs $7 and a pen costs $2. Priya buys one of each and pays with a $10 bill. How much change does she get?",
+   "choices": [
+    "$3",
+    "$9",
+    "$2",
+    "$1"
+   ],
+   "answer": 3,
+   "rationale": "Total cost is 7 + 2 = $9. Change is 10 - 9 = $1.",
+   "notes": [
+    "$3 comes from 10 - 7, forgetting to pay for the pen.",
+    "$9 is the total cost, not the change.",
+    "$2 is only the price of the pen, not the change.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "math-conceptual-0030",
+   "skill": "math.patterns",
+   "diff": 9,
+   "stem": "Step n of a pattern has n × (n + 1) ÷ 2 + 1 dots. Steps 1, 2, 3, 4 have 2, 4, 7, 11 dots. How many dots does step 10 have?",
+   "choices": [
+    "56",
+    "46",
+    "55",
+    "66"
+   ],
+   "answer": 0,
+   "rationale": "n × (n + 1) ÷ 2 for n = 10 is 10 × 11 ÷ 2 = 55. Add 1 to get 56. Check n = 4: 4 × 5 ÷ 2 = 10, plus 1 is 11.",
+   "notes": [
+    "",
+    "46 would be 1 + 45 using step 9's sum.",
+    "55 forgets to add 1.",
+    "66 is 11 × 12 ÷ 2, which is too large."
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-0031",
+   "skill": "math.geometry",
+   "diff": 4,
+   "stem": "A four-sided shape has 4 equal sides but its angles are not right angles. Which name fits best?",
+   "choices": [
+    "Square",
+    "Rectangle",
+    "Rhombus",
+    "Trapezoid"
+   ],
+   "answer": 2,
+   "rationale": "A rhombus has 4 equal sides. A square needs right angles too, and so does a rectangle. A trapezoid does not need equal sides.",
+   "notes": [
+    "A square would need 4 right angles.",
+    "A rectangle needs 4 right angles.",
+    "",
+    "A trapezoid has only one pair of parallel sides and does not need equal sides."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-0032",
+   "skill": "math.word-problems",
+   "diff": 5,
+   "stem": "Ben swims 8 laps on Monday. Each day after that he swims 2 more laps than the day before. How many laps does he swim from Monday through Thursday in all?",
+   "choices": [
+    "40",
+    "44",
+    "38",
+    "56"
+   ],
+   "answer": 1,
+   "rationale": "Monday 8, Tuesday 10, Wednesday 12, Thursday 14. Add: 8 + 10 + 12 + 14 = 44.",
+   "notes": [
+    "40 is 8 × 5, which does not match the changing laps.",
+    "",
+    "38 comes from adding 8 + 10 + 12 + 8, repeating Monday.",
+    "56 is 14 × 4, treating every day as the biggest day."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0033",
+   "skill": "math.patterns",
+   "diff": 3,
+   "stem": "A machine follows one rule. Inputs and outputs: 1 → 5, 2 → 8, 3 → 11, 4 → 14. What is the output when the input is 6?",
+   "choices": [
+    "17",
+    "20",
+    "18",
+    "22"
+   ],
+   "answer": 1,
+   "rationale": "The output goes up by 3 each time the input goes up by 1. Input 5 gives 17 and input 6 gives 20. The rule is: multiply by 3, then add 2 (6 × 3 + 2 = 20).",
+   "notes": [
+    "17 is the output for input 5.",
+    "",
+    "18 comes from multiplying by 3 and forgetting to add 2.",
+    "22 adds 2 twice by mistake."
+   ],
+   "time": 35
+  },
+  {
+   "id": "math-conceptual-0034",
+   "skill": "math.word-problems",
+   "diff": 7,
+   "stem": "Jo paints 6 fence boards each hour and Kim paints 4 boards each hour. The fence has 50 boards. Working together at these speeds, how many hours will they need?",
+   "choices": [
+    "8",
+    "12",
+    "10",
+    "5"
+   ],
+   "answer": 3,
+   "rationale": "Together they paint 6 + 4 = 10 boards each hour. 50 ÷ 10 = 5 hours.",
+   "notes": [
+    "8 comes from dividing 50 by 6, using only Jo's speed.",
+    "12 comes from dividing 50 by 4, using only Kim's speed.",
+    "10 is the boards per hour, not the hours.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0035",
+   "skill": "math.patterns",
+   "diff": 7,
+   "stem": "Step 1 of a tile pattern uses 3 tiles, step 2 uses 6, step 3 uses 11, step 4 uses 18. The jumps grow by 2 each time. How many tiles does step 5 use?",
+   "choices": [
+    "25",
+    "26",
+    "27",
+    "30"
+   ],
+   "answer": 2,
+   "rationale": "The jumps are +3, +5, +7, so the next jump is +9. 18 + 9 = 27.",
+   "notes": [
+    "25 uses a jump of 7.",
+    "26 uses a jump of 8.",
+    "",
+    "30 uses a jump of 12."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0036",
+   "skill": "math.word-problems",
+   "diff": 3,
+   "stem": "Leo reads 12 pages every day for 5 days. His book has 90 pages. How many pages are left to read?",
+   "choices": [
+    "30",
+    "60",
+    "17",
+    "78"
+   ],
+   "answer": 0,
+   "rationale": "12 × 5 = 60 pages read. Pages left: 90 - 60 = 30.",
+   "notes": [
+    "",
+    "60 is how many pages he already read, not how many are left.",
+    "17 comes from adding 12 + 5 instead of multiplying.",
+    "78 only subtracts one day of reading (90 - 12)."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-0037",
+   "skill": "math.geometry",
+   "diff": 2,
+   "stem": "Which shape has exactly 5 sides?",
+   "choices": [
+    "Hexagon",
+    "Octagon",
+    "Quadrilateral",
+    "Pentagon"
+   ],
+   "answer": 3,
+   "rationale": "Penta means five. A pentagon has 5 sides. A hexagon has 6, an octagon has 8, and a quadrilateral has 4.",
+   "notes": [
+    "A hexagon has 6 sides.",
+    "An octagon has 8 sides.",
+    "A quadrilateral has 4 sides.",
+    ""
+   ],
+   "time": 25
+  },
+  {
+   "id": "math-conceptual-0038",
+   "skill": "math.word-problems",
+   "diff": 7,
+   "stem": "A museum tour starts at 9:00 am and then another tour starts every 40 minutes. How many tours start before 12:00 noon?",
+   "choices": [
+    "5",
+    "4",
+    "6",
+    "7"
+   ],
+   "answer": 0,
+   "rationale": "Start times: 9:00, 9:40, 10:20, 11:00, 11:40. The next would be 12:20, which is after noon. That is 5 tours. 3 hours is 180 minutes and 180 ÷ 40 = 4 with a remainder, plus the first tour at 9:00 gives 5.",
+   "notes": [
+    "",
+    "4 forgets to count the tour at 9:00.",
+    "6 would include the 12:20 tour.",
+    "7 treats the gaps as 30 minutes."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0039",
+   "skill": "math.data",
+   "diff": 6,
+   "stem": "Four teams play so that every team plays every other team exactly once. How many games are played?",
+   "choices": [
+    "4",
+    "8",
+    "6",
+    "12"
+   ],
+   "answer": 2,
+   "rationale": "Team 1 plays 3 games, team 2 plays 2 new games, team 3 plays 1 new game: 3 + 2 + 1 = 6.",
+   "notes": [
+    "4 is the number of teams.",
+    "8 is 4 × 2.",
+    "",
+    "12 counts each game twice (4 × 3)."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0040",
+   "skill": "math.patterns",
+   "diff": 8,
+   "stem": "A table gives: n = 1 → 4, n = 2 → 7, n = 3 → 12, n = 4 → 19. The jumps are 3, 5, 7. What is the value when n = 10?",
+   "choices": [
+    "100",
+    "103",
+    "130",
+    "43"
+   ],
+   "answer": 1,
+   "rationale": "The jumps grow by 2 each time, which points to n × n. Each value is n × n + 3 (1 + 3 = 4, 4 + 3 = 7, 9 + 3 = 12). For n = 10: 100 + 3 = 103.",
+   "notes": [
+    "100 forgets to add 3.",
+    "",
+    "130 multiplies by 10 + 3 instead.",
+    "43 comes from 4 × 10 + 3."
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-0041",
+   "skill": "math.patterns",
+   "diff": 7,
+   "stem": "Which number makes this true? __ + __ + __ = 2 × __ + 9, where every blank holds the same number",
+   "choices": [
+    "3",
+    "9",
+    "6",
+    "18"
+   ],
+   "answer": 1,
+   "rationale": "Three of the number equals two of the number plus 9, so the extra one of the number must be 9. The number is 9. Check: 27 = 18 + 9.",
+   "notes": [
+    "3 + 3 + 3 = 9 but 2 × 3 + 9 = 15.",
+    "",
+    "6 + 6 + 6 = 18 but 2 × 6 + 9 = 21.",
+    "18 + 18 + 18 = 54 but 2 × 18 + 9 = 45."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0042",
+   "skill": "math.patterns",
+   "diff": 7,
+   "stem": "A pattern doubles each time: 3, 6, 12, 24, ... What is the 8th number?",
+   "choices": [
+    "384",
+    "48",
+    "192",
+    "768"
+   ],
+   "answer": 0,
+   "rationale": "Keep doubling: 3, 6, 12, 24, 48, 96, 192, 384. The 8th number is 384.",
+   "notes": [
+    "",
+    "48 is the 5th number.",
+    "192 is the 7th number.",
+    "768 is the 9th number."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0043",
+   "skill": "math.word-problems",
+   "diff": 6,
+   "stem": "A pizza has 8 slices. Four friends each eat the same number of slices, s. After that, 3 slices are left. Which equation matches the story?",
+   "choices": [
+    "4 + s + 3 = 8",
+    "4 × s - 3 = 8",
+    "4 × (s + 3) = 8",
+    "4 × s + 3 = 8"
+   ],
+   "answer": 3,
+   "rationale": "The slices eaten are 4 friends times s slices each, 4 × s. Those eaten plus the 3 left make all 8 slices.",
+   "notes": [
+    "Adding 4 + s treats the friends as slices.",
+    "Subtracting 3 would mean slices were added back.",
+    "4 × (s + 3) would mean each friend also took 3 slices.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0044",
+   "skill": "math.word-problems",
+   "diff": 6,
+   "stem": "Sara walks 4 blocks in 10 minutes. At the same speed, how long will it take her to walk 10 blocks?",
+   "choices": [
+    "14 minutes",
+    "40 minutes",
+    "25 minutes",
+    "20 minutes"
+   ],
+   "answer": 2,
+   "rationale": "4 blocks take 10 minutes, so 1 block takes 2.5 minutes. 10 blocks take 10 × 2.5 = 25 minutes.",
+   "notes": [
+    "14 minutes adds 4 more minutes for 6 more blocks, which is not how speed works.",
+    "40 minutes uses 4 per block.",
+    "",
+    "20 minutes would be only 8 blocks."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0045",
+   "skill": "math.patterns",
+   "diff": 8,
+   "stem": "What is the sum 1 + 3 + 5 + 7 + 9 + 11 + 13 + 15 + 17 + 19?",
+   "choices": [
+    "90",
+    "100",
+    "110",
+    "190"
+   ],
+   "answer": 1,
+   "rationale": "The sum of the first n odd numbers is n × n. There are 10 odd numbers, so the sum is 10 × 10 = 100. You can also pair 1 + 19, 3 + 17, and so on: 5 pairs of 20.",
+   "notes": [
+    "90 is a near guess.",
+    "",
+    "110 is the sum of the even numbers from 2 to 20, not the odd numbers.",
+    "190 is the sum of 1 to 19."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0046",
+   "skill": "math.word-problems",
+   "diff": 3,
+   "stem": "A class has 28 students. Four students are absent today. The rest work in groups of 6. How many full groups can be made?",
+   "choices": [
+    "5",
+    "7",
+    "4",
+    "3"
+   ],
+   "answer": 2,
+   "rationale": "28 - 4 = 24 students are present. 24 ÷ 6 = 4 groups. Always remove the absent students before dividing.",
+   "notes": [
+    "5 comes from dividing all 28 students by 6 and rounding up.",
+    "7 comes from dividing 28 by 4, using the absent number as the group size.",
+    "",
+    "3 comes from subtracting 4 twice by mistake."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-0047",
+   "skill": "math.data",
+   "diff": 6,
+   "stem": "Three friends sit in a row of 3 chairs. How many different seating orders are possible?",
+   "choices": [
+    "3",
+    "9",
+    "12",
+    "6"
+   ],
+   "answer": 3,
+   "rationale": "The first chair has 3 choices, the second has 2, and the last has 1: 3 × 2 × 1 = 6.",
+   "notes": [
+    "3 is the number of friends.",
+    "9 allows people to sit in two chairs.",
+    "12 is too many; the choices shrink each time.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0048",
+   "skill": "math.data",
+   "diff": 3,
+   "stem": "Five numbers are 9, 3, 7, 5, 1 (in that order). What is the median?",
+   "choices": [
+    "5",
+    "7",
+    "3",
+    "9"
+   ],
+   "answer": 0,
+   "rationale": "To find the median, put the numbers in order first: 1, 3, 5, 7, 9. The middle one is 5. The median is not the middle number of the original list.",
+   "notes": [
+    "",
+    "7 is the middle of the unordered list.",
+    "3 is the second number in order.",
+    "9 is the largest number."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-0049",
+   "skill": "math.geometry",
+   "diff": 5,
+   "stem": "A big cube is 4 small cubes long, 4 wide, and 4 tall, with no gaps. How many small cubes make up the big cube?",
+   "choices": [
+    "16",
+    "48",
+    "12",
+    "64"
+   ],
+   "answer": 3,
+   "rationale": "There are 4 layers, each with 4 × 4 = 16 cubes. 4 × 16 = 64.",
+   "notes": [
+    "16 is a single layer.",
+    "48 is 3 layers.",
+    "12 is 4 × 3.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0050",
+   "skill": "math.patterns",
+   "diff": 5,
+   "stem": "What is the next number in the pattern? 1, 4, 9, 16, __",
+   "choices": [
+    "20",
+    "24",
+    "25",
+    "32"
+   ],
+   "answer": 2,
+   "rationale": "These are square numbers: 1 × 1, 2 × 2, 3 × 3, 4 × 4. The next is 5 × 5 = 25. The jumps grow by 2 each time: +3, +5, +7, +9.",
+   "notes": [
+    "20 treats the jump as 4.",
+    "24 is one less than the next square.",
+    "",
+    "32 doubles 16."
+   ],
+   "time": 35
+  },
+  {
+   "id": "math-conceptual-0051",
+   "skill": "math.patterns",
+   "diff": 7,
+   "stem": "The numbers go: 2, 3, 5, 8, 12, 17, ... The jumps grow by 1 each time. What number comes next?",
+   "choices": [
+    "23",
+    "22",
+    "24",
+    "29"
+   ],
+   "answer": 0,
+   "rationale": "The jumps are 1, 2, 3, 4, 5, so the next jump is 6. 17 + 6 = 23.",
+   "notes": [
+    "",
+    "22 uses a jump of 5 again.",
+    "24 uses a jump of 7.",
+    "29 doubles 17 minus something; it is not following the growing jumps."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0052",
+   "skill": "math.geometry",
+   "diff": 6,
+   "stem": "A cube has sides of 3 cm. The edges of the cube are all added together. A cube has 12 edges. What is the total length of all the edges?",
+   "choices": [
+    "18 cm",
+    "36 cm",
+    "27 cm",
+    "24 cm"
+   ],
+   "answer": 1,
+   "rationale": "12 edges × 3 cm = 36 cm.",
+   "notes": [
+    "18 cm is 6 faces × 3.",
+    "",
+    "27 is 3 × 3 × 3, which has to do with volume, not total edge length.",
+    "24 cm counts only 8 edges."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0053",
+   "skill": "math.word-problems",
+   "diff": 5,
+   "stem": "Pia wants a $64 game. She has $19 and saves $5 every week. After how many weeks will she first have enough money?",
+   "choices": [
+    "8",
+    "10",
+    "9",
+    "13"
+   ],
+   "answer": 2,
+   "rationale": "She needs 64 - 19 = $45 more. 45 ÷ 5 = 9 weeks exactly.",
+   "notes": [
+    "8 weeks gives only 19 + 40 = $59.",
+    "10 weeks works, but 9 weeks is the first week she has enough.",
+    "",
+    "13 comes from 64 ÷ 5 rounded up, ignoring the $19 she has."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0054",
+   "skill": "math.data",
+   "diff": 5,
+   "stem": "How many different 2-digit numbers can you make from the digits 1, 2, and 3 if no digit can be used twice in the same number?",
+   "choices": [
+    "3",
+    "9",
+    "12",
+    "6"
+   ],
+   "answer": 3,
+   "rationale": "List them: 12, 13, 21, 23, 31, 32. That is 3 choices for the tens digit × 2 remaining choices for the ones digit = 6.",
+   "notes": [
+    "3 is the number of digits.",
+    "9 would allow repeats like 11, 22, 33.",
+    "12 counts too many; there are only 6 ways to order two of three digits.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0055",
+   "skill": "math.word-problems",
+   "diff": 4,
+   "stem": "Kai buys 3 notebooks that cost $2 each and one pen that costs $5. Which expression shows the total cost?",
+   "choices": [
+    "3 × 2 + 5",
+    "(3 + 2) × 5",
+    "3 + 2 + 5",
+    "3 × (2 + 5)"
+   ],
+   "answer": 0,
+   "rationale": "Three notebooks at $2 each is 3 × 2. The pen is a separate $5 that is added. So the total is 3 × 2 + 5 = $11.",
+   "notes": [
+    "",
+    "Adding first and then multiplying by 5 makes no sense for this story.",
+    "Just adding 3 + 2 + 5 treats the notebooks as costing $2 total.",
+    "3 × (2 + 5) would mean 3 notebooks each paired with a $5 pen."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0056",
+   "skill": "math.word-problems",
+   "diff": 9,
+   "stem": "A taxi charges $3 to start. It then charges $2 for each of the first 4 miles and $1 for each mile after that. How much does a 9-mile trip cost?",
+   "choices": [
+    "$21",
+    "$16",
+    "$12",
+    "$18"
+   ],
+   "answer": 1,
+   "rationale": "Start: $3. First 4 miles: 4 × 2 = $8. The remaining 5 miles: 5 × 1 = $5. Total: 3 + 8 + 5 = $16.",
+   "notes": [
+    "$21 charges $2 for every mile (3 + 18).",
+    "",
+    "$12 charges only $1 per mile (3 + 9).",
+    "$18 charges $2 for all 9 miles and forgets the $3 start fee."
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-0057",
+   "skill": "math.data",
+   "diff": 4,
+   "stem": "Shoe sizes in a group are 3, 4, 4, 5, 4, 6, 5. What is the mode (the most common size)?",
+   "choices": [
+    "5",
+    "6",
+    "3",
+    "4"
+   ],
+   "answer": 3,
+   "rationale": "Size 4 appears 3 times, size 5 appears 2 times, and the others once. The mode is 4.",
+   "notes": [
+    "5 appears only 2 times.",
+    "6 appears once.",
+    "3 appears once.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-0058",
+   "skill": "math.word-problems",
+   "diff": 9,
+   "stem": "I have between 20 and 40 cookies. When I pack them in boxes of 4, 1 is left over. When I pack them in boxes of 5, 2 are left over. How many cookies do I have?",
+   "choices": [
+    "21",
+    "37",
+    "27",
+    "32"
+   ],
+   "answer": 1,
+   "rationale": "Numbers with remainder 1 when divided by 4: 21, 25, 29, 33, 37. Numbers with remainder 2 when divided by 5: 22, 27, 32, 37. Only 37 is on both lists.",
+   "notes": [
+    "21 gives remainder 1 for fours, but it leaves 1, not 2, for fives.",
+    "",
+    "27 gives remainder 2 for fives, but remainder 3 for fours.",
+    "32 gives remainder 2 for fives, but remainder 0 for fours."
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-0059",
+   "skill": "math.data",
+   "diff": 5,
+   "stem": "A table lists book pages read by four students: Ana 30, Ben 25, Cy 40, Di 25. Which question can NOT be answered using only this table?",
+   "choices": [
+    "Who read the most pages?",
+    "How many pages did Ben and Di read together?",
+    "Who read the most books?",
+    "Which two students read the same number of pages?"
+   ],
+   "answer": 2,
+   "rationale": "The table gives pages, not the number of books. We can compare pages, add pages, and find ties, but not how many books anyone read.",
+   "notes": [
+    "Cy read 40 pages, so this can be answered.",
+    "25 + 25 = 50, so this can be answered.",
+    "",
+    "Ben and Di both read 25, so this can be answered."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0060",
+   "skill": "math.word-problems",
+   "diff": 6,
+   "stem": "A balance shows that 3 apples weigh the same as 2 oranges. Each orange weighs 90 grams. How much does one apple weigh?",
+   "choices": [
+    "60 g",
+    "30 g",
+    "45 g",
+    "270 g"
+   ],
+   "answer": 0,
+   "rationale": "2 oranges weigh 2 × 90 = 180 g, so 3 apples weigh 180 g. One apple is 180 ÷ 3 = 60 g.",
+   "notes": [
+    "",
+    "30 g comes from 90 ÷ 3, forgetting there are 2 oranges.",
+    "45 g is 90 ÷ 2, using the wrong count.",
+    "270 g is 3 × 90, which is 3 oranges."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0061",
+   "skill": "math.word-problems",
+   "diff": 6,
+   "stem": "A movie starts at 6:40 pm and lasts 2 hours 35 minutes. Mia arrives 20 minutes before it starts and leaves right when it ends. How long is she at the theater?",
+   "choices": [
+    "2 hours 15 minutes",
+    "2 hours 35 minutes",
+    "2 hours 55 minutes",
+    "3 hours 15 minutes"
+   ],
+   "answer": 2,
+   "rationale": "She is there for the 20 minutes before plus the movie: 20 min + 2 h 35 min = 2 h 55 min. The start time is not needed.",
+   "notes": [
+    "2 h 15 min subtracts the 20 minutes instead of adding them.",
+    "2 h 35 min is just the movie, forgetting she arrived early.",
+    "",
+    "3 h 15 min adds 40 minutes by mixing up 6:40 with the early arrival."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0062",
+   "skill": "math.patterns",
+   "diff": 5,
+   "stem": "Which number makes this true? 4 × (__ + 2) = 36",
+   "choices": [
+    "7",
+    "9",
+    "16",
+    "34"
+   ],
+   "answer": 0,
+   "rationale": "4 × something = 36, so the something is 9. Then __ + 2 = 9, so __ = 7. Check: 4 × (7 + 2) = 4 × 9 = 36.",
+   "notes": [
+    "",
+    "9 is the value inside the parentheses, not the missing number.",
+    "16 comes from adding instead of undoing.",
+    "34 comes from subtracting 36 - 2 and ignoring the multiplication."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0063",
+   "skill": "math.word-problems",
+   "diff": 6,
+   "stem": "A parking garage charges $3 for the first hour and $2 for each additional hour or part of an hour. How much does it cost to park for 3 hours 10 minutes?",
+   "choices": [
+    "$7",
+    "$9",
+    "$8",
+    "$11"
+   ],
+   "answer": 1,
+   "rationale": "3 hours 10 minutes counts as 4 hours because a part of an hour is charged as a full hour. That is $3 + 3 × $2 = $9.",
+   "notes": [
+    "$7 ignores the extra 10 minutes.",
+    "",
+    "$8 is 3 + 5, a miscount of the extra hours.",
+    "$11 charges for 5 hours."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0064",
+   "skill": "math.patterns",
+   "diff": 6,
+   "stem": "Which expression has a value of 20?",
+   "choices": [
+    "4 × 2 + 8",
+    "(4 + 2) × 8",
+    "4 × (2 + 8)",
+    "4 + 2 × 8"
+   ],
+   "answer": 3,
+   "rationale": "4 + 2 × 8: multiply first, 2 × 8 = 16, then add 4 to get 20. The others are 16, 48, and 40.",
+   "notes": [
+    "4 × 2 + 8 = 8 + 8 = 16.",
+    "(4 + 2) × 8 = 6 × 8 = 48.",
+    "4 × (2 + 8) = 4 × 10 = 40.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0065",
+   "skill": "math.geometry",
+   "diff": 6,
+   "stem": "Which capital letter has exactly 2 lines of symmetry?",
+   "choices": [
+    "A",
+    "B",
+    "H",
+    "F"
+   ],
+   "answer": 2,
+   "rationale": "H can be folded left-right and top-bottom, so it has 2 lines of symmetry. A has only 1 (vertical), B has only 1 (horizontal), and F has none.",
+   "notes": [
+    "A has only 1 line of symmetry.",
+    "B has only 1 line of symmetry.",
+    "",
+    "F has no line of symmetry."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0066",
+   "skill": "math.word-problems",
+   "diff": 4,
+   "stem": "A jug holds 2 liters. How many 250 mL glasses can be completely filled from 3 jugs? (1 liter = 1000 mL)",
+   "choices": [
+    "24",
+    "12",
+    "8",
+    "6"
+   ],
+   "answer": 0,
+   "rationale": "3 jugs hold 3 × 2 = 6 liters = 6000 mL. Each glass is 250 mL, and 4 glasses make 1000 mL, so 6 liters fill 6 × 4 = 24 glasses.",
+   "notes": [
+    "",
+    "12 is the number of glasses from 3 liters, not 6 liters.",
+    "8 is the number of glasses from just one jug.",
+    "6 is the number of liters, not the number of glasses."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-0067",
+   "skill": "math.word-problems",
+   "diff": 9,
+   "stem": "Runner A finishes a 100-meter race in 20 seconds. Runner B runs at a steady speed and would finish in 25 seconds. When A crosses the finish line, how far from the finish is B?",
+   "choices": [
+    "5 meters",
+    "20 meters",
+    "25 meters",
+    "80 meters"
+   ],
+   "answer": 1,
+   "rationale": "B runs 100 ÷ 25 = 4 meters each second. In 20 seconds B has run 80 meters, so B is 100 - 80 = 20 meters from the finish.",
+   "notes": [
+    "5 meters mixes up the 5-second time gap with distance.",
+    "",
+    "25 meters uses the finishing time as a distance.",
+    "80 meters is how far B has run, not how far is left."
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-0068",
+   "skill": "math.patterns",
+   "diff": 3,
+   "stem": "What is the value of 6 + 4 × 2?",
+   "choices": [
+    "20",
+    "12",
+    "10",
+    "14"
+   ],
+   "answer": 3,
+   "rationale": "Multiplication comes before addition. 4 × 2 = 8, then 6 + 8 = 14.",
+   "notes": [
+    "20 comes from adding first: (6 + 4) × 2.",
+    "12 comes from 6 × 2, using only part of the expression.",
+    "10 comes from 6 + 4 and ignores the multiplication.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "math-conceptual-0069",
+   "skill": "math.word-problems",
+   "diff": 5,
+   "stem": "No cat at the animal shelter is black. Pepper is a cat at the shelter. Which statement must be true?",
+   "choices": [
+    "Pepper is white.",
+    "Pepper is not black.",
+    "Pepper is the only cat at the shelter.",
+    "All animals at the shelter that are not black are cats."
+   ],
+   "answer": 1,
+   "rationale": "The rule says no cat is black, so Pepper, being a cat, is not black. We cannot tell which color Pepper is.",
+   "notes": [
+    "Not black does not mean white; many colors are possible.",
+    "",
+    "The story does not say how many cats are at the shelter.",
+    "This reverses the rule and brings in other animals."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0070",
+   "skill": "math.word-problems",
+   "diff": 6,
+   "stem": "A lily patch on a pond doubles in size every day. It covers the whole pond on day 20. On which day did it cover exactly half of the pond?",
+   "choices": [
+    "Day 10",
+    "Day 18",
+    "Day 19",
+    "Day 5"
+   ],
+   "answer": 2,
+   "rationale": "If it doubles each day, then one day before the whole pond it was half the pond. That is day 19.",
+   "notes": [
+    "Day 10 treats growth as steady rather than doubling.",
+    "Day 18 would be a quarter of the pond.",
+    "",
+    "Day 5 has no connection to the doubling."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0071",
+   "skill": "math.word-problems",
+   "diff": 9,
+   "stem": "Box A has 3 times as many marbles as Box B. After 12 marbles are moved from A to B, the boxes have the same number. How many marbles were in Box A at the start?",
+   "choices": [
+    "24",
+    "48",
+    "12",
+    "36"
+   ],
+   "answer": 3,
+   "rationale": "Moving 12 changes the difference by 24. At the start, A had 24 more than B. A is 3 times B, so A is 3 parts and B is 1 part, a difference of 2 parts = 24. One part is 12, so A started with 36 and B with 12. Check: 36 - 12 = 24 and 12 + 12 = 24.",
+   "notes": [
+    "24 is how many more A had than B, not A's total.",
+    "48 would make A four times B.",
+    "12 is the number in Box B at the start.",
+    ""
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-0072",
+   "skill": "math.patterns",
+   "diff": 8,
+   "stem": "The triangular numbers are 1, 3, 6, 10, 15, ... What is the 8th triangular number?",
+   "choices": [
+    "36",
+    "28",
+    "32",
+    "45"
+   ],
+   "answer": 0,
+   "rationale": "The jumps are 2, 3, 4, 5, ... Keep going: 15, 21 (+6), 28 (+7), 36 (+8). The 8th is 36.",
+   "notes": [
+    "",
+    "28 is the 7th triangular number.",
+    "32 is a guess that jumps by 7.",
+    "45 is the 9th triangular number."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0073",
+   "skill": "math.geometry",
+   "diff": 4,
+   "stem": "Angles on a straight line add up to 180°. One angle on the line is 125°. What is the other angle?",
+   "choices": [
+    "65°",
+    "35°",
+    "235°",
+    "55°"
+   ],
+   "answer": 3,
+   "rationale": "The two angles together make a straight line, 180°, so subtract the known angle: 180 - 125 = 55°.",
+   "notes": [
+    "65° uses 190 - 125, a slip with the total (it should be 180).",
+    "35° uses 125 - 90, treating the line as a right angle.",
+    "235° adds 125 + 110, which does not use the 180° rule.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-0074",
+   "skill": "math.patterns",
+   "diff": 5,
+   "stem": "Which expression has the same value as (3 × 10) + (3 × 6)?",
+   "choices": [
+    "3 + 16",
+    "3 × 16",
+    "3 × 10 × 6",
+    "3 × 10 + 6"
+   ],
+   "answer": 1,
+   "rationale": "Both parts have 3 groups, so combine what is in each group: 3 × (10 + 6) = 3 × 16 = 48.",
+   "notes": [
+    "3 + 16 adds instead of multiplying.",
+    "",
+    "3 × 10 × 6 = 180, which is much too large.",
+    "3 × 10 + 6 = 36, which only multiplies part of it."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0075",
+   "skill": "math.word-problems",
+   "diff": 5,
+   "stem": "Jake is taller than Sam. Sam is 140 cm tall. How tall is Jake?",
+   "choices": [
+    "141 cm",
+    "150 cm",
+    "It cannot be determined; we only know Jake is taller than 140 cm.",
+    "140 cm"
+   ],
+   "answer": 2,
+   "rationale": "The clue only says Jake is taller than Sam. Many heights are possible, so there is not enough information for one exact answer.",
+   "notes": [
+    "141 cm is one possible height, but nothing makes it the only one.",
+    "150 cm is just a guess; the story does not give it.",
+    "",
+    "140 cm is Sam's height and Jake is taller."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0076",
+   "skill": "math.geometry",
+   "diff": 8,
+   "stem": "A swimming pool is 8 m by 5 m. A walkway 1 m wide goes all the way around the outside of the pool. What is the area of the walkway?",
+   "choices": [
+    "30 square meters",
+    "26 square meters",
+    "70 square meters",
+    "40 square meters"
+   ],
+   "answer": 0,
+   "rationale": "The pool plus walkway is 10 m by 7 m = 70. The pool alone is 8 × 5 = 40. The walkway is 70 - 40 = 30 square meters.",
+   "notes": [
+    "",
+    "26 forgets the four 1 m by 1 m corner squares.",
+    "70 is the area of the pool and walkway together.",
+    "40 is the area of the pool alone."
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-0077",
+   "skill": "math.word-problems",
+   "diff": 6,
+   "stem": "I am an odd number between 20 and 40. I am a multiple of 5. The sum of my digits is 8. What number am I?",
+   "choices": [
+    "35",
+    "25",
+    "30",
+    "15"
+   ],
+   "answer": 0,
+   "rationale": "Odd multiples of 5 between 20 and 40 are 25 and 35. Digit sums: 2 + 5 = 7 and 3 + 5 = 8. So I am 35.",
+   "notes": [
+    "",
+    "25 fits the first three clues but its digits add to 7.",
+    "30 is a multiple of 5 but it is even.",
+    "15 is not between 20 and 40."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0078",
+   "skill": "math.geometry",
+   "diff": 8,
+   "stem": "A staircase shape has 3 steps. The base is 6 units wide, the left side is 6 units tall, and each step is 2 units wide and 2 units tall. What is the perimeter of the staircase?",
+   "choices": [
+    "18 units",
+    "36 units",
+    "30 units",
+    "24 units"
+   ],
+   "answer": 3,
+   "rationale": "The vertical pieces of the staircase add up to the same total as the left side: 6. The horizontal pieces add up to the bottom width: 6. The perimeter is 6 + 6 + 6 + 6 = 24 units.",
+   "notes": [
+    "18 counts only three sides of the bounding square.",
+    "36 counts the steps' edges again on top of the outline.",
+    "30 adds an extra 6 by counting some step edges twice.",
+    ""
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-0079",
+   "skill": "math.data",
+   "diff": 8,
+   "stem": "In a class of 45 students, 25 like art and 20 like music. 8 students like neither. How many like both?",
+   "choices": [
+    "37",
+    "17",
+    "8",
+    "12"
+   ],
+   "answer": 2,
+   "rationale": "8 like neither, so 45 - 8 = 37 like at least one. 25 + 20 = 45 would count the 'both' group twice, so both = 45 - 37 = 8.",
+   "notes": [
+    "37 is the number who like at least one subject, not both.",
+    "17 is the number who like only art (25 - 8).",
+    "",
+    "12 is the number who like only music (20 - 8)."
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-0080",
+   "skill": "math.geometry",
+   "diff": 5,
+   "stem": "A square sheet of paper is folded in half, and then in half again, making a small square. One hole is punched through the middle of the folded square, away from the folds. How many holes are in the sheet when it is unfolded?",
+   "choices": [
+    "1",
+    "4",
+    "2",
+    "8"
+   ],
+   "answer": 1,
+   "rationale": "The paper has 4 layers when folded twice, so one punch goes through all 4 layers. Unfolded, there are 4 holes.",
+   "notes": [
+    "1 forgets the layers.",
+    "",
+    "2 counts only one fold.",
+    "8 doubles too many times."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0081",
+   "skill": "math.geometry",
+   "diff": 3,
+   "stem": "An arrow points up. It is turned 90° clockwise (a quarter turn to the right). Which way does it point now?",
+   "choices": [
+    "Left",
+    "Down",
+    "Up",
+    "Right"
+   ],
+   "answer": 3,
+   "rationale": "Clockwise follows the way clock hands move. A quarter turn clockwise from up is to the right.",
+   "notes": [
+    "Left is a quarter turn counterclockwise.",
+    "Down is a half turn.",
+    "Up is no turn at all.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "math-conceptual-0082",
+   "skill": "math.geometry",
+   "diff": 3,
+   "stem": "A right angle measures 90°. What is the measure of an angle that is exactly half of a right angle?",
+   "choices": [
+    "30°",
+    "60°",
+    "45°",
+    "180°"
+   ],
+   "answer": 2,
+   "rationale": "Half of 90° is 90 ÷ 2 = 45°.",
+   "notes": [
+    "30° is a third of a right angle.",
+    "60° is two thirds of a right angle.",
+    "",
+    "180° is twice a right angle."
+   ],
+   "time": 30
+  },
+  {
+   "id": "math-conceptual-0083",
+   "skill": "math.patterns",
+   "diff": 6,
+   "stem": "What number makes this true? 3 × (4 + __) - 5 = 28",
+   "choices": [
+    "7",
+    "11",
+    "5",
+    "9"
+   ],
+   "answer": 0,
+   "rationale": "Work backward. 3 × (4 + __) - 5 = 28, so 3 × (4 + __) = 33. Then 4 + __ = 11, so __ = 7.",
+   "notes": [
+    "",
+    "11 is the value in the parentheses, not the missing number.",
+    "With 5, the left side is 3 × 9 - 5 = 22, not 28.",
+    "With 9, the left side is 3 × 13 - 5 = 34, not 28."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0084",
+   "skill": "math.word-problems",
+   "diff": 6,
+   "stem": "Four runners finished a race with no ties. Dana finished ahead of Eli. Eli finished ahead of Fay. Gus finished ahead of Dana. Who finished third?",
+   "choices": [
+    "Dana",
+    "Eli",
+    "Fay",
+    "Gus"
+   ],
+   "answer": 1,
+   "rationale": "Put the clues in a line: Gus, Dana, Eli, Fay (first to last). The third runner is Eli.",
+   "notes": [
+    "Dana is second.",
+    "",
+    "Fay is last.",
+    "Gus is first."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0085",
+   "skill": "math.word-problems",
+   "diff": 5,
+   "stem": "Ava, Ben, and Cy each have a different pet: a cat, a dog, or a fish. Ava does not have a cat or a fish. Ben has neither a dog nor a cat. Who has the fish?",
+   "choices": [
+    "Ava",
+    "Ben",
+    "Cy",
+    "It cannot be determined."
+   ],
+   "answer": 1,
+   "rationale": "Ava is not cat or fish, so Ava has the dog. Ben is not dog or cat, so Ben has the fish. That leaves the cat for Cy. Elimination means crossing out what cannot be true.",
+   "notes": [
+    "Ava has the dog because the clues rule out the cat and the fish.",
+    "",
+    "Cy gets the cat, the only pet left, so it is not the fish.",
+    "The clues are enough: two of them settle the dog and the fish."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0086",
+   "skill": "math.patterns",
+   "diff": 4,
+   "stem": "Toothpicks make triangles in a row. 1 triangle uses 3 toothpicks, 2 triangles use 5, 3 triangles use 7. How many toothpicks do 10 triangles use?",
+   "choices": [
+    "30",
+    "20",
+    "21",
+    "23"
+   ],
+   "answer": 2,
+   "rationale": "Each new triangle adds 2 toothpicks. 10 triangles means 9 additions: 3 + 9 × 2 = 21. As a rule: 2 × n + 1 = 21.",
+   "notes": [
+    "30 treats every triangle as needing 3 toothpicks.",
+    "20 is 2 × 10 and forgets the extra toothpick at the start.",
+    "",
+    "23 counts 10 additions instead of 9."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0087",
+   "skill": "math.patterns",
+   "diff": 9,
+   "stem": "A square frame is made from tiles placed only along the border of a 12 by 12 square. The middle is empty. How many tiles are used?",
+   "choices": [
+    "48",
+    "40",
+    "36",
+    "44"
+   ],
+   "answer": 3,
+   "rationale": "The border has 4 sides of 12 tiles, but each corner is counted twice. 4 × 12 - 4 = 44. Another way: the 12 × 12 square has 144 tiles and the inside empty part is 10 × 10 = 100, so 144 - 100 = 44.",
+   "notes": [
+    "48 counts each corner tile twice.",
+    "40 subtracts 8 instead of 4.",
+    "36 counts only 4 × 9.",
+    ""
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-0088",
+   "skill": "math.word-problems",
+   "diff": 3,
+   "stem": "Pencils are sold in boxes of 8 for $2 a box. Ana needs at least 30 pencils. How much will she spend if she buys the fewest boxes that give her enough pencils?",
+   "choices": [
+    "$8",
+    "$6",
+    "$7.50",
+    "$10"
+   ],
+   "answer": 0,
+   "rationale": "30 ÷ 8 is between 3 and 4, and 3 boxes only give 24 pencils. So she needs 4 boxes (32 pencils). 4 × 2 = $8.",
+   "notes": [
+    "",
+    "3 boxes cost $6 but give only 24 pencils, which is not enough.",
+    "$7.50 treats a box as something you can split; boxes must be bought whole.",
+    "$10 would be 5 boxes, which is more than she needs."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-0089",
+   "skill": "math.patterns",
+   "diff": 5,
+   "stem": "Which expression matches 'add 8 and 4, then multiply the result by 3'?",
+   "choices": [
+    "8 + 4 × 3",
+    "8 + (4 × 3)",
+    "(8 + 4) × 3",
+    "3 × 8 + 4"
+   ],
+   "answer": 2,
+   "rationale": "The addition has to happen first, so it needs parentheses: (8 + 4) × 3 = 36.",
+   "notes": [
+    "Without parentheses, 4 × 3 happens first.",
+    "This is the same as the choice without parentheses.",
+    "",
+    "This multiplies only the 8 by 3."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-0090",
+   "skill": "math.patterns",
+   "diff": 8,
+   "stem": "A number is made by multiplying a whole number by 4 and then adding 2. Which of these could NOT be made this way?",
+   "choices": [
+    "26",
+    "30",
+    "34",
+    "36"
+   ],
+   "answer": 3,
+   "rationale": "All of these numbers have 2 left over when divided by 4, except 36, which has remainder 0. 26 = 6 × 4 + 2, 30 = 7 × 4 + 2, 34 = 8 × 4 + 2.",
+   "notes": [
+    "26 is 6 × 4 + 2, so it can be made.",
+    "30 is 7 × 4 + 2, so it can be made.",
+    "34 is 8 × 4 + 2, so it can be made.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0091",
+   "skill": "math.data",
+   "diff": 7,
+   "stem": "A bag has 2 blue, 3 red, and 5 yellow marbles. You pick one without looking. What is the chance that it is NOT red?",
+   "choices": [
+    "7 out of 10",
+    "3 out of 10",
+    "5 out of 10",
+    "7 out of 3"
+   ],
+   "answer": 0,
+   "rationale": "There are 2 + 3 + 5 = 10 marbles. Not red means blue or yellow: 2 + 5 = 7. So the chance is 7 out of 10.",
+   "notes": [
+    "",
+    "3 out of 10 is the chance of red.",
+    "5 out of 10 is the chance of yellow only.",
+    "Chances compare to the total of 10, not to the red marbles."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0092",
+   "skill": "math.geometry",
+   "diff": 5,
+   "stem": "Which shape can have exactly one pair of parallel sides?",
+   "choices": [
+    "Rectangle",
+    "Trapezoid",
+    "Parallelogram",
+    "Square"
+   ],
+   "answer": 1,
+   "rationale": "A trapezoid has exactly one pair of parallel sides. Rectangles, parallelograms, and squares all have two pairs.",
+   "notes": [
+    "A rectangle has two pairs of parallel sides.",
+    "",
+    "A parallelogram has two pairs of parallel sides.",
+    "A square has two pairs of parallel sides."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0093",
+   "skill": "math.word-problems",
+   "diff": 7,
+   "stem": "A cone costs $3. Each extra scoop costs 75 cents. A family buys 4 cones, and each cone has 2 extra scoops. What is the total cost?",
+   "choices": [
+    "$13.50",
+    "$12.00",
+    "$15.00",
+    "$18"
+   ],
+   "answer": 3,
+   "rationale": "Each cone costs 3 + 2 × 0.75 = 3 + 1.50 = $4.50. For 4 cones: 4 × 4.50 = $18.",
+   "notes": [
+    "$13.50 puts only 2 extra scoops on the whole order.",
+    "$12.00 forgets the extra scoops.",
+    "$15.00 gives each cone only one extra scoop.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0094",
+   "skill": "math.geometry",
+   "diff": 7,
+   "stem": "A rectangle is 8 cm by 3 cm. A new rectangle is made by doubling the length and halving the width. Which statement is true?",
+   "choices": [
+    "The area and perimeter both stay the same.",
+    "The area gets bigger and the perimeter stays the same.",
+    "The area stays the same, but the perimeter is bigger.",
+    "The area and perimeter both get smaller."
+   ],
+   "answer": 2,
+   "rationale": "The old area is 8 × 3 = 24. The new rectangle is 16 by 1.5, with area 24, which is the same. The old perimeter is 22 and the new is 2 × (16 + 1.5) = 35, which is bigger.",
+   "notes": [
+    "The perimeter changes from 22 to 35.",
+    "The area stays at 24.",
+    "",
+    "The perimeter grows, not shrinks."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0095",
+   "skill": "math.geometry",
+   "diff": 4,
+   "stem": "An L-shaped floor is made from a 10 m by 6 m rectangle with a 4 m by 3 m rectangle cut out of one corner. What is the area of the floor?",
+   "choices": [
+    "72 square meters",
+    "48 square meters",
+    "60 square meters",
+    "57 square meters"
+   ],
+   "answer": 1,
+   "rationale": "The big rectangle has area 10 × 6 = 60. The cutout has area 4 × 3 = 12. 60 - 12 = 48.",
+   "notes": [
+    "72 adds the cutout instead of subtracting.",
+    "",
+    "60 is the area before the corner is cut out.",
+    "57 subtracts only 3 instead of 12."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0096",
+   "skill": "math.patterns",
+   "diff": 6,
+   "stem": "A pattern starts at 4 and adds 6 each time: 4, 10, 16, 22, ... Which number is in the pattern?",
+   "choices": [
+    "52",
+    "48",
+    "50",
+    "56"
+   ],
+   "answer": 0,
+   "rationale": "Every number in the pattern is 4 more than a multiple of 6. 52 - 4 = 48 and 48 = 6 × 8. The other choices minus 4 (44, 46, 52) are not multiples of 6.",
+   "notes": [
+    "",
+    "48 - 4 = 44, which is not a multiple of 6.",
+    "50 - 4 = 46, which is not a multiple of 6.",
+    "56 - 4 = 52, which is not a multiple of 6."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0097",
+   "skill": "math.word-problems",
+   "diff": 9,
+   "stem": "Eight friends toast by clinking glasses once with each of the others. How many clinks happen?",
+   "choices": [
+    "28",
+    "56",
+    "64",
+    "16"
+   ],
+   "answer": 0,
+   "rationale": "Each friend clinks with 7 others, so 8 × 7 = 56, but each clink is counted twice. 56 ÷ 2 = 28. Another way: 7 + 6 + 5 + 4 + 3 + 2 + 1 = 28.",
+   "notes": [
+    "",
+    "56 counts each clink twice.",
+    "64 would let friends clink with themselves.",
+    "16 adds 8 + 8."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0098",
+   "skill": "math.geometry",
+   "diff": 3,
+   "stem": "A rectangle is 8 cm long and 3 cm wide. What is its perimeter?",
+   "choices": [
+    "24 cm",
+    "11 cm",
+    "16 cm",
+    "22 cm"
+   ],
+   "answer": 3,
+   "rationale": "Perimeter = 2 × (length + width) = 2 × (8 + 3) = 22 cm. Or add all four sides: 8 + 3 + 8 + 3 = 22.",
+   "notes": [
+    "24 is the area (8 × 3).",
+    "11 adds only length and width (half the way around).",
+    "16 counts only the two long sides.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "math-conceptual-0099",
+   "skill": "math.geometry",
+   "diff": 8,
+   "stem": "Which set of three sticks CANNOT form a triangle?",
+   "choices": [
+    "4 cm, 5 cm, 6 cm",
+    "3 cm, 3 cm, 5 cm",
+    "2 cm, 3 cm, 6 cm",
+    "5 cm, 5 cm, 9 cm"
+   ],
+   "answer": 2,
+   "rationale": "Two shorter sticks must add up to more than the longest stick. 2 + 3 = 5, which is less than 6, so the sticks cannot meet.",
+   "notes": [
+    "4 + 5 = 9 is more than 6, so these form a triangle.",
+    "3 + 3 = 6 is more than 5, so these form a triangle.",
+    "",
+    "5 + 5 = 10 is more than 9, so these form a triangle."
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-0100",
+   "skill": "math.patterns",
+   "diff": 2,
+   "stem": "A pattern starts 5, 10, 15, 20, and keeps going the same way. What is the 7th number in the pattern?",
+   "choices": [
+    "30",
+    "35",
+    "40",
+    "25"
+   ],
+   "answer": 1,
+   "rationale": "The pattern adds 5 each time. Continue: 5, 10, 15, 20, 25, 30, 35. The 7th number is 35.",
+   "notes": [
+    "30 is the 6th number.",
+    "",
+    "40 is the 8th number.",
+    "25 is the 5th number."
+   ],
+   "time": 25
+  },
+  {
+   "id": "math-conceptual-0101",
+   "skill": "math.geometry",
+   "diff": 6,
+   "stem": "Three angles of a four-sided shape are 90°, 110°, and 80°. The four angles of any quadrilateral add up to 360°. What is the fourth angle?",
+   "choices": [
+    "80°",
+    "100°",
+    "70°",
+    "90°"
+   ],
+   "answer": 0,
+   "rationale": "90 + 110 + 80 = 280. 360 - 280 = 80°.",
+   "notes": [
+    "",
+    "100° would make the total 380°.",
+    "70° would make the total 350°.",
+    "90° would make the total 370°."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0102",
+   "skill": "math.word-problems",
+   "diff": 8,
+   "stem": "Nia and her twin brothers have ages that add up to 30. Nia is 6 years older than each brother. How old is Nia?",
+   "choices": [
+    "8",
+    "14",
+    "10",
+    "12"
+   ],
+   "answer": 1,
+   "rationale": "Take away Nia's extra 6 years: 30 - 6 = 24, split into three equal ages of 8. The twins are 8 and Nia is 14. Check: 14 + 8 + 8 = 30.",
+   "notes": [
+    "8 is each twin's age.",
+    "",
+    "10 comes from 30 ÷ 3, which ignores the 6 extra years.",
+    "12 is not 6 years above 8."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0103",
+   "skill": "math.data",
+   "diff": 10,
+   "stem": "Ann says, 'Ben lies.' Ben says, 'Cy lies.' Cy says, 'Ann and Ben both lie.' Each person always tells the truth or always lies. Who tells the truth?",
+   "choices": [
+    "Only Ann",
+    "Only Cy",
+    "Ann and Cy",
+    "Only Ben"
+   ],
+   "answer": 3,
+   "rationale": "If Cy told the truth, both Ann and Ben would lie, but then Ann's 'Ben lies' would be false, meaning Ben tells the truth, which is a contradiction. So Cy lies. Then Ben's statement 'Cy lies' is true, so Ben tells the truth. Ann says Ben lies, which is false, so Ann lies.",
+   "notes": [
+    "Ann says Ben lies, but Ben tells the truth.",
+    "Cy's claim that both lie would make Ben lie too, which contradicts.",
+    "Ann's and Cy's statements both turn out false.",
+    ""
+   ],
+   "time": 80
+  },
+  {
+   "id": "math-conceptual-0104",
+   "skill": "math.word-problems",
+   "diff": 2,
+   "stem": "Tickets to a school play cost $4 each. Omar buys 3 tickets and pays with a $20 bill. How much change should he get?",
+   "choices": [
+    "$12",
+    "$16",
+    "$8",
+    "$24"
+   ],
+   "answer": 2,
+   "rationale": "3 tickets cost 3 × 4 = $12. Change is what is left from the $20, so 20 - 12 = $8. The question asks for change, not the cost.",
+   "notes": [
+    "$12 is the cost of the tickets, not the change.",
+    "He paid for only one ticket: 20 - 4 = 16.",
+    "",
+    "He added the cost to the $20 instead of subtracting."
+   ],
+   "time": 30
+  },
+  {
+   "id": "math-conceptual-0105",
+   "skill": "math.data",
+   "diff": 3,
+   "stem": "Three students scored 4, 6, and 8 points in a game. What is the mean (average) score?",
+   "choices": [
+    "8",
+    "6",
+    "18",
+    "4"
+   ],
+   "answer": 1,
+   "rationale": "Add the scores: 4 + 6 + 8 = 18. Divide by the number of students: 18 ÷ 3 = 6.",
+   "notes": [
+    "8 is the highest score.",
+    "",
+    "18 is the total, before dividing.",
+    "4 is the lowest score."
+   ],
+   "time": 35
+  },
+  {
+   "id": "math-conceptual-0106",
+   "skill": "math.data",
+   "diff": 6,
+   "stem": "Test scores are 70, 70, 80, 80, 80, 90. What is the median score?",
+   "choices": [
+    "80",
+    "75",
+    "70",
+    "78"
+   ],
+   "answer": 0,
+   "rationale": "Six scores are already in order. The middle two are the 3rd and 4th, both 80, and the median is 80.",
+   "notes": [
+    "",
+    "75 averages 70 and 80, but those are not the two middle scores.",
+    "70 is a low score that appears twice, not the middle.",
+    "About 78 is the mean (470 ÷ 6), not the median."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0107",
+   "skill": "math.data",
+   "diff": 6,
+   "stem": "Numbers: 2, 4, 6, 10. What is the median?",
+   "choices": [
+    "4",
+    "6",
+    "5",
+    "10"
+   ],
+   "answer": 2,
+   "rationale": "With 4 numbers, the median is halfway between the two middle ones: 4 and 6. Halfway is 5.",
+   "notes": [
+    "4 is one of the middle numbers.",
+    "6 is the other middle number.",
+    "",
+    "10 is the largest number."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0108",
+   "skill": "math.word-problems",
+   "diff": 5,
+   "stem": "Lemonade needs 2 scoops of mix for each pitcher. Hana makes 5 pitchers. Each scoop of mix costs 30 cents. How many dollars does the mix cost?",
+   "choices": [
+    "$0.60",
+    "$1.50",
+    "$6.00",
+    "$3.00"
+   ],
+   "answer": 3,
+   "rationale": "5 pitchers × 2 scoops = 10 scoops. 10 × 30 cents = 300 cents = $3.00.",
+   "notes": [
+    "60 cents is only 2 scoops.",
+    "$1.50 is only 5 scoops, forgetting there are 2 per pitcher.",
+    "$6.00 doubles the correct total.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0109",
+   "skill": "math.patterns",
+   "diff": 7,
+   "stem": "In this pattern, each number is the sum of the two before it: 1, 1, 2, 3, 5, 8, ... What is the 10th number?",
+   "choices": [
+    "34",
+    "44",
+    "55",
+    "89"
+   ],
+   "answer": 2,
+   "rationale": "Keep going: 1, 1, 2, 3, 5, 8, 13, 21, 34, 55. The 10th number is 55.",
+   "notes": [
+    "34 is the 9th number.",
+    "44 is a guess between 34 and 55.",
+    "",
+    "89 is the 11th number."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0110",
+   "skill": "math.word-problems",
+   "diff": 7,
+   "stem": "Jade reads a 240-page book. On day 1 she reads 1/4 of the book. On day 2 she reads half of the pages that were left. How many pages are still unread after day 2?",
+   "choices": [
+    "60",
+    "120",
+    "30",
+    "90"
+   ],
+   "answer": 3,
+   "rationale": "1/4 of 240 is 60, so 180 pages remain. Half of 180 is 90 read on day 2, which leaves 90 unread.",
+   "notes": [
+    "60 is the pages read on day 1.",
+    "120 comes from halving 240 without removing day 1.",
+    "30 comes from halving 60.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0111",
+   "skill": "math.data",
+   "diff": 4,
+   "stem": "A spinner has 10 equal sections numbered 1 through 10. Which statement is true?",
+   "choices": [
+    "Landing on an even number is just as likely as landing on an odd number.",
+    "Landing on an even number is more likely than landing on an odd number.",
+    "Landing on 10 is more likely than landing on 5.",
+    "Landing on an odd number is impossible."
+   ],
+   "answer": 0,
+   "rationale": "There are 5 even numbers (2, 4, 6, 8, 10) and 5 odd numbers (1, 3, 5, 7, 9), so each has the same chance.",
+   "notes": [
+    "",
+    "There are the same number of even and odd sections.",
+    "Every number has one section, so each has the same chance.",
+    "There are 5 odd sections, so odd numbers are possible."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0112",
+   "skill": "math.word-problems",
+   "diff": 10,
+   "stem": "Dev's dad is 5 times as old as Dev, and their ages add up to 36. In how many years will Dev's dad be exactly 3 times as old as Dev?",
+   "choices": [
+    "4",
+    "6",
+    "9",
+    "12"
+   ],
+   "answer": 1,
+   "rationale": "Dev is 6 and his dad is 30. After x years: 30 + x = 3 × (6 + x), so 30 + x = 18 + 3x and 12 = 2x, so x = 6. Check: dad is 36, Dev is 12, and 36 = 3 × 12.",
+   "notes": [
+    "After 4 years, dad is 34 and Dev is 10, which is not 3 times.",
+    "",
+    "After 9 years, dad is 39 and Dev is 15, which is not 3 times.",
+    "After 12 years, dad is 42 and Dev is 18, which is not 3 times."
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-0113",
+   "skill": "math.geometry",
+   "diff": 9,
+   "stem": "What is the smaller angle between the hands of a clock at 3:30?",
+   "choices": [
+    "75°",
+    "90°",
+    "60°",
+    "105°"
+   ],
+   "answer": 0,
+   "rationale": "At 3:30 the minute hand points at 6 (180°). The hour hand is halfway between 3 and 4: 3 × 30 + 15 = 105°. The angle is 180 - 105 = 75°.",
+   "notes": [
+    "",
+    "90° is the angle at 3:00.",
+    "60° does not match the positions of the hands.",
+    "105° is the position of the hour hand, not the angle between them."
+   ],
+   "time": 80
+  },
+  {
+   "id": "math-conceptual-0114",
+   "skill": "math.data",
+   "diff": 3,
+   "stem": "A bag has 3 red marbles, 2 blue marbles, and 5 green marbles. You pick one without looking. Which color are you most likely to pick?",
+   "choices": [
+    "Red",
+    "Blue",
+    "All three are equally likely.",
+    "Green"
+   ],
+   "answer": 3,
+   "rationale": "Green has the most marbles (5), so it is the most likely color.",
+   "notes": [
+    "Red has 3 marbles, fewer than green.",
+    "Blue has the fewest marbles.",
+    "The colors have different counts, so chances are not equal.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "math-conceptual-0115",
+   "skill": "math.word-problems",
+   "diff": 8,
+   "stem": "Tank A has 20 liters and gains 3 liters every minute. Tank B has 8 liters and gains 5 liters every minute. After how many minutes do both tanks hold the same amount?",
+   "choices": [
+    "4",
+    "6",
+    "5",
+    "12"
+   ],
+   "answer": 1,
+   "rationale": "B is behind by 12 liters and catches up 2 liters each minute (5 - 3), so it takes 12 ÷ 2 = 6 minutes. Check: 20 + 18 = 38 and 8 + 30 = 38.",
+   "notes": [
+    "After 4 minutes the tanks hold 32 and 28 liters.",
+    "",
+    "After 5 minutes the tanks hold 35 and 33 liters.",
+    "12 is the starting gap in liters, not the minutes."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0116",
+   "skill": "math.data",
+   "diff": 7,
+   "stem": "Ice cream shop: choose 2 different flavors from 5 flavors for a cup. The order does not matter (chocolate then vanilla is the same cup as vanilla then chocolate). How many different cups can be made?",
+   "choices": [
+    "20",
+    "25",
+    "10",
+    "7"
+   ],
+   "answer": 2,
+   "rationale": "5 choices for the first flavor and 4 for the second is 20, but that counts each pair twice. 20 ÷ 2 = 10.",
+   "notes": [
+    "20 counts each cup twice.",
+    "25 allows the same flavor twice.",
+    "",
+    "7 adds 5 + 2."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0117",
+   "skill": "math.patterns",
+   "diff": 2,
+   "stem": "Which number makes this equation true? 3 + __ = 11",
+   "choices": [
+    "14",
+    "8",
+    "7",
+    "9"
+   ],
+   "answer": 1,
+   "rationale": "Think: what do I add to 3 to get 11? Subtract: 11 - 3 = 8.",
+   "notes": [
+    "14 comes from adding 3 + 11 instead of finding the missing part.",
+    "",
+    "7 is one less than the missing number.",
+    "9 is one more than the missing number."
+   ],
+   "time": 25
+  },
+  {
+   "id": "math-conceptual-0118",
+   "skill": "math.word-problems",
+   "diff": 9,
+   "stem": "A three-digit number has digits that add up to 12. The ones digit equals the tens digit. The hundreds digit is twice the ones digit. What is the number?",
+   "choices": [
+    "336",
+    "624",
+    "534",
+    "633"
+   ],
+   "answer": 3,
+   "rationale": "Let the ones digit be d. Then the tens digit is d and the hundreds digit is 2d. d + d + 2d = 4d = 12, so d = 3. The number is 633.",
+   "notes": [
+    "336 has digit sum 12 but the hundreds digit is 3, not twice the ones digit.",
+    "624 has digit sum 12 but the tens and ones digits differ.",
+    "534 has digit sum 12 but the digits do not follow the rules.",
+    ""
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-0119",
+   "skill": "math.data",
+   "diff": 7,
+   "stem": "Five friends have $4, $5, $5, $6, and $40. The mean of the five amounts is $12 and the median is $5. Which statement is true?",
+   "choices": [
+    "The mean and median are equal.",
+    "The median is greater than the mean.",
+    "The mean is greater than the median because one large value pulls it up.",
+    "The mean is $15."
+   ],
+   "answer": 2,
+   "rationale": "The median is the middle value, which is $5. The mean is (4 + 5 + 5 + 6 + 40) ÷ 5 = 60 ÷ 5 = 12. The very large $40 pulls the mean up but does not change the middle.",
+   "notes": [
+    "12 and 5 are different.",
+    "The median is 5, which is less than 12.",
+    "",
+    "The mean is 12, not 15."
+   ],
+   "time": 55
+  },
+  {
+   "id": "math-conceptual-0120",
+   "skill": "math.word-problems",
+   "diff": 8,
+   "stem": "A kid's ticket costs k dollars. An adult ticket costs $3 more than a kid's ticket. A family buys 2 adult tickets and 3 kid tickets. Which expression shows the total cost?",
+   "choices": [
+    "2 × (k + 3) + 3 × k",
+    "5 × k + 3",
+    "2 × k + 3 × (k + 3)",
+    "5 × (k + 3)"
+   ],
+   "answer": 0,
+   "rationale": "One adult ticket is k + 3 dollars, so two adult tickets are 2 × (k + 3). Three kid tickets are 3 × k. Add them.",
+   "notes": [
+    "",
+    "This adds the $3 only once, but each adult ticket costs $3 more.",
+    "This gives the extra $3 to the kid tickets instead of the adult tickets.",
+    "This charges every ticket the adult price."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0121",
+   "skill": "math.geometry",
+   "diff": 2,
+   "stem": "A square has sides that are each 5 centimeters long. What is its perimeter?",
+   "choices": [
+    "20 cm",
+    "25 cm",
+    "10 cm",
+    "15 cm"
+   ],
+   "answer": 0,
+   "rationale": "Perimeter is the distance around. A square has 4 equal sides: 4 × 5 = 20 cm.",
+   "notes": [
+    "",
+    "25 is the area (5 × 5) written without square units.",
+    "10 adds only 2 sides.",
+    "15 adds only 3 sides."
+   ],
+   "time": 25
+  },
+  {
+   "id": "math-conceptual-0122",
+   "skill": "math.patterns",
+   "diff": 6,
+   "stem": "Which number goes in the box to make this true? 24 ÷ __ = 3 × 2",
+   "choices": [
+    "6",
+    "8",
+    "4",
+    "12"
+   ],
+   "answer": 2,
+   "rationale": "3 × 2 = 6, so 24 ÷ __ = 6. 24 ÷ 4 = 6, so the box is 4.",
+   "notes": [
+    "24 ÷ 6 = 4, not 6.",
+    "24 ÷ 8 = 3, not 6.",
+    "",
+    "24 ÷ 12 = 2, not 6."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-0123",
+   "skill": "math.word-problems",
+   "diff": 5,
+   "stem": "Ida reads 15 pages in 20 minutes. At the same speed, how many pages does she read in 1 hour?",
+   "choices": [
+    "30",
+    "35",
+    "60",
+    "45"
+   ],
+   "answer": 3,
+   "rationale": "1 hour is 60 minutes, which is three 20-minute chunks. Three chunks of 15 pages is 3 × 15 = 45.",
+   "notes": [
+    "30 is the number of pages in 40 minutes.",
+    "35 adds 20 to 15 which mixes up minutes and pages.",
+    "60 uses the minutes as the pages.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0124",
+   "skill": "math.data",
+   "diff": 5,
+   "stem": "The mean of three numbers is 10. Two of the numbers are 7 and 12. What is the third number?",
+   "choices": [
+    "9",
+    "11",
+    "10",
+    "12"
+   ],
+   "answer": 1,
+   "rationale": "The total of three numbers with mean 10 is 3 × 10 = 30. 7 + 12 = 19, so the third number is 30 - 19 = 11.",
+   "notes": [
+    "9 would make the total 28, so the mean would be 9.33.",
+    "",
+    "10 is the mean, not necessarily a number in the set.",
+    "12 is already one of the numbers."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0125",
+   "skill": "math.word-problems",
+   "diff": 6,
+   "stem": "A number machine multiplies my number by 4 and then subtracts 7. The result is 29. What number did I start with?",
+   "choices": [
+    "36",
+    "22",
+    "9",
+    "8"
+   ],
+   "answer": 2,
+   "rationale": "Work backward. Undo subtract 7: 29 + 7 = 36. Undo multiply by 4: 36 ÷ 4 = 9. Check: 9 × 4 = 36, 36 - 7 = 29.",
+   "notes": [
+    "36 only undoes the subtraction and stops.",
+    "22 subtracts 7 again instead of adding it back.",
+    "",
+    "8 gives 8 × 4 - 7 = 25, not 29."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0126",
+   "skill": "math.geometry",
+   "diff": 6,
+   "stem": "A clock shows 5:00. What is the measure of the smaller angle between the hour hand and the minute hand?",
+   "choices": [
+    "120°",
+    "150°",
+    "180°",
+    "90°"
+   ],
+   "answer": 1,
+   "rationale": "A full clock is 360°, and each hour mark is 30° apart (360 ÷ 12). At 5:00 the hands are 5 marks apart: 5 × 30 = 150°.",
+   "notes": [
+    "120° is the angle at 4:00.",
+    "",
+    "180° is the angle at 6:00.",
+    "90° is the angle at 3:00."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0127",
+   "skill": "math.word-problems",
+   "diff": 2,
+   "stem": "Maya has 3 bags with 6 marbles in each bag. She gives 5 marbles to her cousin. How many marbles does Maya have left?",
+   "choices": [
+    "13",
+    "23",
+    "9",
+    "8"
+   ],
+   "answer": 0,
+   "rationale": "First find how many marbles she had: 3 × 6 = 18. Then she gives some away, so subtract: 18 - 5 = 13. When a story has a 'collect' step and a 'give away' step, do them in the order they happen.",
+   "notes": [
+    "",
+    "She added the 5 marbles instead of taking them away.",
+    "She added 3 + 6 instead of multiplying the bags by the marbles in each bag.",
+    "She did 3 + 5 and ignored the 6 marbles in each bag."
+   ],
+   "time": 30
+  },
+  {
+   "id": "math-conceptual-0128",
+   "skill": "math.patterns",
+   "diff": 4,
+   "stem": "What is the value of 20 - 2 × 5 + 1?",
+   "choices": [
+    "91",
+    "8",
+    "9",
+    "11"
+   ],
+   "answer": 3,
+   "rationale": "Multiply first: 2 × 5 = 10. Then work left to right: 20 - 10 = 10, 10 + 1 = 11.",
+   "notes": [
+    "91 comes from (20 - 2) × 5 + 1, subtracting before multiplying.",
+    "8 comes from grouping 2 × (5 + 1) and subtracting from 20.",
+    "9 comes from subtracting 2 × 5 + 1 together from 20.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-0129",
+   "skill": "math.word-problems",
+   "diff": 4,
+   "stem": "Tom had some stickers. He gave 8 of them to his sister. How many stickers does Tom have now?",
+   "choices": [
+    "It cannot be determined because we do not know how many he started with.",
+    "8",
+    "0",
+    "He has 8 fewer than his sister."
+   ],
+   "answer": 0,
+   "rationale": "To find what is left, you need the starting amount. The problem only tells us how many he gave away, so the answer cannot be figured out.",
+   "notes": [
+    "",
+    "8 is how many he gave away, not how many he has now.",
+    "He might still have stickers; nothing says he gave away all of them.",
+    "The story never says how many his sister has."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-0130",
+   "skill": "math.word-problems",
+   "diff": 6,
+   "stem": "A bag has red and blue beads in the ratio 2 red for every 3 blue. There are 15 blue beads. How many red beads are there?",
+   "choices": [
+    "12",
+    "10",
+    "5",
+    "30"
+   ],
+   "answer": 1,
+   "rationale": "15 blue beads is 5 groups of 3. Each group has 2 red beads, so 5 × 2 = 10 red.",
+   "notes": [
+    "12 comes from subtracting 3 (15 - 3), which is not how ratios scale.",
+    "",
+    "5 is the number of groups, not the number of red beads.",
+    "30 doubles 15, which treats it as 2 red per blue."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0131",
+   "skill": "math.word-problems",
+   "diff": 2,
+   "stem": "There are 5 rows of chairs with 4 chairs in each row. Then 3 chairs are taken away. How many chairs are left?",
+   "choices": [
+    "20",
+    "23",
+    "17",
+    "12"
+   ],
+   "answer": 2,
+   "rationale": "5 × 4 = 20 chairs to start. Taking away 3 leaves 20 - 3 = 17.",
+   "notes": [
+    "20 is the number before the 3 chairs were taken away.",
+    "Adding the 3 chairs back is a mistake; they were taken away.",
+    "",
+    "12 comes from 5 + 4 + 3, which does not match the story."
+   ],
+   "time": 30
+  },
+  {
+   "id": "math-conceptual-0132",
+   "skill": "math.geometry",
+   "diff": 7,
+   "stem": "An isosceles triangle has a top angle of 40°. The other two angles are equal. What is each of the other two angles?",
+   "choices": [
+    "140°",
+    "40°",
+    "35°",
+    "70°"
+   ],
+   "answer": 3,
+   "rationale": "The angles add to 180°. 180 - 40 = 140, and 140 ÷ 2 = 70° each.",
+   "notes": [
+    "140° is the sum of the two base angles.",
+    "40° is the top angle.",
+    "35° comes from dividing 70 by 2 again.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "math-conceptual-0133",
+   "skill": "math.data",
+   "diff": 4,
+   "stem": "Hours spent reading this week: Mon 2, Tue 3, Wed 0, Thu 4, Fri 1. What is the mean number of hours per day?",
+   "choices": [
+    "3",
+    "4",
+    "10",
+    "2"
+   ],
+   "answer": 3,
+   "rationale": "Add: 2 + 3 + 0 + 4 + 1 = 10 hours. Divide by 5 days: 10 ÷ 5 = 2.",
+   "notes": [
+    "3 is the Tuesday value.",
+    "4 is the largest value.",
+    "10 is the total, not the mean.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-0134",
+   "skill": "math.word-problems",
+   "diff": 7,
+   "stem": "Bus A comes to a stop every 12 minutes and Bus B every 18 minutes. Both are at the stop at 8:00 am. When will they next be at the stop together?",
+   "choices": [
+    "8:30 am",
+    "8:36 am",
+    "8:06 am",
+    "8:48 am"
+   ],
+   "answer": 1,
+   "rationale": "We need the smallest number both 12 and 18 divide into. 12: 12, 24, 36. 18: 18, 36. The first match is 36 minutes, so 8:36 am.",
+   "notes": [
+    "8:30 am is not a multiple of 12 minutes.",
+    "",
+    "8:06 am is not a stop for either bus.",
+    "8:48 am is a time Bus A stops but Bus B does not (48 is not a multiple of 18)."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0135",
+   "skill": "math.word-problems",
+   "diff": 7,
+   "stem": "Mia sets her watch correctly at noon. The watch gains 3 minutes every hour. What time does the watch show when the real time is 6:00 pm on the same day?",
+   "choices": [
+    "6:18 pm",
+    "6:03 pm",
+    "6:15 pm",
+    "5:42 pm"
+   ],
+   "answer": 0,
+   "rationale": "From noon to 6:00 pm is 6 hours. The watch gains 6 × 3 = 18 minutes, so it shows 6:18 pm.",
+   "notes": [
+    "",
+    "6:03 pm counts only one hour of gain.",
+    "6:15 pm counts 5 hours of gain.",
+    "5:42 pm would be a watch that loses time."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0136",
+   "skill": "math.word-problems",
+   "diff": 7,
+   "stem": "Omar has $45 and spends $15 on lunch. He wants to reach $100 by washing cars for $8 each. How many cars must he wash to have at least $100?",
+   "choices": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 2,
+   "rationale": "After lunch he has 45 - 15 = $30. He needs 100 - 30 = $70 more. 70 ÷ 8 = 8.75, so he must wash 9 cars (8 cars give only $64).",
+   "notes": [
+    "7 forgets the lunch money.",
+    "8 cars earn $64, giving him $94, which is not enough.",
+    "",
+    "10 cars works but is more than the least number."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0137",
+   "skill": "math.geometry",
+   "diff": 4,
+   "stem": "Two angles of a triangle measure 50° and 60°. What is the third angle?",
+   "choices": [
+    "110°",
+    "80°",
+    "130°",
+    "70°"
+   ],
+   "answer": 3,
+   "rationale": "The three angles of a triangle add up to 180°. 50 + 60 = 110, and 180 - 110 = 70°.",
+   "notes": [
+    "110° is the sum of the two known angles.",
+    "80° would make the total 190°, not 180°.",
+    "130° is 180 - 50, ignoring the 60°.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "math-conceptual-0138",
+   "skill": "math.data",
+   "diff": 6,
+   "stem": "Five numbers have a median of 8, a range of 6, and a smallest number of 5. What is the largest number?",
+   "choices": [
+    "8",
+    "6",
+    "11",
+    "13"
+   ],
+   "answer": 2,
+   "rationale": "Range = largest - smallest, so largest - 5 = 6 and the largest is 11.",
+   "notes": [
+    "8 is the median.",
+    "6 is the range.",
+    "",
+    "13 would be 8 + 5, which is not what the range means."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0139",
+   "skill": "math.word-problems",
+   "diff": 7,
+   "stem": "Zoe needs 9 notebooks. One notebook costs $3, or a pack of 4 notebooks costs $10. What is the least she can spend on exactly 9 or more notebooks?",
+   "choices": [
+    "$27",
+    "$23",
+    "$30",
+    "$25"
+   ],
+   "answer": 1,
+   "rationale": "Two packs (8 notebooks) cost $20, plus 1 single notebook $3 is $23. Other ways: 9 singles $27, 3 packs $30, 1 pack + 5 singles $25.",
+   "notes": [
+    "$27 buys all singles and misses the pack discount.",
+    "",
+    "$30 buys 3 packs (12 notebooks), more than needed.",
+    "$25 buys 1 pack and 5 singles; 2 packs and 1 single is cheaper."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0140",
+   "skill": "math.patterns",
+   "diff": 6,
+   "stem": "A rule is: double the input, then subtract 3. The output is 21. What was the input?",
+   "choices": [
+    "12",
+    "9",
+    "15",
+    "39"
+   ],
+   "answer": 0,
+   "rationale": "Work backward. Undo subtract 3: 21 + 3 = 24. Undo double: 24 ÷ 2 = 12. Check: 12 × 2 - 3 = 21.",
+   "notes": [
+    "",
+    "Double 9 minus 3 is 15, not 21.",
+    "Double 15 minus 3 is 27, not 21.",
+    "39 doubles and adds instead of undoing."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0141",
+   "skill": "math.word-problems",
+   "diff": 4,
+   "stem": "Sam is 3 years older than Jo. Their ages add up to 21. How old is Jo?",
+   "choices": [
+    "9",
+    "12",
+    "7",
+    "18"
+   ],
+   "answer": 0,
+   "rationale": "If we take away Sam's extra 3 years, the two ages would be equal and add to 18, so each would be 9. Jo is 9 and Sam is 12 (9 + 12 = 21).",
+   "notes": [
+    "",
+    "12 is Sam's age, not Jo's.",
+    "7 comes from dividing 21 by 3.",
+    "18 is the total after removing the 3 years, not one person's age."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0142",
+   "skill": "math.patterns",
+   "diff": 3,
+   "stem": "Day 1: Zara has 4 stickers. Each day after that she adds 3 more stickers. How many stickers does she have on day 6?",
+   "choices": [
+    "22",
+    "18",
+    "24",
+    "19"
+   ],
+   "answer": 3,
+   "rationale": "From day 1 to day 6 there are 5 jumps of 3. 4 + 5 × 3 = 4 + 15 = 19.",
+   "notes": [
+    "22 counts 6 jumps instead of 5.",
+    "18 is 6 × 3, ignoring the 4 she started with.",
+    "24 comes from multiplying 4 by 6.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "math-conceptual-0143",
+   "skill": "math.word-problems",
+   "diff": 4,
+   "stem": "Nora has 5 packs of 8 stickers. She loses 6 stickers. Which expression shows how many stickers she has now?",
+   "choices": [
+    "5 + 8 - 6",
+    "5 × 8 - 6",
+    "5 × (8 - 6)",
+    "8 × 6 - 5"
+   ],
+   "answer": 1,
+   "rationale": "5 packs of 8 stickers is 5 × 8. Losing 6 is subtracting 6 afterward: 5 × 8 - 6 = 34.",
+   "notes": [
+    "5 + 8 adds the pack count to the stickers per pack instead of multiplying.",
+    "",
+    "Parentheses would mean she lost 6 from every pack, which the story does not say.",
+    "This mixes up the numbers and does not match packs of 8."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0144",
+   "skill": "math.patterns",
+   "diff": 6,
+   "stem": "A pattern repeats red, blue, green, red, blue, green, and so on. What color is the 100th item?",
+   "choices": [
+    "Blue",
+    "Green",
+    "Red",
+    "It cannot be determined."
+   ],
+   "answer": 2,
+   "rationale": "The pattern repeats every 3 items. 100 ÷ 3 = 33 with a remainder of 1, so the 100th item is the 1st color of the pattern: red.",
+   "notes": [
+    "Blue would be the 101st item.",
+    "Green would be the 99th item (remainder 0).",
+    "",
+    "Repeating patterns can always be continued."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0145",
+   "skill": "math.geometry",
+   "diff": 5,
+   "stem": "A point is 3 units to the left of a mirror line. Its reflection is on the other side of the line. How far apart are the point and its reflection?",
+   "choices": [
+    "3 units",
+    "9 units",
+    "0 units",
+    "6 units"
+   ],
+   "answer": 3,
+   "rationale": "A reflection is the same distance from the mirror on the other side: 3 units on each side, so 3 + 3 = 6 units apart.",
+   "notes": [
+    "3 units is only the distance to the mirror.",
+    "9 units adds the distance a third time.",
+    "0 units would mean the point is on the mirror.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0146",
+   "skill": "math.data",
+   "diff": 10,
+   "stem": "Three boxes hold apples, oranges, or a mix of both. Their labels say 'apples,' 'oranges,' and 'mixed,' but every label is wrong. You take one fruit out of the box labeled 'mixed' and it is an apple. What is really inside the box labeled 'oranges'?",
+   "choices": [
+    "Only oranges",
+    "Mixed apples and oranges",
+    "Only apples",
+    "It cannot be determined."
+   ],
+   "answer": 1,
+   "rationale": "The box labeled 'mixed' has only apples (the label is wrong and an apple came out). The box labeled 'oranges' cannot hold oranges, and apples are taken, so it must be the mix. The box labeled 'apples' holds only oranges.",
+   "notes": [
+    "Its label is wrong, so it cannot be only oranges.",
+    "",
+    "The only-apples box is the one labeled 'mixed'.",
+    "The clues are enough to decide."
+   ],
+   "time": 90
+  },
+  {
+   "id": "math-conceptual-0147",
+   "skill": "math.word-problems",
+   "diff": 7,
+   "stem": "Marcus has 9 coins, all quarters and dimes. Together they are worth $1.65. How many quarters does he have?",
+   "choices": [
+    "5",
+    "4",
+    "6",
+    "7"
+   ],
+   "answer": 0,
+   "rationale": "If all 9 coins were dimes they would be worth 90 cents. Swapping a dime for a quarter adds 15 cents. He needs 165 - 90 = 75 more cents, so 75 ÷ 15 = 5 quarters. Check: 5 quarters = 125, 4 dimes = 40, total 165.",
+   "notes": [
+    "",
+    "4 quarters and 5 dimes make 100 + 50 = 150 cents.",
+    "6 quarters and 3 dimes make 150 + 30 = 180 cents.",
+    "7 quarters and 2 dimes make 175 + 20 = 195 cents."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0148",
+   "skill": "math.data",
+   "diff": 3,
+   "stem": "Daily high temperatures were 62°, 58°, 71°, 65°. What is the range?",
+   "choices": [
+    "71°",
+    "9°",
+    "13°",
+    "6°"
+   ],
+   "answer": 2,
+   "rationale": "Range = highest minus lowest. 71 - 58 = 13.",
+   "notes": [
+    "71° is the highest value, not the range.",
+    "9° is 71 - 62, using the first day instead of the lowest.",
+    "",
+    "6° is 71 - 65, using the wrong two values."
+   ],
+   "time": 35
+  },
+  {
+   "id": "math-conceptual-0149",
+   "skill": "math.data",
+   "diff": 5,
+   "stem": "A club has 4 kinds of bread, 3 kinds of filling, and 2 kinds of drink. A lunch has one of each. How many different lunches are possible?",
+   "choices": [
+    "9",
+    "12",
+    "18",
+    "24"
+   ],
+   "answer": 3,
+   "rationale": "Multiply the choices: 4 × 3 × 2 = 24.",
+   "notes": [
+    "9 adds 4 + 3 + 2.",
+    "12 forgets the drink choice (4 × 3).",
+    "18 forgets one of the bread choices (3 × 3 × 2).",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0150",
+   "skill": "math.word-problems",
+   "diff": 8,
+   "stem": "Eight teams play a single-elimination tournament. Each game has one winner and the loser is out. How many games are played to find the champion?",
+   "choices": [
+    "8",
+    "4",
+    "7",
+    "3"
+   ],
+   "answer": 2,
+   "rationale": "Every game knocks out exactly one team. To find a champion, 7 of the 8 teams must be knocked out, so there are 7 games.",
+   "notes": [
+    "8 is the number of teams.",
+    "4 is only the number of games in the first round.",
+    "",
+    "3 is the number of rounds."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0151",
+   "skill": "math.geometry",
+   "diff": 6,
+   "stem": "When a lowercase letter 'p' is turned upside down (rotated 180°), which letter does it look like?",
+   "choices": [
+    "d",
+    "b",
+    "q",
+    "p"
+   ],
+   "answer": 0,
+   "rationale": "Rotating 180° turns the shape around a point. The stem moves from left to right and the bowl moves from top to bottom, which makes a 'd'.",
+   "notes": [
+    "",
+    "b is a reflection over a horizontal line, not a rotation.",
+    "q is a reflection over a vertical line, not a rotation.",
+    "A shape with a stem and one bowl does not look the same after a 180° turn."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0152",
+   "skill": "math.patterns",
+   "diff": 9,
+   "stem": "Find the number that makes this true: 8 × __ - 6 = 5 × __ + 12, where both blanks hold the same number.",
+   "choices": [
+    "4",
+    "6",
+    "9",
+    "18"
+   ],
+   "answer": 1,
+   "rationale": "8 times the number is 3 times the number more than 5 times the number. So 3 × __ must make up the gap of 6 + 12 = 18. 3 × __ = 18, so __ = 6. Check: 48 - 6 = 42 and 30 + 12 = 42.",
+   "notes": [
+    "4 gives 26 on the left and 32 on the right.",
+    "",
+    "9 gives 66 on the left and 57 on the right.",
+    "18 is the size of the gap, not the number."
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-0153",
+   "skill": "math.word-problems",
+   "diff": 8,
+   "stem": "What is the sum of all the whole numbers from 1 to 20?",
+   "choices": [
+    "200",
+    "400",
+    "210",
+    "420"
+   ],
+   "answer": 2,
+   "rationale": "Pair the numbers: 1 + 20, 2 + 19, 3 + 18 and so on. Each pair makes 21 and there are 10 pairs. 10 × 21 = 210.",
+   "notes": [
+    "200 is a round-number guess.",
+    "400 comes from 20 × 20.",
+    "",
+    "420 forgets that pairing uses 10 pairs, not 20."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0154",
+   "skill": "math.geometry",
+   "diff": 6,
+   "stem": "The L-shaped floor is made from a 10 m by 6 m rectangle with a 4 m by 3 m rectangle cut out of one corner. What is the perimeter of the floor?",
+   "choices": [
+    "60 m",
+    "32 m",
+    "44 m",
+    "48 m"
+   ],
+   "answer": 1,
+   "rationale": "Cutting a rectangle out of a corner moves the edges but does not change the total length around. The perimeter equals the big rectangle's: 2 × (10 + 6) = 32 m.",
+   "notes": [
+    "60 m is the area of the big rectangle, not the distance around.",
+    "",
+    "44 m adds the cutout's area (12) to the perimeter.",
+    "48 m is the area, not the perimeter."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0155",
+   "skill": "math.word-problems",
+   "diff": 10,
+   "stem": "A book's pages are numbered 1 to 120. How many digits are printed in all to number the pages?",
+   "choices": [
+    "240",
+    "360",
+    "189",
+    "252"
+   ],
+   "answer": 3,
+   "rationale": "Pages 1-9 use 9 digits. Pages 10-99 are 90 pages with 2 digits = 180. Pages 100-120 are 21 pages with 3 digits = 63. Total: 9 + 180 + 63 = 252.",
+   "notes": [
+    "240 treats every page as 2 digits.",
+    "360 treats every page as 3 digits.",
+    "189 stops at page 99.",
+    ""
+   ],
+   "time": 80
+  },
+  {
+   "id": "math-conceptual-0156",
+   "skill": "math.word-problems",
+   "diff": 7,
+   "stem": "Every student in the robotics club likes pizza. Ravi is in the robotics club. Which statement must be true?",
+   "choices": [
+    "Ravi likes pizza.",
+    "Every student who likes pizza is in the robotics club.",
+    "Ravi is the only student who likes pizza.",
+    "Ravi likes pizza more than other students."
+   ],
+   "answer": 0,
+   "rationale": "The club members all like pizza and Ravi is a member, so Ravi likes pizza. The statement cannot be flipped around: other students may like pizza without joining the club.",
+   "notes": [
+    "",
+    "This reverses the rule, but liking pizza does not prove club membership.",
+    "Others in the club like pizza too.",
+    "Nothing in the story compares how much students like pizza."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0157",
+   "skill": "math.word-problems",
+   "diff": 7,
+   "stem": "A straight fence is 30 meters long. A post is placed every 5 meters, including one at each end. How many posts are needed?",
+   "choices": [
+    "6",
+    "8",
+    "7",
+    "5"
+   ],
+   "answer": 2,
+   "rationale": "30 ÷ 5 = 6 sections, but 6 sections need 7 posts because you also need the post at the very start. Count the posts: 0, 5, 10, 15, 20, 25, 30.",
+   "notes": [
+    "6 is the number of sections between posts, not the posts.",
+    "8 adds an extra post beyond the end.",
+    "",
+    "5 is the distance between posts."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0158",
+   "skill": "math.word-problems",
+   "diff": 5,
+   "stem": "A team has 3 more girls than boys. There are 27 students on the team. How many girls are on the team?",
+   "choices": [
+    "12",
+    "14",
+    "9",
+    "15"
+   ],
+   "answer": 3,
+   "rationale": "Take away the 3 extra girls: 27 - 3 = 24, and then boys and girls are equal, 12 each. So there are 12 boys and 12 + 3 = 15 girls.",
+   "notes": [
+    "12 is the number of boys.",
+    "14 comes from splitting 27 as if it were 28.",
+    "9 comes from taking 3 away from 12 instead of adding.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0159",
+   "skill": "math.word-problems",
+   "diff": 5,
+   "stem": "There are 40 slices of pizza. 36 kids each take 1 slice. Then 12 kids want a second slice. How many more slices would be needed so all 12 get a second slice?",
+   "choices": [
+    "8",
+    "4",
+    "12",
+    "6"
+   ],
+   "answer": 0,
+   "rationale": "40 - 36 = 4 slices are left. 12 kids want one each, so 12 - 4 = 8 more slices are needed.",
+   "notes": [
+    "",
+    "4 is how many slices were left, not how many are missing.",
+    "12 is the number of kids wanting seconds, without using the 4 slices that are left.",
+    "6 is half of 12 and does not match the numbers."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0160",
+   "skill": "math.data",
+   "diff": 5,
+   "stem": "Ana's first three quiz scores are 8, 6, and 9. She wants her mean score for four quizzes to be 8. What score does she need on the fourth quiz?",
+   "choices": [
+    "8",
+    "9",
+    "7",
+    "10"
+   ],
+   "answer": 1,
+   "rationale": "For a mean of 8 on 4 quizzes, the total must be 4 × 8 = 32. She has 8 + 6 + 9 = 23, so she needs 32 - 23 = 9.",
+   "notes": [
+    "8 is the mean she wants, not the score she needs.",
+    "",
+    "With 7, the total is 30 and the mean is 7.5.",
+    "With 10, the total is 33 and the mean is 8.25."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0161",
+   "skill": "math.word-problems",
+   "diff": 8,
+   "stem": "Today is Wednesday. What day of the week will it be 100 days from today?",
+   "choices": [
+    "Thursday",
+    "Friday",
+    "Saturday",
+    "Wednesday"
+   ],
+   "answer": 1,
+   "rationale": "The days repeat every 7. 100 ÷ 7 = 14 weeks with 2 days left over (14 × 7 = 98). Two days after Wednesday is Friday.",
+   "notes": [
+    "Thursday is 1 day after, which would be 99 or 8 days.",
+    "",
+    "Saturday would be 3 days after.",
+    "Wednesday would need a multiple of 7 days; 100 is not."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0162",
+   "skill": "math.word-problems",
+   "diff": 8,
+   "stem": "Two cyclists start 60 kilometers apart and ride toward each other at the same moment. One rides 12 km/h and the other 18 km/h. After how many hours do they meet?",
+   "choices": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 0,
+   "rationale": "Each hour the gap closes by 12 + 18 = 30 km. 60 ÷ 30 = 2 hours.",
+   "notes": [
+    "",
+    "3 comes from using the faster speed alone (about 3.3).",
+    "4 uses the average speed of 15 km/h as if one person rode alone.",
+    "5 uses the slower speed alone."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0163",
+   "skill": "math.geometry",
+   "diff": 6,
+   "stem": "A rectangle is 12 cm long and 5 cm wide. A diagonal cuts it into two identical right triangles. What is the area of one triangle?",
+   "choices": [
+    "60 square cm",
+    "17 square cm",
+    "30 square cm",
+    "24 square cm"
+   ],
+   "answer": 2,
+   "rationale": "The rectangle's area is 12 × 5 = 60. Each triangle is half: 30 square cm.",
+   "notes": [
+    "60 is the whole rectangle.",
+    "17 adds 12 and 5.",
+    "",
+    "24 comes from 2 × 12."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0164",
+   "skill": "math.data",
+   "diff": 8,
+   "stem": "Two dice are rolled, one red and one blue. In how many of the 36 possible outcomes do the numbers add up to 7?",
+   "choices": [
+    "3",
+    "5",
+    "7",
+    "6"
+   ],
+   "answer": 3,
+   "rationale": "The pairs are 1 + 6, 2 + 5, 3 + 4, 4 + 3, 5 + 2, 6 + 1. Since the dice are different colors, each of those counts separately. That makes 6.",
+   "notes": [
+    "3 treats 1 + 6 and 6 + 1 as the same.",
+    "5 misses one pair.",
+    "7 is the sum, not the number of ways.",
+    ""
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-0165",
+   "skill": "math.geometry",
+   "diff": 6,
+   "stem": "24 square tiles are arranged to make a rectangle with no gaps. Which arrangement has the smallest perimeter?",
+   "choices": [
+    "1 tile by 24 tiles",
+    "2 tiles by 12 tiles",
+    "3 tiles by 8 tiles",
+    "4 tiles by 6 tiles"
+   ],
+   "answer": 3,
+   "rationale": "The perimeters are 50 (1 × 24), 28 (2 × 12), 22 (3 × 8), and 20 (4 × 6). The shape closest to a square has the smallest perimeter.",
+   "notes": [
+    "1 by 24 has a perimeter of 50.",
+    "2 by 12 has a perimeter of 28.",
+    "3 by 8 has a perimeter of 22.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0166",
+   "skill": "math.word-problems",
+   "diff": 7,
+   "stem": "Five friends each shake hands exactly once with every other friend. How many handshakes happen in all?",
+   "choices": [
+    "5",
+    "10",
+    "20",
+    "25"
+   ],
+   "answer": 1,
+   "rationale": "Each friend shakes 4 hands, so 5 × 4 = 20, but that counts every handshake twice (once for each person). 20 ÷ 2 = 10.",
+   "notes": [
+    "5 is the number of friends, not handshakes.",
+    "",
+    "20 counts each handshake twice.",
+    "25 would let friends shake their own hands."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0167",
+   "skill": "math.word-problems",
+   "diff": 8,
+   "stem": "Two numbers add up to 50. Their difference is 12. What is the larger number?",
+   "choices": [
+    "31",
+    "19",
+    "25",
+    "38"
+   ],
+   "answer": 0,
+   "rationale": "If both were equal they would be 25. The larger number is 6 above 25 (half the difference) and the smaller is 6 below: 31 and 19. 31 + 19 = 50 and 31 - 19 = 12.",
+   "notes": [
+    "",
+    "19 is the smaller number.",
+    "25 is the average, where the numbers would be equal.",
+    "38 is 50 - 12, which does not satisfy the sum."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0168",
+   "skill": "math.data",
+   "diff": 3,
+   "stem": "A spinner has 8 equal sections. 7 sections are red and 1 section is blue. Which word best describes landing on red?",
+   "choices": [
+    "Impossible",
+    "Unlikely",
+    "Likely",
+    "Certain"
+   ],
+   "answer": 2,
+   "rationale": "Red covers 7 out of 8 sections, so it will happen most of the time, but not every time. 'Likely' fits. It is not certain because blue is still possible.",
+   "notes": [
+    "It can happen, so it is not impossible.",
+    "Red has most of the spinner, so it is not unlikely.",
+    "",
+    "Blue is a possible result, so red is not certain."
+   ],
+   "time": 35
+  },
+  {
+   "id": "math-conceptual-0169",
+   "skill": "math.word-problems",
+   "diff": 9,
+   "stem": "A frog is at the bottom of a 10-meter well. Each day it climbs up 3 meters, and each night it slides down 2 meters. On which day does it first reach the top?",
+   "choices": [
+    "Day 8",
+    "Day 10",
+    "Day 7",
+    "Day 9"
+   ],
+   "answer": 0,
+   "rationale": "Each full day and night the frog gains 1 meter. After 7 days and nights it is at 7 m. On day 8 it climbs 3 m to reach 10 m before it can slide back, so it is out on day 8.",
+   "notes": [
+    "",
+    "Day 10 assumes a gain of 1 meter per day all the way, ignoring that the frog stops once it reaches the top.",
+    "On day 7 the frog starts at 6 m and climbs only to 9 m, so it is not out yet.",
+    "Day 9 is a day later than needed."
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-0170",
+   "skill": "math.word-problems",
+   "diff": 5,
+   "stem": "Riya spent half of her money at the bookstore. Then she spent $6 on lunch. She has $14 left. How much money did she start with?",
+   "choices": [
+    "$20",
+    "$28",
+    "$34",
+    "$40"
+   ],
+   "answer": 3,
+   "rationale": "Work backward. Before lunch she had 14 + 6 = $20. That $20 was the half she kept, so she started with 20 × 2 = $40.",
+   "notes": [
+    "$20 is how much she had after the bookstore, not at the start.",
+    "$28 only doubles the $14 and skips the lunch.",
+    "$34 adds 14 + 20 instead of doubling.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0171",
+   "skill": "math.data",
+   "diff": 7,
+   "stem": "The mean of 5 numbers is 12. One of the numbers is 8. If that 8 is replaced with 18 and the other numbers stay the same, what is the new mean?",
+   "choices": [
+    "12",
+    "14",
+    "13",
+    "18"
+   ],
+   "answer": 1,
+   "rationale": "The original total is 5 × 12 = 60. Replacing 8 with 18 adds 10, so the new total is 70. 70 ÷ 5 = 14.",
+   "notes": [
+    "12 is the old mean.",
+    "",
+    "13 comes from adding only 5 to the total.",
+    "18 is the replacement number, not the mean."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0172",
+   "skill": "math.geometry",
+   "diff": 7,
+   "stem": "You have 20 meters of fence to make a rectangular pen. The side lengths must be whole numbers of meters. What is the largest area the pen can have?",
+   "choices": [
+    "24 square meters",
+    "21 square meters",
+    "25 square meters",
+    "9 square meters"
+   ],
+   "answer": 2,
+   "rationale": "The sides add to 10 (half of 20). Pairs: 1 × 9 = 9, 2 × 8 = 16, 3 × 7 = 21, 4 × 6 = 24, 5 × 5 = 25. The square gives the most.",
+   "notes": [
+    "4 × 6 = 24 is close but 5 × 5 = 25 is larger.",
+    "3 × 7 = 21 is smaller than 25.",
+    "",
+    "1 × 9 = 9 is the thinnest rectangle."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0173",
+   "skill": "math.data",
+   "diff": 5,
+   "stem": "A plant is measured on days 1, 3, and 5 and is 2 cm, 6 cm, and 10 cm tall. It grows the same amount each day. How tall is it on day 4?",
+   "choices": [
+    "7 cm",
+    "9 cm",
+    "12 cm",
+    "8 cm"
+   ],
+   "answer": 3,
+   "rationale": "From day 1 to day 3 it grows 4 cm, so it grows 2 cm each day. Day 4 is 2 cm more than day 3's 6 cm: 8 cm.",
+   "notes": [
+    "7 cm assumes the plant grew only 1 cm that day.",
+    "9 cm assumes the plant grew 3 cm that day.",
+    "12 cm is beyond day 5.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-0174",
+   "skill": "math.word-problems",
+   "diff": 6,
+   "stem": "Mia's grandmother is 4 times as old as Mia. Mia is 9 years old. How old was her grandmother when Mia was born?",
+   "choices": [
+    "36",
+    "27",
+    "45",
+    "13"
+   ],
+   "answer": 1,
+   "rationale": "Grandmother is 4 × 9 = 36 now. Mia was born 9 years ago, so grandmother was 36 - 9 = 27.",
+   "notes": [
+    "36 is her age now.",
+    "",
+    "45 adds 9 instead of subtracting.",
+    "13 is 4 + 9, which does not match the story."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0175",
+   "skill": "math.word-problems",
+   "diff": 6,
+   "stem": "The lobby of a building is on floor 1. Between each pair of neighboring floors there are 12 steps. How many steps are there from the lobby to floor 5?",
+   "choices": [
+    "60",
+    "72",
+    "48",
+    "12"
+   ],
+   "answer": 2,
+   "rationale": "From floor 1 to floor 5 you climb 4 flights, since floors 1-2, 2-3, 3-4, 4-5. 4 × 12 = 48 steps.",
+   "notes": [
+    "60 counts 5 flights, but the lobby is already floor 1.",
+    "72 counts 6 flights.",
+    "",
+    "12 is the steps in a single flight."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0176",
+   "skill": "math.patterns",
+   "diff": 6,
+   "stem": "If ◆ + ◆ + ▲ = 17 and ▲ = ◆ + 2, what is the value of ▲?",
+   "choices": [
+    "7",
+    "5",
+    "9",
+    "6"
+   ],
+   "answer": 0,
+   "rationale": "Replace ▲ with ◆ + 2: ◆ + ◆ + ◆ + 2 = 17, so 3 × ◆ = 15 and ◆ = 5. Then ▲ = 5 + 2 = 7. Check: 5 + 5 + 7 = 17.",
+   "notes": [
+    "",
+    "5 is the value of ◆.",
+    "If ▲ is 9, then ◆ is 7 and the total is 23, not 17.",
+    "If ▲ is 6, then ◆ is 4 and the total is 4 + 4 + 6 = 14, not 17."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0177",
+   "skill": "math.word-problems",
+   "diff": 6,
+   "stem": "Lena runs 3 laps around the track each day. Her brother runs more laps than Lena each day. How many laps does her brother run in 4 days?",
+   "choices": [
+    "12 laps",
+    "16 laps",
+    "More than 3 laps in total",
+    "It cannot be determined because we do not know how many laps he runs each day."
+   ],
+   "answer": 3,
+   "rationale": "We only know he runs more than 3 laps a day, not exactly how many, so an exact total is impossible.",
+   "notes": [
+    "12 laps is Lena's total, not her brother's.",
+    "16 laps is a guess of 4 per day, not given.",
+    "The total is certainly more than 12, but 'more than 3' is not an exact answer to how many.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0178",
+   "skill": "math.data",
+   "diff": 6,
+   "stem": "A license code has 2 letters, each chosen from A, B, or C (repeats allowed), followed by 1 digit that is 1 or 2. How many different codes are possible?",
+   "choices": [
+    "7",
+    "12",
+    "18",
+    "6"
+   ],
+   "answer": 2,
+   "rationale": "3 choices for the first letter × 3 for the second × 2 for the digit = 18.",
+   "notes": [
+    "7 is 3 + 3 + 1.",
+    "12 comes from 3 × 2 × 2.",
+    "",
+    "6 would not allow repeated letters or the full set of choices."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-0179",
+   "skill": "math.word-problems",
+   "diff": 8,
+   "stem": "Three consecutive whole numbers add up to 72. What is the largest of the three numbers?",
+   "choices": [
+    "24",
+    "25",
+    "23",
+    "27"
+   ],
+   "answer": 1,
+   "rationale": "The middle number is the average: 72 ÷ 3 = 24. The numbers are 23, 24, 25 and 23 + 24 + 25 = 72, so the largest is 25.",
+   "notes": [
+    "24 is the middle number.",
+    "",
+    "23 is the smallest number.",
+    "27 is too large; 25 + 26 + 27 = 78."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0180",
+   "skill": "math.data",
+   "diff": 5,
+   "stem": "There are 3 paths from Town A to Town B and 2 paths from Town B to Town C. How many different routes lead from A to C through B?",
+   "choices": [
+    "6",
+    "5",
+    "3",
+    "8"
+   ],
+   "answer": 0,
+   "rationale": "Each of the 3 first paths can be followed by either of 2 second paths: 3 × 2 = 6.",
+   "notes": [
+    "",
+    "5 adds the paths instead of multiplying.",
+    "3 counts only the first part of the trip.",
+    "8 is not 3 × 2."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-0181",
+   "skill": "math.data",
+   "diff": 7,
+   "stem": "Class A has 10 students with a mean score of 70. Class B has 20 students with a mean score of 85. What is the mean score of all 30 students together?",
+   "choices": [
+    "77.5",
+    "75",
+    "85",
+    "80"
+   ],
+   "answer": 3,
+   "rationale": "Class A total: 10 × 70 = 700. Class B total: 20 × 85 = 1700. All together: 2400 ÷ 30 = 80. Class B has more students, so the mean is closer to 85 than 70.",
+   "notes": [
+    "77.5 is the mean of 70 and 85, which ignores that the class sizes differ.",
+    "75 is not the weighted mean; class B is twice as large.",
+    "85 is class B's mean only.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0182",
+   "skill": "math.data",
+   "diff": 4,
+   "stem": "A tally chart shows red 12, blue 7, and green 9. How many more students chose red than green?",
+   "choices": [
+    "5",
+    "3",
+    "12",
+    "28"
+   ],
+   "answer": 1,
+   "rationale": "Red minus green: 12 - 9 = 3.",
+   "notes": [
+    "5 is the difference between red and blue (12 - 7).",
+    "",
+    "12 is the number who chose red.",
+    "28 is the total of all three colors."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0183",
+   "skill": "math.geometry",
+   "diff": 4,
+   "stem": "A rectangle has a perimeter of 30 cm and a length of 9 cm. What is its width?",
+   "choices": [
+    "21 cm",
+    "15 cm",
+    "6 cm",
+    "12 cm"
+   ],
+   "answer": 2,
+   "rationale": "Half of the perimeter is length + width: 30 ÷ 2 = 15. 15 - 9 = 6 cm. Check: 9 + 6 + 9 + 6 = 30.",
+   "notes": [
+    "21 comes from subtracting 9 from 30 without halving.",
+    "15 is half of the perimeter, which is length + width, not width alone.",
+    "",
+    "12 is the total of both widths, not one width."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-0184",
+   "skill": "math.word-problems",
+   "diff": 6,
+   "stem": "Three apples cost $2. At this price, how much do 12 apples cost?",
+   "choices": [
+    "$8",
+    "$6",
+    "$10",
+    "$24"
+   ],
+   "answer": 0,
+   "rationale": "12 apples is 4 groups of 3 apples. Each group costs $2, so 4 × 2 = $8.",
+   "notes": [
+    "",
+    "$6 comes from adding 3 + 3 or subtracting instead of using groups.",
+    "$10 comes from adding instead of using equal groups of 3 apples.",
+    "$24 multiplies 12 by 2 as if each apple costs $2."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-0185",
+   "skill": "math.geometry",
+   "diff": 9,
+   "stem": "What is the fewest number of square tiles of one size needed to cover a 12 cm by 18 cm rectangle exactly, with no cutting, using the largest possible squares?",
+   "choices": [
+    "6",
+    "3",
+    "12",
+    "18"
+   ],
+   "answer": 0,
+   "rationale": "The largest square side that fits evenly in both 12 and 18 is 6 cm. Across: 18 ÷ 6 = 3 and down: 12 ÷ 6 = 2. The number of tiles is 3 × 2 = 6.",
+   "notes": [
+    "",
+    "3 is the number of tiles in one row.",
+    "12 is the length of one side, not a count of tiles.",
+    "18 is the length of the other side; smaller tiles would be needed, which are not the largest."
+   ],
+   "time": 80
+  },
+  {
+   "id": "math-conceptual-0186",
+   "skill": "math.data",
+   "diff": 4,
+   "stem": "On a bar graph, each box on the vertical scale stands for 4 students. The bar for dogs is 5 boxes tall. How many students chose dogs?",
+   "choices": [
+    "5",
+    "9",
+    "20",
+    "25"
+   ],
+   "answer": 2,
+   "rationale": "5 boxes × 4 students per box = 20 students. Always check the scale.",
+   "notes": [
+    "5 is the number of boxes, not students.",
+    "9 adds 5 + 4.",
+    "",
+    "25 comes from counting each box as 5."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-0187",
+   "skill": "math.geometry",
+   "diff": 10,
+   "stem": "A 3 × 3 × 3 cube is painted red on the outside. It is then cut into 27 small cubes. How many small cubes have exactly 2 red faces?",
+   "choices": [
+    "8",
+    "6",
+    "24",
+    "12"
+   ],
+   "answer": 3,
+   "rationale": "Cubes with exactly 2 painted faces are on the edges but not at the corners. A cube has 12 edges, each with 1 middle small cube. So there are 12.",
+   "notes": [
+    "8 is the number of corners, which have 3 red faces.",
+    "6 is the number of face centers, which have 1 red face.",
+    "24 counts each edge cube twice.",
+    ""
+   ],
+   "time": 80
+  },
+  {
+   "id": "math-conceptual-0188",
+   "skill": "math.data",
+   "diff": 3,
+   "stem": "A line plot shows how many pencils are each length. At 4 inches there are 3 dots, at 5 inches there are 2 dots, and at 6 inches there are 4 dots. How many pencils are shown in all?",
+   "choices": [
+    "3",
+    "9",
+    "15",
+    "6"
+   ],
+   "answer": 1,
+   "rationale": "Each dot is one pencil. Add the dots: 3 + 2 + 4 = 9 pencils.",
+   "notes": [
+    "3 is only the 4-inch pencils.",
+    "",
+    "15 adds the lengths 4 + 5 + 6 instead of counting the pencils.",
+    "6 is the longest length, not the count."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-0189",
+   "skill": "math.word-problems",
+   "diff": 7,
+   "stem": "A jacket costs $40. It is on sale for one fourth off. Then Ravi uses a $5 coupon on the sale price. How much does he pay?",
+   "choices": [
+    "$30",
+    "$35",
+    "$25",
+    "$20"
+   ],
+   "answer": 2,
+   "rationale": "One fourth of 40 is 10, so the sale price is 40 - 10 = $30. After the $5 coupon: 30 - 5 = $25.",
+   "notes": [
+    "$30 is the sale price before using the coupon.",
+    "$35 uses only the coupon.",
+    "",
+    "$20 takes one fourth off twice."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-0190",
+   "skill": "math.data",
+   "diff": 4,
+   "stem": "Jake has 3 shirts and 4 pairs of shorts. How many different outfits can he make using one shirt and one pair of shorts?",
+   "choices": [
+    "7",
+    "12",
+    "34",
+    "9"
+   ],
+   "answer": 1,
+   "rationale": "Each shirt can go with each pair of shorts, so multiply: 3 × 4 = 12.",
+   "notes": [
+    "7 adds the numbers instead of multiplying.",
+    "",
+    "34 puts the digits together.",
+    "9 multiplies 3 × 3, using the shirts twice."
+   ],
+   "time": 40
+  }
+ ]
+}

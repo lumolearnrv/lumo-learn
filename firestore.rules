@@ -1,0 +1,45 @@
+rules_version = '2';
+// Lumo family data. Model:
+//  - A household has `members` (parent auth uids).
+//  - Each child document lists `guardianUids`; only those parents can read or write that child.
+//    (many parents <-> many children)
+//  - New parents join with an invite code; a parent who is already a member can then grant access
+//    to specific children by adding the new parent's uid to the child's guardianUids.
+// NOT YET TESTED against the Firebase emulator — run `firebase emulators:start` and add tests before relying on it.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function isMember(hid) { return signedIn() && request.auth.uid in get(/databases/$(database)/documents/households/$(hid)).data.members; }
+
+    match /households/{hid} {
+      allow read: if signedIn() && request.auth.uid in resource.data.members;
+      allow create: if signedIn() && request.resource.data.members == [request.auth.uid];
+      // members may update anything except removing other members
+      allow update: if signedIn() && request.auth.uid in resource.data.members
+                    && request.resource.data.members.hasAll(resource.data.members);
+      // joining with a valid invite: only the `members` field may change, and it may only gain the caller
+      allow update: if signedIn()
+                    && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['members', 'joinCode'])
+                    && request.resource.data.members.hasAll(resource.data.members)
+                    && request.auth.uid in request.resource.data.members
+                    && request.resource.data.members.size() <= resource.data.members.size() + 1
+                    && exists(/databases/$(database)/documents/invites/$(request.resource.data.joinCode))
+                    && get(/databases/$(database)/documents/invites/$(request.resource.data.joinCode)).data.hid == hid
+                    && get(/databases/$(database)/documents/invites/$(request.resource.data.joinCode)).data.expiresAt > request.time.toMillis();
+
+      match /children/{cid} {
+        allow read, update, delete: if signedIn() && request.auth.uid in resource.data.guardianUids;
+        allow create: if isMember(hid) && request.auth.uid in request.resource.data.guardianUids;
+      }
+    }
+
+    match /invites/{code} {
+      allow get: if signedIn();
+      allow list: if false;
+      allow create: if signedIn() && request.resource.data.createdBy == request.auth.uid && isMember(request.resource.data.hid);
+      allow delete: if signedIn() && resource.data.createdBy == request.auth.uid;
+    }
+
+    match /{document=**} { allow read, write: if false; }
+  }
+}

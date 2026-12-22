@@ -1,0 +1,3452 @@
+{
+ "passages": {
+  "sb-001": {
+   "title": "The Vernal Pool",
+   "text": "Every March in Connecticut, rain and melting snow fill shallow dips in the forest floor. These temporary ponds are called vernal pools. By early summer most of them dry up, and by August some are only leaf-covered mud. Because no fish can live in a pool that dries out, wood frogs and spotted salamanders use these pools as safe nurseries. In early spring, adult wood frogs hop from the forest to a pool and lay clumps of eggs in the water. After about two weeks the eggs hatch into tadpoles. The tadpoles eat algae and grow back legs first, then front legs, while their tails slowly shrink. In about two months they become tiny frogs that leave the pool and spend the rest of their lives in the woods. A pool that dries too early can strand tadpoles that have not finished changing."
+  },
+  "sb-002": {
+   "title": "Eelgrass in the Sound",
+   "text": "Eelgrass is a grass-like plant that grows underwater in the shallow, sandy parts of Long Island Sound. Its long green blades make food from sunlight, so the plant is a producer. Small fish and young crabs hide among the blades, and tiny bay scallops attach to them. When eelgrass dies, bits of it sink and are eaten by worms or broken down by bacteria. In some places, eelgrass beds have shrunk. Runoff from lawns and streets carries extra nitrogen into the water. The nitrogen makes tiny algae grow so thickly that the water turns cloudy. Sunlight cannot reach the eelgrass below, and the plants cannot make enough food. Towns have started to upgrade sewage treatment and to reduce fertilizer use to help the beds come back."
+  },
+  "sb-003": {
+   "title": "A Beaver Pond",
+   "text": "In the hills of northwestern Connecticut, a small stream once ran freely through a hardwood forest. When beavers moved in, they cut down trees and packed mud and sticks across the stream. Water backed up behind the dam and spread into the forest, creating a pond. The trees standing in the new pond died because their roots were covered with water for too long. Dead trunks became nesting holes for woodpeckers and tree swallows. Frogs laid eggs in the shallow water, and herons arrived to hunt for them. Years later the beavers ran out of nearby trees to eat and left. Without repairs, the dam broke and the pond drained, leaving a wet, muddy field. Grasses and shrubs soon covered it, and over many years young trees began to grow again."
+  }
+ },
+ "items": [
+  {
+   "id": "science-b-0001",
+   "skill": "science.structure",
+   "diff": 2,
+   "stem": "Mia is studying a bean plant. Which part of the plant takes in water from the soil?",
+   "choices": [
+    "The roots",
+    "The leaves",
+    "The flower",
+    "The seed coat"
+   ],
+   "answer": 0,
+   "rationale": "Roots grow down into the soil and soak up water and minerals. Match each plant part to its job: roots take in water, leaves make food, stems carry things.",
+   "notes": [
+    "",
+    "Leaves make food using sunlight; they are not the part in the soil taking in water.",
+    "Flowers help the plant make seeds, not take in water.",
+    "A seed coat protects a seed; it is not part of the growing plant's water system."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0002",
+   "skill": "science.structure",
+   "diff": 2,
+   "stem": "A goldfish stays under water all day. Which body part lets it get oxygen from the water?",
+   "choices": [
+    "Its fins",
+    "Its scales",
+    "Its tail",
+    "Its gills"
+   ],
+   "answer": 3,
+   "rationale": "Gills pull dissolved oxygen out of water as it flows over them. Fins and tails help a fish move, and scales protect its body.",
+   "notes": [
+    "Fins steer and balance the fish; they do not take in oxygen.",
+    "Scales are a protective covering, not a breathing organ.",
+    "The tail pushes the fish forward but does not breathe.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0003",
+   "skill": "science.structure",
+   "diff": 2,
+   "stem": "Leo touches a very hot mug and quickly pulls his hand away. Which organ receives the messages from his skin and figures out what they mean?",
+   "choices": [
+    "The heart",
+    "The brain",
+    "The lungs",
+    "The stomach"
+   ],
+   "answer": 1,
+   "rationale": "Nerves carry messages from your skin to your brain, and the brain interprets them. The heart pumps blood, the lungs bring in air and the stomach digests food.",
+   "notes": [
+    "The heart moves blood around the body; it does not interpret touch.",
+    "",
+    "The lungs handle breathing, not understanding messages from the skin.",
+    "The stomach digests food and does not process senses."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0004",
+   "skill": "science.structure",
+   "diff": 2,
+   "stem": "Which part of a tree is thick and woody, holds the tree up, and carries water from the roots up toward the leaves?",
+   "choices": [
+    "The leaves",
+    "The fruit",
+    "The trunk",
+    "The buds"
+   ],
+   "answer": 2,
+   "rationale": "A trunk is the tree's thick stem. It supports the tree and has tubes that carry water up to the leaves.",
+   "notes": [
+    "Leaves are held up by the trunk; they do not hold the tree up.",
+    "Fruit holds seeds and is not a support part.",
+    "",
+    "Buds are small bumps that become new leaves or flowers; they do not carry water up the tree."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0005",
+   "skill": "science.structure",
+   "diff": 3,
+   "stem": "An arctic fox has thick fur that turns white in winter. What is the main job of the thick fur?",
+   "choices": [
+    "It helps the fox swim faster",
+    "It lets the fox breathe under snow",
+    "It helps the fox smell food",
+    "It keeps the fox warm in the cold"
+   ],
+   "answer": 3,
+   "rationale": "Thick fur traps body heat close to the animal, like a winter coat. This is a structure that helps the fox survive in a cold place.",
+   "notes": [
+    "Thick fur does not speed up swimming; its job is staying warm.",
+    "Animals breathe with lungs, not fur.",
+    "Smelling is done by the nose, not the fur.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0006",
+   "skill": "science.structure",
+   "diff": 3,
+   "stem": "A cactus has a thick, fat stem. How does this structure help the cactus live in the desert?",
+   "choices": [
+    "It stores water for dry times",
+    "It catches insects to eat",
+    "It blocks the wind from the sand",
+    "It pulls the cactus down into the ground"
+   ],
+   "answer": 0,
+   "rationale": "Deserts get very little rain, so cacti soak up water when it rains and store it in their thick stems. Structure matches function.",
+   "notes": [
+    "",
+    "Cacti make their own food from sunlight; they do not catch insects.",
+    "A stem could not block wind from a whole desert; its main job is storage.",
+    "The thick stem does not pull the plant down; roots hold it in place."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0007",
+   "skill": "science.structure",
+   "diff": 3,
+   "stem": "A duck's feet are webbed, with skin between the toes. What is the best explanation for this structure?",
+   "choices": [
+    "Webbed feet help ducks dig for worms",
+    "Webbed feet help ducks climb trees",
+    "Webbed feet push against water like paddles",
+    "Webbed feet keep ducks' eggs dry"
+   ],
+   "answer": 2,
+   "rationale": "The skin between the toes makes each foot wider, so it pushes more water with each kick. That helps a duck swim well.",
+   "notes": [
+    "Digging animals have strong claws, not webbed skin.",
+    "Tree climbers have gripping toes or claws; webbing would not help grip bark.",
+    "",
+    "Webbed feet are for swimming; eggs are kept dry in nests."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0008",
+   "skill": "science.structure",
+   "diff": 3,
+   "stem": "Your ears collect sound from the air. Which sentence correctly describes what happens next?",
+   "choices": [
+    "The ears decide what the sound means all by themselves",
+    "Signals travel along nerves to the brain, which figures out the sound",
+    "The sound goes straight to the stomach",
+    "The sound turns into light inside the ear"
+   ],
+   "answer": 1,
+   "rationale": "Ears detect vibrations, but the brain does the understanding. All senses work this way: receptors collect information and the brain interprets it.",
+   "notes": [
+    "Ears only collect the vibrations; the brain interprets them.",
+    "",
+    "The stomach has nothing to do with hearing.",
+    "Sound does not turn into light; it travels as vibrations and then as nerve signals."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0009",
+   "skill": "science.structure",
+   "diff": 3,
+   "stem": "Which job does a plant's stem do?",
+   "choices": [
+    "It carries water and nutrients between the roots and the leaves",
+    "It makes most of the plant's food from sunlight",
+    "It takes in water from the soil using tiny hairs",
+    "It attracts insects with bright colors"
+   ],
+   "answer": 0,
+   "rationale": "Stems act like straws and supports. They hold the leaves up to the light and carry water and nutrients to every part of the plant.",
+   "notes": [
+    "",
+    "Most food is made in the leaves, not the stem.",
+    "Root hairs, not the stem, take in water from the soil.",
+    "Bright petals on flowers attract insects; stems mostly carry and support."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0010",
+   "skill": "science.structure",
+   "diff": 4,
+   "stem": "A hawk has sharp, curved talons. A duck has flat, webbed feet. Which statement correctly matches each animal's feet to its function?",
+   "choices": [
+    "Talons push through water; webbed feet grip prey",
+    "Talons grip and hold prey; webbed feet push through water",
+    "Both kinds of feet are used mainly to dig holes",
+    "Both kinds of feet are used mainly to keep the animal warm"
+   ],
+   "answer": 1,
+   "rationale": "Look at the shape of a structure and ask what job it is good at. Curved sharp talons are good for grabbing; wide webbed feet are good for paddling.",
+   "notes": [
+    "This swaps the jobs. Sharp curved claws would not help much at paddling.",
+    "",
+    "Neither a hawk nor a duck uses its feet mainly for digging.",
+    "Feet may lose or keep a little heat, but the shapes are for gripping and swimming."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0011",
+   "skill": "science.structure",
+   "diff": 4,
+   "stem": "A flounder lies flat on a sandy sea floor. Its skin color and pattern are almost the same as the sand. How does this help it?",
+   "choices": [
+    "It helps the flounder swim faster",
+    "It helps the flounder see in the dark",
+    "It keeps the flounder warm",
+    "Predators and prey have a hard time seeing it"
+   ],
+   "answer": 3,
+   "rationale": "Matching the background is called camouflage. A hidden animal is less likely to be eaten and can surprise its own food.",
+   "notes": [
+    "Color does not change swimming speed.",
+    "Seeing in the dark depends on the eyes, not skin color.",
+    "Skin color matching sand does not make a fish warmer.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0012",
+   "skill": "science.structure",
+   "diff": 4,
+   "stem": "The black circle in the middle of your eye, the pupil, gets smaller in bright light. What is the function of this change?",
+   "choices": [
+    "It makes the eye produce more tears",
+    "It helps you hear quiet sounds",
+    "It limits how much light enters the eye",
+    "It changes the color of the eye"
+   ],
+   "answer": 2,
+   "rationale": "The pupil is an opening that lets light in. In bright light it shrinks to protect the eye, and in dim light it widens to let more light in.",
+   "notes": [
+    "Tears are made by other glands and are not controlled by pupil size.",
+    "Hearing is done by ears.",
+    "",
+    "Eye color comes from the iris and does not change with pupil size."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0013",
+   "skill": "science.structure",
+   "diff": 4,
+   "stem": "Nadia walks into a bakery. Receptors in her nose detect tiny particles from fresh bread. Which sentence best tells what her brain does?",
+   "choices": [
+    "It makes the tiny particles from the bread",
+    "It sends the smell back out to the bakery",
+    "It uses the signals from her nose to tell her it is bread she smells",
+    "It switches off her nose so she can concentrate"
+   ],
+   "answer": 2,
+   "rationale": "Receptors only collect information. The brain receives the signals and compares them with what it remembers, so Nadia knows the smell.",
+   "notes": [
+    "The bread gives off the particles; the brain does not make them.",
+    "Smells are not sent out of the body by the brain.",
+    "",
+    "The brain does not switch off the nose to understand a smell."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0014",
+   "skill": "science.structure",
+   "diff": 4,
+   "stem": "A mole spends most of its life underground. It has wide front feet with strong claws. What is the most likely function of these feet?",
+   "choices": [
+    "Climbing tree trunks",
+    "Digging tunnels through soil",
+    "Catching fish in a river",
+    "Gliding through the air"
+   ],
+   "answer": 1,
+   "rationale": "Strong, wide claws work like shovels. Animals' body parts often match their habitat and the work they do.",
+   "notes": [
+    "Tree climbers need long, gripping toes; moles stay underground.",
+    "",
+    "Fish catchers have other structures, like long beaks or webbed feet.",
+    "Gliding takes wing-like skin or feathers, which moles do not have."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0015",
+   "skill": "science.structure",
+   "diff": 4,
+   "stem": "A rose bush has sharp thorns on its stems. Which is the best explanation for the thorns?",
+   "choices": [
+    "They protect the plant by discouraging animals from eating it",
+    "They help the plant drink water faster",
+    "They make food from sunlight",
+    "They carry seeds to new places"
+   ],
+   "answer": 0,
+   "rationale": "Thorns make a plant painful to bite, so fewer animals eat the stems and leaves. This is a protective structure.",
+   "notes": [
+    "",
+    "Roots drink water; thorns do not.",
+    "Leaves make food from sunlight; thorns do not.",
+    "Seeds travel by wind, water or animals, but not on rose thorns."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0016",
+   "skill": "science.structure",
+   "diff": 4,
+   "stem": "Many flowers have bright petals and a sweet smell. What is the main function of these features?",
+   "choices": [
+    "They scare away animals that would eat the plant",
+    "They help the flower grow roots",
+    "They keep the soil cool",
+    "They attract insects that carry pollen"
+   ],
+   "answer": 3,
+   "rationale": "Bees, butterflies and other pollinators visit bright, sweet flowers and move pollen from flower to flower, which helps plants make seeds.",
+   "notes": [
+    "Many animals are drawn to flowers; the display invites visitors rather than scares them.",
+    "Roots grow from the other end of the plant.",
+    "Petals do not cool soil in any important way.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0017",
+   "skill": "science.structure",
+   "diff": 4,
+   "stem": "Most birds that fly have hollow, lightweight bones. What is the benefit?",
+   "choices": [
+    "It makes a bird's legs stronger for walking",
+    "It lets birds hear better",
+    "A lighter body is easier to lift into the air",
+    "It helps birds stay under water longer"
+   ],
+   "answer": 2,
+   "rationale": "Flying takes a lot of energy, and a lighter body takes less. Hollow bones keep the skeleton strong but light.",
+   "notes": [
+    "Hollow bones do not strengthen legs.",
+    "Hearing is done by ears.",
+    "",
+    "Light bones would not help diving; diving animals often need to be heavier to sink."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0018",
+   "skill": "science.structure",
+   "diff": 5,
+   "stem": "A hummingbird has a long, thin beak and a long tongue. Many of the flowers it visits are shaped like narrow tubes. How do the bird's structures help it?",
+   "choices": [
+    "They let it crack open hard seeds",
+    "They let it reach nectar deep inside the flowers",
+    "They let it catch fish from ponds",
+    "They let it tear meat into pieces"
+   ],
+   "answer": 1,
+   "rationale": "The bird's beak shape fits the flower shape. A short, thick beak could not reach nectar at the bottom of a narrow tube.",
+   "notes": [
+    "Cracking seeds needs a short, thick beak.",
+    "",
+    "Fish catchers have long spear-like or hooked beaks, and hummingbirds do not eat fish.",
+    "Tearing meat needs a hooked beak, such as an eagle's."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0019",
+   "skill": "science.structure",
+   "diff": 5,
+   "stem": "Under a hand lens, a leaf shows many tiny pores on its underside. Air moves in and out through them. What is the main job of these pores?",
+   "choices": [
+    "To let the leaf drink dew from the air",
+    "To let the leaf make sound",
+    "To store extra sugar",
+    "To let gases such as carbon dioxide and oxygen move in and out of the leaf"
+   ],
+   "answer": 3,
+   "rationale": "Plants take in carbon dioxide through these pores and release oxygen and water vapor. They are called stomata.",
+   "notes": [
+    "Water mostly comes in through roots, not leaf pores.",
+    "Plants do not make sounds with pores.",
+    "Sugar is moved and stored in other parts of the plant, not in the pores.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0020",
+   "skill": "science.structure",
+   "diff": 5,
+   "stem": "Great horned owls hunt at night and have very large eyes. Which explanation fits this structure best?",
+   "choices": [
+    "Large eyes collect more of the dim light available at night",
+    "Large eyes let the owl hear mice",
+    "Large eyes keep the owl warm",
+    "Large eyes make the owl's wings stronger"
+   ],
+   "answer": 0,
+   "rationale": "A bigger eye can take in more light. This helps the owl see in dim places, so it can find food after dark.",
+   "notes": [
+    "",
+    "Hearing is done by ears, not eyes.",
+    "Eyes do not keep a bird warm.",
+    "Eyes and wing strength are not connected."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0021",
+   "skill": "science.structure",
+   "diff": 5,
+   "stem": "An owl's flight feathers have soft, fringed edges that make its flight nearly silent. How does this help the owl?",
+   "choices": [
+    "Prey cannot hear it coming, and the owl can listen for prey",
+    "It helps the owl fly faster than any other bird",
+    "It helps the owl stay dry in the rain",
+    "It makes the owl look bigger to predators"
+   ],
+   "answer": 0,
+   "rationale": "Soft edges break up the noise of air moving over the wing. A quiet hunter surprises its prey and can hear the sounds the prey makes.",
+   "notes": [
+    "",
+    "Quiet feathers are about silence, not speed.",
+    "Soft edges do not waterproof feathers.",
+    "The fringe makes the owl quiet; it does not change how big the owl looks."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0022",
+   "skill": "science.structure",
+   "diff": 5,
+   "stem": "The needles of pine trees are narrow and covered with a waxy layer. In winter, when water in frozen soil is hard to get, how is this useful?",
+   "choices": [
+    "The wax helps the needles soak up snow",
+    "The wax and narrow shape help the needles lose less water",
+    "The wax makes the needles drop in the fall",
+    "The wax turns the needles red"
+   ],
+   "answer": 1,
+   "rationale": "Frozen soil means roots cannot supply much water, so a plant that loses less water survives better. That is why evergreens can keep their needles.",
+   "notes": [
+    "Wax repels water; it does not soak it up.",
+    "",
+    "Pines keep their needles over the winter instead of dropping them all.",
+    "Wax does not change needle color."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0023",
+   "skill": "science.structure",
+   "diff": 5,
+   "stem": "Scientists find a skull with flat, wide teeth at the back of the jaw and no long pointed canine teeth. Which diet is most likely for this animal?",
+   "choices": [
+    "Only meat, because flat teeth tear flesh",
+    "Only fish, because flat teeth grip slippery food",
+    "Plants, because flat teeth grind leaves and grass",
+    "Only nectar, because flat teeth soak up liquid"
+   ],
+   "answer": 2,
+   "rationale": "Teeth are shaped for their job. Sharp pointed teeth tear meat, while broad flat teeth grind plants.",
+   "notes": [
+    "Meat eaters usually have pointed canines for tearing.",
+    "Fish eaters usually have pointed, needle-like teeth.",
+    "",
+    "Nectar drinkers do not need grinding teeth at all."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0024",
+   "skill": "science.structure",
+   "diff": 5,
+   "stem": "Which statement correctly describes how you see a soccer ball rolling toward you?",
+   "choices": [
+    "The eye sends out light to the ball, and the ball sends back a picture",
+    "The brain sends signals to the ball, which then glows",
+    "Light enters the ear and then goes to the eye",
+    "Light bounces off the ball and enters the eye, and signals travel to the brain, which forms the picture"
+   ],
+   "answer": 3,
+   "rationale": "Seeing starts when light from an object enters your eye. The eye changes the light into signals, and the brain interprets them as an image.",
+   "notes": [
+    "Eyes do not shoot out light; they only receive it.",
+    "The brain does not make objects glow.",
+    "Ears collect sound, not light.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0025",
+   "skill": "science.structure",
+   "diff": 6,
+   "stem": "A student tests three tools as models of bird beaks by trying to pick up different foods. The table shows what each tool could do.\n\nTool | Picked up rice | Cracked a nut | Pulled food from a narrow tube\nTweezers | yes | no | yes\nPliers | no | yes | no\nSpoon | yes | no | no\n\nWhich tool is the best model for a beak that cracks hard seeds?",
+   "choices": [
+    "Tweezers",
+    "Spoon",
+    "Tweezers and spoon, because both picked up rice",
+    "Pliers"
+   ],
+   "answer": 3,
+   "rationale": "Look for the tool that succeeded at the task in question. Only the pliers cracked a nut, so a seed-cracking beak would be like pliers: short, thick and strong.",
+   "notes": [
+    "Tweezers failed to crack the nut; they are better for narrow spaces.",
+    "The spoon did not crack the nut either; it only scooped.",
+    "Picking up rice is a different task from cracking a hard seed, so those tools do not match.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-b-0026",
+   "skill": "science.structure",
+   "diff": 6,
+   "stem": "Sugar maple leaves are broad, flat and thin. Which is the best explanation of how this shape helps the tree?",
+   "choices": [
+    "A flat shape helps the leaf hold more water inside",
+    "A large flat surface catches more sunlight for making food",
+    "A thin shape keeps the leaf from ever falling off",
+    "A flat shape helps the leaf hide from insects"
+   ],
+   "answer": 1,
+   "rationale": "Leaves make food using sunlight, and a larger surface area catches more light. Thin leaves also let light and gases move through easily.",
+   "notes": [
+    "Leaves are thin, so they do not hold much water; roots and trunks do the storing.",
+    "",
+    "Maples drop their leaves in autumn, so thinness does not prevent that.",
+    "A wide leaf is not a better hiding place; it is built to catch light."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0027",
+   "skill": "science.structure",
+   "diff": 6,
+   "stem": "The back of the eye is lined with cells that react to light and send signals along the optic nerve. Which part receives and interprets those signals?",
+   "choices": [
+    "The pupil",
+    "The eyelid",
+    "The brain",
+    "The tear glands"
+   ],
+   "answer": 2,
+   "rationale": "The optic nerve carries signals from the eye to the brain, and the brain turns them into what you see.",
+   "notes": [
+    "The pupil is the opening that lets light in; it does not interpret signals.",
+    "Eyelids protect and moisten the eye.",
+    "",
+    "Tear glands keep the eye moist and wash away dust."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0028",
+   "skill": "science.structure",
+   "diff": 6,
+   "stem": "A rabbit has long ears that can turn in different directions. Which statement best explains how this helps the rabbit survive?",
+   "choices": [
+    "It can pick up faint sounds from a predator and tell where they are coming from",
+    "It can carry food back to its burrow",
+    "It can keep the snow off its fur",
+    "It can dig faster with its ears"
+   ],
+   "answer": 0,
+   "rationale": "Big, movable ears collect more sound and help the rabbit locate danger early, so it has time to run.",
+   "notes": [
+    "",
+    "Rabbits carry food in their mouths, not their ears.",
+    "Ears are not for shedding snow.",
+    "Rabbits dig with their feet."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0029",
+   "skill": "science.structure",
+   "diff": 6,
+   "stem": "Ava can feel a tiny grain of sand on her fingertip, but she barely notices it on her back. Which is the best explanation?",
+   "choices": [
+    "Her fingertips have thicker bones",
+    "Her fingertips have many more touch receptors packed together",
+    "Her back is farther from her brain, so she cannot sense anything there",
+    "Her skin makes the grain of sand lighter"
+   ],
+   "answer": 1,
+   "rationale": "The body has more sensitive touch receptors in some areas. More receptors per area means finer detail can be felt.",
+   "notes": [
+    "Bones do not change how much touch you can sense.",
+    "",
+    "You can feel your back; distance is not the reason for the difference.",
+    "Skin does not change the weight of sand."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0030",
+   "skill": "science.structure",
+   "diff": 6,
+   "stem": "A student holds her nose while eating a slice of apple. The apple tastes very bland. What does this show about the senses?",
+   "choices": [
+    "Smell and taste work together, so the brain combines both to give flavor",
+    "Taste buds are located in the nose",
+    "Apples have no taste at all",
+    "The brain only uses one sense at a time"
+   ],
+   "answer": 0,
+   "rationale": "Flavor comes from taste and smell together. Blocking smell removes part of the information the brain uses.",
+   "notes": [
+    "",
+    "Taste buds are mainly on the tongue.",
+    "The apple's taste is still present; the smell signals are missing.",
+    "The brain combines information from several senses at once."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0031",
+   "skill": "science.structure",
+   "diff": 6,
+   "stem": "Resting heart rates for four mammals are shown below.\n\nAnimal | Body mass | Resting heart rate (beats per minute)\nMouse | 25 g | about 500\nCat | 4 kg | about 150\nHuman | 70 kg | about 70\nElephant | 4,000 kg | about 30\n\nWhat pattern does the table show?",
+   "choices": [
+    "The larger the animal, the faster its resting heart rate",
+    "All mammals have the same resting heart rate",
+    "The larger the animal, the slower its resting heart rate",
+    "The cat's heart beats slower than the elephant's heart"
+   ],
+   "answer": 2,
+   "rationale": "Compare the two columns in order. As body mass goes up, the heart rate goes down in every row.",
+   "notes": [
+    "The numbers go down as size goes up, not up.",
+    "The rates are very different, from about 30 to about 500.",
+    "",
+    "The cat's rate (150) is higher than the elephant's (30)."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-b-0032",
+   "skill": "science.structure",
+   "diff": 6,
+   "stem": "A polar bear has thick fur and a thick layer of fat under its skin. Why would these structures be a problem if the bear lived in a hot desert?",
+   "choices": [
+    "They would make it hard for the bear to find water",
+    "They would make the bear's claws too sharp",
+    "They would block the bear from seeing",
+    "They would hold in heat and the bear could overheat"
+   ],
+   "answer": 3,
+   "rationale": "A structure that helps in one habitat can be harmful in another. Thick fur and fat keep heat in, which is great in the Arctic and dangerous in the desert.",
+   "notes": [
+    "The problem is heat; fur and fat do not affect finding water.",
+    "Fur and fat have no effect on claws.",
+    "Fur and fat do not block the eyes.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0033",
+   "skill": "science.structure",
+   "diff": 7,
+   "stem": "In a classroom game, Jin's teacher drops a ruler and Jin catches it. Which choice best describes the role of the brain?",
+   "choices": [
+    "It stores the ruler inside his hand",
+    "It processes the signal from his eyes and sends a message telling his hand to close",
+    "It stops signals from his eyes to save energy",
+    "It only works after Jin has closed his hand"
+   ],
+   "answer": 1,
+   "rationale": "Information flows from sense organs to the brain and then from the brain to the muscles. The brain connects what you sense with what you do.",
+   "notes": [
+    "The brain does not store objects in the hand.",
+    "",
+    "The brain uses signals from the eyes; it does not stop them.",
+    "The brain acts before the hand moves, not after."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0034",
+   "skill": "science.structure",
+   "diff": 7,
+   "stem": "Pulling your hand quickly away from a sharp thorn can happen as a reflex, before you even feel pain. Which statement best explains why a reflex is useful?",
+   "choices": [
+    "It lets the brain avoid ever learning about the thorn",
+    "It makes the thorn less sharp",
+    "It turns off the sense of touch",
+    "It produces a very fast response that can limit harm"
+   ],
+   "answer": 3,
+   "rationale": "In a reflex, signals can go through the spinal cord and trigger a quick movement. The brain finds out about it a moment later.",
+   "notes": [
+    "The brain still receives the information soon after.",
+    "A reflex does not change the thorn.",
+    "Touch still works; the response is just very quick.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0035",
+   "skill": "science.structure",
+   "diff": 7,
+   "stem": "A leaf has a network of veins. Which pair of materials do veins carry?",
+   "choices": [
+    "Soil into the leaf and light out of the leaf",
+    "Sound into the leaf and heat out of the leaf",
+    "Water into the leaf and sugar out of the leaf",
+    "Seeds into the leaf and pollen out of the leaf"
+   ],
+   "answer": 2,
+   "rationale": "Veins work like pipes. Water arrives from the roots, and the sugar made in the leaf travels out to other parts of the plant.",
+   "notes": [
+    "Soil is not carried through veins and light is not a material that moves in pipes.",
+    "Sound and heat are not materials carried in veins.",
+    "",
+    "Seeds and pollen are reproductive structures, not carried in leaf veins."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0036",
+   "skill": "science.structure",
+   "diff": 7,
+   "stem": "An arctic fox has small, rounded ears, and a desert fennec fox has very large ears. A scientist explains that large ears help the fennec fox lose extra body heat. Which statement fits this explanation?",
+   "choices": [
+    "Small ears help the arctic fox lose less heat in the cold",
+    "Small ears help the arctic fox cool off in the desert",
+    "Large ears help the fennec fox stay warm at night in snow",
+    "Ear size has no effect on body heat for either fox"
+   ],
+   "answer": 0,
+   "rationale": "Ears have many blood vessels near the surface, so large ears release more heat. A cold-climate animal benefits from small ears that release less.",
+   "notes": [
+    "",
+    "The arctic fox lives in cold places, not deserts.",
+    "The fennec lives in warm desert; its large ears release heat, not keep it.",
+    "The explanation says ear size does affect heat loss."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0037",
+   "skill": "science.structure",
+   "diff": 7,
+   "stem": "Two students look at the same ambiguous drawing. One says she sees a vase. The other says he sees two faces. Which statement best explains this?",
+   "choices": [
+    "Both eyes collect the same light, but each brain interprets the information differently",
+    "The drawing sends different light to each student",
+    "One student's eyes are working better than the other's",
+    "The drawing changes shape depending on who looks"
+   ],
+   "answer": 0,
+   "rationale": "Eyes collect information and the brain organizes it into something meaningful. Some pictures can be interpreted in more than one way.",
+   "notes": [
+    "",
+    "The same drawing sends the same light to both students.",
+    "Both students can see the lines clearly; the difference is in interpretation.",
+    "The drawing stays the same; the interpretation differs."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0038",
+   "skill": "science.structure",
+   "diff": 7,
+   "stem": "A deer's eyes are on the sides of its head, but an owl's eyes face forward. What does each arrangement most likely help the animal do?",
+   "choices": [
+    "The deer can judge distance to prey, and the owl can watch a wide area",
+    "Both can hear better than animals with eyes in front",
+    "The deer can watch a wide area for predators, and the owl can judge distance to its prey",
+    "Both are better at digging underground"
+   ],
+   "answer": 2,
+   "rationale": "Side-facing eyes give a wide field of view. Forward-facing eyes overlap, which helps with judging how far away something is.",
+   "notes": [
+    "This reverses them: the deer is the prey animal.",
+    "Eye position affects vision, not hearing.",
+    "",
+    "Eye position has nothing to do with digging."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0039",
+   "skill": "science.structure",
+   "diff": 7,
+   "stem": "Root hairs are tiny extensions on the surface of a root. Why does having many root hairs help a plant?",
+   "choices": [
+    "They make the root heavier so the plant stays upright",
+    "They increase the surface area for absorbing water and minerals",
+    "They help the root produce sugar from sunlight",
+    "They protect the root from being eaten"
+   ],
+   "answer": 1,
+   "rationale": "More surface in contact with soil means more water can be absorbed. Many tiny structures can add up to a large surface area.",
+   "notes": [
+    "Root hairs are tiny and add almost no weight; anchoring is done by the main root.",
+    "",
+    "Roots are underground and do not make sugar from sunlight.",
+    "Root hairs absorb; they are not armor."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0040",
+   "skill": "science.structure",
+   "diff": 7,
+   "stem": "A grasshopper breathes through small openings along the sides of its body called spiracles. Air flows through tubes inside the body. How is this different from human breathing?",
+   "choices": [
+    "Humans breathe through the sides of their bodies too",
+    "Grasshoppers have no need for oxygen",
+    "Grasshoppers breathe with gills only",
+    "Air goes directly through tubes to body parts instead of mostly through blood from lungs"
+   ],
+   "answer": 3,
+   "rationale": "Insects have a system of tubes that carries air close to their cells. Humans use lungs and blood to carry oxygen.",
+   "notes": [
+    "Humans breathe through the nose and mouth into the lungs.",
+    "Insects are animals and need oxygen.",
+    "Land insects use spiracles; gills are for water animals.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0041",
+   "skill": "science.structure",
+   "diff": 8,
+   "stem": "Water lily leaves float on the surface of a pond. Scientists counted the pores (stomata) on each side of a leaf from two plants.\n\nPlant | Pores on top surface | Pores on bottom surface\nSugar maple | 0 | 250\nWater lily | 460 | 0\n\nWhich statement best explains the difference?",
+   "choices": [
+    "Lily leaves do not need any air",
+    "A lily's bottom side rests on the water, so pores on top can reach air",
+    "Maple leaves float on the pond and need pores on top",
+    "Pores cannot form on a leaf's bottom surface in any plant"
+   ],
+   "answer": 1,
+   "rationale": "Structure matches the situation. Gas exchange needs air, and a floating leaf only touches air on its top side.",
+   "notes": [
+    "All green leaves exchange gases; the lily just does it on top.",
+    "",
+    "Maple leaves are on trees, not on water.",
+    "The maple's pores are on the bottom, so they can form there."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-b-0042",
+   "skill": "science.structure",
+   "diff": 8,
+   "stem": "A bat finds insects in the dark by sending out high-pitched sounds and listening for echoes. Which statement best describes the work of the bat's brain?",
+   "choices": [
+    "It makes the insects fly toward the bat",
+    "It turns the echoes into light",
+    "It stops the bat's ears from hearing its own calls",
+    "It uses the timing and direction of echoes to build a picture of where objects are"
+   ],
+   "answer": 3,
+   "rationale": "Ears collect echoes, and the brain interprets them. A short delay means a nearby object, a long delay means it is farther away.",
+   "notes": [
+    "Insects are not controlled by the bat's brain.",
+    "Echoes are sound, not light; the brain interprets them, it does not convert them to light.",
+    "The ears hear the echoes; that is the information the brain needs.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0043",
+   "skill": "science.structure",
+   "diff": 8,
+   "stem": "A bean seed has two thick halves inside its coat. The halves hold stored food. What is the function of the stored food?",
+   "choices": [
+    "It helps the seed fall from the plant",
+    "It makes the roots turn green",
+    "It feeds the seedling until it can make its own food with leaves",
+    "It keeps the seed from germinating until spring"
+   ],
+   "answer": 2,
+   "rationale": "A seedling underground or in shade cannot yet make food. The stored food in the seed halves is its first energy supply.",
+   "notes": [
+    "Falling away from the parent plant depends on the fruit and the weather.",
+    "Roots do not turn green from stored food.",
+    "",
+    "Stored food helps the seed grow; it does not hold it back."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0044",
+   "skill": "science.structure",
+   "diff": 8,
+   "stem": "A cactus has spines instead of broad leaves, yet it still makes its own food. Which part makes the food?",
+   "choices": [
+    "The green stem",
+    "The spines",
+    "The roots",
+    "The flower petals"
+   ],
+   "answer": 0,
+   "rationale": "Photosynthesis happens in green tissue that contains chlorophyll. In a cactus, the green stem does the job that leaves do for other plants.",
+   "notes": [
+    "",
+    "Spines are tiny, not green, and protect or shade the plant.",
+    "Roots grow underground away from sunlight.",
+    "Petals help attract pollinators; they are not the main food factory."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0045",
+   "skill": "science.structure",
+   "diff": 8,
+   "stem": "A frog's skin is thin and always moist, and a frog can take in oxygen through it. Which prediction about frog habitats fits this structure?",
+   "choices": [
+    "Frogs are most often found in hot dry deserts",
+    "Frogs can live only under the ice",
+    "Frogs live mostly in the air",
+    "Frogs are most often found near water or in damp places"
+   ],
+   "answer": 3,
+   "rationale": "Gas exchange through skin works only when the skin is moist. Dry skin would make it hard for a frog to breathe this way.",
+   "notes": [
+    "Desert air would dry the skin out.",
+    "Frogs do not need to live under ice; many live in woodland ponds and wetlands.",
+    "Frogs jump, but they do not live in the air.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0046",
+   "skill": "science.structure",
+   "diff": 8,
+   "stem": "A windowsill plant starts to bend toward the window. Which statement best fits what happens?",
+   "choices": [
+    "Cells on the shaded side of the stem grow longer, so the stem curves toward the light",
+    "The leaves pull the roots toward the window",
+    "The window gives off heat that melts part of the stem",
+    "The plant turns itself to face the window using eyes"
+   ],
+   "answer": 0,
+   "rationale": "Plants respond to light by growing unevenly. Longer cells on the shaded side push the tip toward the light, which helps the leaves catch more light.",
+   "notes": [
+    "",
+    "Leaves do not pull roots upward; the stem is bending.",
+    "The bending is a growth response, not melting.",
+    "Plants have no eyes; they respond with growth."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0047",
+   "skill": "science.structure",
+   "diff": 9,
+   "stem": "Marco's eyes are healthy, but his optic nerve was damaged in an accident, and he cannot see. Which explanation is best?",
+   "choices": [
+    "The brain makes light that the eyes need",
+    "The eyes still collect light, but the signals cannot reach the brain",
+    "Light cannot enter an eye with a damaged nerve",
+    "The ears are doing the work of the eyes"
+   ],
+   "answer": 1,
+   "rationale": "Seeing needs the whole chain: eye, optic nerve, brain. If the nerve is damaged, the brain does not get the information.",
+   "notes": [
+    "The brain does not make light; it interprets signals.",
+    "",
+    "Light can still enter the eye.",
+    "Ears do not replace the eyes."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0048",
+   "skill": "science.structure",
+   "diff": 9,
+   "stem": "Gill filaments in a fish, root hairs on a plant, and the tiny air sacs in human lungs are all very small and thin-walled, and they are packed in large numbers. What do they have in common?",
+   "choices": [
+    "Each one makes the animal or plant heavier",
+    "Each one helps the organism find food by smell",
+    "Each one increases the surface area for taking in materials",
+    "Each one stores energy as fat"
+   ],
+   "answer": 2,
+   "rationale": "Many tiny parts give a large total surface. A larger surface lets more oxygen or water pass through at once.",
+   "notes": [
+    "They add little weight and weight is not their function.",
+    "These parts are used to take in water or gases, not for smelling.",
+    "",
+    "None of these are fat-storing structures."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0049",
+   "skill": "science.structure",
+   "diff": 9,
+   "stem": "Gina notices that the pores (stomata) of a leaf are mostly closed at midday on a hot, dry day. Which is the best reason a plant might close them?",
+   "choices": [
+    "To make the leaf warmer",
+    "To lose less water, even though less carbon dioxide can come in",
+    "To let more water escape",
+    "To block all sunlight from the leaf"
+   ],
+   "answer": 1,
+   "rationale": "Open pores let water vapor escape. In dry heat, closing them saves water, though it also limits the carbon dioxide available.",
+   "notes": [
+    "Closing pores does not warm a leaf, and warming a leaf is not helpful here.",
+    "",
+    "Closed pores let less water escape, not more.",
+    "Pores do not block sunlight."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0050",
+   "skill": "science.structure",
+   "diff": 9,
+   "stem": "Jaws of three animals are compared.\n\nAnimal | Front teeth | Back teeth\nX | Sharp and pointed | Sharp, scissor-like\nY | Chisel-shaped, keep growing | Flat, ridged\nZ | Small, flat | Flat, wide\n\nWhich animal's teeth are best suited to gnawing hard wood and then grinding it into small bits?",
+   "choices": [
+    "X",
+    "Z",
+    "X and Z equally",
+    "Y"
+   ],
+   "answer": 3,
+   "rationale": "Chisel-shaped front teeth scrape and cut wood, and flat ridged back teeth grind. X's teeth are made for slicing meat, and Z's front teeth are too small to gnaw.",
+   "notes": [
+    "X has scissor-like teeth for cutting meat, not for wood.",
+    "Z has flat back teeth but small front teeth with no strong gnawing tool.",
+    "Only one animal has both a gnawing tool and a grinding tool.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-b-0051",
+   "skill": "science.structure",
+   "diff": 9,
+   "stem": "A tree's roots and a drinking straw both move liquid. Which detail about roots best supports this comparison?",
+   "choices": [
+    "Roots make sunlight, which then moves downward",
+    "Roots break rocks, and the rock pieces fill the trunk",
+    "Roots absorb water from the soil, and tubes inside carry it upward",
+    "Roots hold flowers, and the flowers carry the water"
+   ],
+   "answer": 2,
+   "rationale": "A straw pulls liquid up through a tube. Roots absorb water, and tubes in the roots and stem carry it up to the leaves.",
+   "notes": [
+    "Roots do not make sunlight.",
+    "Rocks do not move into a trunk.",
+    "",
+    "Flowers are not held by roots and do not carry water to the roots."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0052",
+   "skill": "science.structure",
+   "diff": 9,
+   "stem": "Two scientists argue about a long, thin beak on a shorebird. One says it is for probing mud for small animals. The other says it is for cracking seeds. Which observation best supports the first scientist?",
+   "choices": [
+    "The bird pushes its beak into wet mud and pulls out worms",
+    "The bird is most active at night",
+    "The bird has brown feathers like the mud",
+    "The bird has two eyes"
+   ],
+   "answer": 0,
+   "rationale": "Evidence for a function is an observation of the structure doing that job. A beak working in mud and catching worms supports probing.",
+   "notes": [
+    "",
+    "Being active at night does not show what the beak does.",
+    "Color helps with camouflage, not with the beak's function.",
+    "Every bird has two eyes, so it says nothing about the beak."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0053",
+   "skill": "science.structure",
+   "diff": 10,
+   "stem": "Some plants have leaves with tiny hairs, a thick waxy coating and pores sunk deep in pits. Which habitat would most likely favor this combination?",
+   "choices": [
+    "A cool, still, humid place",
+    "A hot, windy, dry place",
+    "The bottom of a pond",
+    "A rainforest floor in deep shade"
+   ],
+   "answer": 1,
+   "rationale": "All three structures slow water loss: hairs trap a layer of moist air, wax seals the leaf and pits protect pores from wind. They pay off most where water is scarce.",
+   "notes": [
+    "Where it is humid and still, plants lose little water, so these traits matter less.",
+    "",
+    "Pond-bottom plants are surrounded by water and do not need to save it.",
+    "On a humid, shaded forest floor, water loss is low."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0054",
+   "skill": "science.structure",
+   "diff": 10,
+   "stem": "A researcher wants to know whether a pitcher plant's tube shape is what traps insects. Which test best isolates the shape?",
+   "choices": [
+    "Count how many leaves the plant has",
+    "Measure the plant's height each week",
+    "Compare insects falling into normal tubes with insects landing on flat leaves made of the same material",
+    "Compare insects trapped by tubes of a different color and a different smell"
+   ],
+   "answer": 2,
+   "rationale": "A fair test changes one thing, here the shape, and keeps the rest the same. If more insects get trapped by tubes, shape matters.",
+   "notes": [
+    "The number of leaves does not test shape.",
+    "Height does not test the tube shape.",
+    "",
+    "Changing color and smell changes more than one thing, so the shape could not be isolated."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-b-0055",
+   "skill": "science.structure",
+   "diff": 10,
+   "stem": "The eyes of an octopus and the eyes of a human both focus light onto a light-sensitive layer, but the two groups of animals are not closely related. What is the best conclusion?",
+   "choices": [
+    "Structures that do the same job can appear in different animal groups",
+    "Octopuses must have inherited their eyes from humans",
+    "Octopuses and humans must have the same brain",
+    "Only animals with eyes like these can sense light"
+   ],
+   "answer": 0,
+   "rationale": "Detecting light is a useful job, so similar solutions can show up in unrelated animals. Structure often follows function.",
+   "notes": [
+    "",
+    "The two groups are not closely related, so the eyes were not passed from one to the other.",
+    "Similar eyes do not mean similar brains.",
+    "Many animals sense light with very different structures, such as simple eyespots."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-b-0056",
+   "skill": "science.life-cycles",
+   "diff": 2,
+   "stem": "A butterfly's life begins as a tiny egg. Which stage comes right after the egg?",
+   "choices": [
+    "Chrysalis (pupa)",
+    "Adult butterfly",
+    "Seedling",
+    "Caterpillar (larva)"
+   ],
+   "answer": 3,
+   "rationale": "A butterfly goes through four stages in order: egg, larva (caterpillar), pupa (chrysalis), adult.",
+   "notes": [
+    "The chrysalis comes after the caterpillar stage, not right after the egg.",
+    "The adult comes at the end of the cycle.",
+    "A seedling is a young plant, not a butterfly stage.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0057",
+   "skill": "science.life-cycles",
+   "diff": 2,
+   "stem": "What do we call a young frog that lives in water and has a tail and gills?",
+   "choices": [
+    "A caterpillar",
+    "A tadpole",
+    "A seedling",
+    "A nymph"
+   ],
+   "answer": 1,
+   "rationale": "Frogs hatch from eggs as tadpoles. They swim with their tails and breathe with gills until they change into frogs.",
+   "notes": [
+    "Caterpillars are young butterflies and moths.",
+    "",
+    "A seedling is a young plant.",
+    "A nymph is a young insect such as a grasshopper, not a young frog."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0058",
+   "skill": "science.life-cycles",
+   "diff": 2,
+   "stem": "Which of these is a trait a child inherits from her parents?",
+   "choices": [
+    "Knowing how to ride a bike",
+    "Knowing how to read",
+    "Knowing how to swim",
+    "Eye color"
+   ],
+   "answer": 3,
+   "rationale": "Inherited traits, like eye color, are passed from parents to children. Skills such as riding a bike or reading have to be learned.",
+   "notes": [
+    "Riding a bike is a skill people learn by practicing.",
+    "Reading is learned in school and at home.",
+    "Swimming is learned with practice.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0059",
+   "skill": "science.life-cycles",
+   "diff": 2,
+   "stem": "When a seed takes in water and begins to sprout, this is called what?",
+   "choices": [
+    "Germinating",
+    "Pollinating",
+    "Migrating",
+    "Hibernating"
+   ],
+   "answer": 0,
+   "rationale": "Germination is when a seed starts to grow into a new plant. It begins when the seed gets water and warmth.",
+   "notes": [
+    "",
+    "Pollinating is moving pollen between flowers.",
+    "Migrating is when animals travel to a new place for the season.",
+    "Hibernating is when some animals sleep through the winter."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0060",
+   "skill": "science.life-cycles",
+   "diff": 3,
+   "stem": "A monarch caterpillar spends most of its time eating leaves. What stage of its life cycle is this?",
+   "choices": [
+    "The egg stage",
+    "The pupa stage",
+    "The larva stage",
+    "The adult stage"
+   ],
+   "answer": 2,
+   "rationale": "The caterpillar is the larva. Its job is to eat and grow before turning into a pupa.",
+   "notes": [
+    "Eggs do not eat; the caterpillar has already hatched.",
+    "A pupa, or chrysalis, does not eat.",
+    "",
+    "The adult butterfly drinks nectar and does not look like a caterpillar."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0061",
+   "skill": "science.life-cycles",
+   "diff": 3,
+   "stem": "Which young animal looks very different from its parents when it hatches?",
+   "choices": [
+    "A baby snake",
+    "A baby robin",
+    "A baby sea turtle",
+    "A butterfly's caterpillar"
+   ],
+   "answer": 3,
+   "rationale": "Butterflies change completely as they grow. A snake, a robin and a sea turtle hatch looking like small versions of their parents.",
+   "notes": [
+    "A baby snake looks like a small snake.",
+    "A baby robin has the shape of a bird, though it has few feathers.",
+    "A baby sea turtle looks like a tiny sea turtle.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0062",
+   "skill": "science.life-cycles",
+   "diff": 3,
+   "stem": "A dog learns to sit when its owner says \"sit.\" What kind of trait is this?",
+   "choices": [
+    "An inherited body part",
+    "A learned behavior",
+    "A color the dog was born with",
+    "A trait the dog's parents gave it"
+   ],
+   "answer": 1,
+   "rationale": "Behaviors that come from training and practice are learned. Puppies are born with fur color and body shape from their parents.",
+   "notes": [
+    "Sitting on command is something the dog does, not a body part.",
+    "",
+    "Fur color is inherited, but sitting is not a color.",
+    "Puppies are not born knowing words like sit; they learn it."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0063",
+   "skill": "science.life-cycles",
+   "diff": 3,
+   "stem": "A seed sprouts and grows into a small plant with a few leaves. What is this small plant called?",
+   "choices": [
+    "A seedling",
+    "A nymph",
+    "A larva",
+    "A tadpole"
+   ],
+   "answer": 0,
+   "rationale": "In a plant's life cycle, a seed grows into a seedling, then an adult plant, which makes flowers and new seeds.",
+   "notes": [
+    "",
+    "Nymph is a stage in some insects.",
+    "Larva is a young insect stage.",
+    "A tadpole is a young frog."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0064",
+   "skill": "science.life-cycles",
+   "diff": 3,
+   "stem": "Two cats with orange fur have kittens. Which trait are the kittens most likely to have from their parents?",
+   "choices": [
+    "The ability to open a cabinet door",
+    "A favorite spot in the house",
+    "Orange fur",
+    "A scratch on one ear"
+   ],
+   "answer": 2,
+   "rationale": "Fur color is inherited. Opening a door and choosing favorite spots come from experience, and a scratch is something that happens to an animal.",
+   "notes": [
+    "Opening a door is learned by watching and trying.",
+    "A favorite spot is learned from the home.",
+    "",
+    "A scratch is an injury; it cannot be passed on."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0065",
+   "skill": "science.life-cycles",
+   "diff": 4,
+   "stem": "A young grasshopper hatches from an egg. It looks like a tiny adult, but it has no wings. What is this young stage called?",
+   "choices": [
+    "A nymph",
+    "A pupa",
+    "A tadpole",
+    "A seedling"
+   ],
+   "answer": 0,
+   "rationale": "Grasshoppers have three stages: egg, nymph and adult. The nymph looks like a smaller adult and grows by molting. This is called incomplete metamorphosis.",
+   "notes": [
+    "",
+    "A pupa is a stage that does not occur in grasshoppers.",
+    "A tadpole is a young frog.",
+    "A seedling is a young plant."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0066",
+   "skill": "science.life-cycles",
+   "diff": 4,
+   "stem": "Which list shows the life cycle of a ladybug in the correct order?",
+   "choices": [
+    "Egg, adult, larva, pupa",
+    "Larva, egg, adult, pupa",
+    "Pupa, egg, larva, adult",
+    "Egg, larva, pupa, adult"
+   ],
+   "answer": 3,
+   "rationale": "Ladybugs go through complete metamorphosis with four stages. The cycle always starts with the egg and the adult lays new eggs.",
+   "notes": [
+    "The adult is the last stage, not the second.",
+    "The larva hatches from an egg, so the egg comes first.",
+    "A pupa forms from a larva, so it cannot come first.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0067",
+   "skill": "science.life-cycles",
+   "diff": 4,
+   "stem": "A cat gets a notch in her ear in a fight. Later, she has kittens. Which statement is most likely true?",
+   "choices": [
+    "The kittens will all have notched ears",
+    "Only the female kittens will have notched ears",
+    "The kittens will be born with normal ears, because injuries are not inherited",
+    "The kittens will have notches after they learn from their mother"
+   ],
+   "answer": 2,
+   "rationale": "A change that happens to an animal during its life, such as a scar, is not passed on to offspring. Only inherited traits are passed on.",
+   "notes": [
+    "Injuries do not pass on to the next generation.",
+    "Injuries are not inherited by either males or females.",
+    "",
+    "A notch cannot be learned; it is a change in the body."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0068",
+   "skill": "science.life-cycles",
+   "diff": 4,
+   "stem": "What is the role of pollination in the life cycle of a flowering plant?",
+   "choices": [
+    "It makes the roots grow longer",
+    "It helps the flower make seeds",
+    "It gives the leaves their green color",
+    "It makes the seeds fall off the plant"
+   ],
+   "answer": 1,
+   "rationale": "When pollen moves from one flower to another, the flower can form seeds. Seeds grow into new plants and continue the life cycle.",
+   "notes": [
+    "Roots grow because of water and minerals, not pollination.",
+    "",
+    "Green color comes from chlorophyll in the leaves.",
+    "Seeds are spread after they form; pollination helps them form."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0069",
+   "skill": "science.life-cycles",
+   "diff": 4,
+   "stem": "Maple trees produce seeds with a thin wing that spins like a helicopter as it falls. How does this help the maple's life cycle?",
+   "choices": [
+    "The seeds can grow in the air",
+    "The seeds can make food for the parent tree",
+    "The seeds can sprout without water",
+    "The seeds can travel away from the parent tree to find space to grow"
+   ],
+   "answer": 3,
+   "rationale": "Seeds that land far from the parent tree face less competition for light and soil. The spinning wing slows the fall so wind can carry the seed farther.",
+   "notes": [
+    "Seeds cannot grow while they are in the air; they need soil and water.",
+    "Seeds grow new plants; they do not feed the parent.",
+    "All seeds need water to sprout.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0070",
+   "skill": "science.life-cycles",
+   "diff": 4,
+   "stem": "Which of these insects goes through a pupa stage as part of its life cycle?",
+   "choices": [
+    "A butterfly",
+    "A grasshopper",
+    "A dragonfly",
+    "A cricket"
+   ],
+   "answer": 0,
+   "rationale": "Butterflies change completely, with egg, larva, pupa and adult. Grasshoppers, dragonflies and crickets go from egg to nymph to adult without a pupa stage.",
+   "notes": [
+    "",
+    "Grasshoppers have nymphs, not pupae.",
+    "Dragonflies have nymphs that live in water, not pupae.",
+    "Crickets have nymphs, not pupae."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0071",
+   "skill": "science.life-cycles",
+   "diff": 5,
+   "stem": "Which stage of a butterfly's life cycle has the main job of eating leaves and growing quickly?",
+   "choices": [
+    "Egg",
+    "Pupa",
+    "Larva",
+    "Adult"
+   ],
+   "answer": 2,
+   "rationale": "The larva, or caterpillar, eats a lot and grows many times larger. The pupa stage is a time of change without eating.",
+   "notes": [
+    "An egg does not eat leaves yet.",
+    "A pupa does not eat; it is changing inside the chrysalis.",
+    "",
+    "Adult butterflies mainly drink nectar and do not grow bigger."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0072",
+   "skill": "science.life-cycles",
+   "diff": 5,
+   "stem": "A scientist records the number of days a beetle spends in each stage.\n\nStage | Days\nEgg | 7\nLarva | 28\nPupa | 14\nAdult | 60 (lifespan)\n\nAbout how many days pass from when the egg is laid until the adult beetle emerges?",
+   "choices": [
+    "35 days",
+    "49 days",
+    "109 days",
+    "28 days"
+   ],
+   "answer": 1,
+   "rationale": "Add the stages before the adult: 7 + 28 + 14 = 49. The adult stage starts after those days, so its 60 days are not included.",
+   "notes": [
+    "35 is 7 + 28 and leaves out the pupa stage.",
+    "",
+    "109 includes the 60 days of the adult stage, which begins only after the adult emerges.",
+    "28 is only the larva stage."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-b-0073",
+   "skill": "science.life-cycles",
+   "diff": 5,
+   "stem": "A litter of four puppies has parents with brown and white fur. The puppies' fur is brown, white, brown-and-white and mostly white. What best explains this?",
+   "choices": [
+    "The puppies learned their fur colors from watching the parents",
+    "Each puppy gets a different mix of traits from the two parents",
+    "The puppies changed color because of the food they ate",
+    "The puppies' fur color changed because they played outside"
+   ],
+   "answer": 1,
+   "rationale": "Offspring inherit traits from both parents, but each one gets its own combination. That is why brothers and sisters can look different.",
+   "notes": [
+    "Fur color is not learned.",
+    "",
+    "Food does not decide fur color in this way.",
+    "Playing outside does not change the color a puppy was born with."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0074",
+   "skill": "science.life-cycles",
+   "diff": 5,
+   "stem": "In a field of sunflowers, some plants are taller than others. Which of these is an environmental factor that could cause the difference?",
+   "choices": [
+    "The color of the petals the plant was born with",
+    "The number of seeds in the parent flower",
+    "How much water and soil nutrients each plant gets",
+    "The name of the sunflower variety"
+   ],
+   "answer": 2,
+   "rationale": "Traits are affected by both inheritance and the environment. Water, light and soil nutrients are parts of the environment.",
+   "notes": [
+    "Petal color is an inherited trait, not an environmental factor.",
+    "The number of parent seeds is not something that acts on a growing plant.",
+    "",
+    "A name does not change how a plant grows."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0075",
+   "skill": "science.life-cycles",
+   "diff": 5,
+   "stem": "A student finds a thin, empty shell shaped exactly like a cricket on a leaf. Why do young crickets shed their outer covering?",
+   "choices": [
+    "Their hard outer covering cannot stretch as they grow bigger",
+    "They shed it to turn into butterflies",
+    "They shed it because they are hungry",
+    "They shed it to become cold-blooded"
+   ],
+   "answer": 0,
+   "rationale": "An insect's exoskeleton is rigid. To grow, the insect molts: it sheds the old covering, and a new, larger one forms.",
+   "notes": [
+    "",
+    "Crickets do not turn into butterflies.",
+    "Hunger does not cause molting; growth does.",
+    "Molting has nothing to do with body temperature."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0076",
+   "skill": "science.life-cycles",
+   "diff": 5,
+   "stem": "Which of these is a behavior that a young songbird learns from adult birds?",
+   "choices": [
+    "Having feathers that are the color of its parents",
+    "Having a beak of the same shape as its parents",
+    "Having two wings",
+    "Singing the song of its species"
+   ],
+   "answer": 3,
+   "rationale": "Many songbirds learn their songs by listening to adults. Feather color, beak shape and having wings are inherited body traits.",
+   "notes": [
+    "Feather color is inherited.",
+    "Beak shape is inherited.",
+    "Having wings is an inherited body trait.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0077",
+   "skill": "science.life-cycles",
+   "diff": 5,
+   "stem": "The fruit of a burdock plant is covered with tiny hooks. It sticks to the fur of passing animals and drops off later. How does this help the plant?",
+   "choices": [
+    "It helps the plant make more flowers",
+    "It helps the plant get food from the animal",
+    "It carries the seeds to new places where they can grow",
+    "It helps the plant hide from the animal"
+   ],
+   "answer": 2,
+   "rationale": "Plants cannot walk. Hitchhiking seeds spread to new places, which gives new plants room to grow.",
+   "notes": [
+    "The hooks do not change how many flowers grow.",
+    "The plant makes its own food from sunlight; it does not take food from animals.",
+    "",
+    "The hooks do not hide the plant; they carry seeds."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0078",
+   "skill": "science.life-cycles",
+   "diff": 6,
+   "stem": "A periodic cicada nymph lives underground for years, feeding on tree roots. Then it climbs up, sheds its skin and becomes a winged adult. Which stage that a butterfly has is missing from the cicada's life cycle?",
+   "choices": [
+    "The pupa stage",
+    "The egg stage",
+    "The adult stage",
+    "The nymph stage"
+   ],
+   "answer": 0,
+   "rationale": "Cicadas have incomplete metamorphosis: egg, nymph, adult. Butterflies add a pupa stage between larva and adult.",
+   "notes": [
+    "",
+    "Cicadas hatch from eggs.",
+    "Cicadas end the cycle as winged adults.",
+    "The nymph stage is part of the cicada's life; it is a stage that butterflies do not have."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0079",
+   "skill": "science.life-cycles",
+   "diff": 6,
+   "stem": "A class keeps mealworm beetle pupae at four temperatures and counts the days until adults appear.\n\nTemperature | Days until adult\n15°C | 24\n20°C | 14\n25°C | 9\n30°C | 6\n\nWhich conclusion is supported by the data?",
+   "choices": [
+    "Pupae never become adults at cool temperatures",
+    "In this test, pupae developed faster at warmer temperatures",
+    "Pupae developed faster at cooler temperatures",
+    "Temperature has no effect on the speed of development"
+   ],
+   "answer": 1,
+   "rationale": "Read the pattern: as the temperature goes up, the number of days goes down. A conclusion must match the data, and this data shows faster development when warmer.",
+   "notes": [
+    "At 15°C the pupae still became adults, after 24 days.",
+    "",
+    "The cooler the temperature, the more days it took.",
+    "The days changed with every temperature, so temperature does have an effect."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-b-0080",
+   "skill": "science.life-cycles",
+   "diff": 6,
+   "stem": "The table describes three stages of a frog.\n\nStage | Where it lives | How it gets oxygen\nTadpole | In water | Gills\nYoung frog | Water and land | Gills shrink, lungs develop\nAdult frog | Mostly land, near water | Lungs and skin\n\nWhich change happens as a tadpole becomes an adult frog?",
+   "choices": [
+    "Lungs are replaced by gills",
+    "Lungs and gills both get larger",
+    "Oxygen is no longer needed",
+    "Gills are replaced by lungs"
+   ],
+   "answer": 3,
+   "rationale": "Use the table's last column. The tadpole breathes with gills, and the adult uses lungs and skin.",
+   "notes": [
+    "The change goes the other way: from gills to lungs.",
+    "Gills shrink, so they do not get larger.",
+    "All animals need oxygen.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-b-0081",
+   "skill": "science.life-cycles",
+   "diff": 6,
+   "stem": "Elena puts a damp paper towel with a bean seed in a dark drawer. After a few days the seed has sprouted. What does this show?",
+   "choices": [
+    "All plants can live their whole lives without light",
+    "Some seeds can begin to germinate without light",
+    "Seeds do not need water to germinate",
+    "Seeds sprout only in the winter"
+   ],
+   "answer": 1,
+   "rationale": "Many seeds germinate with water and warmth alone, using food stored in the seed. A plant still needs light later to make its own food.",
+   "notes": [
+    "A sprout can use stored food, but a growing plant needs light to make food.",
+    "",
+    "The paper towel was damp, so water was part of the test.",
+    "The seed sprouted without any seasonal clue given in the test."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0082",
+   "skill": "science.life-cycles",
+   "diff": 6,
+   "stem": "Many fruits become soft, sweet and colorful when the seeds inside are ready. How does this help the plant?",
+   "choices": [
+    "Animals eat the fruit and spread the seeds in new places",
+    "It makes the plant grow taller",
+    "It keeps the seeds from sprouting",
+    "It makes the roots absorb more water"
+   ],
+   "answer": 0,
+   "rationale": "Bright, sweet fruit attracts animals. Seeds pass through or are dropped away from the parent plant, where they can grow.",
+   "notes": [
+    "",
+    "Fruit does not change the height of the plant.",
+    "Fruit helps seeds spread; it does not stop them from sprouting.",
+    "Roots are not changed by ripe fruit."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0083",
+   "skill": "science.life-cycles",
+   "diff": 6,
+   "stem": "Marcus lifts weights and builds big muscles. Which statement about his future children is true?",
+   "choices": [
+    "They will be born with big muscles from his workouts",
+    "They will inherit muscles only if they also lift weights",
+    "They will not be born with big muscles from his workouts, because changes from exercise are not inherited",
+    "They will have the same muscles as his workout partner"
+   ],
+   "answer": 2,
+   "rationale": "Traits gained during life, like muscles built by exercise, are not passed on to children. Children inherit their parents' inherited traits.",
+   "notes": [
+    "Muscles built by exercise are not inherited.",
+    "Exercise is not what is inherited, even if the children later also lift weights.",
+    "",
+    "A workout partner is not a parent."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0084",
+   "skill": "science.life-cycles",
+   "diff": 6,
+   "stem": "Which part of a wood frog's life cycle depends on standing water?",
+   "choices": [
+    "The adult stage only",
+    "The adult and egg stages only",
+    "No stage depends on water",
+    "The egg and tadpole stages"
+   ],
+   "answer": 3,
+   "rationale": "Wood frogs lay eggs in pools, and tadpoles breathe with gills and swim. Adults live on land in the woods much of the year.",
+   "notes": [
+    "Adults spend much of the year in forests.",
+    "The tadpole stage also needs water.",
+    "Eggs and tadpoles cannot survive without water.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0085",
+   "skill": "science.life-cycles",
+   "diff": 6,
+   "stem": "Frog eggs laid in a vernal pool are protected by a clear jelly. Which change must happen before the tadpoles can live on land as adult frogs?",
+   "choices": [
+    "Gills grow longer",
+    "Lungs develop and legs grow",
+    "A tail grows longer",
+    "The jelly turns into skin"
+   ],
+   "answer": 1,
+   "rationale": "Metamorphosis changes the body: legs grow, lungs develop and the tail shrinks so the animal can live on land.",
+   "notes": [
+    "Gills are lost as lungs develop.",
+    "",
+    "The tail shrinks instead of growing longer.",
+    "The jelly protects eggs and does not become skin."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0086",
+   "skill": "science.life-cycles",
+   "diff": 7,
+   "stem": "A garden insect hatches from an egg as a tiny wingless young that looks like its parent. It sheds its skin several times and gets wings only in its last stage. Which type of life cycle is this?",
+   "choices": [
+    "Complete metamorphosis with a pupa stage",
+    "No metamorphosis, because it sheds its skin",
+    "Incomplete metamorphosis with a nymph stage",
+    "Complete metamorphosis with a larva that looks like a worm"
+   ],
+   "answer": 2,
+   "rationale": "Because the young looks like a small adult and there is no pupa, this is incomplete metamorphosis: egg, nymph, adult.",
+   "notes": [
+    "There is no pupa in the description.",
+    "Shedding skin is part of growth; the changing form is still metamorphosis.",
+    "",
+    "A wormlike larva would look very different from the parent."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0087",
+   "skill": "science.life-cycles",
+   "diff": 7,
+   "stem": "Which statement about a dragonfly's life cycle is correct?",
+   "choices": [
+    "The young nymph lives in water and later climbs out as it becomes a winged adult",
+    "It spends time as a pupa inside a chrysalis",
+    "It hatches from an egg as a worm-like caterpillar",
+    "The adult dragonfly lives in water and breathes with gills"
+   ],
+   "answer": 0,
+   "rationale": "Dragonflies have incomplete metamorphosis. The aquatic nymph crawls from the water, splits its skin and emerges as an adult.",
+   "notes": [
+    "",
+    "Dragonflies have no pupa stage.",
+    "Caterpillars are the larvae of butterflies and moths.",
+    "Adult dragonflies fly and breathe air."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0088",
+   "skill": "science.life-cycles",
+   "diff": 7,
+   "stem": "Two sisters have the same parents, but one has curly hair and the other has straight hair. Which explanation is best?",
+   "choices": [
+    "The younger sister learned to have straight hair",
+    "Only the mother's traits are passed on",
+    "The sisters' hair changes because of different weather",
+    "Each child receives a different combination of the traits carried by the parents"
+   ],
+   "answer": 3,
+   "rationale": "Offspring get a mix of inherited material from both parents, and each child gets its own mix, so siblings can differ.",
+   "notes": [
+    "Hair type is not learned.",
+    "Children inherit from both parents.",
+    "Weather can change how hair looks for a day but not the type of hair a person is born with.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0089",
+   "skill": "science.life-cycles",
+   "diff": 7,
+   "stem": "In corn, pollen from the tassels must reach the silks for a kernel to form. Which event in the corn plant's life cycle depends on this?",
+   "choices": [
+    "Seed formation",
+    "Seed germination",
+    "Root growth",
+    "Leaf color change"
+   ],
+   "answer": 0,
+   "rationale": "Pollination, when pollen reaches the silk, lets the kernel develop. Each kernel is a seed that can grow into a new corn plant.",
+   "notes": [
+    "",
+    "Germination happens after a seed has formed and is placed in soil.",
+    "Roots grow from an existing plant or seed; it is not tied to pollination.",
+    "Leaf color changes with season and health."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0090",
+   "skill": "science.life-cycles",
+   "diff": 7,
+   "stem": "A student plants bean seeds from the same pod in two places. Plants in a sunny window grow thick and green. Plants in a dark closet grow tall, thin and pale. What does this show?",
+   "choices": [
+    "Seeds from the same pod cannot grow",
+    "Plants inherit their color from the closet",
+    "Only light changes what a seed inherits",
+    "The environment can change how a trait appears"
+   ],
+   "answer": 3,
+   "rationale": "Same-pod seeds are very similar, but they grew differently under different conditions. Traits are shaped by both inheritance and the environment.",
+   "notes": [
+    "Both groups sprouted and grew.",
+    "A closet does not give inheritance.",
+    "Light affects how the plant grows, but it does not change what the seed inherited.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0091",
+   "skill": "science.life-cycles",
+   "diff": 7,
+   "stem": "The table shows the life stages of four insects.\n\nInsect | Stages\nW | Egg, nymph, adult\nX | Egg, larva, pupa, adult\nY | Egg, nymph, adult\nZ | Egg, larva, pupa, adult\n\nWhich statement is supported by the table?",
+   "choices": [
+    "All four insects have a pupa stage",
+    "Insects X and Z have a stage that W and Y do not have",
+    "Insects W and Y have a larva stage",
+    "Insects X and Z do not hatch from eggs"
+   ],
+   "answer": 1,
+   "rationale": "Compare the lists. X and Z include a pupa stage, and W and Y go directly from nymph to adult.",
+   "notes": [
+    "W and Y have no pupa stage.",
+    "",
+    "W and Y have a nymph stage, not a larva stage.",
+    "Every insect in the table starts as an egg."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-b-0092",
+   "skill": "science.life-cycles",
+   "diff": 7,
+   "stem": "A frog lays thousands of eggs, but a robin lays only a few. Which statement best explains why laying many eggs can help frogs?",
+   "choices": [
+    "Frog eggs are larger than robin eggs, so fewer are needed",
+    "Tadpoles grow quickly, so they always survive",
+    "Many eggs and tadpoles are eaten or die, so more eggs give some a chance to survive",
+    "Frogs guard each egg until it hatches"
+   ],
+   "answer": 2,
+   "rationale": "In ponds, many eggs and tadpoles are eaten by other animals. Producing many offspring makes it more likely that some will reach adulthood. Robins give their young much more care.",
+   "notes": [
+    "Frog eggs are small, not large.",
+    "Many tadpoles do not survive.",
+    "",
+    "Most frogs do not guard their eggs; that is why so many are lost."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0093",
+   "skill": "science.life-cycles",
+   "diff": 8,
+   "stem": "A caterpillar eats leaves, and the adult butterfly sips nectar. How might this difference help the species?",
+   "choices": [
+    "Young and adults do not compete with each other for the same food",
+    "The adult can lay eggs without any food",
+    "The caterpillar can live without breathing",
+    "The butterfly can eat leaves by drinking nectar"
+   ],
+   "answer": 0,
+   "rationale": "When young and adults eat different foods, they need different resources. This lowers competition within the same species.",
+   "notes": [
+    "",
+    "Making eggs takes energy that comes from food.",
+    "All animals need oxygen.",
+    "Drinking nectar is not the same as eating leaves."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0094",
+   "skill": "science.life-cycles",
+   "diff": 8,
+   "stem": "A gardener wants a new strawberry plant that has exactly the same sweet berries as her best plant. Strawberries make both seeds and runners (stems that grow along the ground and form new plants). Which choice is best?",
+   "choices": [
+    "Plant a seed, because seeds always match one parent",
+    "Plant a seed, because seeds are copies of the runner",
+    "Either choice gives exactly the same result every time",
+    "Plant a runner, because it grows into a copy of the parent plant"
+   ],
+   "answer": 3,
+   "rationale": "A runner grows from a single parent, so the new plant has the parent's traits. A seed comes from two parents' traits being mixed, so the plants can differ.",
+   "notes": [
+    "Seeds mix traits from two parents, so they may not match.",
+    "Seeds are not copies of a runner.",
+    "Seed-grown plants can vary, so the results are not always the same.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0095",
+   "skill": "science.life-cycles",
+   "diff": 8,
+   "stem": "Inside a chrysalis, much of a caterpillar's body is broken down and rebuilt into the body of an adult butterfly. Which statement fits this fact?",
+   "choices": [
+    "The pupa is a resting stage with no changes",
+    "The pupa is the stage when a butterfly lays eggs",
+    "The pupa stage is a time of major body change",
+    "The pupa is the stage when the caterpillar eats the most"
+   ],
+   "answer": 2,
+   "rationale": "Complete metamorphosis involves large changes in body form, and most of it happens inside the pupa.",
+   "notes": [
+    "Although the pupa looks still, big changes happen inside.",
+    "Eggs are laid by adults.",
+    "",
+    "The caterpillar eats the most; the pupa does not eat."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0096",
+   "skill": "science.life-cycles",
+   "diff": 8,
+   "stem": "A very dry spring causes a vernal pool to dry up in June, while wood frog tadpoles are still growing. Which outcome is most likely?",
+   "choices": [
+    "All tadpoles will quickly grow lungs and survive",
+    "Many tadpoles that have not finished changing into frogs will die",
+    "The tadpoles will turn into fish",
+    "Nothing will change because tadpoles live on land"
+   ],
+   "answer": 1,
+   "rationale": "Tadpoles breathe with gills and need water. If the pool dries before metamorphosis is complete, they cannot survive.",
+   "notes": [
+    "Lungs take time to develop, and not all tadpoles will finish in time.",
+    "",
+    "Tadpoles become frogs, not fish.",
+    "Tadpoles need water until they change."
+   ],
+   "passage": "sb-001",
+   "time": 40
+  },
+  {
+   "id": "science-b-0097",
+   "skill": "science.life-cycles",
+   "diff": 8,
+   "stem": "Some songbirds raised alone, with no adult birds to hear, sing a rough version of the species' song. Birds raised with adults sing the full song. What is the best conclusion?",
+   "choices": [
+    "The song is completely inborn",
+    "The song is partly inborn and partly learned from hearing adults",
+    "The song is completely learned",
+    "Birds do not need hearing to sing a normal song"
+   ],
+   "answer": 1,
+   "rationale": "Birds raised alone still sing something, so some of the song is inborn. They miss the full version, so the rest is learned.",
+   "notes": [
+    "If it were entirely inborn, isolated birds would sing the full song.",
+    "",
+    "If it were entirely learned, isolated birds would not sing a song like their species.",
+    "The isolated birds sang worse songs, so hearing matters."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0098",
+   "skill": "science.life-cycles",
+   "diff": 8,
+   "stem": "Seeds from a single bean pod are planted in the same soil with the same light. The seedlings are not all identical in height. Which explanation is best?",
+   "choices": [
+    "All seeds from the same pod must produce identical plants",
+    "Plants only differ if they are given different amounts of light",
+    "Plant height is learned from nearby plants",
+    "The seeds inherited slightly different combinations of traits, so there is variation"
+   ],
+   "answer": 3,
+   "rationale": "Even with the same conditions, offspring can differ because each seed gets its own combination of inherited traits.",
+   "notes": [
+    "Seeds from the same pod come from mixing two parents' traits and may differ.",
+    "The test used the same light, so something else caused the difference.",
+    "Plants do not learn.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0099",
+   "skill": "science.life-cycles",
+   "diff": 8,
+   "stem": "A student sees a tiny adult housefly next to a big one and says the small fly is a baby that will grow bigger. What is the best response?",
+   "choices": [
+    "The small fly is an egg that will hatch",
+    "The small fly is a nymph that will molt into a larger fly",
+    "Adult flies do not grow; the small fly grew less as a larva, or maggot",
+    "The small fly is a pupa that will grow wings"
+   ],
+   "answer": 2,
+   "rationale": "Flies go through complete metamorphosis. An insect's body size is set during the larva stage, and adults do not grow.",
+   "notes": [
+    "Eggs are not winged adult insects.",
+    "Flies do not have a nymph stage.",
+    "",
+    "A winged adult is already past the pupa stage."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0100",
+   "skill": "science.life-cycles",
+   "diff": 9,
+   "stem": "A gardener plants seeds from a very tall plant in poor soil, and the plants grow short. Seeds from these short plants are then planted in rich soil, and they grow tall. What does this show?",
+   "choices": [
+    "Height is affected by the environment, not just by what is inherited",
+    "Height is not inherited at all",
+    "Short parents always produce short plants",
+    "Soil changes the seeds before planting"
+   ],
+   "answer": 0,
+   "rationale": "The seeds from the short plants still carried the traits for height, so in good soil they grew tall. Environment can change how an inherited trait shows up.",
+   "notes": [
+    "",
+    "The tall seeds produced tall offspring in good soil, so inheritance still matters.",
+    "Short plants produced tall plants in rich soil.",
+    "The seeds were taken from the plants before the new soil touched them."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0101",
+   "skill": "science.life-cycles",
+   "diff": 9,
+   "stem": "A gardener takes two cuttings from the same hydrangea plant and plants them in different soils. One grows blue flowers and the other pink flowers. Which explanation is best?",
+   "choices": [
+    "The two plants must have had different parents",
+    "The two plants have the same inherited traits, and the soil affects the flower color",
+    "The flower color was learned from nearby plants",
+    "The cuttings changed their genes to match the soil's color"
+   ],
+   "answer": 1,
+   "rationale": "A cutting is a copy of its parent, so both have the same inheritance. Soil chemistry affects the color that shows up, as with many traits.",
+   "notes": [
+    "Cuttings from the same plant have the same parent.",
+    "",
+    "Plants cannot learn.",
+    "The plants did not change what they inherited."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0102",
+   "skill": "science.life-cycles",
+   "diff": 9,
+   "stem": "Two tall pea plants are crossed. Among their offspring, most are tall but a few are short. Which conclusion is best supported?",
+   "choices": [
+    "The parents must have been short plants",
+    "The short plants were caused by a lack of water only",
+    "At least one parent carried a trait for short height that was not visible",
+    "Tall plants cannot produce any short plants"
+   ],
+   "answer": 2,
+   "rationale": "A trait can be present in a parent but hidden. When offspring get the hidden trait from both parents, the trait shows up.",
+   "notes": [
+    "The parents were tall.",
+    "Nothing in the description says water was different.",
+    "",
+    "The result shows tall parents can have short offspring."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0103",
+   "skill": "science.life-cycles",
+   "diff": 5,
+   "stem": "Some tree frogs call from ponds in spring. A researcher records the date of the first frog calls each year for six years.\n\nYear | First call (day of the year)\n1 | 92\n2 | 88\n3 | 85\n4 | 80\n5 | 78\n6 | 75\n\nWhich statement is best supported by the table?",
+   "choices": [
+    "The first calls came later on the calendar in each later year",
+    "The first call came on the same day each year",
+    "The data prove the frogs are growing larger",
+    "The first calls came earlier on the calendar in each later year"
+   ],
+   "answer": 3,
+   "rationale": "A smaller day number means an earlier date. The numbers decrease every year, so the calls started earlier.",
+   "notes": [
+    "The numbers get smaller, not larger, so the dates come earlier.",
+    "The numbers are not the same.",
+    "The table measures call dates, not frog size.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-b-0104",
+   "skill": "science.ecosystems",
+   "diff": 2,
+   "stem": "Which of these living things is a producer, meaning it makes its own food from sunlight?",
+   "choices": [
+    "An oak tree",
+    "A rabbit",
+    "A hawk",
+    "A frog"
+   ],
+   "answer": 0,
+   "rationale": "Producers are plants and other living things that make their own food using sunlight. Animals have to eat other living things to get food.",
+   "notes": [
+    "",
+    "A rabbit eats plants; it cannot make food from sunlight.",
+    "A hawk hunts and eats other animals.",
+    "A frog eats insects and other small animals."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0105",
+   "skill": "science.ecosystems",
+   "diff": 2,
+   "stem": "Almost all of the energy in a forest food chain starts from which source?",
+   "choices": [
+    "The soil",
+    "The wind",
+    "The rain",
+    "The Sun"
+   ],
+   "answer": 3,
+   "rationale": "Plants use sunlight to make food, and animals get energy by eating plants or each other. So the Sun is where the energy begins.",
+   "notes": [
+    "Soil holds nutrients, but it does not provide the energy plants use to make food.",
+    "Wind moves air, but it does not give plants their food energy.",
+    "Rain gives water, but water is not the energy source.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0106",
+   "skill": "science.ecosystems",
+   "diff": 2,
+   "stem": "A habitat is the place where an organism lives. Which pair matches an animal to its habitat?",
+   "choices": [
+    "A fish in a desert",
+    "A fish in a pond",
+    "A cactus in a pond",
+    "A polar bear in a rainforest"
+   ],
+   "answer": 1,
+   "rationale": "A habitat gives an organism the food, water, shelter and space it needs. Fish need water, so a pond fits.",
+   "notes": [
+    "A desert is too dry for a fish.",
+    "",
+    "Cacti need dry soil and would not survive in a pond.",
+    "Polar bears live in cold places and not in hot, wet rainforests."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0107",
+   "skill": "science.ecosystems",
+   "diff": 2,
+   "stem": "A deer eats only grass, leaves and twigs. What do we call an animal that eats only plants?",
+   "choices": [
+    "A carnivore",
+    "An omnivore",
+    "A herbivore",
+    "A decomposer"
+   ],
+   "answer": 2,
+   "rationale": "Herbivores eat plants. Carnivores eat other animals, omnivores eat both plants and animals, and decomposers break down dead things.",
+   "notes": [
+    "Carnivores eat other animals.",
+    "Omnivores eat both plants and animals.",
+    "",
+    "Decomposers break down dead plants and animals."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0108",
+   "skill": "science.ecosystems",
+   "diff": 3,
+   "stem": "Mushrooms grow on a fallen log, and over time the log becomes soft and crumbles. What job do the mushrooms and other fungi do in this ecosystem?",
+   "choices": [
+    "They break down dead plant material and return nutrients to the soil",
+    "They make food from sunlight for the log",
+    "They hunt the animals that live in the log",
+    "They carry pollen between logs"
+   ],
+   "answer": 0,
+   "rationale": "Decomposers such as fungi and bacteria break down dead things. The nutrients return to the soil, where plants can use them again.",
+   "notes": [
+    "",
+    "Mushrooms do not make their own food from sunlight.",
+    "Fungi do not hunt animals.",
+    "Pollen is carried between flowering plants, and a log has no flowers."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0109",
+   "skill": "science.ecosystems",
+   "diff": 3,
+   "stem": "Plants make their own food in a process called photosynthesis. Which set lists what a plant needs for it?",
+   "choices": [
+    "Sunlight, water and carbon dioxide",
+    "Sunlight, sugar and oxygen",
+    "Soil, wind and oxygen",
+    "Water, sugar and heat only"
+   ],
+   "answer": 0,
+   "rationale": "Plants use light energy to turn water and carbon dioxide into sugar and oxygen. Sugar and oxygen are products, not ingredients.",
+   "notes": [
+    "",
+    "Sugar and oxygen are made by photosynthesis; the plant does not need them to start.",
+    "Wind and oxygen are not needed for plants to make food.",
+    "Plants need light and carbon dioxide, too, and sugar is the product."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0110",
+   "skill": "science.ecosystems",
+   "diff": 3,
+   "stem": "In a food chain, a fox hunts and eats a rabbit. Which one is the prey?",
+   "choices": [
+    "The fox",
+    "The rabbit",
+    "The grass",
+    "The Sun"
+   ],
+   "answer": 1,
+   "rationale": "Prey is the animal that is hunted and eaten. The predator is the hunter.",
+   "notes": [
+    "The fox is the predator because it hunts.",
+    "",
+    "The grass is a producer; it is not what the fox hunts here.",
+    "The Sun is the energy source, not an animal that is hunted."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0111",
+   "skill": "science.ecosystems",
+   "diff": 3,
+   "stem": "Which of these is a nonliving part of a pond ecosystem?",
+   "choices": [
+    "Algae",
+    "A frog",
+    "Sunlight",
+    "A water lily"
+   ],
+   "answer": 2,
+   "rationale": "Ecosystems have living parts (plants, animals, fungi) and nonliving parts such as sunlight, water, air, rocks and temperature.",
+   "notes": [
+    "Algae are living plant-like organisms.",
+    "A frog is an animal and is alive.",
+    "",
+    "A water lily is a living plant."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0112",
+   "skill": "science.ecosystems",
+   "diff": 3,
+   "stem": "Plants release a gas as they make food, and animals need this gas to breathe. Which gas is it?",
+   "choices": [
+    "Carbon dioxide",
+    "Nitrogen only",
+    "Helium",
+    "Oxygen"
+   ],
+   "answer": 3,
+   "rationale": "During photosynthesis, plants give off oxygen. Animals breathe in oxygen and breathe out carbon dioxide, which plants use again.",
+   "notes": [
+    "Plants take in carbon dioxide; they do not release it as the main product of making food.",
+    "Air is mostly nitrogen, but the gas plants release during photosynthesis is oxygen.",
+    "Plants do not make helium.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0113",
+   "skill": "science.ecosystems",
+   "diff": 4,
+   "stem": "A food chain is shown as: acorn → mouse → owl. What do the arrows mean?",
+   "choices": [
+    "Energy and matter move from the organism being eaten to the one that eats it",
+    "The owl gives energy to the mouse and the mouse gives energy to the acorn",
+    "The arrows show which organism is the biggest",
+    "The arrows show which organism lives the longest"
+   ],
+   "answer": 0,
+   "rationale": "An arrow means \"is eaten by\" or \"gives energy to.\" It points from the food to the eater.",
+   "notes": [
+    "",
+    "This reverses the direction. The arrows point toward the eater.",
+    "Arrows do not show size.",
+    "Arrows do not show lifespan."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0114",
+   "skill": "science.ecosystems",
+   "diff": 4,
+   "stem": "What would happen to a forest's soil if there were no decomposers?",
+   "choices": [
+    "The soil would get more nutrients",
+    "The plants would grow faster",
+    "The animals would stop needing food",
+    "Dead plants and animals would pile up, and fewer nutrients would be returned to the soil"
+   ],
+   "answer": 3,
+   "rationale": "Decomposers recycle nutrients from dead organisms. Without them, nutrients stay locked in dead material and the soil would run low.",
+   "notes": [
+    "Without recycling, the soil would get fewer nutrients.",
+    "Plants need the nutrients that decomposers release.",
+    "Animals always need food, no matter what decomposers do.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0115",
+   "skill": "science.ecosystems",
+   "diff": 4,
+   "stem": "A raccoon eats berries, insects, frogs and bird eggs. What type of consumer is a raccoon?",
+   "choices": [
+    "A herbivore",
+    "A producer",
+    "An omnivore",
+    "A carnivore"
+   ],
+   "answer": 2,
+   "rationale": "An omnivore eats both plants (berries) and animals (insects, frogs). That is how a raccoon gets its energy.",
+   "notes": [
+    "A herbivore eats only plants, but a raccoon eats animals too.",
+    "A producer makes its own food, and animals cannot.",
+    "",
+    "A carnivore eats only other animals, but a raccoon also eats berries."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0116",
+   "skill": "science.ecosystems",
+   "diff": 4,
+   "stem": "Plastic bags and balloons sometimes float into Long Island Sound. Why can this harm sea turtles and other wildlife?",
+   "choices": [
+    "Plastic helps animals grow bigger",
+    "Animals may mistake the plastic for food and be harmed when they swallow it",
+    "Plastic gives animals extra energy",
+    "Plastic makes the water saltier"
+   ],
+   "answer": 1,
+   "rationale": "Litter does not belong in a food web. When an animal swallows plastic, it can block the stomach and make the animal sick.",
+   "notes": [
+    "Plastic is not food, so it does not help animals grow.",
+    "",
+    "Animals cannot get energy from plastic.",
+    "Plastic does not change the salt level of the water."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0117",
+   "skill": "science.ecosystems",
+   "diff": 4,
+   "stem": "Which food chain is in the correct order for a forest ecosystem?",
+   "choices": [
+    "Red-tailed hawk → chipmunk → acorn",
+    "Chipmunk → acorn → red-tailed hawk",
+    "Acorn → chipmunk → red-tailed hawk",
+    "Red-tailed hawk → acorn → chipmunk"
+   ],
+   "answer": 2,
+   "rationale": "A food chain starts with a producer (the acorn from an oak tree). Next comes a consumer that eats it, and then a predator that eats that consumer.",
+   "notes": [
+    "This reverses the order; arrows point from the food to the eater.",
+    "The chipmunk eats the acorn, so the acorn must come first.",
+    "",
+    "The hawk eats chipmunks, not acorns."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0118",
+   "skill": "science.ecosystems",
+   "diff": 4,
+   "stem": "In a meadow food chain, grasshoppers eat grass. If a disease killed all the grass, which animal would be affected first?",
+   "choices": [
+    "The Sun",
+    "The hawk that eats snakes",
+    "The soil bacteria",
+    "The grasshopper"
+   ],
+   "answer": 3,
+   "rationale": "The animals that eat the grass lose their food first. Other animals farther along the chain feel it later.",
+   "notes": [
+    "The Sun does not depend on the meadow.",
+    "The hawk is farther up the chain and is affected later.",
+    "Soil bacteria feed on dead matter and would keep working.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0119",
+   "skill": "science.ecosystems",
+   "diff": 4,
+   "stem": "The table shows what four forest animals eat.\n\nAnimal | Foods\nMouse | acorns, seeds, insects\nChipmunk | acorns, seeds\nWood thrush | insects, berries\nRed fox | mouse, chipmunk, berries\n\nWhich animal in the table is a predator of both the mouse and the chipmunk?",
+   "choices": [
+    "Wood thrush",
+    "Red fox",
+    "Mouse",
+    "Chipmunk"
+   ],
+   "answer": 1,
+   "rationale": "Find the row whose food list includes both animals. Only the fox's row lists mouse and chipmunk.",
+   "notes": [
+    "The thrush eats insects and berries, not mice or chipmunks.",
+    "",
+    "The mouse eats acorns, seeds and insects.",
+    "The chipmunk eats acorns and seeds."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-b-0120",
+   "skill": "science.ecosystems",
+   "diff": 5,
+   "stem": "A food web in a forest has hawks, mice and snakes. Hawks eat mice and snakes. Snakes eat mice. If all the hawks left the forest, what would most likely happen first?",
+   "choices": [
+    "The numbers of snakes and mice might increase because fewer are eaten",
+    "The numbers of snakes and mice would decrease right away",
+    "The mice would turn into hawks",
+    "The grass would stop growing"
+   ],
+   "answer": 0,
+   "rationale": "Removing a predator usually means more of its prey survive. Food webs are connected, so changes can then spread to other parts of the web.",
+   "notes": [
+    "",
+    "With fewer predators, the prey are less likely to decrease immediately.",
+    "Animals do not change into other kinds of animals.",
+    "Grass depends on sunlight and soil; it does not stop right away."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0121",
+   "skill": "science.ecosystems",
+   "diff": 5,
+   "stem": "In photosynthesis, a plant uses light energy to build food. Which pair does the plant produce?",
+   "choices": [
+    "Carbon dioxide and water",
+    "Sugar and oxygen",
+    "Sunlight and soil",
+    "Sugar and carbon dioxide"
+   ],
+   "answer": 1,
+   "rationale": "A plant takes in carbon dioxide and water and uses light to make sugar (food) and oxygen.",
+   "notes": [
+    "Carbon dioxide and water are what the plant takes in.",
+    "",
+    "Sunlight is energy and soil is not made by the plant.",
+    "Carbon dioxide is taken in, not produced, in photosynthesis."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0122",
+   "skill": "science.ecosystems",
+   "diff": 5,
+   "stem": "In a meadow, there are 1,000 grasshoppers, 100 frogs and 10 snakes in the same food chain. Which statement best explains why there are fewer animals at each higher level?",
+   "choices": [
+    "Each animal at a higher level gets exactly the same amount of energy",
+    "Higher-level animals do not need any energy",
+    "Energy is created at each step in the chain",
+    "Much of the energy is used up or lost as heat at each step, so less is left for the next level"
+   ],
+   "answer": 3,
+   "rationale": "Animals use most of the energy in the food they eat for moving, growing and staying warm. Only a small part is available to the animal that eats them.",
+   "notes": [
+    "Each level has less energy than the one below it.",
+    "All animals need energy.",
+    "Energy is not created in a food chain; it comes from the Sun.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0123",
+   "skill": "science.ecosystems",
+   "diff": 5,
+   "stem": "Oysters take in water and filter out tiny floating algae and particles to eat. Many Long Island Sound communities are restoring oyster beds. How can this help the ecosystem?",
+   "choices": [
+    "Oysters add more sunlight to the water",
+    "Oysters turn the water into soil",
+    "Oysters can help make the water clearer by filtering it",
+    "Oysters make the water colder"
+   ],
+   "answer": 2,
+   "rationale": "A filter feeder cleans the water as it eats. Clearer water lets more sunlight reach underwater plants.",
+   "notes": [
+    "Oysters do not make sunlight.",
+    "Oysters do not change water into soil.",
+    "",
+    "Oysters do not change the water temperature."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0124",
+   "skill": "science.ecosystems",
+   "diff": 5,
+   "stem": "Wetlands such as swamps and marshes act like sponges. Which is one way they help people and nature in Connecticut?",
+   "choices": [
+    "They soak up extra rain, which helps reduce flooding",
+    "They make rain stop falling",
+    "They make the ground permanently dry",
+    "They remove all animals from nearby areas"
+   ],
+   "answer": 0,
+   "rationale": "Wetland plants and soil hold water and release it slowly. They also trap sediment and some pollution, and they provide habitat.",
+   "notes": [
+    "",
+    "Wetlands do not control rain.",
+    "Wetlands are wet, not dry.",
+    "Wetlands support many animals."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0125",
+   "skill": "science.ecosystems",
+   "diff": 5,
+   "stem": "In a hay field, sunlight energy moves through this food chain: grass → mouse → red-tailed hawk. Where did the energy in the hawk's body first come from?",
+   "choices": [
+    "The soil under the grass",
+    "The water the mouse drank",
+    "The air the hawk breathes",
+    "Sunlight that the grass used to make food"
+   ],
+   "answer": 3,
+   "rationale": "Producers capture light energy in the food they make, and that energy moves along the chain when one organism eats another.",
+   "notes": [
+    "Soil gives nutrients, but the grass's energy came from light.",
+    "Water does not contain usable energy for animals in this way.",
+    "Air gives oxygen, but the body's food energy came from the food chain.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0126",
+   "skill": "science.ecosystems",
+   "diff": 5,
+   "stem": "A white-tailed deer population grows quickly in a Connecticut town. The table shows the data.\n\nYear | Deer in the area | Shrub cover (%)\n1 | 20 | 60\n2 | 40 | 45\n3 | 60 | 30\n4 | 80 | 15\n\nWhich explanation best fits the pattern?",
+   "choices": [
+    "As shrubs grew, more deer left the area",
+    "As more deer ate shrubs, the shrub cover shrank",
+    "Deer and shrubs have no relationship",
+    "Shrubs ate the deer"
+   ],
+   "answer": 1,
+   "rationale": "Look at both columns. The number of deer goes up every year while the shrub cover goes down, which fits deer eating more of the shrubs each year.",
+   "notes": [
+    "Shrub cover went down, not up.",
+    "",
+    "The numbers move in opposite directions in a steady pattern, which suggests a relationship.",
+    "Plants do not eat animals."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-b-0127",
+   "skill": "science.ecosystems",
+   "diff": 6,
+   "stem": "When a dead log in the forest breaks down, what happens to the matter that made up the log?",
+   "choices": [
+    "It returns to the soil and the air, where plants and other organisms can use it again",
+    "It disappears from the ecosystem completely",
+    "It becomes energy that travels back to the Sun",
+    "It stays in the log forever"
+   ],
+   "answer": 0,
+   "rationale": "Matter cycles: decomposers break down dead material and release nutrients to the soil and carbon dioxide to the air. Matter is not destroyed.",
+   "notes": [
+    "",
+    "Matter does not just disappear; it changes form and moves.",
+    "Energy from the Sun flows one way, from the Sun to living things.",
+    "Decomposers break the log down over time."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0128",
+   "skill": "science.ecosystems",
+   "diff": 6,
+   "stem": "Which statement best describes an invasive species?",
+   "choices": [
+    "Any plant that grows in a garden",
+    "A native animal that has a large population",
+    "A non-native species that spreads and harms the ecosystem",
+    "An organism that lives only in the ocean"
+   ],
+   "answer": 2,
+   "rationale": "Invasive species arrive from other places and have few natural enemies, so they can crowd out native species. In Connecticut, one example is the Japanese barberry.",
+   "notes": [
+    "Garden plants are not necessarily invasive.",
+    "Native animals with large populations are not invasive.",
+    "",
+    "Invasive species can live on land, in fresh water or in the sea."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0129",
+   "skill": "science.ecosystems",
+   "diff": 6,
+   "stem": "Tall cordgrass grows in Connecticut salt marshes, where tides cover its roots twice a day. Which job does the grass do for the marsh?",
+   "choices": [
+    "It slows waves and holds the mud in place with its roots",
+    "It makes the tides stop",
+    "It keeps all animals out of the marsh",
+    "It makes the soil dry"
+   ],
+   "answer": 0,
+   "rationale": "Dense grasses and roots hold sediment and slow moving water. This protects the shoreline and creates habitat for crabs, birds and fish.",
+   "notes": [
+    "",
+    "The Moon's pull causes tides; plants cannot stop them.",
+    "Marsh grasses provide habitat for many animals.",
+    "Salt marsh soil stays wet from the tides."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0130",
+   "skill": "science.ecosystems",
+   "diff": 6,
+   "stem": "Road salt used in winter can wash into streams and ponds. How might this affect freshwater ecosystems?",
+   "choices": [
+    "Salt makes freshwater organisms grow larger",
+    "Too much salt can harm freshwater plants and animals that are not adapted to it",
+    "Salt helps all plants make more food",
+    "Salt cleans all pollution from the water"
+   ],
+   "answer": 1,
+   "rationale": "Freshwater organisms are adapted to water with very little salt. Higher salt levels can stress or kill them.",
+   "notes": [
+    "Salt does not make freshwater organisms larger.",
+    "",
+    "Too much salt harms many plants.",
+    "Salt does not clean water."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0131",
+   "skill": "science.ecosystems",
+   "diff": 6,
+   "stem": "Which statement correctly compares energy and matter in an ecosystem?",
+   "choices": [
+    "Energy is recycled, while matter flows through in one direction",
+    "Both energy and matter are recycled again and again",
+    "Energy flows through in one direction, while matter is recycled",
+    "Neither energy nor matter ever changes form"
+   ],
+   "answer": 2,
+   "rationale": "Energy enters as sunlight and leaves as heat. Matter, such as carbon and nutrients, moves around again and again between living things and the environment.",
+   "notes": [
+    "This has them reversed.",
+    "Energy is not recycled; it is lost as heat.",
+    "",
+    "Both change form constantly, for example when sugar is used or matter is broken down."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0132",
+   "skill": "science.ecosystems",
+   "diff": 6,
+   "stem": "A student sets two identical sealed bags of leaf pieces on a shelf. Bag A is kept moist and bag B is dry. After eight weeks, bag A's leaves are soft and darker, and bag B's leaves look almost unchanged. What does this suggest?",
+   "choices": [
+    "Dry leaves are decomposed faster",
+    "Leaves never decompose",
+    "Moisture has no effect",
+    "Decomposers work faster when the leaves are moist"
+   ],
+   "answer": 3,
+   "rationale": "The only difference between the bags is moisture, so it explains the difference. Fungi and bacteria need moisture to grow and break things down.",
+   "notes": [
+    "Bag B, the dry one, changed less.",
+    "Bag A's leaves changed, so decomposition happened.",
+    "The moist bag changed more, so moisture mattered.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-b-0133",
+   "skill": "science.ecosystems",
+   "diff": 6,
+   "stem": "A gardener notices bubbles rising from the leaves of a pond plant in the sunshine, but not in the dark. Which explanation is best?",
+   "choices": [
+    "In the dark the plant makes more oxygen",
+    "Bubbles are caused by fish eating the plant",
+    "In the light the plant makes food and releases oxygen",
+    "Bubbles are the plant breathing in carbon dioxide"
+   ],
+   "answer": 2,
+   "rationale": "Photosynthesis needs light. In sunlight, the plant makes sugar and releases oxygen, which can form bubbles in the water.",
+   "notes": [
+    "Without light, photosynthesis slows, so less oxygen is released.",
+    "The bubbles appear without fish being involved.",
+    "",
+    "Taking in carbon dioxide would not produce bubbles of gas leaving the plant."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0134",
+   "skill": "science.ecosystems",
+   "diff": 7,
+   "stem": "The grass in a meadow holds 10,000 units of energy. In this food chain, each level passes on about 10 percent of its energy to the next: grass → grasshopper → frog → snake. About how many units reach the snake?",
+   "choices": [
+    "About 100",
+    "About 1,000",
+    "About 1",
+    "About 10"
+   ],
+   "answer": 3,
+   "rationale": "Apply 10 percent each time: grass 10,000, grasshopper 1,000, frog 100, snake 10. The snake is the fourth level, so three steps are applied.",
+   "notes": [
+    "100 is the amount at the frog, one level too early.",
+    "1,000 is the amount at the grasshopper.",
+    "1 would require another step in the chain.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-b-0135",
+   "skill": "science.ecosystems",
+   "diff": 7,
+   "stem": "Fertilizer from lawns washes into a river and then into Long Island Sound. Algae grow so thickly that the water becomes cloudy. Later the algae die, and bacteria break them down using up oxygen. What is a likely result?",
+   "choices": [
+    "Fish and crabs get more oxygen to breathe",
+    "Fish and crabs may leave or die because the water has too little oxygen",
+    "The water becomes clearer immediately",
+    "The algae stop needing sunlight"
+   ],
+   "answer": 1,
+   "rationale": "Nutrients from fertilizer cause an algae bloom. When the algae die, decomposers use up oxygen dissolved in the water, so animals that need oxygen suffer.",
+   "notes": [
+    "The decomposers use up oxygen, so there is less for fish and crabs.",
+    "",
+    "The cloudy water first blocks light; the problem is not solved right away.",
+    "Algae still need sunlight to make food."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0136",
+   "skill": "science.ecosystems",
+   "diff": 7,
+   "stem": "An abandoned farm field in Connecticut is left alone for 60 years. Which sequence is the most likely order of change?",
+   "choices": [
+    "Grasses and wildflowers, then shrubs, then young pine and birch trees, then a hardwood forest",
+    "Hardwood forest, then shrubs, then grasses, then bare soil",
+    "Shrubs, then bare soil, then grasses, then a hardwood forest",
+    "Young pine trees, then grasses, then a hardwood forest, then shrubs"
+   ],
+   "answer": 0,
+   "rationale": "Ecosystems change in a pattern called succession. Small plants that grow quickly come first, and larger, slower-growing trees take over later.",
+   "notes": [
+    "",
+    "This is the reverse order.",
+    "Bare soil is where the process starts, not in the middle.",
+    "Pines and trees cannot come before grasses and shrubs in a field."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0137",
+   "skill": "science.ecosystems",
+   "diff": 7,
+   "stem": "A beaver builds a dam, and the stream becomes a pond. The beaver is called an ecosystem engineer. What does that mean?",
+   "choices": [
+    "Its actions change the habitat in ways that affect many other species",
+    "It builds machines for other animals",
+    "It eats every other animal in the pond",
+    "It does not change anything in its habitat"
+   ],
+   "answer": 0,
+   "rationale": "Beavers change a stream into a pond and wetland. Other organisms, such as frogs, herons and fish, can then live there.",
+   "notes": [
+    "",
+    "Beavers do not build machines.",
+    "Beavers eat plants, not other animals.",
+    "Beavers change their habitat in big ways."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0138",
+   "skill": "science.ecosystems",
+   "diff": 7,
+   "stem": "Scientists compare the amount of energy at each level of a food chain.\n\nLevel | Energy (units)\nProducers | 5,000\nPrimary consumers | 500\nSecondary consumers | 50\nTertiary consumers | 5\n\nWhat pattern does the table show?",
+   "choices": [
+    "Each level has twice as much energy as the level below",
+    "All levels have the same amount of energy",
+    "Each level has about one tenth of the energy of the level below",
+    "The producers have the least energy"
+   ],
+   "answer": 2,
+   "rationale": "Divide each level by the one before: 500 ÷ 5,000 = 0.1, 50 ÷ 500 = 0.1, and so on. That is one tenth.",
+   "notes": [
+    "The numbers decrease going up, not increase.",
+    "The values are different at every level.",
+    "",
+    "The producers have the most energy, 5,000."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-b-0139",
+   "skill": "science.ecosystems",
+   "diff": 7,
+   "stem": "Which pair correctly matches a nonliving factor to the way it can affect a forest pond ecosystem?",
+   "choices": [
+    "Pebbles: they make the algae grow faster in the dark",
+    "Temperature: it can change how fast fish and other animals grow",
+    "Sunlight: it gives frogs the ability to breathe water",
+    "Wind: it turns tadpoles into insects"
+   ],
+   "answer": 1,
+   "rationale": "Nonliving factors such as temperature, sunlight and water affect living things. For example, cold water slows the growth of many animals.",
+   "notes": [
+    "Algae need light to grow, so this claim cannot be right.",
+    "",
+    "Sunlight helps plants and algae make food; it does not give frogs gills.",
+    "Tadpoles become frogs, not insects."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0140",
+   "skill": "science.ecosystems",
+   "diff": 8,
+   "stem": "In a forest, foxes eat mice, and mice eat acorns and seeds. If foxes were removed, mouse numbers rose a lot, and the mice ate most of the acorns. What is a likely long-term effect?",
+   "choices": [
+    "More young oak trees would grow",
+    "Nothing would change for the oak trees",
+    "The mice would stop eating acorns",
+    "Fewer young oak trees would grow"
+   ],
+   "answer": 3,
+   "rationale": "Removing a predator can change many parts of a food web. Fewer acorns left means fewer seeds that can grow into oaks.",
+   "notes": [
+    "Fewer acorns mean fewer seedlings.",
+    "The change would affect the oaks through the mice.",
+    "The mice were eating more acorns, not fewer.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0141",
+   "skill": "science.ecosystems",
+   "diff": 8,
+   "stem": "The table shows how many deer lived on an island over several years.\n\nYear | Deer\n1 | 50\n2 | 100\n3 | 200\n4 | 350\n5 | 400\n6 | 410\n7 | 400\n\nWhich explanation best fits why the population stopped growing around 400?",
+   "choices": [
+    "Deer cannot reproduce after year 4",
+    "Deer stopped needing food",
+    "The island had a limited amount of food and space for deer",
+    "The Sun stopped shining on the island"
+   ],
+   "answer": 2,
+   "rationale": "A habitat can only support a certain number of animals. Resources such as food, water and space limit the population.",
+   "notes": [
+    "Nothing suggests deer stopped reproducing; the population remained about the same.",
+    "Deer always need food.",
+    "",
+    "The Sun still shines; the limit relates to resources on the island."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-b-0142",
+   "skill": "science.ecosystems",
+   "diff": 8,
+   "stem": "Some food chains have only four or five levels, and almost none have ten. Which explanation is best?",
+   "choices": [
+    "Animals at the top are too small to eat",
+    "Energy decreases at each level, so there is too little left to support more levels",
+    "Plants cannot be eaten by more than four animals",
+    "Matter is destroyed when animals eat each other"
+   ],
+   "answer": 1,
+   "rationale": "Most energy is used or lost as heat at each step. After a few levels, too little remains to feed another group of predators.",
+   "notes": [
+    "Top predators are usually large, not small.",
+    "",
+    "The problem is energy, not how many animals eat the plants.",
+    "Matter is recycled, not destroyed."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0143",
+   "skill": "science.ecosystems",
+   "diff": 8,
+   "stem": "A scientist counts hares and foxes in a woodland over five years.\n\nYear | Hares | Foxes\n1 | 900 | 40\n2 | 700 | 70\n3 | 300 | 90\n4 | 250 | 50\n5 | 500 | 35\n\nWhat is the most likely reason fox numbers dropped between years 3 and 4?",
+   "choices": [
+    "The foxes ate all of the plants",
+    "There were too many hares to hunt",
+    "The hares began hunting the foxes",
+    "There were fewer hares for the foxes to eat"
+   ],
+   "answer": 3,
+   "rationale": "Hare numbers fell from 900 to 300 over three years, leaving less food for foxes. Predator numbers often rise and fall after prey numbers.",
+   "notes": [
+    "Foxes eat animals, not plants, in this example.",
+    "Hares were becoming fewer, not more.",
+    "Hares are prey animals and do not hunt foxes.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-b-0144",
+   "skill": "science.ecosystems",
+   "diff": 8,
+   "stem": "Winter flounder, a cold-water fish, have become less common in parts of Long Island Sound. Which explanation is most reasonable?",
+   "choices": [
+    "Warmer water temperatures in the Sound are less suitable for the fish",
+    "Flounder cannot swim in salt water",
+    "The flounder moved onto land",
+    "The flounder no longer need oxygen"
+   ],
+   "answer": 0,
+   "rationale": "Each species is adapted to certain conditions, and a change in temperature can make a habitat less suitable. Scientists track changes like this over many years.",
+   "notes": [
+    "",
+    "Flounder live in the sea.",
+    "Flounder are fish and live in water.",
+    "All fish need oxygen."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0145",
+   "skill": "science.ecosystems",
+   "diff": 8,
+   "stem": "A student designs an experiment to test whether fertilizer makes algae grow in pond water. Which design is best?",
+   "choices": [
+    "Three jars with different amounts of light and fertilizer in all",
+    "One jar with fertilizer in the sun and one without in a closet",
+    "Three jars of the same pond water, same light and temperature, with one given fertilizer",
+    "Three jars of pond water with different fish in each"
+   ],
+   "answer": 2,
+   "rationale": "A fair test changes only one variable. Here the fertilizer should be the only difference, and everything else must be the same.",
+   "notes": [
+    "Different light would also change algae growth, so the results would be unclear.",
+    "The jars differ in both fertilizer and light, so the result could be from either.",
+    "",
+    "Different fish would change several things, and no fertilizer is tested."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-b-0146",
+   "skill": "science.ecosystems",
+   "diff": 9,
+   "stem": "Years ago, a chemical sprayed to kill insects washed into waterways. Small amounts entered tiny organisms, fish ate many of them and ospreys ate many fish. The ospreys had the highest amounts of the chemical and laid thin-shelled eggs. Which statement best explains why the osprey was affected the most?",
+   "choices": [
+    "The chemical built up as it moved from one level of the food chain to the next",
+    "Ospreys drank more water than fish",
+    "Fish are poisonous to every bird",
+    "The chemical was made by ospreys' bodies"
+   ],
+   "answer": 0,
+   "rationale": "Each fish had eaten many tiny organisms, so it stored the chemical from all of them. An osprey eats many fish, so the amount adds up at the top of the chain.",
+   "notes": [
+    "",
+    "The chemical moved through the food, not drinking water alone.",
+    "Fish are not poisonous in themselves.",
+    "The chemical came from human use, not from the birds."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-b-0147",
+   "skill": "science.ecosystems",
+   "diff": 9,
+   "stem": "Two kinds of warblers live in the same spruce tree. One feeds mostly near the top, and the other feeds mostly near the trunk. How can both survive in the same tree?",
+   "choices": [
+    "They eat each other's eggs",
+    "They do not need food",
+    "They take turns sleeping while the other eats",
+    "They use different parts of the tree, so they compete less for food"
+   ],
+   "answer": 3,
+   "rationale": "When species use different parts of a habitat or different foods, competition is reduced. This allows several species to share a place.",
+   "notes": [
+    "Nothing suggests they eat each other's eggs.",
+    "All birds need food.",
+    "The description gives different feeding places, not a schedule.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0148",
+   "skill": "science.ecosystems",
+   "diff": 9,
+   "stem": "A dead fox decomposes on the forest floor. Which statement best describes the fate of the carbon in its body?",
+   "choices": [
+    "All of it is destroyed",
+    "Some is released to the air as carbon dioxide and some becomes part of decomposers and the soil",
+    "All of it travels back to the Sun",
+    "All of it stays in the bones forever"
+   ],
+   "answer": 1,
+   "rationale": "Carbon is not destroyed. Decomposers use some to build their own bodies, and they release some as carbon dioxide when they use energy.",
+   "notes": [
+    "Matter is not destroyed.",
+    "",
+    "Matter does not travel to the Sun; only light energy comes from the Sun.",
+    "Bones decay slowly, but carbon does not stay in one place forever."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0149",
+   "skill": "science.ecosystems",
+   "diff": 9,
+   "stem": "In the 1600s, a scientist grew a small willow tree in a pot with 90 kg of dry soil, watering it for five years. The tree gained about 74 kg, and the soil lost only about 57 g. Where did most of the tree's added mass come from?",
+   "choices": [
+    "From water and carbon dioxide from the air",
+    "From the soil",
+    "From sunlight alone, because light has mass",
+    "From the pot"
+   ],
+   "answer": 0,
+   "rationale": "The soil barely changed, so it was not the main source. Plants build sugar from carbon dioxide and water, using light as the energy source.",
+   "notes": [
+    "",
+    "The soil lost only 57 g while the tree gained 74 kg.",
+    "Light supplies energy to the process, but the mass comes from the materials plants take in.",
+    "A pot does not add mass to the tree."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-b-0150",
+   "skill": "science.ecosystems",
+   "diff": 9,
+   "stem": "Hemlock trees shade many Connecticut streams and keep the water cool. A tiny insect called the hemlock woolly adelgid kills hemlocks. Which chain of events is most likely?",
+   "choices": [
+    "Hemlocks die, shade increases, stream water cools, and brook trout increase",
+    "Hemlocks die, shade is lost, stream water warms, and cold-water fish such as brook trout decline",
+    "Hemlocks die and nothing else changes",
+    "Hemlocks live longer and trout decline"
+   ],
+   "answer": 1,
+   "rationale": "Ecosystem parts are linked. Fewer trees mean less shade, warmer water and less suitable habitat for cold-water fish.",
+   "notes": [
+    "Losing trees means less shade, not more.",
+    "",
+    "Many species depend on the trees' shade, so other changes follow.",
+    "The adelgid kills hemlocks; it does not help them live longer."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-b-0151",
+   "skill": "science.ecosystems",
+   "diff": 9,
+   "stem": "Which action would do the most to help reduce algae blooms in the Sound?",
+   "choices": [
+    "Adding more fertilizer to nearby lawns",
+    "Pouring detergent into storm drains",
+    "Reducing the amount of fertilizer and sewage that runs into rivers and the Sound",
+    "Feeding fish near the shore"
+   ],
+   "answer": 2,
+   "rationale": "Algae blooms are driven by extra nutrients such as nitrogen. Cutting the nutrients that reach the water reduces the bloom.",
+   "notes": [
+    "More fertilizer means more nutrients in runoff.",
+    "Detergent adds pollution to the water.",
+    "",
+    "Feeding fish adds nutrients to the water."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-b-0152",
+   "skill": "science.ecosystems",
+   "diff": 10,
+   "stem": "A stream food web is described in the table.\n\nOrganism | Eats\nSnail | algae\nMayfly nymph | algae\nDragonfly nymph | snails, mayfly nymphs\nCrayfish | snails, algae\nTrout | mayfly nymphs, dragonfly nymphs\n\nIf algae disappeared completely, which statement best describes the trout?",
+   "choices": [
+    "Trout would be unaffected, since they do not eat algae",
+    "Trout would immediately lose only half of their food",
+    "Trout would gain extra food from the crayfish",
+    "Trout would eventually lose all of their food"
+   ],
+   "answer": 3,
+   "rationale": "Trace the web downward. Mayfly nymphs and snails need algae, so they decline, and dragonfly nymphs have nothing to eat. Trout eat only mayfly and dragonfly nymphs, so their food disappears too.",
+   "notes": [
+    "Trout depend on algae indirectly through the animals they eat.",
+    "Both foods depend on algae, so the loss is not limited to half.",
+    "Crayfish are not on the trout's list, and they also depend on algae.",
+    ""
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-b-0153",
+   "skill": "science.ecosystems",
+   "diff": 10,
+   "stem": "In a pond, tiny algae float near the surface. The algae are eaten by small water fleas, which are eaten by minnows, which are eaten by herons. A scientist adds up the mass of living things at each level: algae 1,000 kg, water fleas 100 kg, minnows 10 kg, herons 1 kg. If a disease wipes out most of the water fleas, which prediction is best?",
+   "choices": [
+    "Minnows and algae would both decline",
+    "Minnows would decline and algae would increase for a time",
+    "Minnows would increase and herons would decline",
+    "Algae and herons would increase"
+   ],
+   "answer": 1,
+   "rationale": "Fewer water fleas means minnows have less food, so they decline. Fewer fleas also means less eating of algae, so algae can grow more.",
+   "notes": [
+    "Algae are eaten by water fleas, so losing the fleas helps the algae.",
+    "",
+    "Minnows depend on water fleas for food, so they do not increase.",
+    "Herons depend on minnows, so they would not increase."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-b-0154",
+   "skill": "science.ecosystems",
+   "diff": 5,
+   "stem": "Eelgrass is a grass-like plant that grows under the shallow water of Long Island Sound. Small fish and young crabs hide among its blades. How does this relationship show an ecosystem connection?",
+   "choices": [
+    "The plant eats the fish and crabs",
+    "The fish and crabs make sunlight for the plant",
+    "The animals bring soil to the plant",
+    "The plant provides shelter, so the animals have a safe place to live"
+   ],
+   "answer": 3,
+   "rationale": "Plants can be both food makers and homes. Eelgrass blades make a hiding place that protects small animals from predators.",
+   "notes": [
+    "Eelgrass is a plant and does not eat animals.",
+    "Animals do not make sunlight.",
+    "Soil is not carried by the fish and crabs in this relationship.",
+    ""
+   ],
+   "passage": "sb-002",
+   "time": 40
+  },
+  {
+   "id": "science-b-0155",
+   "skill": "science.ecosystems",
+   "diff": 7,
+   "stem": "Which statement best explains how cloudy water can harm eelgrass in the Sound?",
+   "choices": [
+    "Cloudy water gives eelgrass too much sunlight",
+    "Cloudy water makes eelgrass eat algae",
+    "Cloudy water blocks sunlight, so the plants cannot make enough food",
+    "Cloudy water adds extra oxygen to eelgrass roots"
+   ],
+   "answer": 2,
+   "rationale": "Eelgrass is a producer that needs light for photosynthesis. When algae cloud the water, less light reaches the plants below.",
+   "notes": [
+    "Cloudy water lets less light through, not more.",
+    "Eelgrass makes its own food and does not eat.",
+    "",
+    "The problem is lack of light, not oxygen supply."
+   ],
+   "passage": "sb-002",
+   "time": 40
+  },
+  {
+   "id": "science-b-0156",
+   "skill": "science.ecosystems",
+   "diff": 6,
+   "stem": "According to the passage, what happens to bits of eelgrass after they die?",
+   "choices": [
+    "They are eaten by worms or broken down by bacteria",
+    "They are carried to the surface to dry out",
+    "They are turned into scallops",
+    "They become permanent beds of sand"
+   ],
+   "answer": 0,
+   "rationale": "The passage says dead pieces sink and are eaten by worms or broken down by bacteria. These organisms return nutrients to the ecosystem.",
+   "notes": [
+    "",
+    "The passage says the pieces sink.",
+    "Scallops attach to living blades; they are not made from dead eelgrass.",
+    "The passage does not say the eelgrass becomes sand."
+   ],
+   "passage": "sb-002",
+   "time": 40
+  },
+  {
+   "id": "science-b-0157",
+   "skill": "science.ecosystems",
+   "diff": 8,
+   "stem": "Which action would best help eelgrass beds come back?",
+   "choices": [
+    "Adding more nitrogen to the water so plants grow",
+    "Using less fertilizer and improving sewage treatment so less nitrogen reaches the water",
+    "Covering the beds with sand so no algae can grow",
+    "Removing the small fish and crabs from the beds"
+   ],
+   "answer": 1,
+   "rationale": "The passage links the loss of eelgrass to nitrogen that causes algae to cloud the water. Reducing nitrogen is the cause-based solution.",
+   "notes": [
+    "More nitrogen would increase algae and cloud the water more.",
+    "",
+    "Burying the plants would harm them.",
+    "The fish and crabs do not cause the problem."
+   ],
+   "passage": "sb-002",
+   "time": 40
+  },
+  {
+   "id": "science-b-0158",
+   "skill": "science.ecosystems",
+   "diff": 6,
+   "stem": "Which change did the beavers' dam cause in the stream habitat?",
+   "choices": [
+    "It made the stream flow faster",
+    "It dried up the stream",
+    "It removed the forest from the hills",
+    "It turned a flowing stream into a pond, creating new habitat for frogs and herons"
+   ],
+   "answer": 3,
+   "rationale": "Water stored behind the dam spread out into a pond. New homes appeared for animals that need still, shallow water.",
+   "notes": [
+    "The dam slows and stops the flow of water, so the stream does not flow faster.",
+    "The dam held water in, so it did not dry the stream.",
+    "Only trees near the water were affected.",
+    ""
+   ],
+   "passage": "sb-003",
+   "time": 40
+  },
+  {
+   "id": "science-b-0159",
+   "skill": "science.ecosystems",
+   "diff": 7,
+   "stem": "According to the passage, why did the trees standing in the new pond die?",
+   "choices": [
+    "Their roots were covered by water for too long",
+    "They were eaten by frogs and herons",
+    "They were too far from the stream",
+    "They were struck by birds that nest in them"
+   ],
+   "answer": 0,
+   "rationale": "The passage says water spread into the forest and covered the roots of the trees. Roots need air from the soil, so they were harmed.",
+   "notes": [
+    "",
+    "The passage says frogs laid eggs and herons hunted, not that they ate trees.",
+    "The trees were near the stream, and in fact the pond spread to them.",
+    "The nesting birds used the dead trunks after the trees died."
+   ],
+   "passage": "sb-003",
+   "time": 40
+  },
+  {
+   "id": "science-b-0160",
+   "skill": "science.ecosystems",
+   "diff": 8,
+   "stem": "Which statement best describes what happened after the beavers left?",
+   "choices": [
+    "The pond stayed exactly the same forever",
+    "The forest immediately regrew into tall hardwoods",
+    "The dam broke, the pond drained, and the site slowly changed from a muddy field back toward forest",
+    "The stream disappeared and nothing grew"
+   ],
+   "answer": 2,
+   "rationale": "The ending of the passage shows that ecosystems keep changing. Grasses and shrubs grew first, and trees returned over many years.",
+   "notes": [
+    "The dam broke without repairs, so the pond drained.",
+    "The passage says it took many years for young trees to grow.",
+    "",
+    "Grasses and shrubs soon covered the area."
+   ],
+   "passage": "sb-003",
+   "time": 40
+  },
+  {
+   "id": "science-b-0161",
+   "skill": "science.life-cycles",
+   "diff": 5,
+   "stem": "According to the passage, why are vernal pools safe places for frog eggs and tadpoles?",
+   "choices": [
+    "Fish cannot live in them because they dry up, so there are fewer predators",
+    "They stay full of water all year",
+    "They are filled with food that tadpoles need",
+    "They are warm in the middle of winter"
+   ],
+   "answer": 0,
+   "rationale": "The passage says no fish can live in a pool that dries out. With fewer predators, more eggs and tadpoles survive.",
+   "notes": [
+    "",
+    "The passage says most pools dry up by early summer.",
+    "The passage mentions algae as food, but it does not give that as the reason the pools are safe.",
+    "The pools fill in March; they are not described as warm in winter."
+   ],
+   "passage": "sb-001",
+   "time": 40
+  },
+  {
+   "id": "science-b-0162",
+   "skill": "science.life-cycles",
+   "diff": 7,
+   "stem": "Which list shows the order of changes in a wood frog tadpole according to the passage?",
+   "choices": [
+    "Front legs grow first, then back legs, then the tail grows",
+    "Back legs grow, front legs grow, and the tail shrinks",
+    "The tail grows first, then legs shrink",
+    "Front legs grow, the tail grows longer, then back legs shrink"
+   ],
+   "answer": 1,
+   "rationale": "The passage says tadpoles grow back legs first, then front legs, while their tails slowly shrink. Reread the order words in the passage.",
+   "notes": [
+    "The passage says back legs come first.",
+    "",
+    "The tail shrinks and legs grow, not the other way around.",
+    "Legs do not shrink; they grow, and the tail gets smaller."
+   ],
+   "passage": "sb-001",
+   "time": 40
+  },
+  {
+   "id": "science-b-0163",
+   "skill": "science.life-cycles",
+   "diff": 5,
+   "stem": "Why do adult wood frogs travel from the forest to a vernal pool in early spring?",
+   "choices": [
+    "To hunt for fish",
+    "To spend the summer as tadpoles",
+    "To escape from the heat of the pool",
+    "To lay their eggs in the water"
+   ],
+   "answer": 3,
+   "rationale": "Wood frog eggs and tadpoles need water, so adults go to the pool to lay eggs. Afterward, the young that hatch will grow there.",
+   "notes": [
+    "No fish live in vernal pools.",
+    "Adults are already frogs; they do not turn back into tadpoles.",
+    "Early spring in Connecticut is cool, and the pool is not described as hot.",
+    ""
+   ],
+   "passage": "sb-001",
+   "time": 40
+  }
+ ]
+}

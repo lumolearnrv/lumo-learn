@@ -1,0 +1,3492 @@
+{
+ "passages": {
+  "sa-001": {
+   "title": "The Ramp Experiment",
+   "text": "Dev and Imani wanted to find out how the height of a ramp changes how far a toy car rolls. They used one toy car, one smooth board for a ramp, and a long hallway floor. They raised the top of the board to four different heights. For each height they let go of the car at the very top without pushing it, and then they measured how far the car rolled along the floor after it left the ramp. They did each height three times and wrote down the average.\n\nRamp height (cm): 5, 10, 15, 20\nAverage distance rolled (cm): 38, 76, 114, 152\n\nImani noticed that the car rolled farther each time they raised the ramp. Dev noticed that the numbers grew in a very regular way. At the end, they cleaned up and wondered what would happen if they used a heavier car."
+  },
+  "sa-002": {
+   "title": "The String Phone",
+   "text": "Aiko and Ben built a string phone from two paper cups and a long piece of string. They poked a small hole in the bottom of each cup, pushed the ends of the string through, and tied a knot inside each cup so the string would not slip out. Ben held one cup to his ear while Aiko walked backward until the string was pulled tight. When Aiko whispered into her cup, Ben heard her clearly, even though they were standing far apart.\n\nNext they tried some changes. When the string drooped and touched the ground, the sound was very faint. When Ben pinched the string with his fingers in the middle, he could not hear Aiko at all. Aiko then lightly touched the string and felt it tickle her fingertips while she hummed into her cup."
+  },
+  "sa-003": {
+   "title": "Fizz in a Bag",
+   "text": "Leo wanted to know what happens to the total mass when two things are mixed and a gas is made. He put 10 grams of baking soda in one corner of a zip-top bag and poured 50 grams of vinegar into a small cup. He set the cup carefully inside the bag, pressed out most of the air, and sealed the bag. Then he placed the whole thing on a digital scale. The scale read 84 grams.\n\nLeo tipped the cup over so that the vinegar spilled out and mixed with the baking soda. The mixture fizzed, and the bag slowly puffed up like a pillow. Leo looked at the scale again. It still read 84 grams."
+  }
+ },
+ "items": [
+  {
+   "id": "science-a-0001",
+   "skill": "science.energy",
+   "diff": 2,
+   "stem": "A rubber ball sits at the top of a hill, not moving. Which kind of energy does it have because of its high position?",
+   "choices": [
+    "Sound energy",
+    "Light energy",
+    "Kinetic energy",
+    "Potential energy"
+   ],
+   "answer": 3,
+   "rationale": "Potential energy is stored energy. A ball high up has stored energy because gravity can pull it down. Once it rolls, that stored energy turns into kinetic (motion) energy.",
+   "notes": [
+    "The ball is silent, and sound comes from vibrating objects, not from being high up.",
+    "The ball is not giving off any light; height does not make light.",
+    "Kinetic energy is the energy of motion, and this ball is not moving yet.",
+    ""
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-a-0002",
+   "skill": "science.energy",
+   "diff": 2,
+   "stem": "Which action is an example of a pull?",
+   "choices": [
+    "Kicking a soccer ball",
+    "Pressing a doorbell button",
+    "Pushing a child on a swing",
+    "Opening a drawer by its handle"
+   ],
+   "answer": 3,
+   "rationale": "A push moves something away from you and a pull brings something toward you. Pulling the handle brings the drawer toward you.",
+   "notes": [
+    "A kick pushes the ball away from the foot, so it is a push.",
+    "Pressing the button moves it away from your finger, which is a push.",
+    "The word pushing gives it away; the force moves the swing away from you.",
+    ""
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-a-0003",
+   "skill": "science.energy",
+   "diff": 2,
+   "stem": "After a rainstorm, a puddle on a sunny sidewalk slowly disappears. Which energy source supplies the energy that dries the puddle?",
+   "choices": [
+    "The Moon",
+    "The Sun",
+    "The wind",
+    "Gravity"
+   ],
+   "answer": 1,
+   "rationale": "Heat and light from the Sun warm the water until it evaporates into the air. The Sun is the main source of energy for many things on Earth.",
+   "notes": [
+    "The Moon only reflects sunlight and gives off almost no heat of its own.",
+    "",
+    "Wind can speed up drying, but wind is not the main source of the energy that changes water into vapor.",
+    "Gravity is a force that pulls things down; it is not an energy source that warms water."
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-a-0004",
+   "skill": "science.energy",
+   "diff": 2,
+   "stem": "Maya rubs her hands together quickly on a cold day, and they feel warmer. Why?",
+   "choices": [
+    "Cold air leaves her hands when they touch each other and warms them",
+    "Her hands make electricity when they touch and rub together",
+    "Rubbing causes friction, which changes motion energy into heat",
+    "Gravity pulls heat into her hands"
+   ],
+   "answer": 2,
+   "rationale": "When two surfaces rub, friction slows the motion and turns some motion energy into heat. That is why rubbing your hands warms them.",
+   "notes": [
+    "Cold is not a substance that can leave; warmth is about heat energy.",
+    "Rubbing hands does not produce enough electricity to notice, and electricity is not what warms them.",
+    "",
+    "Gravity does not pull heat into objects."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-a-0005",
+   "skill": "science.energy",
+   "diff": 2,
+   "stem": "A cup of hot cocoa sits on a table in a cool room. Which statement describes what happens to the heat?",
+   "choices": [
+    "Cold moves from the air into the cocoa",
+    "The cocoa keeps all its heat forever",
+    "The cocoa makes more heat the longer it sits",
+    "Heat moves from the hot cocoa into the cooler air"
+   ],
+   "answer": 3,
+   "rationale": "Heat always flows from a warmer object to a cooler one. The cocoa cools down because its heat spreads into the air and the cup.",
+   "notes": [
+    "Cold is not something that moves; heat is what moves, and it moves from hot to cold.",
+    "Warmer things always lose heat to cooler surroundings unless something keeps them warm.",
+    "A cup of cocoa has no new heat source, so it cannot make more heat on its own.",
+    ""
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-a-0006",
+   "skill": "science.energy",
+   "diff": 3,
+   "stem": "A toy car rolls across the kitchen floor and slowly comes to a stop. Which force mainly slows it down?",
+   "choices": [
+    "Friction between the wheels and the floor",
+    "Magnetism pulling it toward the floor",
+    "Gravity pushing it backward",
+    "The car running out of speed by itself"
+   ],
+   "answer": 0,
+   "rationale": "Friction is a force that acts where two surfaces touch and resists motion. It slows the car until it stops.",
+   "notes": [
+    "",
+    "A plastic toy car and a kitchen floor do not usually attract each other with magnetism.",
+    "Gravity pulls straight down, not backward, so it does not slow forward motion on flat ground.",
+    "Objects do not just run out of speed; some force has to slow them."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-a-0007",
+   "skill": "science.energy",
+   "diff": 3,
+   "stem": "Which energy source is renewable, meaning it will not run out?",
+   "choices": [
+    "Coal",
+    "Natural gas",
+    "Oil",
+    "Wind"
+   ],
+   "answer": 3,
+   "rationale": "Wind is renewable because the Sun keeps heating Earth and moving the air. Coal, oil, and natural gas are fossil fuels that cannot be replaced quickly.",
+   "notes": [
+    "Coal took millions of years to form and can be used up, so it is not renewable.",
+    "Natural gas is a fossil fuel that forms over millions of years, so it is nonrenewable.",
+    "Oil is a fossil fuel too, and there is only a limited amount of it.",
+    ""
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-a-0008",
+   "skill": "science.energy",
+   "diff": 3,
+   "stem": "Sam holds a magnet near four objects. Which object will the magnet most likely pull toward it?",
+   "choices": [
+    "An iron nail",
+    "A plastic spoon",
+    "A wooden pencil",
+    "A sheet of aluminum foil"
+   ],
+   "answer": 0,
+   "rationale": "Magnets attract certain metals such as iron, nickel, and steel. Not every metal is magnetic, so you have to know the material.",
+   "notes": [
+    "",
+    "Plastic is not a magnetic material.",
+    "Wood is not attracted to magnets.",
+    "Many students think all metals stick to magnets, but aluminum does not."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-a-0009",
+   "skill": "science.energy",
+   "diff": 3,
+   "stem": "A skydiver jumps from an airplane. Which force pulls her toward the ground the whole time she falls?",
+   "choices": [
+    "Friction",
+    "Magnetism",
+    "Wind",
+    "Gravity"
+   ],
+   "answer": 3,
+   "rationale": "Gravity is the force that pulls objects toward Earth. It acts on everything, even when nothing is touching the ground.",
+   "notes": [
+    "Friction acts between touching surfaces, and it does not pull her down.",
+    "Earth has a magnetic field, but magnetism does not pull a person down.",
+    "Wind may push her sideways, but it does not pull her toward the ground.",
+    ""
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-a-0010",
+   "skill": "science.energy",
+   "diff": 3,
+   "stem": "Children on a playground ride a seesaw. Which simple machine is a seesaw?",
+   "choices": [
+    "A lever",
+    "A pulley",
+    "A wheel and axle",
+    "An inclined plane"
+   ],
+   "answer": 0,
+   "rationale": "A lever is a bar that rests on a fixed point called a fulcrum. The seesaw board tips on the fulcrum in the middle.",
+   "notes": [
+    "",
+    "A pulley uses a rope on a wheel, and a seesaw has no rope.",
+    "A wheel and axle turns around a center, and a seesaw only tips up and down.",
+    "An inclined plane is a ramp; a seesaw is not a slanted surface."
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-a-0011",
+   "skill": "science.energy",
+   "diff": 3,
+   "stem": "Nia connects a battery, a bulb, and wires to make a bulb light. Which must be true for the bulb to light?",
+   "choices": [
+    "There must be a small gap so electricity can jump across",
+    "The wire must be longer than one meter",
+    "The wires, battery, and bulb must form a complete loop",
+    "Two batteries must be used"
+   ],
+   "answer": 2,
+   "rationale": "Electricity needs a complete, unbroken path called a closed circuit. If there is a break anywhere, the electric current stops.",
+   "notes": [
+    "A gap breaks the circuit, and the bulb will not light.",
+    "The length of the wire does not decide whether the circuit works.",
+    "",
+    "One battery can light a small bulb as long as the circuit is complete."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-a-0012",
+   "skill": "science.energy",
+   "diff": 4,
+   "stem": "A skateboarder stops for a moment at the very top of a half-pipe. Which statement is true at that moment?",
+   "choices": [
+    "She has a lot of potential energy and almost no kinetic energy",
+    "She has a lot of kinetic energy and almost no potential energy",
+    "She has no energy because she is not moving",
+    "She has equal potential and kinetic energy"
+   ],
+   "answer": 0,
+   "rationale": "At the highest point the skateboarder is almost still, so her motion energy is small while her stored energy from height is large. As she rolls down, potential energy changes to kinetic energy.",
+   "notes": [
+    "",
+    "Kinetic energy depends on speed, and she is nearly stopped.",
+    "Energy is not zero when something is still; her height gives her stored energy.",
+    "At the very top she is not moving, so nearly all of her energy is potential."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0013",
+   "skill": "science.energy",
+   "diff": 4,
+   "stem": "A metal spoon and a wooden spoon are both left in a pot of hot soup. After a minute the metal handle feels hot, but the wooden handle does not. Why?",
+   "choices": [
+    "Metal makes its own heat when it touches something warm",
+    "Wood pulls the cold into the handle, which blocks the heat",
+    "Wood is heavier than metal",
+    "Metal is a better conductor of heat than wood"
+   ],
+   "answer": 3,
+   "rationale": "Heat travels through a solid by conduction. Metals conduct heat quickly, while wood is a poor conductor and heats up slowly.",
+   "notes": [
+    "Metal does not make heat; it only carries heat that came from the soup.",
+    "Cold is not a substance that wood can pull in.",
+    "Weight does not decide how fast heat moves.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-a-0014",
+   "skill": "science.energy",
+   "diff": 4,
+   "stem": "When a lamp is turned on, electrical energy changes into which forms of energy?",
+   "choices": [
+    "Sound and motion",
+    "Light and heat",
+    "Chemical and sound",
+    "Only light"
+   ],
+   "answer": 1,
+   "rationale": "Electrical energy changes into other forms. A bulb mostly gives off light and some heat, which is why bulbs can feel warm.",
+   "notes": [
+    "A normal lamp does not move or make a loud sound.",
+    "",
+    "The lamp does not make chemical energy or much sound.",
+    "Even a lamp that is mainly for light gets warm, so some energy becomes heat."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-a-0015",
+   "skill": "science.energy",
+   "diff": 4,
+   "stem": "A class rolls a toy car down a ramp at different heights and measures how far it rolls.\n\nRamp height (cm): 5, 10, 15\nDistance rolled (cm): 40, 85, 120\n\nWhich statement matches the data?",
+   "choices": [
+    "A higher ramp made the car roll a shorter distance",
+    "The ramp height did not change the distance",
+    "The car rolled the same distance each time",
+    "A higher ramp made the car roll farther"
+   ],
+   "answer": 3,
+   "rationale": "Read the table across: as height goes 5, 10, 15, distance goes 40, 85, 120. A higher start stores more potential energy, which becomes more motion energy.",
+   "notes": [
+    "The distances get bigger, not smaller, as the height goes up.",
+    "The distances are different at each height.",
+    "40, 85, and 120 are not the same.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0016",
+   "skill": "science.energy",
+   "diff": 4,
+   "stem": "Which surface would give the most friction for the rubber sole of a running shoe?",
+   "choices": [
+    "Polished ice",
+    "Dry sandpaper",
+    "Wet tile",
+    "Glass covered in oil"
+   ],
+   "answer": 1,
+   "rationale": "Rough, dry surfaces have more friction than smooth, wet, or oily ones. The tiny bumps on sandpaper grip the shoe.",
+   "notes": [
+    "Ice is slippery, so it has very low friction.",
+    "",
+    "Water makes a smooth surface slippery.",
+    "Oil makes surfaces slide past each other more easily."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-a-0017",
+   "skill": "science.energy",
+   "diff": 4,
+   "stem": "A farmer grows wheat, which is made into the cereal Leo eats for breakfast. What is the original source of the energy stored in the wheat?",
+   "choices": [
+    "Sunlight",
+    "The soil",
+    "The rain",
+    "The wind"
+   ],
+   "answer": 0,
+   "rationale": "Plants use light energy from the Sun to make food in photosynthesis. That stored energy then passes to the people and animals who eat the plants.",
+   "notes": [
+    "",
+    "Soil gives plants minerals and holds water, but it does not supply the energy they use to grow.",
+    "Plants need water, but water is not the energy source.",
+    "Wind may help spread seeds, but plants do not get energy to grow from it."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-a-0018",
+   "skill": "science.energy",
+   "diff": 4,
+   "stem": "A pulley on a flagpole lets a student raise a flag by pulling a rope downward. What does the pulley mainly do?",
+   "choices": [
+    "It makes the flag weigh nothing",
+    "It creates new energy for lifting",
+    "It changes the direction of the force",
+    "It makes the rope longer"
+   ],
+   "answer": 2,
+   "rationale": "A single fixed pulley lets you pull down to lift something up. It changes the direction of your pull but does not make the job easier in terms of force.",
+   "notes": [
+    "The flag weighs the same; the pulley only helps you lift it in a different way.",
+    "A simple machine cannot make energy.",
+    "",
+    "The pulley does not change how long the rope is."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-a-0019",
+   "skill": "science.energy",
+   "diff": 4,
+   "stem": "Which force can act on an object without touching it?",
+   "choices": [
+    "Friction",
+    "A push from a hand",
+    "A magnetic force",
+    "Tension in a rope"
+   ],
+   "answer": 2,
+   "rationale": "Magnetic force and gravity both act from a distance. Pushes, pulls, and friction need contact.",
+   "notes": [
+    "Friction needs two surfaces in contact.",
+    "A hand has to touch the object to push it.",
+    "",
+    "A rope pulls only where it is attached."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-a-0020",
+   "skill": "science.energy",
+   "diff": 4,
+   "stem": "A flat sheet of paper and an identical sheet crumpled into a ball are dropped from the same height. The crumpled one lands first. Why?",
+   "choices": [
+    "The flat sheet has more air pushing against it as it falls",
+    "Gravity pulls harder on the crumpled paper than on the flat one",
+    "The flat sheet is lighter",
+    "The crumpled paper has no air around it as it falls"
+   ],
+   "answer": 0,
+   "rationale": "Air resistance pushes up against falling objects. A flat sheet has a bigger surface facing the air, so it falls more slowly than the crumpled ball.",
+   "notes": [
+    "",
+    "Both sheets have the same mass, so gravity pulls on them equally.",
+    "Both sheets are made of the same paper and have the same mass.",
+    "Air is all around both papers."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0021",
+   "skill": "science.energy",
+   "diff": 5,
+   "stem": "A book rests on a table. Which statement about the forces on the book is correct?",
+   "choices": [
+    "Only gravity acts on the book, and the table just holds it",
+    "Gravity pulls the book down and the table pushes it up with equal force",
+    "The table pushes up, but gravity does not act on the book",
+    "No forces act on the book because it is not moving"
+   ],
+   "answer": 1,
+   "rationale": "When an object is at rest, the forces on it are balanced. Gravity pulls down and the table pushes up with the same strength, so the book stays still.",
+   "notes": [
+    "The table is also pushing up; if it did not, the book would fall through.",
+    "",
+    "Gravity pulls on everything, including a resting book.",
+    "Forces can be present and balanced when nothing moves."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0022",
+   "skill": "science.energy",
+   "diff": 5,
+   "stem": "Kai rolls two identical marbles into two identical blocks. Marble A rolls slowly and marble B rolls fast. Which block will most likely be pushed farther, and why?",
+   "choices": [
+    "Block A, because the slower marble is easier to control",
+    "Both the same, because the marbles have the same mass",
+    "Block A, because it has more potential energy",
+    "Block B, because the faster marble has more kinetic energy"
+   ],
+   "answer": 3,
+   "rationale": "Kinetic energy depends on mass and speed. With equal masses, the faster marble has more kinetic energy to transfer to the block.",
+   "notes": [
+    "Control does not change how much energy the marble has.",
+    "The marbles have equal mass, but kinetic energy also depends on speed.",
+    "Potential energy is stored energy from position, not speed.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0023",
+   "skill": "science.energy",
+   "diff": 5,
+   "stem": "Which material would be best for the handle of a cooking pot, so that cooks do not burn their hands?",
+   "choices": [
+    "Polished copper metal",
+    "Thin aluminum metal",
+    "Heat-resistant plastic",
+    "Solid cast iron"
+   ],
+   "answer": 2,
+   "rationale": "An insulator slows the movement of heat, while a conductor lets it pass quickly. Plastic and wood are insulators, so they are good for handles.",
+   "notes": [
+    "Copper is one of the best heat conductors, so the handle would get very hot.",
+    "Aluminum conducts heat well and would heat up.",
+    "",
+    "Iron conducts heat, so a handle made of it can get hot."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-a-0024",
+   "skill": "science.energy",
+   "diff": 5,
+   "stem": "Rin holds two bar magnets so the north end of one is near the south end of the other, and they pull together. She flips one magnet around so the north end is now near the other north end. What happens?",
+   "choices": [
+    "The magnets pull together even harder than before",
+    "The magnets push away from each other",
+    "Nothing happens, because the poles do not matter",
+    "The magnets lose their magnetism"
+   ],
+   "answer": 1,
+   "rationale": "Opposite poles attract and the same poles repel. Turning a magnet around changes which poles face each other.",
+   "notes": [
+    "Matching poles repel; they do not attract.",
+    "",
+    "The poles decide whether magnets attract or repel.",
+    "Flipping a magnet does not remove its magnetism."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0025",
+   "skill": "science.energy",
+   "diff": 5,
+   "stem": "Which statement about fossil fuels is correct?",
+   "choices": [
+    "They are made new again within just a few years of use",
+    "They formed from ancient plants and animals over millions of years",
+    "They can never be used up, because they keep forming",
+    "They get their energy straight from the wind"
+   ],
+   "answer": 1,
+   "rationale": "Coal, oil, and natural gas are made from the remains of ancient living things. The energy stored in them started as sunlight.",
+   "notes": [
+    "Fossil fuels need millions of years to form, so we use them far faster than they form.",
+    "",
+    "Because they form so slowly, they are nonrenewable and can run out.",
+    "Their stored energy comes from ancient living things, which got it from sunlight."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0026",
+   "skill": "science.energy",
+   "diff": 5,
+   "stem": "Workers must put a heavy crate on a truck bed. Compared with lifting it straight up, what does using a ramp do?",
+   "choices": [
+    "It lets them use less force, and the crate moves a shorter distance",
+    "It makes the crate lighter",
+    "It makes them use more force over a shorter distance",
+    "It lets them use less force, but the crate must move a longer distance"
+   ],
+   "answer": 3,
+   "rationale": "An inclined plane spreads the work over a longer distance. A longer path means a smaller push is needed.",
+   "notes": [
+    "Along a ramp the crate travels farther than a straight lift, not less.",
+    "The weight of the crate is unchanged.",
+    "A ramp is useful because it reduces the force needed.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0027",
+   "skill": "science.energy",
+   "diff": 5,
+   "stem": "A hand-crank flashlight shines when a person turns the handle. Which order shows how the energy changes?",
+   "choices": [
+    "Motion, then electrical, then light",
+    "Light, then electrical, then motion",
+    "Electrical, then sound, then light",
+    "Heat, then motion, then electrical"
+   ],
+   "answer": 0,
+   "rationale": "Turning the crank spins a small generator, which makes electrical energy. The bulb then changes that electrical energy into light.",
+   "notes": [
+    "",
+    "The energy does not start as light; the person's motion starts the process.",
+    "There is no sound step, and the energy does not start as electrical.",
+    "The flashlight does not run on heat."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0028",
+   "skill": "science.energy",
+   "diff": 5,
+   "stem": "A cyclist rides 12 meters in 4 seconds and keeps the same speed. How far will the cyclist travel in 10 seconds at that speed?",
+   "choices": [
+    "30 meters",
+    "40 meters",
+    "22 meters",
+    "120 meters"
+   ],
+   "answer": 0,
+   "rationale": "Speed is distance divided by time: 12 ÷ 4 = 3 meters each second. Then 3 × 10 = 30 meters.",
+   "notes": [
+    "",
+    "This comes from multiplying 10 by 4 instead of finding the speed first.",
+    "This adds 10 to 12, which does not apply the constant speed.",
+    "This multiplies 12 by 10 and ignores that 12 meters took 4 seconds."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0029",
+   "skill": "science.energy",
+   "diff": 5,
+   "stem": "A moving marble hits a marble that is sitting still. The first marble stops and the second one rolls away. What best explains this?",
+   "choices": [
+    "The energy of the first marble was destroyed in the collision",
+    "The second marble made its own new energy from nothing at all",
+    "Gravity pushed the second marble forward",
+    "The first marble passed its motion energy to the second one"
+   ],
+   "answer": 3,
+   "rationale": "When objects collide, energy can be transferred from one object to another. The first marble gave its kinetic energy to the second.",
+   "notes": [
+    "Energy is not destroyed; it moves to another object or changes form.",
+    "Energy cannot be created from nothing.",
+    "Gravity pulls down, not forward.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-a-0030",
+   "skill": "science.energy",
+   "diff": 6,
+   "stem": "A student drops the same ball from three heights and measures the bounce.\n\nDrop height (cm): 40, 80, 120\nBounce height (cm): 24, 48, 72\n\nIf the pattern continues, how high would the ball bounce when dropped from 100 cm?",
+   "choices": [
+    "50 cm",
+    "64 cm",
+    "60 cm",
+    "40 cm"
+   ],
+   "answer": 2,
+   "rationale": "Each bounce is 0.6 times the drop height: 24 ÷ 40 = 0.6, 48 ÷ 80 = 0.6, 72 ÷ 120 = 0.6. So 0.6 × 100 = 60 cm.",
+   "notes": [
+    "This is halving 100, but the data show the bounce is 60 percent of the drop.",
+    "This adds the same amount instead of using the repeated ratio.",
+    "",
+    "This takes the bounce for 40 cm as if it were the answer; 100 cm is a higher drop."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-a-0031",
+   "skill": "science.energy",
+   "diff": 6,
+   "stem": "A pot of water is heated from the bottom on a stove. Warm water at the bottom rises and cooler water from the top sinks. What is this movement of heat called?",
+   "choices": [
+    "Conduction",
+    "Convection",
+    "Radiation",
+    "Insulation"
+   ],
+   "answer": 1,
+   "rationale": "Convection is heat carried by the movement of a liquid or gas. Warm fluid rises and cool fluid sinks, forming a circular current.",
+   "notes": [
+    "Conduction moves heat through direct touch in solids, not by currents in a fluid.",
+    "",
+    "Radiation moves heat as waves, such as sunlight, and does not need moving fluid.",
+    "Insulation slows heat movement; it is not a way heat travels."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0032",
+   "skill": "science.energy",
+   "diff": 6,
+   "stem": "A child on a swing is held at the highest point and then let go. As the swing moves toward the lowest point, what happens to its energy?",
+   "choices": [
+    "Potential energy decreases while kinetic energy increases",
+    "Both potential and kinetic energy increase",
+    "Kinetic energy decreases while potential energy increases",
+    "Both potential and kinetic energy stay the same"
+   ],
+   "answer": 0,
+   "rationale": "Going down, the swing loses height (less potential energy) and gains speed (more kinetic energy). The total stays nearly the same.",
+   "notes": [
+    "",
+    "The swing cannot gain energy from nothing; it only changes form.",
+    "This is the opposite of the swing going down.",
+    "The swing's height and speed change, so the types of energy do too."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0033",
+   "skill": "science.energy",
+   "diff": 6,
+   "stem": "Jo wants to lift a heavy rock with a long board that rests on a log. Where should the log (the fulcrum) be placed to make lifting the rock easiest?",
+   "choices": [
+    "Close to Jo's end of the board",
+    "Exactly in the middle",
+    "It does not matter where the log is",
+    "Close to the rock"
+   ],
+   "answer": 3,
+   "rationale": "The farther your push is from the fulcrum compared with the load, the less force you need. Putting the log near the rock gives Jo a long lever arm.",
+   "notes": [
+    "This makes Jo's side short, so lifting needs far more force.",
+    "This gives equal force and distance and does not give the biggest advantage.",
+    "The fulcrum position changes how much force is needed.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-a-0034",
+   "skill": "science.energy",
+   "diff": 6,
+   "stem": "A runner's distance was recorded every 2 seconds.\n\nTime (s): 0, 2, 4, 6, 8\nDistance (m): 0, 10, 22, 30, 36\n\nDuring which 2-second interval was the runner going fastest?",
+   "choices": [
+    "From 2 s to 4 s",
+    "From 0 s to 2 s",
+    "From 4 s to 6 s",
+    "From 6 s to 8 s"
+   ],
+   "answer": 0,
+   "rationale": "Find the change in distance for each interval: 10, 12, 8, 6. The largest change in the same amount of time is 12 m, from 2 s to 4 s.",
+   "notes": [
+    "",
+    "The runner covered 10 m here, but 12 m in a later interval.",
+    "Only 8 m were covered here.",
+    "Only 6 m were covered here, the least of all."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-a-0035",
+   "skill": "science.energy",
+   "diff": 6,
+   "stem": "Four rods of the same size are each heated at one end. A piece of wax on the other end melts after the time shown.\n\nRod: A, B, C, D\nTime for wax to melt (s): 20, 35, 90, 400\n\nWhich rod is the best insulator?",
+   "choices": [
+    "Rod A",
+    "Rod B",
+    "Rod D",
+    "Rod C"
+   ],
+   "answer": 2,
+   "rationale": "An insulator is a poor conductor, so heat takes the longest to travel through it. Rod D took 400 seconds, the longest.",
+   "notes": [
+    "Rod A melted the wax fastest, so it conducts heat best.",
+    "Rod B conducts heat quickly, in only 35 seconds.",
+    "",
+    "Rod C is slower than A and B, but D took far longer."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-a-0036",
+   "skill": "science.energy",
+   "diff": 6,
+   "stem": "Ana tests whether the steepness of a ramp changes how far a toy car rolls. Which things should she keep the same to make it a fair test?",
+   "choices": [
+    "The car, the floor surface, and the ramp steepness being tested",
+    "Only the floor surface",
+    "Nothing at all, as long as she measures very carefully",
+    "The car, the floor surface, and the way the car is released"
+   ],
+   "answer": 3,
+   "rationale": "In a fair test only one thing changes (the variable being tested). Everything else has to be controlled so the result can be explained by that one change.",
+   "notes": [
+    "The steepness is what she is testing, so it should change.",
+    "Other factors such as the car and the release method would also change the result.",
+    "Careful measuring does not fix a test where several things change.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0037",
+   "skill": "science.energy",
+   "diff": 6,
+   "stem": "A ball rolls across level ground and eventually stops. Which statement best explains why it stops?",
+   "choices": [
+    "Friction and air resistance turn its motion energy into heat",
+    "The ball simply runs out of motion energy by itself over time",
+    "Gravity pulls it backward",
+    "Level ground pushes it backward the whole time"
+   ],
+   "answer": 0,
+   "rationale": "The forces of friction and air resistance act against the motion. They gradually change the ball's kinetic energy into thermal energy.",
+   "notes": [
+    "",
+    "Energy does not vanish by itself; it is changed into other forms.",
+    "Gravity pulls down, not backward.",
+    "The ground pushes up on the ball, not backward."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0038",
+   "skill": "science.energy",
+   "diff": 7,
+   "stem": "A rock has a mass of 2 kilograms on Earth. An astronaut carries it to the Moon, where gravity is much weaker. What is the rock's mass on the Moon?",
+   "choices": [
+    "About 0.3 kilograms",
+    "0 kilograms",
+    "About 12 kilograms",
+    "2 kilograms"
+   ],
+   "answer": 3,
+   "rationale": "Mass is the amount of matter in an object, and it does not change with location. Weight is the pull of gravity on that mass, so weight is less on the Moon.",
+   "notes": [
+    "This confuses mass with weight. Weight gets smaller, but mass does not.",
+    "The rock still has matter, so its mass is not zero.",
+    "Moon gravity is weaker, and mass does not increase.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0039",
+   "skill": "science.energy",
+   "diff": 7,
+   "stem": "At a hydroelectric dam, falling water spins a turbine that powers a generator. Which list shows the energy changes in the correct order?",
+   "choices": [
+    "Electrical energy, motion of the water, stored energy of height, then sound",
+    "Stored energy from height, motion of the water, motion of the turbine, electrical energy",
+    "Heat, light, motion of the turbine, and then electrical energy",
+    "Motion of the turbine, stored energy from height, electrical energy"
+   ],
+   "answer": 1,
+   "rationale": "High water has gravitational potential energy. When it falls it gains kinetic energy, pushes the turbine, and the generator changes that motion into electricity.",
+   "notes": [
+    "The energy starts as stored energy in the high water, not electrical energy.",
+    "",
+    "The water does not use heat or light to spin the turbine.",
+    "The turbine moves because the water first falls; the order is mixed up."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-a-0040",
+   "skill": "science.energy",
+   "diff": 7,
+   "stem": "A truck and a bicycle are both moving at 5 meters per second. Which statement is correct?",
+   "choices": [
+    "The bicycle has more kinetic energy because it is more nimble",
+    "The truck has more kinetic energy because it has more mass",
+    "They have the same kinetic energy because their speeds are equal",
+    "Neither has kinetic energy because the speed is low"
+   ],
+   "answer": 1,
+   "rationale": "Kinetic energy depends on mass and speed. With the same speed, the one with more mass has more kinetic energy.",
+   "notes": [
+    "Being nimble does not change the amount of kinetic energy.",
+    "",
+    "Kinetic energy depends on both speed and mass.",
+    "Any moving object has kinetic energy."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0041",
+   "skill": "science.energy",
+   "diff": 7,
+   "stem": "A ball dropped from 1 meter bounces back to only 60 centimeters. Where did the missing energy go?",
+   "choices": [
+    "It was destroyed for good when the ball hit the floor",
+    "It all went back up into the Sun during the bounce",
+    "It turned into more potential energy at the bottom",
+    "Some became heat and sound, and the rest stayed in the ball's motion"
+   ],
+   "answer": 3,
+   "rationale": "When the ball hits the floor, some energy becomes sound and thermal energy and a little goes into squashing the ball. Because of this, the ball cannot bounce as high.",
+   "notes": [
+    "Energy is never destroyed. It changes form.",
+    "There is no pathway for the ball's energy to return to the Sun.",
+    "The ball is lower at the bottom, so it has less potential energy.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-a-0042",
+   "skill": "science.energy",
+   "diff": 7,
+   "stem": "A battery-powered toy car runs until the battery is \"dead.\" Which statement best describes the energy?",
+   "choices": [
+    "The energy was destroyed when the battery ran down",
+    "The energy was created by the spinning wheels of the car",
+    "The stored chemical energy changed into motion, sound, and heat",
+    "The energy stayed inside the battery unchanged"
+   ],
+   "answer": 2,
+   "rationale": "The battery stores chemical energy. As the toy runs, the energy transforms into other forms, but the total amount of energy stays the same.",
+   "notes": [
+    "Energy is not destroyed. It changes into other forms.",
+    "Wheels use energy; they do not create it.",
+    "",
+    "A dead battery has used up its stored chemical energy."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0043",
+   "skill": "science.energy",
+   "diff": 7,
+   "stem": "Luca pushes a heavy box with a force of 10 newtons, but the box does not move. How large is the friction force between the box and the floor?",
+   "choices": [
+    "0 newtons, because nothing is moving",
+    "More than 10 newtons",
+    "10 newtons, balancing his push",
+    "Less than 10 newtons"
+   ],
+   "answer": 2,
+   "rationale": "If the box is staying still, the forces must be balanced. Friction pushes back with exactly the same force as Luca's push, which is 10 newtons.",
+   "notes": [
+    "Friction is exactly what stops the box from moving here.",
+    "If friction were larger, the box would be pushed backward.",
+    "",
+    "If friction were smaller, the box would slide forward."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-a-0044",
+   "skill": "science.energy",
+   "diff": 8,
+   "stem": "On a perfectly smooth surface with no friction or air resistance, a hockey puck is given one push and then released. What happens next?",
+   "choices": [
+    "It slows down gradually as the energy of its push runs out",
+    "It keeps moving at the same speed in a straight line",
+    "It stops after a short distance",
+    "It speeds up more and more as it keeps sliding"
+   ],
+   "answer": 1,
+   "rationale": "An object in motion stays in motion at constant speed unless a force acts on it. This rule is called inertia, and it is why friction is what usually slows things down.",
+   "notes": [
+    "Without friction, nothing is acting to slow it. The idea that a push \"wears off\" is a common misconception.",
+    "",
+    "Stopping needs a force, and none is acting.",
+    "Speeding up also needs a force, and there is none."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-a-0045",
+   "skill": "science.energy",
+   "diff": 8,
+   "stem": "Cup X has 100 mL of water at 60°C. Cup Y has 300 mL of water at 60°C. Which statement is correct?",
+   "choices": [
+    "Cup X has more thermal energy because it is easier to heat",
+    "The cups have equal thermal energy because the temperatures are equal",
+    "Cup Y is hotter because it has more water",
+    "Cup Y has more thermal energy, but the temperatures are equal"
+   ],
+   "answer": 3,
+   "rationale": "Temperature is the average motion of the particles. Thermal energy is the total, so more water at the same temperature holds more thermal energy.",
+   "notes": [
+    "Thermal energy depends on how much water there is, and Cup X has less water.",
+    "Temperature and total thermal energy are different things.",
+    "Both cups are at 60°C, so neither is hotter.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-a-0046",
+   "skill": "science.energy",
+   "diff": 8,
+   "stem": "Two ramps start at the same height. Ramp P is short and steep. Ramp Q is long and gentle. Identical balls are released at the top of each and roll to the bottom. Ignoring friction, which statement is correct?",
+   "choices": [
+    "The ball on Ramp P is faster because it is steeper",
+    "The ball on Ramp Q is faster because it travels farther",
+    "Both balls reach the bottom with the same speed",
+    "Neither ball moves because the ramps start at the same height"
+   ],
+   "answer": 2,
+   "rationale": "The potential energy at the top depends only on height. With friction ignored, it turns into the same amount of kinetic energy, so both have the same speed at the bottom.",
+   "notes": [
+    "The steeper ramp takes less time, but the final speed depends on the drop in height.",
+    "The longer path takes more time but does not give more speed.",
+    "",
+    "The starting height is the same for both, but the ball will still roll."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-a-0047",
+   "skill": "science.energy",
+   "diff": 8,
+   "stem": "A seesaw balances when a 30 kg child sits 2 meters from the pivot on one side. A 20 kg child sits on the other side. How far from the pivot must the 20 kg child sit for the seesaw to balance?",
+   "choices": [
+    "1 meter",
+    "2 meters",
+    "4 meters",
+    "3 meters"
+   ],
+   "answer": 3,
+   "rationale": "A seesaw balances when mass × distance is equal on both sides. 30 × 2 = 60, so 20 × distance = 60 and distance = 3 meters.",
+   "notes": [
+    "This moves in the wrong direction. The lighter child must sit farther away.",
+    "If the lighter child sits at the same distance, the heavier child's side goes down.",
+    "This is too far, because the lighter child would tip it down on the other side.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-a-0048",
+   "skill": "science.energy",
+   "diff": 8,
+   "stem": "Pedro cuts a bar magnet in half between its north and south ends. What is true about the two pieces?",
+   "choices": [
+    "Each piece has its own north pole and south pole",
+    "One piece is all north and the other is all south",
+    "Both pieces lose their magnetism",
+    "Both pieces have two north poles"
+   ],
+   "answer": 0,
+   "rationale": "Every magnet has both a north and a south pole. Cutting it in two just makes two smaller magnets, each with both poles.",
+   "notes": [
+    "",
+    "Magnetic poles always come in pairs, so you cannot isolate one.",
+    "Each piece stays magnetic.",
+    "Each piece has one north and one south."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-a-0049",
+   "skill": "science.energy",
+   "diff": 9,
+   "stem": "A skydiver opens her parachute and soon falls at a steady speed of 5 meters per second. Which statement about the forces on her is correct?",
+   "choices": [
+    "Gravity has stopped acting on her once the parachute opened",
+    "Air resistance and gravity are equal in size and opposite in direction",
+    "Air resistance is larger than gravity, so she is pushed upward",
+    "Only air resistance acts on her, since she is falling slowly"
+   ],
+   "answer": 1,
+   "rationale": "A steady speed means no net force. The upward air resistance now equals the downward pull of gravity, so she no longer speeds up.",
+   "notes": [
+    "Gravity acts on her the whole time. It is balanced by air resistance.",
+    "",
+    "She would be slowing down if air resistance were larger.",
+    "Gravity is still acting, and she would be pushed upward if only air resistance acted."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-a-0050",
+   "skill": "science.energy",
+   "diff": 9,
+   "stem": "Mia swings a small ball on a string as a pendulum. Then she swaps it for a ball with twice the mass, using the same string length and starting angle. How does the time for one swing change?",
+   "choices": [
+    "It doubles",
+    "It becomes half as long",
+    "It stays about the same",
+    "It becomes four times as long"
+   ],
+   "answer": 2,
+   "rationale": "A pendulum's swing time depends on the string length, not the mass of the bob. A heavier ball is pulled harder by gravity but also has more mass to move, so the effects cancel.",
+   "notes": [
+    "Doubling the mass does not make the swing take longer.",
+    "Mass does not make the pendulum swing faster.",
+    "",
+    "The swing time does not depend on the mass."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-a-0051",
+   "skill": "science.energy",
+   "diff": 9,
+   "stem": "In a room at 20°C, a metal doorknob feels colder to the touch than a wooden door. Which explanation is best?",
+   "choices": [
+    "The metal is at a lower temperature than the wooden door",
+    "The wood makes extra heat that warms the hand when touched",
+    "Cold flows from the metal into the hand, making it chill",
+    "Metal conducts heat away from the hand faster, though both are at the same temperature"
+   ],
+   "answer": 3,
+   "rationale": "Your skin senses how fast heat leaves it. Metal is a good conductor, so it pulls heat from your hand quickly and feels cold, even at the same temperature as the wood.",
+   "notes": [
+    "Objects in the same room settle to the same temperature, so both are at about 20°C.",
+    "Wood does not produce heat; it just carries it away slowly.",
+    "Only heat flows; the hand loses heat to the metal.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-a-0052",
+   "skill": "science.energy",
+   "diff": 9,
+   "stem": "Tomas lifts an 80-newton load using a pulley system in which the load hangs from four rope sections. Ignoring friction and the weight of the rope, about how much force does he need to pull?",
+   "choices": [
+    "80 newtons",
+    "40 newtons",
+    "20 newtons",
+    "320 newtons"
+   ],
+   "answer": 2,
+   "rationale": "The load weight is shared by the four supporting rope sections, so each carries 80 ÷ 4 = 20 newtons. He only needs to pull with 20 newtons.",
+   "notes": [
+    "This is the force needed with no pulley advantage.",
+    "This would be correct for two supporting sections, not four.",
+    "",
+    "This multiplies instead of dividing; a pulley system reduces the force."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-a-0053",
+   "skill": "science.energy",
+   "diff": 10,
+   "stem": "A ball is released from height h on a smooth ramp and reaches a speed v at the bottom. Ignoring friction, what speed would it reach if released from a height of 4h?",
+   "choices": [
+    "4v",
+    "2v",
+    "v",
+    "3v"
+   ],
+   "answer": 1,
+   "rationale": "Potential energy is proportional to height, so 4h gives four times the energy. Kinetic energy is proportional to speed squared, so four times the energy means only twice the speed.",
+   "notes": [
+    "Potential energy is four times larger, but kinetic energy depends on speed squared.",
+    "",
+    "A higher start gives more energy, so the speed is not the same.",
+    "The extra height adds a factor of 4 in energy, which is not 3 in speed."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-a-0054",
+   "skill": "science.energy",
+   "diff": 10,
+   "stem": "A worker uses a pulley system with four supporting rope sections to raise a load 1 meter, ignoring friction. How far must the worker pull the rope, and why is the force smaller?",
+   "choices": [
+    "1 meter, because pulleys shorten the rope",
+    "4 meters, because pulleys create extra energy",
+    "0.25 meters, because the force is smaller",
+    "4 meters, because the same work is done over a longer distance"
+   ],
+   "answer": 3,
+   "rationale": "Work equals force × distance. If the force is four times smaller, the distance must be four times larger, so 4 meters for each 1 meter of lifting.",
+   "notes": [
+    "The rope has to be pulled farther, not the same distance.",
+    "A machine never creates energy.",
+    "A smaller force needs a longer rope, not a shorter one.",
+    ""
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-a-0055",
+   "skill": "science.energy",
+   "diff": 10,
+   "stem": "A car traveling at 20 meters per second needs 40 meters to stop when the brakes apply a steady force. If the same car is traveling at 40 meters per second with the same braking force, about how far will it need to stop?",
+   "choices": [
+    "160 meters",
+    "80 meters",
+    "120 meters",
+    "400 meters"
+   ],
+   "answer": 0,
+   "rationale": "Doubling the speed makes the kinetic energy four times larger. With the same braking force, a stopping distance four times longer is needed: 4 × 40 = 160 meters.",
+   "notes": [
+    "",
+    "This assumes doubling the speed only doubles the distance.",
+    "This adds 80 meters instead of using the pattern.",
+    "This is far too large and does not match the energy change."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-a-0056",
+   "skill": "science.energy",
+   "diff": 5,
+   "stem": "Which conclusion is best supported by the data in the passage?",
+   "choices": [
+    "Raising the ramp made the car roll less far",
+    "Raising the ramp made the car roll farther",
+    "A heavier car rolled farther",
+    "The ramp height has no effect on distance"
+   ],
+   "answer": 1,
+   "rationale": "The data show 5, 10, 15, 20 cm paired with 38, 76, 114, 152 cm. Only claim what the data show.",
+   "notes": [
+    "The distances grew as the ramp got higher.",
+    "",
+    "They never tested a heavier car, so the data say nothing about that.",
+    "The distance clearly changed with height."
+   ],
+   "passage": "sa-001",
+   "time": 35
+  },
+  {
+   "id": "science-a-0057",
+   "skill": "science.energy",
+   "diff": 6,
+   "stem": "If the pattern continues, about how far will the car roll if the ramp is 25 cm high?",
+   "choices": [
+    "180 cm",
+    "190 cm",
+    "165 cm",
+    "200 cm"
+   ],
+   "answer": 1,
+   "rationale": "Every 5 cm of height adds 38 cm of rolling distance. So 25 cm would give 152 + 38 = 190 cm.",
+   "notes": [
+    "This is a small mistake; each 5 cm adds 38 cm to the distance.",
+    "",
+    "This adds only 13 cm, which does not match the pattern.",
+    "This is a round number that does not follow the pattern."
+   ],
+   "passage": "sa-001",
+   "time": 45
+  },
+  {
+   "id": "science-a-0058",
+   "skill": "science.energy",
+   "diff": 7,
+   "stem": "The distance rolled is always 7.6 times the ramp height. What does this mean about the relationship?",
+   "choices": [
+    "The distance stays the same as height changes",
+    "The distance drops as the height rises",
+    "The distance rolled grows in proportion to the ramp height",
+    "The height grows in proportion to the distance, but not the other way"
+   ],
+   "answer": 2,
+   "rationale": "38 ÷ 5 = 7.6, 76 ÷ 10 = 7.6, 114 ÷ 15 = 7.6, 152 ÷ 20 = 7.6. A constant ratio means the two quantities are proportional.",
+   "notes": [
+    "The distance changes in every row.",
+    "Distance rose in every row.",
+    "",
+    "Proportional relationships go both ways."
+   ],
+   "passage": "sa-001",
+   "time": 55
+  },
+  {
+   "id": "science-a-0059",
+   "skill": "science.waves",
+   "diff": 2,
+   "stem": "When a drum is hit, what makes the sound you hear?",
+   "choices": [
+    "The drumstick gets hot",
+    "The air stops moving",
+    "The drum skin vibrates",
+    "The drum is heavy"
+   ],
+   "answer": 2,
+   "rationale": "Sound is made when objects vibrate, which means they move back and forth very fast. The vibrations travel through the air to your ears.",
+   "notes": [
+    "Heat is not what makes the sound.",
+    "Sound is made by moving air, not still air.",
+    "",
+    "How heavy the drum is does not make a sound."
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-a-0060",
+   "skill": "science.waves",
+   "diff": 2,
+   "stem": "Which of these gives off its own light?",
+   "choices": [
+    "The Moon",
+    "A mirror",
+    "The Sun",
+    "A white sheet of paper"
+   ],
+   "answer": 2,
+   "rationale": "Objects that make their own light are called light sources. The Sun, a flame, and a lit bulb are light sources, but the Moon, mirrors, and paper only reflect light.",
+   "notes": [
+    "The Moon only reflects light from the Sun.",
+    "A mirror only bounces light that is already there.",
+    "",
+    "Paper reflects light; it does not make light."
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-a-0061",
+   "skill": "science.waves",
+   "diff": 2,
+   "stem": "A flashlight beam is pointed at a mirror. What happens to the light?",
+   "choices": [
+    "It disappears into the mirror",
+    "It turns into sound",
+    "It bounces off the mirror",
+    "It stops and stays on the mirror"
+   ],
+   "answer": 2,
+   "rationale": "Light bounces off smooth, shiny surfaces. This bouncing is called reflection.",
+   "notes": [
+    "A mirror does not make light vanish; it sends it back.",
+    "Light does not change into sound.",
+    "",
+    "Light does not stick to the mirror."
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-a-0062",
+   "skill": "science.waves",
+   "diff": 2,
+   "stem": "Which material would let the most light pass through it?",
+   "choices": [
+    "A wooden board",
+    "Thick cardboard",
+    "A sheet of metal",
+    "Clear glass"
+   ],
+   "answer": 3,
+   "rationale": "Materials that let almost all light pass are transparent. Clear glass is transparent, but wood, cardboard, and metal are opaque.",
+   "notes": [
+    "Wood blocks light.",
+    "Cardboard blocks light.",
+    "Metal blocks light.",
+    ""
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-a-0063",
+   "skill": "science.waves",
+   "diff": 2,
+   "stem": "A dog stands in the sunlight and a dark shape appears on the ground behind it. What makes this shape?",
+   "choices": [
+    "The dog makes the light brighter",
+    "The dog blocks some of the light",
+    "The dog gives off sound",
+    "The ground gives off dark"
+   ],
+   "answer": 1,
+   "rationale": "A shadow forms where an object blocks light. Light travels in straight lines, so it cannot bend around the dog.",
+   "notes": [
+    "A shadow is a darker area, not a brighter one.",
+    "",
+    "Sound is not the cause of a shadow.",
+    "Dark is the absence of light; the ground does not give it off."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-a-0064",
+   "skill": "science.waves",
+   "diff": 3,
+   "stem": "Why can you see a book lying on your desk?",
+   "choices": [
+    "Your eyes send out rays that touch the book",
+    "The book makes its own light",
+    "Light bounces off the book and enters your eyes",
+    "The book gives off sound that your eyes catch"
+   ],
+   "answer": 2,
+   "rationale": "We see an object when light from a source reflects off it and travels into our eyes. With no light, we could not see the book.",
+   "notes": [
+    "Eyes do not send out rays; they only take in light.",
+    "A book does not give off its own light.",
+    "",
+    "Eyes detect light, not sound."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-a-0065",
+   "skill": "science.waves",
+   "diff": 3,
+   "stem": "Lena plucks four guitar strings. Which string would most likely make the highest-pitched sound?",
+   "choices": [
+    "A short, thin string pulled tight",
+    "A long, thick string pulled loose",
+    "A long, thin string pulled loose",
+    "A short, thick string pulled loose"
+   ],
+   "answer": 0,
+   "rationale": "Short, thin, tight strings vibrate faster, and faster vibrations make a higher pitch.",
+   "notes": [
+    "",
+    "Long, thick, loose strings vibrate slowly and make low sounds.",
+    "A long, loose string makes a lower sound.",
+    "Thickness and looseness lower the pitch."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0066",
+   "skill": "science.waves",
+   "diff": 3,
+   "stem": "During a storm, Omar sees a flash of lightning and hears thunder a few seconds later. Why?",
+   "choices": [
+    "Light travels much faster than sound",
+    "Thunder happens after the lightning has moved away",
+    "Sound travels faster than light",
+    "Lightning is higher than thunder"
+   ],
+   "answer": 0,
+   "rationale": "Light travels almost instantly to us, while sound is slower. So we see the flash first and hear the thunder later.",
+   "notes": [
+    "",
+    "Thunder is made by the same lightning bolt.",
+    "This is backward. Light travels faster.",
+    "Both come from the same place."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-a-0067",
+   "skill": "science.waves",
+   "diff": 3,
+   "stem": "Which describes a way sound can travel through a solid?",
+   "choices": [
+    "Seeing a friend wave to you through a clean window",
+    "Hearing a friend's knock on the other side of a wooden door",
+    "Feeling the warm sunlight from the Sun on your face",
+    "Smelling bread baking in another room of the house"
+   ],
+   "answer": 1,
+   "rationale": "Sound is vibration, and it can move through solids, liquids, and gases. The knock makes the door vibrate and the vibration carries to your ears.",
+   "notes": [
+    "This is light going through glass, not sound.",
+    "",
+    "This is heat and light traveling from the Sun.",
+    "This is smell traveling through air."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-a-0068",
+   "skill": "science.waves",
+   "diff": 3,
+   "stem": "Which of the following is opaque, meaning light cannot pass through it?",
+   "choices": [
+    "A clean window",
+    "Clear plastic wrap",
+    "A brick wall",
+    "A glass of clean water"
+   ],
+   "answer": 2,
+   "rationale": "Opaque materials block light. Transparent materials let light pass so you can see through them clearly.",
+   "notes": [
+    "A clean window is transparent.",
+    "Clear plastic wrap lets light through.",
+    "",
+    "Clean water is transparent."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-a-0069",
+   "skill": "science.waves",
+   "diff": 3,
+   "stem": "Why can we see the Moon in the night sky?",
+   "choices": [
+    "The Moon makes its own light like a lamp does",
+    "The Moon is warmer than the sky",
+    "The Moon reflects light from the Sun",
+    "The Moon reflects light from the stars"
+   ],
+   "answer": 2,
+   "rationale": "The Moon does not make light. We see it because sunlight bounces off its surface and reaches our eyes.",
+   "notes": [
+    "The Moon is not a light source.",
+    "Being warm does not make us see it.",
+    "",
+    "Starlight is too faint; sunlight is what we see."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-a-0070",
+   "skill": "science.waves",
+   "diff": 3,
+   "stem": "Pia puts her fingers on her throat and hums. What does she feel?",
+   "choices": [
+    "Heat that makes the sound",
+    "Light from her vocal cords",
+    "Vibrations that make the sound",
+    "Air that stays perfectly still"
+   ],
+   "answer": 2,
+   "rationale": "Sound is made by vibrations. Her vocal cords vibrate when she hums, and her fingers can feel it.",
+   "notes": [
+    "Humming makes vibrations, not noticeable heat.",
+    "Vocal cords do not give off light.",
+    "",
+    "The vibrations are moving, so she would not feel still air."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-a-0071",
+   "skill": "science.waves",
+   "diff": 4,
+   "stem": "A straw in a glass of water looks bent where it enters the water. What causes this?",
+   "choices": [
+    "The water bends the straw where it goes under",
+    "The glass makes the light brighter near the straw",
+    "Light bends when it passes from water into air",
+    "Sound waves from the room push on the straw"
+   ],
+   "answer": 2,
+   "rationale": "Light changes direction when it moves from one material to another. This bending is called refraction, and it makes the straw look broken.",
+   "notes": [
+    "The straw is still straight; it only looks bent.",
+    "This does not explain the bend.",
+    "",
+    "Sound has nothing to do with what we see."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0072",
+   "skill": "science.waves",
+   "diff": 4,
+   "stem": "A flashlight is shined on a sheet of wax paper. Some light passes through, but the person cannot see clear details on the other side. How is the wax paper described?",
+   "choices": [
+    "Transparent",
+    "Opaque",
+    "Translucent",
+    "Reflective"
+   ],
+   "answer": 2,
+   "rationale": "Translucent materials let some light pass but scatter it, so images look blurry. Frosted glass and wax paper are translucent.",
+   "notes": [
+    "Transparent materials let you see details clearly.",
+    "Opaque materials block all light.",
+    "",
+    "Wax paper mostly lets light through; it is not mirror-like."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-a-0073",
+   "skill": "science.waves",
+   "diff": 4,
+   "stem": "Tia hits a drum softly and then hits it hard. How do the sound waves from the hard hit differ?",
+   "choices": [
+    "They have larger vibrations, so the sound is louder",
+    "They have larger vibrations, so the sound is higher in pitch",
+    "They have smaller vibrations, so the sound is quieter",
+    "They have no vibrations"
+   ],
+   "answer": 0,
+   "rationale": "Amplitude is the size of the vibration, and bigger amplitude means a louder sound. Pitch depends on how fast the vibrations are.",
+   "notes": [
+    "",
+    "Louder does not mean higher in pitch.",
+    "A harder hit makes bigger vibrations.",
+    "All sounds come from vibrations."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0074",
+   "skill": "science.waves",
+   "diff": 4,
+   "stem": "Why can you hear an echo when you shout in a canyon?",
+   "choices": [
+    "Sound waves are stored in the rock of the canyon",
+    "The air makes the sound repeat by itself",
+    "Sound waves bounce off the far canyon wall and return",
+    "The canyon makes the sound louder the second time"
+   ],
+   "answer": 2,
+   "rationale": "An echo is a reflected sound. The waves hit a hard surface and bounce back to you a moment later.",
+   "notes": [
+    "Rocks do not store sound.",
+    "Air carries the sound but does not repeat it.",
+    "",
+    "The echo is usually quieter."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-a-0075",
+   "skill": "science.waves",
+   "diff": 4,
+   "stem": "Which statement about sound is correct?",
+   "choices": [
+    "Sound can travel through water",
+    "Sound can only travel through air",
+    "Sound travels fastest through empty space",
+    "Sound needs light to travel"
+   ],
+   "answer": 0,
+   "rationale": "Sound is a vibration that needs matter to travel through. It moves through gases, liquids, and solids.",
+   "notes": [
+    "",
+    "Sound travels through liquids and solids too.",
+    "Sound cannot travel through empty space.",
+    "Light and sound are separate."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-a-0076",
+   "skill": "science.waves",
+   "diff": 4,
+   "stem": "In the morning, the Sun is low in the sky and a flagpole's shadow is very long. Why?",
+   "choices": [
+    "The flagpole grows taller during the night",
+    "The Sun is much brighter in the morning than at noon",
+    "The light comes in at a low angle, which stretches the shadow",
+    "The shadow is made by sound from the Sun"
+   ],
+   "answer": 2,
+   "rationale": "Light travels in straight lines. When the Sun is low, the light hits the pole at a low angle and the shadow stretches far.",
+   "notes": [
+    "The flagpole does not change size.",
+    "The brightness does not decide the length.",
+    "",
+    "Shadows are made by blocked light."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0077",
+   "skill": "science.waves",
+   "diff": 4,
+   "stem": "When white sunlight passes through a glass prism, what is seen on the other side?",
+   "choices": [
+    "A band of different colors",
+    "A single dark spot",
+    "Only white light with no change",
+    "Sound waves"
+   ],
+   "answer": 0,
+   "rationale": "White light is a mixture of colors. A prism bends each color by a different amount and spreads them out into a rainbow.",
+   "notes": [
+    "",
+    "Light still passes through the prism.",
+    "The prism bends colors by different amounts.",
+    "The prism has no effect on sound."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-a-0078",
+   "skill": "science.waves",
+   "diff": 5,
+   "stem": "A duck floats on a lake. A wave passes under it. What happens to the duck?",
+   "choices": [
+    "It is carried along with the wave to the shore",
+    "It moves up and down and stays in about the same place",
+    "It sinks into the lake",
+    "It moves in the opposite direction of the wave"
+   ],
+   "answer": 1,
+   "rationale": "A water wave transfers energy through the water. The water moves up and down in small circles while the wave moves forward.",
+   "notes": [
+    "Waves carry energy, not the water or duck.",
+    "",
+    "It floats and is only lifted and lowered.",
+    "It does not go backward, only up and down."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0079",
+   "skill": "science.waves",
+   "diff": 5,
+   "stem": "Why can astronauts not hear each other talk by shouting when they are floating in space without helmets or radios?",
+   "choices": [
+    "There is no gravity in space to hold sound in place",
+    "Sound is blocked by bright sunlight in space",
+    "Sound needs matter to travel through, and space has almost none",
+    "Astronauts' voices are too quiet to be heard far away"
+   ],
+   "answer": 2,
+   "rationale": "Sound is a vibration of matter. In the vacuum of space there are almost no particles to vibrate and pass the sound along.",
+   "notes": [
+    "Sound does not depend on gravity.",
+    "Light does not stop sound.",
+    "",
+    "Even loud voices cannot travel without matter."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0080",
+   "skill": "science.waves",
+   "diff": 5,
+   "stem": "A tomato looks red in sunlight. Which explanation is best?",
+   "choices": [
+    "It reflects red light and absorbs most of the other colors",
+    "It makes red light by itself like a lamp",
+    "It absorbs red light and reflects the other colors",
+    "It changes the sunlight into sound before it reaches you"
+   ],
+   "answer": 0,
+   "rationale": "Objects get their color from the light they reflect. A red tomato sends mostly red light to your eyes.",
+   "notes": [
+    "",
+    "A tomato is not a light source.",
+    "This is backward.",
+    "Color has nothing to do with sound."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0081",
+   "skill": "science.waves",
+   "diff": 5,
+   "stem": "Jun measures the size of the bright spot from a flashlight on a wall.\n\nDistance from wall (cm): 20, 40, 60\nSpot width (cm): 5, 10, 15\n\nWhat happens to the spot as the flashlight moves away?",
+   "choices": [
+    "The spot gets narrower",
+    "The spot gets wider",
+    "The spot stays the same size",
+    "The spot disappears"
+   ],
+   "answer": 1,
+   "rationale": "Light spreads out as it travels. The farther the flashlight is from the wall, the wider the spot becomes, and it also looks dimmer.",
+   "notes": [
+    "The widths grow.",
+    "",
+    "The widths are different in each row.",
+    "There are still measurements at all distances."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0082",
+   "skill": "science.waves",
+   "diff": 5,
+   "stem": "Sound travels at different speeds in different materials.\n\nMaterial: Air, Water, Steel\nSpeed (meters per second): 343, 1,480, 5,960\n\nWhich statement matches the table?",
+   "choices": [
+    "Sound travels faster in air than in water",
+    "Sound travels at the same speed in all three",
+    "Sound travels faster in steel than in air",
+    "Sound travels slowest in steel"
+   ],
+   "answer": 2,
+   "rationale": "Compare the numbers in the table. 5,960 is greater than 343, so sound is faster in steel. Sound usually moves faster through solids than through gases.",
+   "notes": [
+    "343 is smaller than 1,480.",
+    "The speeds are different.",
+    "",
+    "Steel has the biggest speed."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0083",
+   "skill": "science.waves",
+   "diff": 5,
+   "stem": "Marco shakes a rope up and down to make waves. The distance from one wave crest to the next crest is 1.5 meters. What does this distance describe?",
+   "choices": [
+    "The wavelength",
+    "The amplitude",
+    "The frequency",
+    "The speed"
+   ],
+   "answer": 0,
+   "rationale": "Wavelength is the distance from one crest to the next crest. Amplitude is how high the crest rises above the resting line.",
+   "notes": [
+    "",
+    "Amplitude is the height of the wave from rest, not the distance between crests.",
+    "Frequency counts how many waves pass in a certain time.",
+    "Speed is distance per time, not just a distance."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0084",
+   "skill": "science.waves",
+   "diff": 5,
+   "stem": "Ocean waves hit a pier. At Pier A, 12 waves hit each minute. At Pier B, 20 waves hit each minute. Which pier has the higher frequency of waves?",
+   "choices": [
+    "Pier B",
+    "Pier A",
+    "Both are the same",
+    "It cannot be told"
+   ],
+   "answer": 0,
+   "rationale": "Frequency means how many waves pass in a certain time. Twenty per minute is higher than twelve per minute.",
+   "notes": [
+    "",
+    "Fewer waves per minute means lower frequency.",
+    "The counts are different.",
+    "Frequency is the number of waves per unit of time, and that is given."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-a-0085",
+   "skill": "science.waves",
+   "diff": 5,
+   "stem": "In a completely dark room with no lights, Elan holds up his hand. Why can he not see it?",
+   "choices": [
+    "Hands do not reflect light in the dark",
+    "His eyes stop working in the dark",
+    "There is no light to reflect off his hand into his eyes",
+    "The dark blocks sound that helps him see"
+   ],
+   "answer": 2,
+   "rationale": "We see things when light bounces off them and reaches our eyes. With no light source, nothing reflects light to see.",
+   "notes": [
+    "Hands reflect light whenever there is some.",
+    "Eyes still work. They need light to detect.",
+    "",
+    "Seeing does not use sound."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-a-0086",
+   "skill": "science.waves",
+   "diff": 5,
+   "stem": "Maya plucks a ruler hanging off a table edge. She makes the part that hangs over the edge longer and plucks it again. What happens to the sound?",
+   "choices": [
+    "The pitch gets higher",
+    "The pitch gets lower",
+    "The pitch stays exactly the same",
+    "The sound disappears"
+   ],
+   "answer": 1,
+   "rationale": "A longer ruler vibrates more slowly, and slower vibrations make a lower pitch.",
+   "notes": [
+    "A longer vibrating part vibrates more slowly.",
+    "",
+    "The length changes the speed of the vibration.",
+    "The ruler still vibrates."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0087",
+   "skill": "science.waves",
+   "diff": 6,
+   "stem": "Sam strikes a tuning fork gently, then strikes it much harder. What changes about the sound?",
+   "choices": [
+    "It gets louder, but the pitch stays the same",
+    "It gets higher in pitch, but the loudness stays the same",
+    "It gets louder and higher in pitch",
+    "It gets quieter and lower in pitch"
+   ],
+   "answer": 0,
+   "rationale": "Hitting harder makes larger vibrations (greater amplitude), so the sound is louder. The pitch depends on the fork, which vibrates at the same rate.",
+   "notes": [
+    "",
+    "Hitting harder changes the size of the vibration, not the pitch.",
+    "The pitch is set by the fork's size.",
+    "A harder strike does not make it quieter."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0088",
+   "skill": "science.waves",
+   "diff": 6,
+   "stem": "A magnifying glass makes small print look bigger. Which statement explains how this works?",
+   "choices": [
+    "The curved glass bends light so that the print appears larger",
+    "The glass makes the print itself physically larger",
+    "The glass makes its own light",
+    "The glass blocks all but one color of light"
+   ],
+   "answer": 0,
+   "rationale": "A magnifying lens is curved. It refracts light and changes the size of the image your eye receives.",
+   "notes": [
+    "",
+    "The print itself does not change size.",
+    "The glass only changes light that is already there.",
+    "A magnifier does not filter colors."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0089",
+   "skill": "science.waves",
+   "diff": 6,
+   "stem": "Two students use a flashlight to send messages at night. They agree that short flash, long flash means \"yes\" and two long flashes mean \"no.\" Why can this work?",
+   "choices": [
+    "Different patterns of light can stand for different meanings if both people know the code",
+    "The light itself carries words through the air to the other person",
+    "Long flashes are louder than short flashes of light",
+    "The color of the flashlight changes with each message"
+   ],
+   "answer": 0,
+   "rationale": "Patterns can carry information. Only when both people know what each pattern means can the message be understood, like Morse code.",
+   "notes": [
+    "",
+    "The meaning comes from the agreed code, not the light itself.",
+    "Light is not heard.",
+    "The code uses timing, not color."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-a-0090",
+   "skill": "science.waves",
+   "diff": 6,
+   "stem": "Three waves on a spring are measured.\n\nWave: A, B, C\nAmplitude (cm): 2, 4, 2\nWavelength (cm): 10, 10, 20\n\nWhich statement is correct?",
+   "choices": [
+    "Waves A and C have the same wavelength",
+    "Wave C has the greatest amplitude",
+    "Waves A and B have the same wavelength",
+    "Waves B and C have the same amplitude"
+   ],
+   "answer": 2,
+   "rationale": "Read each row carefully. A and B both have a wavelength of 10 cm. B has the greatest amplitude, 4 cm.",
+   "notes": [
+    "A has 10 cm while C has 20 cm.",
+    "Wave B has the greatest amplitude (4 cm).",
+    "",
+    "B is 4 cm and C is 2 cm."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-a-0091",
+   "skill": "science.waves",
+   "diff": 6,
+   "stem": "A big empty gym has hard floors and bare walls. When Ruth claps, she hears a long echo. In a living room with carpet and curtains, there is almost no echo. Why?",
+   "choices": [
+    "Soft materials make the sound of the clap louder",
+    "Soft materials absorb sound, while hard surfaces reflect it",
+    "The living room has much less air in it than the gym",
+    "Sound cannot travel through carpet"
+   ],
+   "answer": 1,
+   "rationale": "Hard, smooth surfaces bounce sound waves back, causing echoes. Soft surfaces take in sound energy, so there is less to bounce.",
+   "notes": [
+    "Soft materials make the room quieter.",
+    "",
+    "Both rooms are full of air; the difference is in the surfaces.",
+    "Sound can pass through, but soft surfaces absorb and do not reflect it well."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0092",
+   "skill": "science.waves",
+   "diff": 6,
+   "stem": "Why does a sound get quieter as you walk away from its source?",
+   "choices": [
+    "The sound waves turn into light as they travel",
+    "The sound energy spreads out over a larger area",
+    "Sound is heavier and slower when it is far away",
+    "The source gets tired and stops making sound"
+   ],
+   "answer": 1,
+   "rationale": "As waves travel outward, their energy is spread over a bigger and bigger area. Less energy reaches your ears, so the sound seems quieter.",
+   "notes": [
+    "Sound does not turn into light.",
+    "",
+    "Sound waves have no weight that changes with distance.",
+    "The source may keep going; the sound simply reaches you with less energy."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0093",
+   "skill": "science.waves",
+   "diff": 7,
+   "stem": "A ray of light strikes a flat mirror so that it makes a 30° angle with the line that sticks straight out from the mirror (the normal). At what angle to that line does the ray bounce away?",
+   "choices": [
+    "30°",
+    "60°",
+    "90°",
+    "0°"
+   ],
+   "answer": 0,
+   "rationale": "The law of reflection says the angle of reflection equals the angle of incidence. Both are measured from the normal, so a 30° ray leaves at 30°.",
+   "notes": [
+    "",
+    "This is the angle to the mirror's surface, not to the normal line.",
+    "This would be a ray pointing along the mirror surface.",
+    "This would mean the ray bounced straight back along the normal, which only happens if it hit head-on."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-a-0094",
+   "skill": "science.waves",
+   "diff": 7,
+   "stem": "A light is used to send messages in code. ON means 1 and OFF means 0. The code is A = 00, B = 01, C = 10, D = 11. A student sees the pattern ON ON, OFF OFF, OFF ON. What word is spelled?",
+   "choices": [
+    "DAB",
+    "BAD",
+    "CAB",
+    "DAD"
+   ],
+   "answer": 0,
+   "rationale": "Translate each pair: ON ON = 11 = D, OFF OFF = 00 = A, OFF ON = 01 = B. So the word is DAB.",
+   "notes": [
+    "",
+    "This reverses the first and last pairs.",
+    "The first pair ON ON is 11, which is D, not C.",
+    "The last pair OFF ON is 01, which is B, not D."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-a-0095",
+   "skill": "science.waves",
+   "diff": 7,
+   "stem": "Zara stands 2 meters in front of a flat mirror. How far is she from her reflected image?",
+   "choices": [
+    "2 meters",
+    "4 meters",
+    "1 meter",
+    "0 meters"
+   ],
+   "answer": 1,
+   "rationale": "In a flat mirror the image appears as far behind the mirror as the object is in front. 2 + 2 = 4 meters.",
+   "notes": [
+    "The image is as far behind the mirror as she is in front, so the total is twice as much.",
+    "",
+    "This halves the distance instead of doubling it.",
+    "The image is not at the mirror itself but behind it."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-a-0096",
+   "skill": "science.waves",
+   "diff": 7,
+   "stem": "Which statement about waves is correct?",
+   "choices": [
+    "A wave carries matter from one place to another place",
+    "A wave can only exist in water, such as in the ocean",
+    "A wave carries energy from place to place without carrying matter all the way along",
+    "A wave creates brand new energy as it moves along"
+   ],
+   "answer": 2,
+   "rationale": "Waves move energy. The material they pass through just moves back and forth or up and down around where it started.",
+   "notes": [
+    "The matter only wiggles back and forth.",
+    "Light, sound, and rope waves are also waves.",
+    "",
+    "Waves transfer energy that came from somewhere else."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0097",
+   "skill": "science.waves",
+   "diff": 7,
+   "stem": "Two sound waves are described.\n\nWave P: high amplitude, low frequency\nWave Q: low amplitude, high frequency\n\nWhich description matches the sound you would hear?",
+   "choices": [
+    "P is quieter and higher in pitch than Q",
+    "P is louder and lower in pitch than Q",
+    "P is louder and higher in pitch than Q",
+    "P and Q are equally loud"
+   ],
+   "answer": 1,
+   "rationale": "Amplitude controls loudness and frequency controls pitch. P has the larger amplitude (louder) and the lower frequency (lower pitch).",
+   "notes": [
+    "Amplitude and frequency do the opposite.",
+    "",
+    "The pitch matches frequency, and P's is low.",
+    "Amplitude differs between them."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-a-0098",
+   "skill": "science.waves",
+   "diff": 7,
+   "stem": "Kai drops a pebble into a calm pond and sees circles spreading outward. A leaf floats a short distance from the splash. What will the leaf most likely do as the waves pass?",
+   "choices": [
+    "Bob up and down and end up near where it started",
+    "Be carried far across the pond by the circles of waves",
+    "Sink to the bottom",
+    "Move steadily toward the splash where the pebble fell"
+   ],
+   "answer": 0,
+   "rationale": "In water waves, the water moves in small circles and the wave energy moves outward. A floating leaf follows the water, bobbing up and down.",
+   "notes": [
+    "",
+    "Water waves do not carry floating things along.",
+    "The leaf will not sink just because of passing waves.",
+    "There is no pull toward the splash."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0099",
+   "skill": "science.waves",
+   "diff": 8,
+   "stem": "A swimming pool looks shallower than it really is when seen from above. Which explanation is best?",
+   "choices": [
+    "Water makes the bottom of the pool grow smaller",
+    "Light travels faster in water, so it makes the bottom seem to jump up",
+    "Sound from the pool changes what we see",
+    "Light bends as it leaves the water, so the bottom appears closer to the surface"
+   ],
+   "answer": 3,
+   "rationale": "Light changes direction when it passes between water and air (refraction). Our brain assumes light travels straight, so it places the bottom higher than it truly is.",
+   "notes": [
+    "The pool does not change size.",
+    "This does not match what you see.",
+    "Sound has nothing to do with sight.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-a-0100",
+   "skill": "science.waves",
+   "diff": 8,
+   "stem": "Ravi blows across the open tops of identical bottles, each with a different amount of water, and each makes a sound. Which bottle makes the highest-pitched sound?",
+   "choices": [
+    "The bottle with the least water",
+    "They all make the same pitch",
+    "The bottle with the most water",
+    "The bottle that is blown on the hardest"
+   ],
+   "answer": 2,
+   "rationale": "When blowing across a bottle, the air inside vibrates. More water leaves a shorter column of air, which vibrates faster and makes a higher pitch.",
+   "notes": [
+    "More air in the bottle makes a lower pitch.",
+    "The size of the air column changes the pitch.",
+    "",
+    "Blowing harder changes loudness, not the pitch set by the air column."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-a-0101",
+   "skill": "science.waves",
+   "diff": 8,
+   "stem": "Nell sees lightning and counts 6 seconds before she hears the thunder. Sound travels about 340 meters each second. About how far away was the lightning?",
+   "choices": [
+    "About 2,000 meters",
+    "About 340 meters",
+    "About 57 meters",
+    "About 6,000 meters"
+   ],
+   "answer": 0,
+   "rationale": "Light arrives almost instantly, so the 6 seconds is the sound's trip. Distance = 340 × 6 = 2,040 meters, or about 2,000.",
+   "notes": [
+    "",
+    "This is how far sound goes in just 1 second.",
+    "This divides instead of multiplying.",
+    "This ignores that sound travels about 340 meters per second, not 1,000."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-a-0102",
+   "skill": "science.waves",
+   "diff": 8,
+   "stem": "A scientist places a ringing bell inside a glass jar and pumps most of the air out. What will she notice?",
+   "choices": [
+    "The bell is still seen moving, but the sound is much quieter",
+    "The bell can no longer be seen through the jar",
+    "The sound gets louder because there is less air in the way",
+    "Nothing changes, because the bell is still ringing the same"
+   ],
+   "answer": 0,
+   "rationale": "Sound needs matter to travel through. With less air, the vibrations are passed along less well, but light still passes through glass and empty space.",
+   "notes": [
+    "",
+    "Light can travel through a vacuum.",
+    "Less air means less matter to carry the sound.",
+    "The sound gets much quieter."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-a-0103",
+   "skill": "science.waves",
+   "diff": 8,
+   "stem": "A bat finds insects in the dark by sending out high-pitched squeaks and listening for them to return. What wave property lets the bat know how far away an insect is?",
+   "choices": [
+    "The color of the squeak that the bat hears",
+    "The shadow of the insect against the sky",
+    "The wavelength of the light reflected",
+    "The time it takes for the echo to come back"
+   ],
+   "answer": 3,
+   "rationale": "The longer an echo takes to return, the farther away the object is. This method is called echolocation.",
+   "notes": [
+    "Sound does not have color.",
+    "Bats do not need shadows to find insects.",
+    "Bats use sound, not light.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-a-0104",
+   "skill": "science.waves",
+   "diff": 9,
+   "stem": "In a room lit only by red light, a blue shirt looks almost black. Why?",
+   "choices": [
+    "The shirt reflects red light, so it looks bright red in the room",
+    "The shirt reflects blue light, but there is almost no blue light in the room to reflect",
+    "The shirt gives off a special black light of its own",
+    "Red light turns into sound when it hits the shirt's fabric"
+   ],
+   "answer": 1,
+   "rationale": "An object's color depends on which colors of light it reflects. A blue shirt absorbs red light, and with no blue light to reflect, very little light comes to your eyes.",
+   "notes": [
+    "A blue shirt reflects mainly blue, not red.",
+    "",
+    "There is no light that is black.",
+    "Light is not converted to sound this way."
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-a-0105",
+   "skill": "science.waves",
+   "diff": 9,
+   "stem": "A small hole in one side of a box lets light from a lit candle shine onto a paper screen on the opposite side, forming an image of the candle. The image is upside down. Which explains this?",
+   "choices": [
+    "The candle flips upside down inside the box when the hole is small",
+    "Light bends around the edges of the hole in a circle",
+    "Light travels in straight lines, so rays from the top of the flame hit the bottom of the screen",
+    "The paper screen itself turns the image over like a mirror"
+   ],
+   "answer": 2,
+   "rationale": "Rays from the top of the candle travel straight through the hole and land lower on the screen. Rays from the bottom land higher, which flips the image.",
+   "notes": [
+    "The candle is not changed.",
+    "Light travels straight in this case.",
+    "",
+    "The screen does not flip images."
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-a-0106",
+   "skill": "science.waves",
+   "diff": 9,
+   "stem": "Waves on a rope travel at a speed of 6 meters per second. Each wave is 2 meters long. How many waves pass a point on the rope each second?",
+   "choices": [
+    "12",
+    "8",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "rationale": "Speed = frequency × wavelength. So frequency = speed ÷ wavelength = 6 ÷ 2 = 3 waves per second.",
+   "notes": [
+    "This multiplies the speed and wavelength, but you should divide.",
+    "This adds 6 and 2.",
+    "",
+    "This subtracts 2 from 6."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-a-0107",
+   "skill": "science.waves",
+   "diff": 9,
+   "stem": "Which is the best way to test whether a thicker string makes a lower pitch when plucked?",
+   "choices": [
+    "Use strings of different lengths and different thicknesses",
+    "Pluck the same string harder and harder",
+    "Use strings of the same length and tightness, changing only the thickness",
+    "Compare one thick string and one thin string of different tightness"
+   ],
+   "answer": 2,
+   "rationale": "A fair test changes only the factor being studied. If only the thickness differs, any pitch difference must be due to the thickness.",
+   "notes": [
+    "Changing two things at once makes the result unclear.",
+    "This changes loudness, not thickness.",
+    "",
+    "Tightness would also change the pitch."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-a-0108",
+   "skill": "science.waves",
+   "diff": 10,
+   "stem": "Two waves travel at the same speed along the same long rope. Wave 1 has a wavelength of 4 meters. Wave 2 has a wavelength of 2 meters. Which statement is correct?",
+   "choices": [
+    "Wave 1 has twice the frequency of Wave 2",
+    "They have the same frequency",
+    "Wave 2 travels twice as fast",
+    "Wave 2 has twice the frequency of Wave 1"
+   ],
+   "answer": 3,
+   "rationale": "Speed = frequency × wavelength. If speed is fixed, half the wavelength means twice the frequency.",
+   "notes": [
+    "The shorter wavelength has the higher frequency at the same speed.",
+    "The wavelengths differ, so the frequencies differ.",
+    "The problem says both travel at the same speed.",
+    ""
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-a-0109",
+   "skill": "science.waves",
+   "diff": 10,
+   "stem": "A dog whistle makes sound waves that are above the range of human hearing, but dogs can hear them. How do these sound waves compare with a sound we can hear?",
+   "choices": [
+    "They have a lower frequency",
+    "They have a higher frequency",
+    "They are made of light",
+    "They travel through space"
+   ],
+   "answer": 1,
+   "rationale": "Humans hear roughly 20 to 20,000 vibrations per second. Waves above that are higher frequency (ultrasound), and some animals can hear them.",
+   "notes": [
+    "Sound below human hearing is called infrasound.",
+    "",
+    "These are still sound waves, which need matter.",
+    "Sound still needs matter to travel."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-a-0110",
+   "skill": "science.waves",
+   "diff": 10,
+   "stem": "A sailor on a ship sends a sound pulse straight down. The echo from the sea floor returns after 2 seconds. Sound travels about 1,500 meters per second in seawater. About how deep is the water?",
+   "choices": [
+    "1,500 meters",
+    "3,000 meters",
+    "750 meters",
+    "6,000 meters"
+   ],
+   "answer": 0,
+   "rationale": "The sound traveled 1,500 × 2 = 3,000 meters, but that is the trip down and back. The depth is half, or 1,500 meters.",
+   "notes": [
+    "",
+    "This forgets that the sound went down and then back up.",
+    "This halves one time too many.",
+    "This doubles the 3,000 meters instead of halving it."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-a-0111",
+   "skill": "science.waves",
+   "diff": 5,
+   "stem": "In the passage, what travels along the string when Aiko speaks into her cup?",
+   "choices": [
+    "Words as tiny pieces of paper",
+    "Light",
+    "Vibrations",
+    "Heat"
+   ],
+   "answer": 2,
+   "rationale": "Aiko's voice makes the cup bottom vibrate, which shakes the string. The vibration travels to the other cup, where it makes sound.",
+   "notes": [
+    "Nothing like paper travels; only vibration does.",
+    "Light is not carrying her voice along the string.",
+    "",
+    "Heat is not what carries the sound."
+   ],
+   "passage": "sa-002",
+   "time": 35
+  },
+  {
+   "id": "science-a-0112",
+   "skill": "science.waves",
+   "diff": 6,
+   "stem": "Why did Ben hear nothing when he pinched the string?",
+   "choices": [
+    "His fingers made too much noise for him to hear",
+    "Aiko stopped speaking",
+    "Pinching stopped the string from vibrating",
+    "The cups lost their light"
+   ],
+   "answer": 2,
+   "rationale": "Sound traveled by vibration. Pinching the string stops the vibration, so the sound cannot get through.",
+   "notes": [
+    "The sound was blocked, not covered by noise.",
+    "Aiko was still talking in the passage.",
+    "",
+    "Light has nothing to do with it."
+   ],
+   "passage": "sa-002",
+   "time": 35
+  },
+  {
+   "id": "science-a-0113",
+   "skill": "science.waves",
+   "diff": 7,
+   "stem": "The passage says that the sound was very faint when the string drooped and touched the ground. Which is the most likely reason?",
+   "choices": [
+    "The ground made the string hot and weak",
+    "Droopy strings are always shorter than tight strings",
+    "A loose string touching the ground cannot vibrate well",
+    "The cups worked better when they were left on the grass"
+   ],
+   "answer": 2,
+   "rationale": "Vibrations travel best along a tight string. A slack string or one touching the ground loses the vibration quickly.",
+   "notes": [
+    "Heat is not the cause.",
+    "A droopy string is not shorter.",
+    "",
+    "The passage did not say anything about grass."
+   ],
+   "passage": "sa-002",
+   "time": 45
+  },
+  {
+   "id": "science-a-0114",
+   "skill": "science.matter",
+   "diff": 2,
+   "stem": "Which of these is a solid at room temperature?",
+   "choices": [
+    "Orange juice",
+    "A brick",
+    "The air in a room",
+    "Milk"
+   ],
+   "answer": 1,
+   "rationale": "A solid keeps its own shape and size. A brick stays the same shape, but liquids pour and gases spread out.",
+   "notes": [
+    "Juice is a liquid that flows.",
+    "",
+    "Air is a mixture of gases.",
+    "Milk is a liquid."
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-a-0115",
+   "skill": "science.matter",
+   "diff": 2,
+   "stem": "An ice cube is left on a plate in a warm kitchen and turns into water. What is this change called?",
+   "choices": [
+    "Freezing",
+    "Condensing",
+    "Burning",
+    "Melting"
+   ],
+   "answer": 3,
+   "rationale": "Melting is when a solid turns into a liquid because it gets warmer.",
+   "notes": [
+    "Freezing is liquid turning into solid, the opposite change.",
+    "Condensing is gas turning into liquid.",
+    "Nothing is burning; it is just warming up.",
+    ""
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-a-0116",
+   "skill": "science.matter",
+   "diff": 2,
+   "stem": "Which of these is a gas?",
+   "choices": [
+    "Honey in a closed glass jar",
+    "A rock in a garden bed",
+    "The helium inside a party balloon",
+    "A wooden spoon in a drawer"
+   ],
+   "answer": 2,
+   "rationale": "A gas spreads out to fill whatever container it is in. Helium fills the whole balloon.",
+   "notes": [
+    "Honey is a thick liquid.",
+    "A rock is a solid.",
+    "",
+    "Wood is a solid."
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-a-0117",
+   "skill": "science.matter",
+   "diff": 2,
+   "stem": "Milk is poured from a carton into a tall glass. What happens to its shape?",
+   "choices": [
+    "It takes the shape of the glass",
+    "It keeps the shape of the carton",
+    "It becomes a solid",
+    "It spreads out to fill the whole kitchen"
+   ],
+   "answer": 0,
+   "rationale": "A liquid has a definite volume but no definite shape, so it takes the shape of its container.",
+   "notes": [
+    "",
+    "Liquids do not keep a shape of their own.",
+    "Pouring does not change the state.",
+    "That is how a gas behaves, not a liquid."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-a-0118",
+   "skill": "science.matter",
+   "diff": 2,
+   "stem": "Which tool is used to measure the mass of a small rock?",
+   "choices": [
+    "A ruler",
+    "A balance scale",
+    "A thermometer",
+    "A clock"
+   ],
+   "answer": 1,
+   "rationale": "Mass is measured with a balance or a scale. Different tools measure different properties.",
+   "notes": [
+    "A ruler measures length.",
+    "",
+    "A thermometer measures temperature.",
+    "A clock measures time."
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-a-0119",
+   "skill": "science.matter",
+   "diff": 3,
+   "stem": "Dara has a mixture of sand and iron filings. Which tool would separate them most easily?",
+   "choices": [
+    "A thermometer",
+    "A ruler",
+    "A flashlight",
+    "A magnet"
+   ],
+   "answer": 3,
+   "rationale": "Iron is attracted to a magnet and sand is not. A magnet can pull out the iron and leave the sand behind.",
+   "notes": [
+    "A thermometer measures temperature, not separates anything.",
+    "A ruler measures length.",
+    "Light does not separate the pieces.",
+    ""
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-a-0120",
+   "skill": "science.matter",
+   "diff": 3,
+   "stem": "Which is an example of a physical change?",
+   "choices": [
+    "Burning a sheet of paper into ash",
+    "Tearing a sheet of paper into pieces",
+    "Baking bread dough in an oven",
+    "Rusting a nail left outside"
+   ],
+   "answer": 1,
+   "rationale": "In a physical change the material stays the same substance, only the size or shape changes. In a chemical change, new substances form.",
+   "notes": [
+    "Burning makes new substances like ash and smoke.",
+    "",
+    "Baking makes new substances.",
+    "Rust is a new substance."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-a-0121",
+   "skill": "science.matter",
+   "diff": 3,
+   "stem": "Nico stirs sugar into a glass of water, and the sugar seems to disappear. What is the best explanation?",
+   "choices": [
+    "The sugar dissolved and is still in the water as tiny pieces",
+    "The sugar was destroyed when it touched the water",
+    "The sugar turned into more water in the glass",
+    "The sugar floated up out of the glass into the air"
+   ],
+   "answer": 0,
+   "rationale": "When sugar dissolves, its tiny pieces spread evenly through the water. You can taste that the sugar is still there.",
+   "notes": [
+    "",
+    "Matter is not destroyed when it dissolves.",
+    "It is still sugar, just spread out.",
+    "It stayed in the water."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-a-0122",
+   "skill": "science.matter",
+   "diff": 3,
+   "stem": "Which object will most likely float on water?",
+   "choices": [
+    "A large rock",
+    "A wooden block",
+    "A metal coin",
+    "A small glass marble"
+   ],
+   "answer": 1,
+   "rationale": "An object floats when it is less dense than water. Wood is less dense, so it floats.",
+   "notes": [
+    "Most rocks are denser than water.",
+    "",
+    "A coin is denser than water.",
+    "A marble is denser than water."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-a-0123",
+   "skill": "science.matter",
+   "diff": 3,
+   "stem": "Which material is an electrical insulator?",
+   "choices": [
+    "Rubber",
+    "Copper wire",
+    "An iron nail",
+    "Aluminum foil"
+   ],
+   "answer": 0,
+   "rationale": "An insulator does not let electricity flow easily. That is why wires are covered with rubber or plastic.",
+   "notes": [
+    "",
+    "Copper is one of the best conductors.",
+    "Iron is a conductor.",
+    "Aluminum is a conductor."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-a-0124",
+   "skill": "science.matter",
+   "diff": 3,
+   "stem": "Water in a pot boils and steam rises. What state of matter is steam?",
+   "choices": [
+    "A gas",
+    "A solid",
+    "A liquid",
+    "A powder"
+   ],
+   "answer": 0,
+   "rationale": "When water boils, it changes from a liquid to a gas called water vapor. Gases spread out in all directions.",
+   "notes": [
+    "",
+    "Solids have a fixed shape; steam does not.",
+    "The tiny droplets you might see in a cloud are liquid, but steam itself is invisible water vapor.",
+    "Steam is not made of solid grains."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-a-0125",
+   "skill": "science.matter",
+   "diff": 4,
+   "stem": "Water drops appear on the outside of a cold glass of lemonade on a warm day. Where did the water come from?",
+   "choices": [
+    "The lemonade leaked through tiny holes in the side of the glass",
+    "The glass itself created the water from nothing",
+    "Water vapor in the air cooled and condensed on the glass",
+    "The lemonade evaporated and fell back"
+   ],
+   "answer": 2,
+   "rationale": "There is water vapor in the air. When that vapor touches a cold surface, it loses energy and condenses into liquid droplets.",
+   "notes": [
+    "Glass is solid, and the drops form even when the glass is sealed.",
+    "Matter is not created from nothing.",
+    "",
+    "The drops are on the outside, so the water came from outside the glass."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0126",
+   "skill": "science.matter",
+   "diff": 4,
+   "stem": "Mia pours a mixture of sand and water through a coffee filter. What is left in the filter?",
+   "choices": [
+    "The sand",
+    "The water",
+    "Both sand and water",
+    "Neither; they both pass through"
+   ],
+   "answer": 0,
+   "rationale": "A filter has tiny holes. Water goes through, but larger solid pieces like sand are caught.",
+   "notes": [
+    "",
+    "Water is small enough to pass through.",
+    "Only the sand stays on the filter.",
+    "Sand particles are too large to pass."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-a-0127",
+   "skill": "science.matter",
+   "diff": 4,
+   "stem": "A cook mixes flour, eggs, and sugar and bakes it into a cake. Which statement is correct?",
+   "choices": [
+    "Baking is a physical change because the cake looks different",
+    "Baking is a physical change because heat was added",
+    "No change happens when the ingredients are heated",
+    "Baking is a chemical change because new substances form"
+   ],
+   "answer": 3,
+   "rationale": "A chemical change makes new substances that cannot easily be turned back into the ingredients. You cannot unbake a cake.",
+   "notes": [
+    "A change in looks alone does not decide; here, new materials form.",
+    "Heat can cause either kind of change.",
+    "The batter becomes something very different.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0128",
+   "skill": "science.matter",
+   "diff": 4,
+   "stem": "A chocolate bar melts into a puddle in a warm hand. When the puddle is cooled, it hardens again as chocolate. Why is this a physical change?",
+   "choices": [
+    "The chocolate turns into a new substance when it melts",
+    "The chocolate gets much lighter when it melts into a liquid",
+    "Heat is not involved in the change at all",
+    "The chocolate stays the same substance, only its state changes"
+   ],
+   "answer": 3,
+   "rationale": "Melting and freezing are physical changes. The material is the same before and after, and the change can be reversed.",
+   "notes": [
+    "If it were a new substance, it would not return to chocolate.",
+    "Melting does not change its mass.",
+    "Heat is what melts the chocolate.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0129",
+   "skill": "science.matter",
+   "diff": 4,
+   "stem": "Ira tests materials in a circuit tester with a bulb.\n\nMaterial: Copper, Rubber, Iron, Wood\nBulb lit?: Yes, No, Yes, No\n\nWhich materials are insulators?",
+   "choices": [
+    "Copper and iron",
+    "Rubber and wood",
+    "Copper and rubber",
+    "Iron and wood"
+   ],
+   "answer": 1,
+   "rationale": "If a material completes the circuit and the bulb lights, it is a conductor. If the bulb stays off, the material is an insulator.",
+   "notes": [
+    "These made the bulb light, so they are conductors.",
+    "",
+    "Copper lit the bulb, so it is a conductor.",
+    "Iron lit the bulb, so it is a conductor."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0130",
+   "skill": "science.matter",
+   "diff": 4,
+   "stem": "Which is an example of a solution?",
+   "choices": [
+    "Sand stirred into a glass of water and left to sit",
+    "Salt stirred into water until it is clear",
+    "Cooking oil poured slowly on top of water in a cup",
+    "Small pebbles mixed with rice"
+   ],
+   "answer": 1,
+   "rationale": "A solution is a mixture in which one material dissolves evenly into another. Dissolved salt cannot be seen or filtered out.",
+   "notes": [
+    "The sand settles and can be seen, so it is not evenly mixed at the tiniest level.",
+    "",
+    "Oil and water do not mix evenly.",
+    "These can be picked apart by hand."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0131",
+   "skill": "science.matter",
+   "diff": 4,
+   "stem": "Dana dissolves 20 grams of sugar in 100 grams of water. What is the mass of the sugar water?",
+   "choices": [
+    "100 grams",
+    "80 grams",
+    "20 grams",
+    "120 grams"
+   ],
+   "answer": 3,
+   "rationale": "Mass is conserved when a substance dissolves. 100 + 20 = 120 grams.",
+   "notes": [
+    "This ignores the sugar, which is still there.",
+    "This subtracts instead of adding.",
+    "This counts only the sugar.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-a-0132",
+   "skill": "science.matter",
+   "diff": 5,
+   "stem": "An empty basketball and the same basketball filled with air are weighed on a scale. Which statement is correct?",
+   "choices": [
+    "They have the same mass because air weighs nothing",
+    "The filled ball has more mass because air is matter",
+    "The empty ball has more mass",
+    "The filled ball is lighter because it can float"
+   ],
+   "answer": 1,
+   "rationale": "Air is matter, so it has mass and takes up space. Pumping more air into a ball adds mass.",
+   "notes": [
+    "Air has mass, though it is small.",
+    "",
+    "Adding air adds mass.",
+    "A ball filled with air is not lighter."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0133",
+   "skill": "science.matter",
+   "diff": 5,
+   "stem": "Which cup would keep hot cocoa warm the longest?",
+   "choices": [
+    "A thin metal cup",
+    "A foam cup",
+    "A glass cup",
+    "A copper cup"
+   ],
+   "answer": 1,
+   "rationale": "Foam traps tiny pockets of air, and air is a poor conductor. An insulator slows the movement of heat out of the cup.",
+   "notes": [
+    "Metal is a good conductor and loses heat fast.",
+    "",
+    "Glass loses heat faster than foam.",
+    "Copper is one of the best heat conductors, so it loses heat fast."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-a-0134",
+   "skill": "science.matter",
+   "diff": 5,
+   "stem": "Which observation is the best evidence that a chemical change happened?",
+   "choices": [
+    "A stick of butter softened in a warm room",
+    "Sugar disappeared when stirred into water",
+    "Drops of water formed on a cold glass",
+    "Bubbles of gas formed when vinegar was added to baking soda"
+   ],
+   "answer": 3,
+   "rationale": "A new gas appearing from two substances is a sign that something new was made. Softening, dissolving, and condensing do not make new substances.",
+   "notes": [
+    "Softening is a physical change.",
+    "Dissolving is a physical change, and the sugar is still there.",
+    "Condensation is a physical change.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0135",
+   "skill": "science.matter",
+   "diff": 5,
+   "stem": "A steel nail is left outside in the rain for a few weeks and becomes covered with a reddish-brown crust. Which is the best description?",
+   "choices": [
+    "The nail has melted",
+    "The nail has dissolved in the water",
+    "The iron in the nail has combined with oxygen and water to form rust",
+    "The nail has simply changed shape"
+   ],
+   "answer": 2,
+   "rationale": "Rusting is a chemical change. A new substance forms when iron reacts with oxygen and water.",
+   "notes": [
+    "Melting would need great heat, and the nail would not become reddish-brown.",
+    "Rust is a new solid stuck to the nail.",
+    "",
+    "Rust is a new substance, not just a shape change."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0136",
+   "skill": "science.matter",
+   "diff": 5,
+   "stem": "Tom heats 50 grams of salty water until all of the water evaporates. He finds 5 grams of white solid left in the pan. How much water was in the salty water?",
+   "choices": [
+    "5 grams",
+    "55 grams",
+    "45 grams",
+    "50 grams"
+   ],
+   "answer": 2,
+   "rationale": "The water evaporated, so its mass is the total minus the salt left behind: 50 − 5 = 45 grams.",
+   "notes": [
+    "This is the salt, not the water.",
+    "This adds the salt to the mixture instead of removing it.",
+    "",
+    "This is the total mass of salty water, with the salt."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0137",
+   "skill": "science.matter",
+   "diff": 5,
+   "stem": "A large log floats in a lake while a small pebble sinks. Why?",
+   "choices": [
+    "Big things always float and small things always sink",
+    "The log is less dense than water, and the pebble is denser",
+    "Heavy things always sink",
+    "The pebble has no mass"
+   ],
+   "answer": 1,
+   "rationale": "Whether something floats depends on its density, which compares mass to volume. Wood has less mass for its size than water does.",
+   "notes": [
+    "Size alone does not decide floating.",
+    "",
+    "The log may be heavier than the pebble but still floats.",
+    "The pebble has mass."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0138",
+   "skill": "science.matter",
+   "diff": 5,
+   "stem": "A jar holds honey, water, and cooking oil that have settled into three layers. Which order, from top to bottom, is most likely?",
+   "choices": [
+    "Oil, water, honey",
+    "Honey, water, oil",
+    "Water, oil, honey",
+    "Oil, honey, water"
+   ],
+   "answer": 0,
+   "rationale": "Denser liquids sink below less dense ones. Honey is denser than water, and oil is less dense than water.",
+   "notes": [
+    "",
+    "Honey is the densest and will be at the bottom.",
+    "Oil is less dense than water and sits above it.",
+    "Honey is denser than water, so it sinks below it."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0139",
+   "skill": "science.matter",
+   "diff": 6,
+   "stem": "A student measures how long it takes 5 grams of sugar to dissolve in 100 mL of water at different temperatures.\n\nWater temperature (°C): 10, 30, 50\nTime to dissolve (seconds): 60, 35, 20\n\nWhat conclusion does the data support?",
+   "choices": [
+    "Sugar dissolves faster in colder water",
+    "Temperature does not affect how fast sugar dissolves",
+    "Sugar dissolves faster the more it is stirred",
+    "Sugar dissolves faster in warmer water"
+   ],
+   "answer": 3,
+   "rationale": "As temperature rises from 10 to 50 °C, the time falls from 60 to 20 seconds. So warmer water dissolves sugar faster.",
+   "notes": [
+    "The time gets shorter as the water warms.",
+    "The times differ.",
+    "Stirring was not tested in this data.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0140",
+   "skill": "science.matter",
+   "diff": 6,
+   "stem": "A balloon filled with air is put in a freezer. After a while, it looks smaller. Why?",
+   "choices": [
+    "Some of the air is destroyed by the cold",
+    "The air particles slow down and move closer together",
+    "The air particles get bigger",
+    "The cold air becomes a solid"
+   ],
+   "answer": 1,
+   "rationale": "When a gas is cooled, its particles move more slowly and take up less space. The air is still there, just squeezed into a smaller volume.",
+   "notes": [
+    "Matter is not destroyed.",
+    "",
+    "Particles do not get bigger.",
+    "The air in an ordinary freezer does not freeze."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-a-0141",
+   "skill": "science.matter",
+   "diff": 6,
+   "stem": "Compared with liquid water, the particles in steam are...",
+   "choices": [
+    "Closer together and moving more slowly",
+    "Closer together and moving faster",
+    "The same distance apart and moving at the same speed",
+    "Farther apart and moving faster"
+   ],
+   "answer": 3,
+   "rationale": "In a gas the particles are far apart and move freely at high speed. In a liquid they stay close but can slide past each other.",
+   "notes": [
+    "That describes a solid or a cold liquid.",
+    "The particles of a gas are not close.",
+    "The state changes the spacing and speed.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0142",
+   "skill": "science.matter",
+   "diff": 6,
+   "stem": "Which dissolves fastest in the same amount of water?",
+   "choices": [
+    "A sugar cube in cold water, not stirred",
+    "A sugar cube in warm water, not stirred",
+    "A teaspoon of fine sugar in cold water, not stirred",
+    "A teaspoon of fine sugar in warm water, stirred"
+   ],
+   "answer": 3,
+   "rationale": "Smaller pieces, warmer water, and stirring all speed up dissolving. The fine sugar in warm, stirred water has all three.",
+   "notes": [
+    "A cube has less surface exposed, and cold water without stirring is slower.",
+    "A cube dissolves more slowly than fine grains.",
+    "Cold and unstirred both slow it down.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-a-0143",
+   "skill": "science.matter",
+   "diff": 6,
+   "stem": "A table lists boiling points.\n\nLiquid: Water, Alcohol, Ether\nBoiling point (°C): 100, 78, 35\n\nAt 50°C, which of these would be boiling?",
+   "choices": [
+    "Ether only",
+    "Water only",
+    "Alcohol and ether",
+    "All three"
+   ],
+   "answer": 0,
+   "rationale": "A liquid boils when its temperature reaches its boiling point. At 50°C, only ether (35°C) is above its boiling point.",
+   "notes": [
+    "",
+    "Water boils at 100°C, which is higher than 50°C.",
+    "Alcohol boils at 78°C, which is above 50°C.",
+    "Only ether has a boiling point at or below 50°C."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0144",
+   "skill": "science.matter",
+   "diff": 6,
+   "stem": "Tara stirs 5 grams of salt into 95 grams of water until the salt disappears. In this saltwater solution, which material is the solvent, the substance that does the dissolving?",
+   "choices": [
+    "The salt that is dissolving",
+    "Both are solvents",
+    "The container",
+    "The water"
+   ],
+   "answer": 3,
+   "rationale": "The solute is what gets dissolved (salt) and the solvent is what does the dissolving (water). The solvent is usually the larger part of the mixture.",
+   "notes": [
+    "The salt is the solute, the material that gets dissolved.",
+    "In a solution, the solvent is the one that dissolves the other.",
+    "The container holds the solution but is not part of it.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0145",
+   "skill": "science.matter",
+   "diff": 7,
+   "stem": "A sample of material has a mass of 54 grams and a volume of 20 cubic centimeters. Water has a density of 1 gram per cubic centimeter. Which statement is correct?",
+   "choices": [
+    "It will sink in water because its density is 2.7 grams per cubic centimeter",
+    "It will float because its density is 2.7 grams per cubic centimeter",
+    "It will sink because its density is 34 grams per cubic centimeter",
+    "It will float because its density is 0.37 grams per cubic centimeter"
+   ],
+   "answer": 0,
+   "rationale": "Density = mass ÷ volume = 54 ÷ 20 = 2.7 g/cm³. Anything denser than 1 g/cm³ sinks in water.",
+   "notes": [
+    "",
+    "A density greater than 1 means it sinks.",
+    "54 − 20 = 34 is the wrong operation; density is mass ÷ volume.",
+    "This divides 20 by 54, which is upside down."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-a-0146",
+   "skill": "science.matter",
+   "diff": 7,
+   "stem": "Evaporation and boiling are both changes from a liquid to a gas. Which statement correctly tells them apart?",
+   "choices": [
+    "Evaporation happens only when water is at 100°C",
+    "Boiling happens only at the surface of a liquid",
+    "Evaporation makes a new substance from the water",
+    "Evaporation happens only at the surface and can occur below the boiling point"
+   ],
+   "answer": 3,
+   "rationale": "Evaporation takes place at the surface at many temperatures. Boiling is rapid vapor formation throughout the liquid at its boiling point.",
+   "notes": [
+    "Puddles dry on cool days, well below 100°C.",
+    "Boiling makes bubbles all through the liquid.",
+    "Both changes are physical and the water is still water.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-a-0147",
+   "skill": "science.matter",
+   "diff": 7,
+   "stem": "A student measures three objects.\n\nObject: X, Y, Z\nMass (g): 60, 30, 45\nVolume (cm³): 20, 40, 15\n\nWhich object would float in water (density 1 g/cm³)?",
+   "choices": [
+    "Y only",
+    "X only",
+    "Z only",
+    "X and Z"
+   ],
+   "answer": 0,
+   "rationale": "Density = mass ÷ volume. X = 60 ÷ 20 = 3, Y = 30 ÷ 40 = 0.75, Z = 45 ÷ 15 = 3. Only Y is less dense than water, so only Y floats.",
+   "notes": [
+    "",
+    "X has a density of 3 g/cm³, so it sinks.",
+    "Z has a density of 3 g/cm³, so it sinks.",
+    "Both are denser than water."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-a-0148",
+   "skill": "science.matter",
+   "diff": 7,
+   "stem": "A cook weighs a sealed jar holding a small amount of water and an ice cube and gets 300 grams. After the ice melts, what will the scale show?",
+   "choices": [
+    "300 grams",
+    "More than 300 grams",
+    "Less than 300 grams",
+    "It cannot be told"
+   ],
+   "answer": 0,
+   "rationale": "Melting changes only the state of the water, not the amount. The mass stays the same.",
+   "notes": [
+    "",
+    "Melting does not add matter.",
+    "Nothing escapes the sealed jar.",
+    "Mass is conserved in a physical change."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0149",
+   "skill": "science.matter",
+   "diff": 7,
+   "stem": "Why does ice float on liquid water?",
+   "choices": [
+    "Ice is lighter because it has less mass than the same water",
+    "Ice is always heavier than water but floats anyway",
+    "Ice has no mass",
+    "Ice is less dense than liquid water"
+   ],
+   "answer": 3,
+   "rationale": "When water freezes it expands, so the same mass takes up more space. That lowers its density below that of liquid water.",
+   "notes": [
+    "Ice has the same mass as the water it came from; it takes up more space.",
+    "Floating depends on density.",
+    "Ice has mass.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-a-0150",
+   "skill": "science.matter",
+   "diff": 7,
+   "stem": "Rina builds a model of how particles are arranged in a solid. Which model is best?",
+   "choices": [
+    "Particles far apart, moving in all directions",
+    "Particles close together, sliding past each other",
+    "Particles not moving at all",
+    "Particles packed close together, vibrating in place"
+   ],
+   "answer": 3,
+   "rationale": "In a solid the particles are held in fixed positions but they still vibrate. Solids keep their shape for that reason.",
+   "notes": [
+    "That describes a gas.",
+    "That describes a liquid.",
+    "Particles in a solid still vibrate.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-a-0151",
+   "skill": "science.matter",
+   "diff": 8,
+   "stem": "A liquid has a mass of 150 grams and a volume of 200 milliliters. What is its density, and what will it do in water (1 gram per milliliter)?",
+   "choices": [
+    "1.33 grams per milliliter, and it will sink",
+    "0.75 grams per milliliter, and it will sink",
+    "50 grams per milliliter, and it will sink",
+    "0.75 grams per milliliter, and it will float"
+   ],
+   "answer": 3,
+   "rationale": "Density = 150 ÷ 200 = 0.75 g/mL. Because it is less than water's 1 g/mL, the liquid floats on water.",
+   "notes": [
+    "This divides 200 by 150, which is upside down.",
+    "A density below 1 means it floats.",
+    "This subtracts instead of dividing.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-a-0152",
+   "skill": "science.matter",
+   "diff": 8,
+   "stem": "Which sequence would best separate a mixture of iron filings, sand, and salt?",
+   "choices": [
+    "Add water and filter, use a magnet, then evaporate the water",
+    "Use a magnet, add water and filter, then evaporate the water",
+    "Evaporate the mixture first, then use a magnet on it",
+    "Filter the dry mixture, then add water to it"
+   ],
+   "answer": 1,
+   "rationale": "Use each material's property in turn. The magnet removes iron, water dissolves the salt so the sand can be filtered, and evaporating the water leaves the salt.",
+   "notes": [
+    "Filtering first would leave iron mixed with sand on the paper.",
+    "",
+    "Without water, the salt and sand stay mixed.",
+    "Dry filtering will not separate the three."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-a-0153",
+   "skill": "science.matter",
+   "diff": 8,
+   "stem": "A student stirs vinegar into baking soda in a flask with a balloon sealed over the top. The balloon inflates. What happens to the total mass of the flask, contents, and balloon?",
+   "choices": [
+    "It increases because the balloon is bigger",
+    "It stays the same",
+    "It decreases because gas is lighter than liquid",
+    "It becomes zero"
+   ],
+   "answer": 1,
+   "rationale": "The system is closed, so no matter enters or leaves. The balloon inflates because a solid and a liquid turned into a gas, but the total mass is conserved.",
+   "notes": [
+    "The balloon is filled by gas made inside the flask, not by new matter from outside.",
+    "",
+    "The gas stays sealed in the balloon.",
+    "Mass does not vanish."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-a-0154",
+   "skill": "science.matter",
+   "diff": 8,
+   "stem": "Jaden pours salt water into a pan and heats it until all the water boils away. A white solid is left. What is a good way to get the water back?",
+   "choices": [
+    "Collect and cool the steam so it condenses",
+    "Stir the white solid back into the pan",
+    "Freeze the white solid",
+    "Add a magnet"
+   ],
+   "answer": 0,
+   "rationale": "When steam touches a cool surface it condenses into liquid. This process, distillation, separates water from dissolved salt.",
+   "notes": [
+    "",
+    "Stirring the solid will not make water.",
+    "The solid contains no water.",
+    "A magnet does not attract water vapor."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-a-0155",
+   "skill": "science.matter",
+   "diff": 8,
+   "stem": "A gas is trapped in a sealed syringe. The plunger is pushed in until the gas takes up half the space. Which statement is true?",
+   "choices": [
+    "The mass is cut in half along with the volume of the gas",
+    "The mass doubles because the gas is packed in tighter",
+    "The mass stays the same and the gas is squeezed into a smaller volume",
+    "The gas disappears when the plunger squeezes it"
+   ],
+   "answer": 2,
+   "rationale": "Squeezing a gas pushes its particles closer together. The same amount of matter fills a smaller volume.",
+   "notes": [
+    "No matter leaves the syringe.",
+    "No matter enters the syringe.",
+    "",
+    "The gas is still there."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-a-0156",
+   "skill": "science.matter",
+   "diff": 9,
+   "stem": "A piece of steel wool has a mass of 20 grams. It is left in an open dish for several days until it rusts and then weighed again. The mass is now 24 grams. Which explanation is best?",
+   "choices": [
+    "The steel wool created new matter as it rusted",
+    "The iron combined with oxygen from the air, adding mass",
+    "The air pressed down on the steel wool and made it heavier",
+    "The scale was not working correctly"
+   ],
+   "answer": 1,
+   "rationale": "Rusting is a chemical change in which iron joins with oxygen. The extra 4 grams is oxygen taken from the air.",
+   "notes": [
+    "Matter cannot be created.",
+    "",
+    "Pressure does not change mass.",
+    "The gain has a physical explanation."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-a-0157",
+   "skill": "science.matter",
+   "diff": 9,
+   "stem": "A 12 g piece of magnesium ribbon burns in air and leaves 20 g of white powder. Which statement is best?",
+   "choices": [
+    "The burning created 8 g of brand new matter",
+    "The ribbon gained mass because it got very hot",
+    "The powder is the same substance as the ribbon",
+    "The magnesium combined with 8 g of oxygen from the air"
+   ],
+   "answer": 3,
+   "rationale": "The mass is conserved when you include everything that took part. 20 − 12 = 8 g of oxygen from the air joined with the magnesium.",
+   "notes": [
+    "Matter is neither created nor destroyed.",
+    "Heat does not add mass.",
+    "The powder is a new substance.",
+    ""
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-a-0158",
+   "skill": "science.matter",
+   "diff": 9,
+   "stem": "Lila shapes a ball of clay and drops it in water, and it sinks. She then shapes the same clay into a hollow boat, and it floats. Which statement explains this best?",
+   "choices": [
+    "The clay lost mass when it was shaped into a boat",
+    "The clay became a different, lighter material",
+    "Water always pushes harder on boats than on balls",
+    "The boat shape holds air, so the average density of the boat is lower than water"
+   ],
+   "answer": 3,
+   "rationale": "The boat's mass is the same, but its shape takes up more space because it includes the air inside. Larger volume with the same mass means lower average density.",
+   "notes": [
+    "The mass of the clay did not change.",
+    "It is still the same clay.",
+    "Floating depends on average density.",
+    ""
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-a-0159",
+   "skill": "science.matter",
+   "diff": 9,
+   "stem": "A block of ice at −10°C is heated steadily. Its temperature is recorded.\n\nTime (min): 0, 2, 4, 6, 8, 10\nTemperature (°C): −10, 0, 0, 0, 10, 20\n\nWhy does the temperature stay at 0°C between 2 and 6 minutes?",
+   "choices": [
+    "The heater stopped working for a few minutes in the middle",
+    "Ice cannot absorb any heat energy until it has melted",
+    "The water is already boiling by this time",
+    "The added heat is melting the ice, not raising the temperature"
+   ],
+   "answer": 3,
+   "rationale": "During melting, the energy goes into changing the ice to liquid. The temperature will not rise until all the ice has melted.",
+   "notes": [
+    "The temperature rises again later.",
+    "Ice absorbs heat at all times.",
+    "Boiling occurs at 100°C, not 0°C.",
+    ""
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-a-0160",
+   "skill": "science.matter",
+   "diff": 10,
+   "stem": "A glass is filled to the very brim with water, and an ice cube floats in it with part of the cube above the rim. When the ice melts completely, what happens to the water level?",
+   "choices": [
+    "The glass overflows because ice expands when it melts",
+    "The level drops because liquid water takes up less room than ice",
+    "The glass overflows because the ice adds new water",
+    "The glass does not overflow; the level stays about the same"
+   ],
+   "answer": 3,
+   "rationale": "Floating ice pushes aside a weight of water equal to its own weight. When it melts, it becomes exactly that much water, so the level does not change.",
+   "notes": [
+    "Ice expands when it freezes, and it contracts when it melts.",
+    "The floating part of the ice is balanced by the melted water filling the space of the submerged part.",
+    "The ice was already part of the system and its mass is the same.",
+    ""
+   ],
+   "time": 75
+  },
+  {
+   "id": "science-a-0161",
+   "skill": "science.matter",
+   "diff": 10,
+   "stem": "At 20°C, up to 36 grams of salt can dissolve in 100 grams of water. A student stirs 40 grams of salt into 100 grams of water at that temperature. Which description is best?",
+   "choices": [
+    "All 40 grams dissolve, and the total mass is 140 grams",
+    "About 4 grams of salt stays undissolved, and the total mass is 140 grams",
+    "About 4 grams of salt stays undissolved, and the total mass is 136 grams",
+    "All of the salt disappears, and the mass is 100 grams"
+   ],
+   "answer": 1,
+   "rationale": "Water at 20°C holds only 36 grams of salt in 100 grams. The extra 4 grams settles at the bottom, but all 140 grams of matter are still in the beaker.",
+   "notes": [
+    "Only about 36 grams can dissolve, so some remains.",
+    "",
+    "Mass is conserved, so the undissolved salt still counts: 140 grams.",
+    "The salt does not vanish."
+   ],
+   "time": 75
+  },
+  {
+   "id": "science-a-0162",
+   "skill": "science.matter",
+   "diff": 10,
+   "stem": "Solution X has 10 grams of salt in 90 grams of water. Solution Y has 20 grams of salt in 180 grams of water. Which statement is correct?",
+   "choices": [
+    "X tastes saltier because it has less water",
+    "They taste equally salty, but Y contains more salt",
+    "Y tastes saltier because it has more salt",
+    "They contain the same amount of salt"
+   ],
+   "answer": 1,
+   "rationale": "Compare the ratios: 10 out of 100 total grams and 20 out of 200 total grams are both 10 percent. They have the same strength, but Y has twice as much of everything.",
+   "notes": [
+    "Both have 10 percent salt by mass.",
+    "",
+    "It also has more water, so the ratio is the same.",
+    "Y has 20 grams and X has 10."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-a-0163",
+   "skill": "science.matter",
+   "diff": 6,
+   "stem": "Which observation in the passage shows that a gas was made?",
+   "choices": [
+    "The scale read 84 grams at the start of the test",
+    "Leo pressed out most of the air before sealing",
+    "The vinegar was set inside a small cup",
+    "The bag slowly puffed up like a pillow"
+   ],
+   "answer": 3,
+   "rationale": "A closed bag swelling during a reaction shows that a gas is being made and taking up space.",
+   "notes": [
+    "The starting mass does not show gas.",
+    "This happened before mixing.",
+    "That is part of the setup.",
+    ""
+   ],
+   "passage": "sa-003",
+   "time": 35
+  },
+  {
+   "id": "science-a-0164",
+   "skill": "science.matter",
+   "diff": 7,
+   "stem": "Why did the scale still read 84 grams after the bag puffed up?",
+   "choices": [
+    "Gas has no mass, so nothing changed on the scale at all",
+    "The bag was sealed, so no matter left or entered and the mass was conserved",
+    "The reaction made new mass to replace what was used up in it",
+    "The vinegar evaporated out of the sealed bag over time"
+   ],
+   "answer": 1,
+   "rationale": "In a closed system, the total mass stays the same even when a chemical change happens. The solid and liquid became a gas inside the bag, but it all stayed on the scale.",
+   "notes": [
+    "Gas has mass.",
+    "",
+    "No new mass is created.",
+    "The sealed bag kept everything inside."
+   ],
+   "passage": "sa-003",
+   "time": 50
+  },
+  {
+   "id": "science-a-0165",
+   "skill": "science.matter",
+   "diff": 8,
+   "stem": "If Leo had done the same experiment in an open container on the scale, what would most likely happen to the scale reading after the fizzing?",
+   "choices": [
+    "It would drop slightly because gas escaped into the air",
+    "It would rise a lot",
+    "It would stay exactly the same, because gas has no mass",
+    "It would drop to zero"
+   ],
+   "answer": 0,
+   "rationale": "The gas made in the reaction has mass. In an open container it floats away, so the scale reads a little less.",
+   "notes": [
+    "",
+    "No matter was added.",
+    "The gas has mass, and leaving the container lowers the reading.",
+    "Most of the contents remain."
+   ],
+   "passage": "sa-003",
+   "time": 50
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumo Learn — Executive Overview</title>
+<style>
+:root{--ink:#1d1b3a;--mut:#615f80;--bg:#f6f4ff;--card:#fff;--p:#6c4cf1;--g:#18a77a;--o:#f59e0b;--r:#e5484d;--line:#e4e0f7}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,Segoe UI,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:linear-gradient(135deg,#3b2a9e,#6c4cf1 60%,#9b7bff);color:#fff;padding:64px 24px 56px}
+.w{max-width:980px;margin:0 auto}
+h1{font-size:44px;margin:0 0 8px;letter-spacing:-.02em}header p{font-size:20px;max-width:640px;opacity:.92;margin:0}
+section{padding:40px 24px;border-bottom:1px solid var(--line)}h2{font-size:28px;margin:0 0 6px}.lead{color:var(--mut);margin:0 0 22px;font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}.c b{display:block;font-size:30px;color:var(--p)}.c h3{margin:0 0 6px;font-size:17px}.c p{margin:0;color:var(--mut);font-size:15px}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:99px;margin-right:6px}
+.must{background:#fde8e8;color:#9b1c1c}.opt{background:#e6f6ef;color:#0b6b4b}.rec{background:#fff3d6;color:#8a5a00}
+ol.steps{padding:0;list-style:none;counter-reset:s}ol.steps>li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 18px 64px;margin-bottom:14px;position:relative}
+ol.steps>li:before{content:counter(s);position:absolute;left:18px;top:16px;width:34px;height:34px;border-radius:50%;background:var(--p);color:#fff;font-weight:700;display:grid;place-items:center}
+ol.steps h3{margin:0 0 4px}ol.steps ul{margin:8px 0 0;padding-left:20px;color:var(--mut)}code{background:#efebff;padding:1px 6px;border-radius:5px;font-size:14px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;border:1px solid var(--line)}td,th{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);font-size:15px;vertical-align:top}th{background:#efebff}
+.warn{background:#fff8e6;border:1px solid #f3d98a;border-radius:12px;padding:14px 18px;margin-top:16px}
+footer{padding:30px 24px;color:var(--mut);font-size:14px}
+</style></head><body>
+<header><div class="w"><h1>Lumo Learn</h1><p>A friendly daily practice app that helps a 4th grader build the math, reading, science and reasoning skills behind Greenwich's Advanced Learning Program — 15 minutes at a time.</p></div></header>
+
+<section><div class="w"><h2>The idea in one minute</h2><p class="lead">Short daily quests, instant explanations, and rewards a child actually wants.</p>
+<div class="grid">
+<div class="c"><h3>Adaptive</h3><p>Each skill has its own difficulty level. Questions aim at about 75% success, with occasional stretch items and spaced review.</p></div>
+<div class="c"><h3>Teaches, not just tests</h3><p>Every question has a written explanation, and each wrong choice has its own note. Missed ideas return later as a short "fix-it" round.</p></div>
+<div class="c"><h3>Motivating</h3><p>XP, coins, streaks, badges and a Buddy creature that evolves and can be dressed up. Effort is rewarded. Wrong answers never cost points.</p></div>
+<div class="c"><h3>Parent in control</h3><p>Real-world rewards (screen time, later bedtime, reading time, movie pick) are requests that a parent approves, within limits.</p></div>
+</div></div></section>
+
+<section><div class="w"><h2>What is built</h2><p class="lead">A complete, working app. It runs fully on its own device with zero accounts.</p>
+<div class="grid">
+<div class="c"><b>5,048</b><p>validated original questions (math 2,705 · reasoning 1,186 · science 614 · reading 543)</p></div>
+<div class="c"><b>41</b><p>skills across 4 dimensions, each tracked separately</p></div>
+<div class="c"><b>28</b><p>automated tests passing, including a full simulated quest in the UI</p></div>
+<div class="c"><b>3</b><p>devices in one app: Chromebook, tablet, phone (installable PWA)</p></div>
+</div>
+<div class="warn"><b>Important honesty note on content.</b> Real CogAT and NWEA items are secure and copyrighted, so they are not copied. Every question is original, written in the same formats and aligned to CT Core / NGSS standards. The bank went through automated validation and a blind-solve audit of 1,606 written items (0 key mismatches, 27 items removed). The audit used the same AI family as the authors, so a parent spot-check is still wise.</div></div></section>
+
+<section><div class="w"><h2>Quality and safety</h2><p class="lead">Designed for a child.</p>
+<table><tr><th>Area</th><th>How it is handled</th></tr>
+<tr><td>Answers</td><td>Math and puzzle answers are computed by code. Written items pass a validator and a blind-solve audit.</td></tr>
+<tr><td>Privacy</td><td>No ads, no trackers, no chat, no leaderboards. Data is stored on the device by default. Cloud sync is optional.</td></tr>
+<tr><td>AI helper</td><td>Optional. It receives only the question text. It never gets the child's name, profile or progress (covered by tests).</td></tr>
+<tr><td>Rewards</td><td>XP never decreases or gets spent. Coins are capped per day. Guessing too fast earns nothing.</td></tr>
+</table></div></section>
+
+<section><div class="w"><h2>Accounts you need to set up</h2><p class="lead">All free tiers. <b>None are needed to try the app on your own computer.</b> Do them in this order.</p>
+<ol class="steps">
+<li><h3><span class="tag must">REQUIRED TO PUBLISH</span>GitHub — hosting</h3>Free account at github.com.<ul>
+<li>Create a repository (private or public) and push this project folder to it.</li>
+<li>Settings → Pages → Source: <b>GitHub Actions</b>.</li>
+<li>Settings → Secrets and variables → Actions → <b>Variables</b>: add the <code>VITE_FIREBASE_*</code> values (step 2) and <code>VITE_WORKER_URL</code> (step 3). They are public identifiers, so they are not secrets.</li>
+<li>Your app will live at <code>https://YOUR-USER.github.io/REPO/</code>. Note: GitHub Pages on a free account needs a public repo. Private repos need a paid plan.</li></ul></li>
+<li><h3><span class="tag opt">OPTIONAL</span>Google / Firebase — sync across devices and parent login</h3>Use a personal Google account at console.firebase.google.com, on the free <b>Spark</b> plan (no card).<ul>
+<li>Create a project, then add a <b>Web app</b> and copy its config (6 values, listed in <code>.env.example</code>).</li>
+<li>Build → <b>Authentication</b> → enable <b>Google</b> and <b>Email/Password</b>. Add your GitHub Pages domain under Authorized domains.</li>
+<li>Build → <b>Firestore Database</b> → create in production mode, then deploy <code>firestore.rules</code> (<code>firebase deploy --only firestore:rules</code>).</li></ul></li>
+<li><h3><span class="tag opt">OPTIONAL</span>Cloudflare — the AI helper's secure relay</h3>Free account at cloudflare.com (no domain needed).<ul>
+<li>Edit <code>workers/wrangler.toml</code>: set <code>ALLOWED_ORIGIN</code> to your GitHub Pages origin.</li>
+<li>Run <code>npm run worker:deploy</code> (log in via browser when asked).</li>
+<li>Store the key: <code>wrangler secret put GEMINI_API_KEY --config workers/wrangler.toml</code>.</li>
+<li>Optional: create a KV namespace <code>RATE_KV</code> for a 40-per-hour rate limit.</li>
+<li>Copy the Worker URL into the <code>VITE_WORKER_URL</code> variable.</li></ul></li>
+<li><h3><span class="tag opt">OPTIONAL</span><span class="tag rec">RECOMMENDED SETTING</span>Google AI Studio — Gemini API key</h3>At aistudio.google.com create an API key.<ul>
+<li>Google's free tier may use submitted content to improve its products, and the terms require users to be 18+. Since the helper only sends question text, risk is low, but <b>link the key's project to a billing account</b> (usage here is cents or less) so the paid data terms apply. You can set a budget alert.</li>
+<li>Paste the key only into the Cloudflare secret above. Never into the app or the repository.</li></ul></li>
+<li><h3><span class="tag opt">OPTIONAL</span>Custom domain</h3>Only if you want something like <code>lumo.yourfamily.com</code>. Not needed.</li>
+<li><h3><span class="tag rec">FIRST REAL STEP</span>The school district</h3>Email <b>AdvancedLearning@greenwich.k12.ct.us</b> to confirm current ALP eligibility criteria and the assessment calendar. The app's targets are based on public information, so confirm with the district.</li>
+</ol></div></section>
+
+<section><div class="w"><h2>First 10 minutes when you return</h2>
+<ol><li>Run <code>npm install</code>, then <code>npm run dev</code>, and open the link shown.</li>
+<li>Create your family and a parent PIN, then add your child.</li>
+<li>Try <code>?demo=parent</code> on the URL to see a pre-filled sample family (only used if no family exists).</li>
+<li>Play one quest as your child would.</li></ol></div></section>
+
+<section><div class="w"><h2>Honest status</h2>
+<table><tr><th>Verified</th><th>Not yet verified or unfinished</th></tr>
+<tr><td>5,048-item bank validates. 28 tests pass. Production build and offline PWA build succeed. Desktop screenshots reviewed.</td>
+<td>Cloud sync and Firestore rules were never run against a real Firebase project. Parent-invite and join flow for multiple parents is not finished. AI helper not tested live with Gemini. Phone layout checked by CSS reasoning only, not on a real device. Some correct answers are the longest option (about 40–50% in some files), so a rebalance pass is planned.</td></tr></table>
+<div class="warn"><b>Dependency advisories.</b> <code>npm audit</code> reports 11 issues, all in indirect dependencies of Firebase 10 and Wrangler 3 and dev tools. They were intentionally left as is for now. To do: upgrade Firebase and Wrangler once you have accounts to test sync.</div>
+<p class="lead" style="margin-top:20px">Roadmap: real-device testing → connect Firebase → rebalance answer lengths → add more questions in the weakest skills → add invite flow for second parent.</p></div></section>
+<footer><div class="w">Lumo Learn v0.1.0 · Name and branding are placeholders and easy to change.</div></footer>
+</body></html>

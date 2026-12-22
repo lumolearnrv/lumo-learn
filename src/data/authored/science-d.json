@@ -1,0 +1,2504 @@
+{
+ "passages": {},
+ "items": [
+  {
+   "id": "science-d-0001",
+   "skill": "science.method",
+   "diff": 2,
+   "stem": "Mia wants to find out if sunlight changes how tall bean plants grow. She puts one plant on a sunny windowsill and one in a dark closet. What is the one thing she is changing on purpose?",
+   "choices": [
+    "The height of the plants",
+    "The amount of sunlight each plant gets",
+    "The type of bean seed",
+    "The number of days she waits"
+   ],
+   "answer": 1,
+   "rationale": "The thing a scientist changes on purpose is called the independent variable. Here Mia changes sunlight and keeps everything else the same.",
+   "notes": [
+    "Mia measures the height to see the result; it is not what she changes on purpose.",
+    "",
+    "Both plants should use the same seed, so the seed type stays the same.",
+    "Both plants get the same number of days, so this is not what she changes."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-d-0002",
+   "skill": "science.method",
+   "diff": 2,
+   "stem": "Which tool would you use to find the mass of a small rock?",
+   "choices": [
+    "A thermometer",
+    "A ruler",
+    "A clock",
+    "A balance"
+   ],
+   "answer": 3,
+   "rationale": "Mass is measured with a balance or scale. Match the tool to what you want to measure: ruler for length, thermometer for temperature, balance for mass.",
+   "notes": [
+    "A thermometer measures temperature, not how much matter an object has.",
+    "A ruler measures length, not mass.",
+    "A clock measures time, not mass.",
+    ""
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-d-0003",
+   "skill": "science.method",
+   "diff": 2,
+   "stem": "Which unit is best for measuring the length of a new pencil?",
+   "choices": [
+    "Centimeters",
+    "Liters",
+    "Grams",
+    "Degrees Celsius"
+   ],
+   "answer": 0,
+   "rationale": "Length is measured in units such as centimeters, meters, inches or feet. Pick the unit that matches the kind of thing you are measuring.",
+   "notes": [
+    "",
+    "Liters measure how much liquid something holds, not length.",
+    "Grams measure mass, not length.",
+    "Degrees Celsius measure temperature, not length."
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-d-0004",
+   "skill": "science.method",
+   "diff": 2,
+   "stem": "Ravi is about to heat water in a pan during a science activity. Which choice is the safest thing to do?",
+   "choices": [
+    "Lean close over the pan to see the bubbles",
+    "Touch the pan to check if it is hot yet",
+    "Wear safety goggles and have an adult help",
+    "Taste the water to see if it changed"
+   ],
+   "answer": 2,
+   "rationale": "Safe scientists protect their eyes, keep their distance from heat and never taste or touch things unless told it is safe.",
+   "notes": [
+    "Leaning close could let steam or splashes burn his face.",
+    "Touching a heated pan can burn your hand.",
+    "",
+    "Never taste anything in a science activity; it could be unsafe."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-d-0005",
+   "skill": "science.method",
+   "diff": 2,
+   "stem": "Which sentence is an observation, something you can find out by looking, measuring or listening?",
+   "choices": [
+    "The ice cube will melt faster in the sun.",
+    "The ice cube probably came from a cold freezer.",
+    "Ice cubes are more fun than snow.",
+    "The ice cube is 3 centimeters wide."
+   ],
+   "answer": 3,
+   "rationale": "An observation is something you directly notice with your senses or tools, like a measurement. Predictions, guesses and opinions are not observations.",
+   "notes": [
+    "This tells what might happen later, so it is a prediction, not an observation.",
+    "This is a guess about the past, so it is an inference.",
+    "This is an opinion, and opinions cannot be measured.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-d-0006",
+   "skill": "science.method",
+   "diff": 2,
+   "stem": "A thermometer shows 20°C in a cup of water. Which tool and what it measures match correctly?",
+   "choices": [
+    "A thermometer measures temperature.",
+    "A thermometer measures mass.",
+    "A thermometer measures length.",
+    "A thermometer measures time."
+   ],
+   "answer": 0,
+   "rationale": "The °C in the reading is a clue: degrees Celsius are units of temperature, and a thermometer is the tool that measures it.",
+   "notes": [
+    "",
+    "Mass is measured with a balance.",
+    "Length is measured with a ruler or tape measure.",
+    "Time is measured with a clock or stopwatch."
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-d-0007",
+   "skill": "science.method",
+   "diff": 2,
+   "stem": "A scientist says, \"I changed one thing and kept the rest the same.\" Why is this a good way to test an idea?",
+   "choices": [
+    "Then the experiment will finish faster",
+    "Then the experiment cannot fail",
+    "Then any difference in the results can be linked to the one thing that was changed",
+    "Then the scientist does not need to write anything down"
+   ],
+   "answer": 2,
+   "rationale": "If only one thing changes, it must be the cause of any difference. If many things change, you cannot tell which one mattered.",
+   "notes": [
+    "Changing only one thing does not make it faster; it makes the result clearer.",
+    "Experiments can still give surprising results; careful design just makes results trustworthy.",
+    "",
+    "Scientists should always record their data, no matter how the test is set up."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-d-0008",
+   "skill": "science.method",
+   "diff": 2,
+   "stem": "Which question can be answered by doing an experiment?",
+   "choices": [
+    "Which season is the prettiest?",
+    "Does salt water freeze at a different temperature than plain water?",
+    "Is a cat a better pet than a fish?",
+    "Which color is the nicest?"
+   ],
+   "answer": 1,
+   "rationale": "A testable question asks about something you can measure or observe, such as a temperature, a time or a height. Opinions are not testable.",
+   "notes": [
+    "Prettiness is an opinion, so there is nothing to measure.",
+    "",
+    "'Better' depends on what people like, so an experiment cannot settle it.",
+    "'Nicest' is a matter of taste, not measurement."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-d-0009",
+   "skill": "science.method",
+   "diff": 2,
+   "stem": "Look at the table of plant heights.\n\nDay 1: 2 cm\nDay 3: 4 cm\nDay 5: 7 cm\nDay 7: 11 cm\n\nOn which day was the plant tallest?",
+   "choices": [
+    "Day 7",
+    "Day 1",
+    "Day 3",
+    "Day 5"
+   ],
+   "answer": 0,
+   "rationale": "To find the greatest value in a table, compare all of the numbers. 11 cm is larger than 7, 4 or 2, so day 7 is tallest.",
+   "notes": [
+    "",
+    "Day 1 has the smallest number, so it was the shortest day, not the tallest.",
+    "Day 3 is only 4 cm; later days are taller.",
+    "Day 5 is 7 cm, but day 7 is taller at 11 cm."
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-d-0010",
+   "skill": "science.method",
+   "diff": 2,
+   "stem": "Which unit is best for measuring how much juice is in a pitcher?",
+   "choices": [
+    "Meters",
+    "Kilograms",
+    "Liters",
+    "Seconds"
+   ],
+   "answer": 2,
+   "rationale": "Liquid volume is measured in liters or milliliters. A pitcher of juice is measured by how much space the juice fills.",
+   "notes": [
+    "Meters measure length, not how much liquid there is.",
+    "Kilograms measure mass, which is not how much space a liquid takes up.",
+    "",
+    "Seconds measure time."
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-d-0011",
+   "skill": "science.method",
+   "diff": 2,
+   "stem": "Nia writes down her measurements while she does her experiment instead of waiting until later. Why is this a good idea?",
+   "choices": [
+    "It makes the experiment end sooner",
+    "She will have accurate data and will not have to rely on her memory",
+    "It proves her idea is right",
+    "It means she does not need to measure again"
+   ],
+   "answer": 1,
+   "rationale": "Scientists record data right away because memories fade or change. Written data can be checked and shared later.",
+   "notes": [
+    "Writing things down does not change how long the test takes.",
+    "",
+    "Data can show an idea is wrong too; recording does not guarantee any result.",
+    "She still needs to measure; writing is just how she keeps the results."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-d-0012",
+   "skill": "science.method",
+   "diff": 2,
+   "stem": "Dan tests how far a toy car rolls. He measures the distance in centimeters each time. Which tool should he use?",
+   "choices": [
+    "A scale",
+    "A thermometer",
+    "A measuring cup",
+    "A meter stick or tape measure"
+   ],
+   "answer": 3,
+   "rationale": "To measure distance, you need a tool that measures length, like a ruler, meter stick or tape measure.",
+   "notes": [
+    "A scale measures mass, not distance.",
+    "A thermometer measures temperature.",
+    "A measuring cup measures volume of liquids or dry material.",
+    ""
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-d-0013",
+   "skill": "science.method",
+   "diff": 3,
+   "stem": "Jo asks, \"Does the amount of water change how tall radish seedlings grow?\" She gives different amounts of water and measures each seedling's height. What is the dependent variable, the thing she measures to see the effect?",
+   "choices": [
+    "The amount of water",
+    "The kind of radish seed",
+    "The height of the seedlings",
+    "The size of the pots"
+   ],
+   "answer": 2,
+   "rationale": "The dependent variable is what you measure to see what happened. The independent variable is what you change. The rest are controlled.",
+   "notes": [
+    "The water is what Jo changes, so it is the independent variable.",
+    "This should stay the same for all seedlings, so it is a controlled variable.",
+    "",
+    "Pot size should be the same, so it is kept constant."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-d-0014",
+   "skill": "science.method",
+   "diff": 3,
+   "stem": "Leo wants to find out which brand of paper towel soaks up the most water. He pours water on each towel. Which should he keep the same for every towel?",
+   "choices": [
+    "The brand of paper towel",
+    "The amount of water poured",
+    "How much water each towel absorbs",
+    "The name of the towel"
+   ],
+   "answer": 1,
+   "rationale": "A fair test keeps everything the same except the one thing being tested. Using the same amount of water makes the comparison fair.",
+   "notes": [
+    "The brand is exactly what he is testing, so it is the thing that changes.",
+    "",
+    "This is the result he measures, so it is expected to differ.",
+    "Names differ with brands, and names do not affect absorbing water anyway."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-d-0015",
+   "skill": "science.method",
+   "diff": 3,
+   "stem": "A class rolls a toy car down ramps of different heights and records how far it rolls.\n\nRamp height 10 cm: 40 cm\nRamp height 20 cm: 75 cm\nRamp height 30 cm: 110 cm\n\nWhat pattern do the data show?",
+   "choices": [
+    "The higher the ramp, the shorter the distance",
+    "The distance stayed about the same",
+    "The lower the ramp, the farther the car rolled",
+    "The higher the ramp, the farther the car rolled"
+   ],
+   "answer": 3,
+   "rationale": "Look at how the second column changes as the first column changes. Both numbers go up together, so the pattern is: higher ramp, longer roll.",
+   "notes": [
+    "The numbers show the opposite; the distance grows from 40 to 110 cm.",
+    "The distances changed a lot: 40, 75 and 110 cm.",
+    "The lowest ramp gave the shortest distance, 40 cm.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-d-0016",
+   "skill": "science.method",
+   "diff": 3,
+   "stem": "Which tool is best for measuring exactly 50 milliliters of water?",
+   "choices": [
+    "A graduated cylinder",
+    "A meter stick",
+    "A balance",
+    "A stopwatch"
+   ],
+   "answer": 0,
+   "rationale": "A graduated cylinder has marked lines for volume, so it is the best tool for measuring liquid in milliliters.",
+   "notes": [
+    "",
+    "A meter stick measures length, not liquid volume.",
+    "A balance measures mass, not volume.",
+    "A stopwatch measures time."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-d-0017",
+   "skill": "science.method",
+   "diff": 3,
+   "stem": "A globe is a model of Earth. Which statement tells one way the model is different from the real Earth?",
+   "choices": [
+    "The globe shows that Earth is round",
+    "The globe is much smaller than the real Earth",
+    "The globe shows continents and oceans",
+    "The globe shows where countries are"
+   ],
+   "answer": 1,
+   "rationale": "A model is a smaller or simpler copy that helps us understand something. It can be useful, but it is never exactly the same as the real thing.",
+   "notes": [
+    "This is a way the model matches the real Earth, not differs.",
+    "",
+    "The globe also matches the real Earth in this way.",
+    "Maps on a globe match real locations; this is a similarity."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-d-0018",
+   "skill": "science.method",
+   "diff": 3,
+   "stem": "Sam measures the length of a leaf with a ruler. He holds the ruler at an angle and his readings are a little too large. What kind of problem is this?",
+   "choices": [
+    "A fair test",
+    "A hypothesis",
+    "A conclusion",
+    "A measuring mistake that can lead to error in the data"
+   ],
+   "answer": 3,
+   "rationale": "Using a tool the wrong way is a source of error. To reduce it, line up the ruler straight along the object and read it carefully.",
+   "notes": [
+    "A fair test keeps conditions the same; it is not about a reading mistake.",
+    "A hypothesis is an idea that can be tested, not a measuring mistake.",
+    "A conclusion is what you decide after looking at the data.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-d-0019",
+   "skill": "science.method",
+   "diff": 3,
+   "stem": "A bar graph shows votes for favorite fruit. Apples: 8 votes. Bananas: 5 votes. Grapes: 12 votes. Pears: 3 votes. Which fruit got the most votes?",
+   "choices": [
+    "Grapes",
+    "Apples",
+    "Bananas",
+    "Pears"
+   ],
+   "answer": 0,
+   "rationale": "On a bar graph the tallest bar is the greatest value. Comparing 8, 5, 12 and 3 shows 12 is the largest, so grapes won.",
+   "notes": [
+    "",
+    "Apples got 8 votes, which is fewer than 12.",
+    "Bananas got only 5 votes.",
+    "Pears got the fewest votes, only 3."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-d-0020",
+   "skill": "science.method",
+   "diff": 3,
+   "stem": "In a lab, Priya's teacher says, \"Never taste or smell anything unless told it is safe.\" Why is this a good rule?",
+   "choices": [
+    "Tasting always changes the results",
+    "Smelling and tasting are not scientific",
+    "Some materials can be harmful even if they look like food or smell harmless",
+    "Scientists only use sight"
+   ],
+   "answer": 2,
+   "rationale": "Many chemicals and materials look or smell harmless but can make you sick. Safety rules protect you, so follow them.",
+   "notes": [
+    "The rule is about safety, not about changing results.",
+    "Senses are used in science, but only when it is safe to do so.",
+    "",
+    "Scientists use many senses and tools; this rule is only about safety."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-d-0021",
+   "skill": "science.method",
+   "diff": 3,
+   "stem": "Maya tests whether warm or cold water dissolves sugar faster. She uses the same amount of sugar and the same amount of water in each cup. Why does she do this?",
+   "choices": [
+    "So both cups will dissolve at the same speed",
+    "So she does not need to measure time",
+    "So the sugar never dissolves",
+    "So the only difference between the cups is the water temperature"
+   ],
+   "answer": 3,
+   "rationale": "Keeping the amount of sugar and water the same makes the test fair. Then any difference in dissolving time comes from the temperature.",
+   "notes": [
+    "If the temperature is different, the speeds may differ; that is what she wants to find out.",
+    "She still needs to time how long it takes.",
+    "Sugar will dissolve in both; the test only compares speed.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-d-0022",
+   "skill": "science.method",
+   "diff": 3,
+   "stem": "A student wants to measure how long it takes ice to melt. Which tool should she use?",
+   "choices": [
+    "A stopwatch",
+    "A ruler",
+    "A balance",
+    "A thermometer"
+   ],
+   "answer": 0,
+   "rationale": "Anything that measures time works, such as a stopwatch or a clock. Choose the tool for the quantity being measured.",
+   "notes": [
+    "",
+    "A ruler measures length, not time.",
+    "A balance measures mass.",
+    "A thermometer measures temperature, not how long something takes."
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-d-0023",
+   "skill": "science.method",
+   "diff": 3,
+   "stem": "Which of these is a prediction?",
+   "choices": [
+    "The plant in the sun is 12 cm tall.",
+    "The plant is green.",
+    "I think the plant in the sun will grow taller than the plant in the dark.",
+    "Plants need light to make food."
+   ],
+   "answer": 2,
+   "rationale": "A prediction says what you think will happen in the future. An observation tells what is happening now.",
+   "notes": [
+    "This is a measurement, so it is an observation.",
+    "This is something she can see, so it is an observation.",
+    "",
+    "This is a fact that scientists already know."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-d-0024",
+   "skill": "science.method",
+   "diff": 3,
+   "stem": "Table of the number of bounces a ball makes on three surfaces after being dropped:\n\nGrass: 2 bounces\nCarpet: 1 bounce\nConcrete: 6 bounces\n\nWhich surface made the ball bounce the most?",
+   "choices": [
+    "Grass",
+    "Concrete",
+    "Carpet",
+    "All three bounced the same"
+   ],
+   "answer": 1,
+   "rationale": "Compare the numbers in the table: 6 is greater than 2 and 1, so concrete gave the most bounces.",
+   "notes": [
+    "Grass had 2 bounces, fewer than 6.",
+    "",
+    "Carpet had the fewest bounces, only 1.",
+    "The table shows three different numbers."
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-d-0025",
+   "skill": "science.method",
+   "diff": 3,
+   "stem": "Eli wants to see which soil is best for growing peas. He plants peas in sandy soil, clay soil and garden soil. Which is the independent variable?",
+   "choices": [
+    "The type of soil",
+    "The number of peas that sprout",
+    "The amount of water",
+    "The kind of pea seed"
+   ],
+   "answer": 0,
+   "rationale": "The independent variable is the thing you change on purpose. Eli is changing the type of soil to see how peas respond.",
+   "notes": [
+    "",
+    "This is what he measures, so it is the dependent variable.",
+    "He should keep the water the same for all pots.",
+    "This should stay the same for all pots."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-d-0026",
+   "skill": "science.method",
+   "diff": 4,
+   "stem": "Zoe says, \"If I water plants more, then they will grow taller.\" What is this statement?",
+   "choices": [
+    "A conclusion based on results",
+    "An observation she already made",
+    "A hypothesis she can test",
+    "A control group"
+   ],
+   "answer": 2,
+   "rationale": "A hypothesis is a testable idea, often written as an if-then statement. It is made before the experiment and can be supported or not by the data.",
+   "notes": [
+    "A conclusion comes after the experiment, but Zoe has not tested anything yet.",
+    "She has not measured anything; she is stating an idea.",
+    "",
+    "A control is the part of a test kept unchanged; this is not that."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-d-0027",
+   "skill": "science.method",
+   "diff": 4,
+   "stem": "Tomas tests three kinds of fertilizer on tomato plants. He also leaves one plant with no fertilizer. Why include the plant with no fertilizer?",
+   "choices": [
+    "To make the experiment look bigger",
+    "To have something to compare the fertilized plants against",
+    "To make sure at least one plant will die",
+    "To test a fourth kind of fertilizer"
+   ],
+   "answer": 1,
+   "rationale": "A control group does not get the thing being tested. Without it you cannot tell if the plants would have grown the same way anyway.",
+   "notes": [
+    "The plant is there for comparison, not to look impressive.",
+    "",
+    "The goal is not to harm a plant; it is to show what happens without fertilizer.",
+    "It gets no fertilizer, so it is not a fourth kind."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-d-0028",
+   "skill": "science.method",
+   "diff": 4,
+   "stem": "A class tests which cup keeps hot water warm longest. The results:\n\nFoam cup: water cooled from 80°C to 65°C in 10 minutes\nPaper cup: 80°C to 55°C in 10 minutes\nMetal cup: 80°C to 45°C in 10 minutes\n\nWhich cup kept the water warmest?",
+   "choices": [
+    "The paper cup",
+    "The metal cup",
+    "They all kept it equally warm",
+    "The foam cup"
+   ],
+   "answer": 3,
+   "rationale": "All three started at 80°C, so the one with the smallest drop kept the heat best. Foam dropped 15°C, paper 25°C and metal 35°C.",
+   "notes": [
+    "Paper cooled to 55°C, which is cooler than foam at 65°C.",
+    "Metal cooled the most, down to 45°C.",
+    "The final temperatures are different, so they were not equal.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-d-0029",
+   "skill": "science.method",
+   "diff": 4,
+   "stem": "Ana wants to find out if the mass of a toy car changes how far it rolls off a ramp. Which set of things should she keep the same?",
+   "choices": [
+    "The mass of the car and the ramp height",
+    "The distance rolled and the mass of the car",
+    "The ramp height, the ramp surface and the starting spot",
+    "The mass of the car only"
+   ],
+   "answer": 2,
+   "rationale": "Everything except the one tested variable should be controlled. The mass changes, the distance is measured, and the ramp setup stays the same.",
+   "notes": [
+    "The mass of the car is what she is changing, so it should differ.",
+    "The distance rolled is the result she measures, so it cannot be fixed.",
+    "",
+    "She must also keep the ramp and starting spot the same."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-d-0030",
+   "skill": "science.method",
+   "diff": 4,
+   "stem": "In an engineering challenge, a team must build a bridge from straws that holds 10 books. The bridge must use no more than 20 straws. Which part of the challenge is a constraint?",
+   "choices": [
+    "The bridge must hold 10 books",
+    "The bridge may use no more than 20 straws",
+    "The bridge is made of straws",
+    "The team should have fun"
+   ],
+   "answer": 1,
+   "rationale": "A criterion is what a design must do to succeed. A constraint is a limit, like how many materials you can use, how much time or how much money.",
+   "notes": [
+    "This is the goal, or criterion, that tells what success looks like.",
+    "",
+    "The material is part of the setup, but the limit on the amount is the constraint.",
+    "This is not a design requirement that can be tested."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-d-0031",
+   "skill": "science.method",
+   "diff": 4,
+   "stem": "Kai tests a paper airplane only once and it flies 5 meters. He says that design always flies 5 meters. What would make his conclusion more trustworthy?",
+   "choices": [
+    "Throwing it harder the next time",
+    "Ignoring the first test",
+    "Using only the best result",
+    "Testing it several times and finding the average"
+   ],
+   "answer": 3,
+   "rationale": "One trial can be affected by luck or small mistakes. Repeating a test several times gives more reliable data you can average.",
+   "notes": [
+    "Changing how hard it is thrown would change the test, not make it fairer.",
+    "The first test is data and should not be ignored.",
+    "Choosing only the best result would mislead; all trials count.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-d-0032",
+   "skill": "science.method",
+   "diff": 4,
+   "stem": "Four students each measure the width of a desk. They get 82 cm, 81 cm, 82 cm and 95 cm. Which measurement is most likely a mistake?",
+   "choices": [
+    "95 cm",
+    "81 cm",
+    "82 cm",
+    "All of them are equally likely mistakes"
+   ],
+   "answer": 0,
+   "rationale": "When most measurements agree and one is far away, the odd one out is the likely error. Check it by measuring again.",
+   "notes": [
+    "",
+    "81 cm is within 1 cm of the others, so it is probably fine.",
+    "82 cm appears twice and matches the others closely.",
+    "Three are very close to each other, while 95 is far from them."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-d-0033",
+   "skill": "science.method",
+   "diff": 4,
+   "stem": "Line graph in words: A plant's height was 2 cm in week 1, 5 cm in week 2, 9 cm in week 3 and 14 cm in week 4. Which statement best describes the graph?",
+   "choices": [
+    "The line goes down because the plant gets smaller",
+    "The line goes up, and the plant grows taller each week",
+    "The line is flat because the plant never changes",
+    "The line goes up and then down"
+   ],
+   "answer": 1,
+   "rationale": "Read the numbers in order. Each is bigger than the one before, so the line on the graph rises.",
+   "notes": [
+    "The numbers go up, so the plant gets taller.",
+    "",
+    "Heights change every week, so the line is not flat.",
+    "The heights keep increasing and never go down."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-d-0034",
+   "skill": "science.method",
+   "diff": 4,
+   "stem": "Which is the best example of a hypothesis?",
+   "choices": [
+    "Magnets pick up paper clips.",
+    "How many paper clips can a magnet lift?",
+    "The magnet picked up 6 paper clips.",
+    "If a magnet is heavier, then it will pick up more paper clips."
+   ],
+   "answer": 3,
+   "rationale": "A hypothesis proposes a possible answer you can test. It usually connects something that changes to something that results.",
+   "notes": [
+    "This is a statement of fact, not a testable if-then idea.",
+    "This is a question, not a hypothesis.",
+    "This reports a result; a hypothesis comes before the test.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-d-0035",
+   "skill": "science.method",
+   "diff": 4,
+   "stem": "Rosa uses a thermometer to measure water temperature. She reads 24°C, 24°C and 25°C in three trials. Which is the best way to report her result?",
+   "choices": [
+    "About 24°C",
+    "Exactly 30°C",
+    "Exactly 10°C",
+    "The temperature cannot be known"
+   ],
+   "answer": 0,
+   "rationale": "Repeated measures that are close together suggest a reliable result. Reporting a value near them is accurate and honest.",
+   "notes": [
+    "",
+    "This is far from all three readings.",
+    "This does not match any of her readings.",
+    "The readings are close, so the water temperature can be reported as about 24°C."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-d-0036",
+   "skill": "science.method",
+   "diff": 4,
+   "stem": "A team designs a lunch box to keep food cold. After testing, which step comes next in the engineering design process?",
+   "choices": [
+    "Declare that the design is perfect",
+    "Throw away the data",
+    "Improve the design using what the test showed",
+    "Never test it again"
+   ],
+   "answer": 2,
+   "rationale": "Engineers design, test, then improve and test again. Test results show weak points to fix.",
+   "notes": [
+    "Test results usually show something that could be better.",
+    "Data tell the team what to fix, so it should be used.",
+    "",
+    "Engineers test again after making changes."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-d-0037",
+   "skill": "science.method",
+   "diff": 4,
+   "stem": "A table shows how many seeds sprouted in 4 days:\n\nWindow: 9 of 10 sprouted\nShelf: 6 of 10 sprouted\nCloset: 2 of 10 sprouted\n\nWhich statement is supported by the data?",
+   "choices": [
+    "Seeds can only sprout in a closet",
+    "Light makes all seeds sprout at the same time",
+    "Window seeds were bigger",
+    "More seeds sprouted where there was more light"
+   ],
+   "answer": 3,
+   "rationale": "A conclusion must come from the data. The table shows sprouting counts that go up with more light, and nothing about size or timing.",
+   "notes": [
+    "Only 2 of 10 sprouted in the closet, the fewest.",
+    "The data do not give times, and the counts differ among places.",
+    "The table shows nothing about seed size.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-d-0038",
+   "skill": "science.method",
+   "diff": 4,
+   "stem": "Which tool and unit pair best fits measuring how much space a small rock takes up in water?",
+   "choices": [
+    "Graduated cylinder, milliliters",
+    "Ruler, centimeters",
+    "Balance, grams",
+    "Thermometer, degrees"
+   ],
+   "answer": 0,
+   "rationale": "Volume is how much space something takes up. Putting a rock in water in a graduated cylinder and noting the rise measures it in milliliters.",
+   "notes": [
+    "",
+    "A ruler gives length, and it cannot measure the space of an odd shape well.",
+    "A balance measures mass, not the space taken up.",
+    "A thermometer measures temperature."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-d-0039",
+   "skill": "science.method",
+   "diff": 4,
+   "stem": "Hana says her friend's science project proved that a new soap kills all germs after testing one soap on one day. What is wrong with Hana's claim?",
+   "choices": [
+    "Soap cannot kill germs",
+    "Projects should not be done at home",
+    "One test on one day is not enough to prove something for all germs",
+    "The soap should have been a different color"
+   ],
+   "answer": 2,
+   "rationale": "Strong claims need strong evidence from many tests. Scientists are careful with words like 'proved' and 'all'.",
+   "notes": [
+    "Soap can remove or kill some germs; that is not the problem with the claim.",
+    "Where the project is done is not the issue.",
+    "",
+    "Color has nothing to do with the claim."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-d-0040",
+   "skill": "science.method",
+   "diff": 5,
+   "stem": "Two students test paper helicopters. Ben drops a helicopter with large wings from 2 meters. Cleo drops a helicopter with small wings from 1 meter. Ben says his lasted longer because large wings are better. Why is this not a fair test?",
+   "choices": [
+    "The helicopters are made of paper",
+    "Both the wing size and the drop height are different",
+    "Ben used large wings",
+    "Cleo used a stopwatch"
+   ],
+   "answer": 1,
+   "rationale": "When two things change at once, you cannot tell which one caused the difference. A fair test changes only the wing size and keeps the drop height the same.",
+   "notes": [
+    "Paper is fine as long as both helicopters use the same kind.",
+    "",
+    "Large wings are fine to test, but only if nothing else changes.",
+    "A stopwatch is a good tool and is not the problem."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-d-0041",
+   "skill": "science.method",
+   "diff": 5,
+   "stem": "In summer, a town sees more ice cream sales and more sunburns on the same days. Which explanation is best?",
+   "choices": [
+    "Hot, sunny weather leads to both more ice cream sales and more sunburns",
+    "Eating ice cream causes sunburns",
+    "Sunburns make people buy ice cream",
+    "The two have nothing to do with each other"
+   ],
+   "answer": 0,
+   "rationale": "Two things can rise together without one causing the other. Here a third factor, sunny hot weather, explains both. This is correlation, not cause.",
+   "notes": [
+    "",
+    "The two happen together, but ice cream does not burn skin.",
+    "Sunburns are not what draws people to ice cream; the weather is a better link.",
+    "They are connected through a shared cause: the weather."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-d-0042",
+   "skill": "science.method",
+   "diff": 5,
+   "stem": "Which statement is a prediction about the result of a specific test?",
+   "choices": [
+    "Dark colors take in more light energy than light colors.",
+    "The water in the black cup was 31°C.",
+    "After 20 minutes in the sun, the water in the black cup will be warmer than the water in the white cup.",
+    "Black cups are more attractive than white cups."
+   ],
+   "answer": 2,
+   "rationale": "A prediction says what will happen in a particular test. A general explanation is a hypothesis, and a measured number is a result.",
+   "notes": [
+    "This is a general idea that explains why, not a prediction about one test.",
+    "This reports a measured result, so it is an observation.",
+    "",
+    "This is an opinion and cannot be tested."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-d-0043",
+   "skill": "science.method",
+   "diff": 5,
+   "stem": "Pedro rolls a marble down a ramp three times and measures how far it travels: 120 cm, 124 cm and 128 cm. What is the average distance?",
+   "choices": [
+    "120 cm",
+    "124 cm",
+    "128 cm",
+    "372 cm"
+   ],
+   "answer": 1,
+   "rationale": "To find the average, add the trials and divide by how many there are: (120 + 124 + 128) ÷ 3 = 372 ÷ 3 = 124 cm.",
+   "notes": [
+    "120 is only the first trial, not the average of all three.",
+    "",
+    "128 is the largest value, not the average.",
+    "372 is the sum of the three trials; the sum must be divided by 3."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-d-0044",
+   "skill": "science.method",
+   "diff": 5,
+   "stem": "A group tests soil by pouring 100 mL of water through each sample for one minute and measuring how much water drained out.\n\nSandy soil: 80 mL\nGarden soil: 50 mL\nClay soil: 20 mL\n\nWhich statement is supported by the data?",
+   "choices": [
+    "Clay soil is the best soil for growing plants",
+    "Garden soil is made of the most materials",
+    "Sandy soil holds the most water",
+    "Water drains through sandy soil faster than through clay soil"
+   ],
+   "answer": 3,
+   "rationale": "Only claim what the data show. The table shows how much water drained: 80 mL from sand versus 20 mL from clay.",
+   "notes": [
+    "The test measured only drainage, not plant growth.",
+    "Nothing in the data tells what the soils are made of.",
+    "Sandy soil let the most water through, so it kept the least.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-d-0045",
+   "skill": "science.method",
+   "diff": 5,
+   "stem": "A school club needs a shelf that holds at least 12 books and costs no more than $10 to build. Three designs were tested:\n\nDesign A: held 12 books, cost $9\nDesign B: held 15 books, cost $14\nDesign C: held 14 books, cost $8\n\nWhich designs meet both the criterion and the constraint?",
+   "choices": [
+    "Design B only",
+    "Designs A and B",
+    "Designs A and C",
+    "Designs B and C"
+   ],
+   "answer": 2,
+   "rationale": "A good design must meet every requirement. A holds 12 books for $9 and C holds 14 books for $8, so both pass; B goes over budget.",
+   "notes": [
+    "Design B holds the most books but costs $14, which is over the budget.",
+    "Design B costs more than $10, so it breaks the cost limit.",
+    "",
+    "Design B costs more than $10, so it does not meet the constraint."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-d-0046",
+   "skill": "science.method",
+   "diff": 5,
+   "stem": "Lena changes the length of a pendulum string and counts how many swings it makes in 10 seconds. What is the independent variable?",
+   "choices": [
+    "The number of swings",
+    "The length of the string",
+    "The 10-second time limit",
+    "The pendulum's mass"
+   ],
+   "answer": 1,
+   "rationale": "The independent variable is the one thing the scientist changes on purpose. Lena changes string length and observes the swings.",
+   "notes": [
+    "This is what she counts as the result, so it is the dependent variable.",
+    "",
+    "The time is kept the same for every trial, so it is controlled.",
+    "Mass should stay the same; it is not the thing she changes here."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-d-0047",
+   "skill": "science.method",
+   "diff": 5,
+   "stem": "Before putting a rock in a graduated cylinder, the water level is at 35 mL. After the rock is added and fully covered, the level is at 47 mL. What is the volume of the rock?",
+   "choices": [
+    "35 mL",
+    "47 mL",
+    "82 mL",
+    "12 mL"
+   ],
+   "answer": 3,
+   "rationale": "The rise in water level equals the rock's volume. Subtract the starting level from the final level: 47 − 35 = 12 mL.",
+   "notes": [
+    "35 mL is the starting water level, not the rock's volume.",
+    "47 mL is the final level for the water plus the rock.",
+    "This adds the two readings together; the rock's volume is the difference.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-d-0048",
+   "skill": "science.method",
+   "diff": 5,
+   "stem": "An empty cup has a mass of 20 g. When Omar fills it with sand, the balance shows 85 g. What is the mass of just the sand?",
+   "choices": [
+    "65 g",
+    "105 g",
+    "85 g",
+    "20 g"
+   ],
+   "answer": 0,
+   "rationale": "To find the mass of the contents, subtract the cup's mass from the total: 85 − 20 = 65 g.",
+   "notes": [
+    "",
+    "This adds 20 and 85, but the 85 g already includes the cup.",
+    "85 g includes the cup, so the sand alone is less.",
+    "20 g is the mass of the empty cup, not the sand."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-d-0049",
+   "skill": "science.method",
+   "diff": 5,
+   "stem": "Yuki wants to know if classical music helps bean plants grow. She plays music for one group of plants. What is the best control group?",
+   "choices": [
+    "Bean plants given more water and no music",
+    "Bean plants kept in the same place and cared for the same way, but with no music",
+    "A different type of plant with music",
+    "Bean plants placed in the dark with no music"
+   ],
+   "answer": 1,
+   "rationale": "A control group is treated exactly like the test group except for the one thing being tested, here music.",
+   "notes": [
+    "The extra water changes a second variable, so the comparison is not fair.",
+    "",
+    "The control must not get the tested music, and the plant type should match.",
+    "Light would be a second change, so you could not tell what caused any difference."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-d-0050",
+   "skill": "science.method",
+   "diff": 5,
+   "stem": "Which description shows how a scientist could reduce measurement error when finding the length of a table?",
+   "choices": [
+    "Measure it once and round up",
+    "Guess the length by looking at it",
+    "Ask one friend to guess and use their number",
+    "Measure it several times and use the average"
+   ],
+   "answer": 3,
+   "rationale": "Repeated measurements with a proper tool, then averaged, give a more dependable value than one reading.",
+   "notes": [
+    "One measurement gives no check, and rounding up adds a bias.",
+    "Eyeballing is less accurate than a measuring tool.",
+    "A guess is not a measurement.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-d-0051",
+   "skill": "science.method",
+   "diff": 5,
+   "stem": "A student records the temperature of cooling soup every 5 minutes: 90°C, 74°C, 62°C, 53°C. What happens to the temperature as time passes?",
+   "choices": [
+    "It drops, but by smaller amounts each time",
+    "It rises steadily",
+    "It drops by the same amount each time",
+    "It stays about the same"
+   ],
+   "answer": 0,
+   "rationale": "Look at the differences between readings: 90−74 = 16, 74−62 = 12, 62−53 = 9. The drops get smaller as the soup nears room temperature.",
+   "notes": [
+    "",
+    "The numbers decrease, not rise.",
+    "The drops are 16, 12 and 9 degrees, which are not equal.",
+    "The temperature falls from 90°C to 53°C."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-d-0052",
+   "skill": "science.method",
+   "diff": 5,
+   "stem": "A map of the school shows the gym as a small rectangle. A map is a model. Which is a limit of this model?",
+   "choices": [
+    "It shows where rooms are",
+    "It is smaller than the real school",
+    "It cannot show every detail of the real building",
+    "It helps visitors find the gym"
+   ],
+   "answer": 2,
+   "rationale": "Every model leaves out some details. Knowing what a model leaves out helps you decide how far to trust it.",
+   "notes": [
+    "This is a strength of the model, not a limit.",
+    "Being smaller is how a model works, and it helps people carry and use it.",
+    "",
+    "This is what it is good for, not a limit."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-d-0053",
+   "skill": "science.method",
+   "diff": 6,
+   "stem": "A student measures 1,500 mL of water for an experiment. How many liters is this?",
+   "choices": [
+    "15 L",
+    "150 L",
+    "0.15 L",
+    "1.5 L"
+   ],
+   "answer": 3,
+   "rationale": "There are 1,000 milliliters in 1 liter. 1,500 ÷ 1,000 = 1.5 L.",
+   "notes": [
+    "1 L is 1,000 mL, so 1,500 mL is just over one liter, not 15.",
+    "This is far too large; 1,500 mL is about a large soda bottle.",
+    "0.15 L would be only 150 mL.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-d-0054",
+   "skill": "science.method",
+   "diff": 6,
+   "stem": "Dara tests two kinds of sneakers to see which grips better. She tests the blue pair on a dry gym floor on Monday and the red pair on a wet sidewalk on Tuesday. Why can't she tell which sneaker grips better?",
+   "choices": [
+    "The shoes, the surface and the wetness all changed together",
+    "Two kinds of sneakers cannot be compared",
+    "She tested on Monday and Tuesday",
+    "The sneakers have different colors"
+   ],
+   "answer": 0,
+   "rationale": "When several factors change at once, they are confounded. To compare shoes fairly, test both on the same surface under the same conditions.",
+   "notes": [
+    "",
+    "They can be compared when the test is fair and only the shoe changes.",
+    "Different days are not the main problem; the surface and wetness differ.",
+    "Color is not the issue; the surface and wetness are."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-d-0055",
+   "skill": "science.method",
+   "diff": 6,
+   "stem": "A town notices that streets with more fire trucks parked nearby have more fire damage. A student says fire trucks cause fire damage. What is the best response?",
+   "choices": [
+    "The student is right because the two go together",
+    "Fire trucks should be removed to reduce damage",
+    "Big fires bring more fire trucks, so the damage may be causing the trucks to be there",
+    "The data show nothing at all"
+   ],
+   "answer": 2,
+   "rationale": "A link between two things does not show which one causes the other. Sometimes the arrow runs the other way: more damage brings more trucks.",
+   "notes": [
+    "Going together does not prove one causes the other.",
+    "This ignores that trucks arrive in response to fires.",
+    "",
+    "The data show a relationship; it is the cause that is misread."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-d-0056",
+   "skill": "science.method",
+   "diff": 6,
+   "stem": "A class tests how high different balls bounce. Their readings for one ball in five drops are: 42 cm, 40 cm, 41 cm, 15 cm, 43 cm. Which is the best way to handle the 15 cm reading?",
+   "choices": [
+    "Delete it without thinking about it",
+    "Check whether a mistake happened in that trial and repeat it",
+    "Make it the main result",
+    "Change it to 42 to match the others"
+   ],
+   "answer": 1,
+   "rationale": "An outlier could be a mistake, so investigate and repeat the trial. Never change numbers to fit what you expect.",
+   "notes": [
+    "Scientists don't throw out data without a reason.",
+    "",
+    "One odd value should not outweigh four similar ones.",
+    "Changing data is dishonest; you must measure again."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-d-0057",
+   "skill": "science.method",
+   "diff": 6,
+   "stem": "Which tool gives the most precise measurement of the length of a bean?",
+   "choices": [
+    "A ruler marked in millimeters",
+    "A ruler marked only in whole centimeters",
+    "A meter stick marked every 10 cm",
+    "Your hand span"
+   ],
+   "answer": 0,
+   "rationale": "More precise tools have smaller markings. A millimeter ruler lets you tell lengths that differ by tiny amounts.",
+   "notes": [
+    "",
+    "It can only tell you the nearest centimeter, which is a rough value for a bean.",
+    "This is much too coarse for a small bean.",
+    "A hand span is not a standard unit."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-d-0058",
+   "skill": "science.method",
+   "diff": 6,
+   "stem": "Teo tests a new plant food on only 2 plants and finds both grew taller than 2 plants without it. What would make his result more convincing?",
+   "choices": [
+    "Telling more people about the result",
+    "Using only the tallest plants",
+    "Testing many more plants in each group",
+    "Using different plant foods in each pot"
+   ],
+   "answer": 2,
+   "rationale": "A larger sample makes results more dependable because luck matters less. Two plants might just differ by chance.",
+   "notes": [
+    "Telling people does not change the quality of the evidence.",
+    "Choosing only the tallest plants would bias the test.",
+    "",
+    "This would add more changing variables."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-d-0059",
+   "skill": "science.method",
+   "diff": 6,
+   "stem": "A plant's height was recorded each week:\n\nWeek 1: 4 cm\nWeek 2: 7 cm\nWeek 3: 10 cm\n\nIf the pattern continues, what height is the plant predicted to be in week 6?",
+   "choices": [
+    "16 cm",
+    "19 cm",
+    "22 cm",
+    "18 cm"
+   ],
+   "answer": 1,
+   "rationale": "The plant grows 3 cm per week. From week 3 (10 cm), going 3 more weeks adds 3 × 3 = 9 cm, so 19 cm. A pattern lets you make a prediction.",
+   "notes": [
+    "This is the height for week 5, not week 6.",
+    "",
+    "This adds one extra week of growth.",
+    "This miscounts the weeks; 3 more weeks add 9 cm to week 3."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-d-0060",
+   "skill": "science.method",
+   "diff": 6,
+   "stem": "A principal wants to know what sports students like. She asks only members of the soccer team. Why might her results be misleading?",
+   "choices": [
+    "Soccer is not a sport",
+    "She asked too many students",
+    "Students never have favorite sports",
+    "The group asked is not a fair sample of all students"
+   ],
+   "answer": 3,
+   "rationale": "A sample should represent the whole group. Asking only soccer players will probably over-count soccer.",
+   "notes": [
+    "Soccer is a sport; the problem is who was asked.",
+    "Too many is not the issue; they are the wrong group.",
+    "Students often do have favorites.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-d-0061",
+   "skill": "science.method",
+   "diff": 6,
+   "stem": "In a yard, you see small paw prints in mud leading to a bowl of cat food, which is now empty. Which statement is an inference rather than an observation?",
+   "choices": [
+    "There are small paw prints in the mud",
+    "The bowl is empty",
+    "A cat came to the bowl and ate the food",
+    "The prints lead to the bowl"
+   ],
+   "answer": 2,
+   "rationale": "An inference is a conclusion based on observations plus what you know. Seeing prints and an empty bowl leads you to infer a cat ate the food, though you did not see it.",
+   "notes": [
+    "You can see prints, so this is an observation.",
+    "You can see this directly, so it is an observation.",
+    "",
+    "This is what you can see, so it is an observation."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-d-0062",
+   "skill": "science.method",
+   "diff": 6,
+   "stem": "Four bridge designs were tested for the load they held before breaking.\n\nFlat paper: 2 books\nFolded paper in accordion pleats: 5 books\nPaper tube: 6 books\nPaper with triangle supports: 9 books\n\nA team wants a bridge that holds at least 8 books. Which design should they improve first?",
+   "choices": [
+    "Flat paper because it is the simplest",
+    "The paper with triangle supports, by building on its design",
+    "Folded paper because it is second best",
+    "The paper tube because it is the cheapest"
+   ],
+   "answer": 1,
+   "rationale": "Engineers build on the design that meets the goal best. Only the triangle design reached 8 books or more, so it is the one to refine.",
+   "notes": [
+    "Flat paper held only 2 books, far from the goal.",
+    "",
+    "It held only 5 books, below the goal and below triangle supports.",
+    "The data do not mention cost, and it held only 6 books."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-d-0063",
+   "skill": "science.method",
+   "diff": 6,
+   "stem": "Water temperature was measured every minute while it heated: 20°C, 28°C, 36°C, 44°C, 52°C. How fast does it warm?",
+   "choices": [
+    "4°C every minute",
+    "52°C every minute",
+    "12°C every minute",
+    "8°C every minute"
+   ],
+   "answer": 3,
+   "rationale": "Subtract neighboring readings: 28 − 20 = 8, 36 − 28 = 8, and so on. A steady change is a pattern called a constant rate.",
+   "notes": [
+    "This is half the actual change between readings.",
+    "This is the last reading, not the rate.",
+    "The change is 8, not 12.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-d-0064",
+   "skill": "science.method",
+   "diff": 6,
+   "stem": "Kim's teacher says her hypothesis was not supported by the data. What should Kim do?",
+   "choices": [
+    "Report the results honestly and think about a new explanation to test",
+    "Change her data to match her hypothesis",
+    "Stop doing science",
+    "Hide the results"
+   ],
+   "answer": 0,
+   "rationale": "A hypothesis that is not supported is still useful. Scientists report honestly and revise their ideas.",
+   "notes": [
+    "",
+    "Changing data is dishonest and destroys the value of the experiment.",
+    "Unexpected results help scientists learn.",
+    "Scientists share all results, including surprises."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-d-0065",
+   "skill": "science.method",
+   "diff": 6,
+   "stem": "A graph of speed versus time shows a straight horizontal line at 5 meters per second from 0 to 10 seconds. What does it show?",
+   "choices": [
+    "The object sped up the entire time",
+    "The object moved at a steady speed",
+    "The object stopped for 10 seconds",
+    "The object slowed down"
+   ],
+   "answer": 1,
+   "rationale": "A flat line means the value did not change. Here the speed stayed at 5 meters per second.",
+   "notes": [
+    "If it sped up, the line would slope upward.",
+    "",
+    "If it were stopped, the line would sit at 0.",
+    "If it slowed, the line would slope downward."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-d-0066",
+   "skill": "science.method",
+   "diff": 6,
+   "stem": "A student compares the heights of 3 plants given different light. Plant 1 got 2 hours of light and grew 3 cm. Plant 2 got 4 hours and grew 6 cm. Plant 3 got 6 hours and grew 9 cm. What is the best conclusion?",
+   "choices": [
+    "Light has no effect on plants",
+    "All plants grow 3 cm for every hour of light",
+    "Plant 3 is a better plant than the others",
+    "More light led to more growth in these plants"
+   ],
+   "answer": 3,
+   "rationale": "State only what the data support: in this test, more light came with more growth. Do not overstate it for all plants or all amounts.",
+   "notes": [
+    "The growth increases as light increases.",
+    "The data show growth per 2 hours, and only for these three plants.",
+    "The data compare the light each got, so nothing says Plant 3 is better.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-d-0067",
+   "skill": "science.method",
+   "diff": 7,
+   "stem": "Scale A shows 50 g, 50 g and 51 g for a block that has a true mass of 50 g. Scale B shows 55 g, 55 g and 55 g for the same block. Which statement is correct?",
+   "choices": [
+    "Scale A is more accurate, and Scale B is more precise but not accurate",
+    "Scale B is more accurate because its numbers match",
+    "Both scales are equally accurate",
+    "Scale A is neither accurate nor precise"
+   ],
+   "answer": 0,
+   "rationale": "Accuracy means close to the true value. Precision means close to each other. Scale B repeats 55 g, but that is 5 g too high.",
+   "notes": [
+    "",
+    "Matching each other is precision; accuracy means being close to the true value.",
+    "Scale A is much closer to the true mass.",
+    "Scale A's readings are close to the true value and to each other."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-d-0068",
+   "skill": "science.method",
+   "diff": 7,
+   "stem": "Nora tests which of three paper towels holds the most water. She tests each towel once. A friend suggests testing each towel five times. What is the main advantage?",
+   "choices": [
+    "She will prove her first guess was right",
+    "The towels will hold more water",
+    "She can see whether the result is consistent and reduce the effect of chance",
+    "She will not need to record any data"
+   ],
+   "answer": 2,
+   "rationale": "Repeated trials show whether a result keeps happening or was a fluke. Averaging them gives a more trustworthy number.",
+   "notes": [
+    "More trials do not guarantee a particular result.",
+    "Repeating the test does not change how much a towel holds.",
+    "",
+    "She needs to record more data, not less."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-d-0069",
+   "skill": "science.method",
+   "diff": 7,
+   "stem": "A student wants to show how a pond's temperature changes during a day and how three different ponds compare at noon. Which graph pairing fits best?",
+   "choices": [
+    "A bar graph for the change during the day, and a line graph for the three ponds",
+    "A bar graph for both",
+    "A line graph for both",
+    "A line graph for the change during the day, and a bar graph for comparing the three ponds"
+   ],
+   "answer": 3,
+   "rationale": "Use a line graph to show how something changes over time. Use a bar graph to compare separate categories.",
+   "notes": [
+    "A line graph shows change over time, and a bar graph compares separate groups.",
+    "A bar graph is not best for showing a continuous change over a day.",
+    "The three ponds are separate categories, which are better compared with bars.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-d-0070",
+   "skill": "science.method",
+   "diff": 7,
+   "stem": "Students who sleep 9 hours or more tend to earn higher scores on science quizzes. A student says sleeping longer causes high scores. Which would be the strongest way to test whether sleep causes the effect?",
+   "choices": [
+    "Have a group of students change their sleep time while keeping other things the same, and compare quiz scores",
+    "Ask more students how long they sleep",
+    "Compare quiz scores of two classes only",
+    "Check whether students who sleep more like science"
+   ],
+   "answer": 0,
+   "rationale": "To test a cause, change one factor on purpose and keep other things the same. Just noticing a pattern is correlation.",
+   "notes": [
+    "",
+    "This gathers more correlation, not a test of cause.",
+    "Classes differ in many ways, so it does not isolate sleep.",
+    "This studies a possible third factor, not whether sleep causes better scores."
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-d-0071",
+   "skill": "science.method",
+   "diff": 7,
+   "stem": "A student tests how the temperature of water affects how fast a tablet dissolves. She uses water at 10°C, 30°C and 50°C but uses a whole tablet in the cold water, half a tablet in the warm water and a crushed tablet in the hot water. What is the problem?",
+   "choices": [
+    "Water should never be heated",
+    "Three temperatures are too many",
+    "The tablet's size and form also changed, so the results can't be linked to temperature alone",
+    "Tablets cannot dissolve in water"
+   ],
+   "answer": 2,
+   "rationale": "Only the independent variable (temperature) should change. Using a different tablet form each time adds extra variables that confuse the result.",
+   "notes": [
+    "Heating water is fine when done safely.",
+    "Three temperatures are fine; the other changes are the problem.",
+    "",
+    "Tablets dissolve in water, which is what the test is about."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-d-0072",
+   "skill": "science.method",
+   "diff": 7,
+   "stem": "A graph of the distance a toy car travels shows these points: 1 second: 2 m, 2 seconds: 4 m, 3 seconds: 6 m, 4 seconds: 8 m. A student predicts where the car will be at 10 seconds. Which is the most reasonable prediction?",
+   "choices": [
+    "About 12 m",
+    "About 20 m, if the car keeps going at the same steady rate",
+    "Exactly 20 m no matter what",
+    "About 10 m"
+   ],
+   "answer": 1,
+   "rationale": "The car travels 2 m each second, so 10 seconds would give 20 m. But predictions beyond the data assume the pattern continues, which is why 'if' matters.",
+   "notes": [
+    "This only continues part of the pattern, not 10 seconds.",
+    "",
+    "The car might speed up, slow down or stop, so the prediction depends on the pattern continuing.",
+    "This is the number of seconds, not the distance."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-d-0073",
+   "skill": "science.method",
+   "diff": 7,
+   "stem": "Two designs for a solar oven were tested. Oven X reached 90°C and cost $12. Oven Y reached 80°C and cost $5. The team's goal is the best temperature, but they only have $8. Which statement fits the situation?",
+   "choices": [
+    "Oven Y is the only one that meets the budget limit, so the team may choose Y or improve it",
+    "Oven X should be chosen because it is hotter, no matter the cost",
+    "Neither oven can be used",
+    "Oven Y is hotter, so it is better"
+   ],
+   "answer": 0,
+   "rationale": "A design has to meet its constraints, such as a budget. X is hotter but costs $12, so only Y is allowed; engineers then improve Y within the limit.",
+   "notes": [
+    "",
+    "Cost is a constraint, and X costs more than the budget.",
+    "Oven Y meets the budget, so it can be used.",
+    "Oven X reached the higher temperature."
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-d-0074",
+   "skill": "science.method",
+   "diff": 7,
+   "stem": "In a test, students found that 8 out of 10 seeds in a damp paper towel sprouted, and 3 out of 10 seeds in a dry paper towel sprouted. Which statement is best supported?",
+   "choices": [
+    "Seeds will never sprout without water",
+    "Every seed in a damp towel will sprout",
+    "In this test, the seeds in the damp towel sprouted more often than those in the dry towel",
+    "Damp towels make bigger plants"
+   ],
+   "answer": 2,
+   "rationale": "A good conclusion matches what was measured and uses careful words such as 'in this test'. Do not claim more than the data show.",
+   "notes": [
+    "Three seeds sprouted in the dry towel, so the claim is too strong.",
+    "Only 8 of 10 sprouted, not all.",
+    "",
+    "The test measured sprouting, not size."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-d-0075",
+   "skill": "science.method",
+   "diff": 7,
+   "stem": "A student claims, \"My experiment shows plants grow best in blue light.\" She grew one plant in blue light and one plant in red light. Which concern is the most important?",
+   "choices": [
+    "Blue light is not a real color of light",
+    "She tested only one plant per color, so the difference could be chance",
+    "She used two colors instead of ten",
+    "She measured plant height"
+   ],
+   "answer": 1,
+   "rationale": "One plant per group does not rule out chance. Individual plants vary, so scientists use many plants in each group.",
+   "notes": [
+    "Blue light is real.",
+    "",
+    "Two colors are fine for a comparison; the number of plants is the bigger issue.",
+    "Measuring height is a fine way to measure growth."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-d-0076",
+   "skill": "science.method",
+   "diff": 7,
+   "stem": "A student measures the length of her desk with a ruler that is 30 cm long. She marks the end of the ruler on the desk, moves it, and repeats until she reaches the edge. Which is the most likely source of error?",
+   "choices": [
+    "The desk getting longer",
+    "The unit of measurement being centimeters",
+    "The ruler being 30 cm long",
+    "Small gaps or overlaps each time she moves the ruler"
+   ],
+   "answer": 3,
+   "rationale": "Each time you reposition a short ruler, a small gap or overlap can add up. Using a longer tape measure reduces that error.",
+   "notes": [
+    "The desk does not change length while she measures.",
+    "Centimeters are a good unit; the problem is how she moves the ruler.",
+    "A short ruler can be used well; the trouble is how it is moved along the desk.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-d-0077",
+   "skill": "science.method",
+   "diff": 7,
+   "stem": "A rocket made of a plastic bottle launches higher when more water is inside, up to a point. After that, the height drops. A student graphs height versus water amount. What shape is the graph most likely to be?",
+   "choices": [
+    "A straight line that keeps rising",
+    "A flat line",
+    "Rising at first, then reaching a peak and falling",
+    "A straight line that keeps falling"
+   ],
+   "answer": 2,
+   "rationale": "Not every pattern is a straight line. Some results rise to a best amount and then drop. Plotting many values reveals this.",
+   "notes": [
+    "This fits only the early part of the data.",
+    "The height changes with water, so it is not flat.",
+    "",
+    "The height first increases."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-d-0078",
+   "skill": "science.method",
+   "diff": 7,
+   "stem": "Two groups of students tested which brand of battery lasts longer in a flashlight. Group 1 found Brand A lasted 12 hours and Brand B lasted 9 hours. Group 2 found Brand A lasted 11 hours and Brand B lasted 10 hours. What can the class conclude?",
+   "choices": [
+    "Brand B lasted longer in one test",
+    "Brand A lasted longer in both tests, which gives more support for the claim",
+    "The two groups disagree, so the test is useless",
+    "Brand A will last 12 hours in every flashlight"
+   ],
+   "answer": 1,
+   "rationale": "When different groups get results that agree, the claim is stronger. But the conclusion should stay limited to the conditions tested.",
+   "notes": [
+    "Brand A lasted longer in both groups.",
+    "",
+    "Their numbers differ slightly but agree on which brand lasted longer.",
+    "The data cover only these tests, so this claim is too strong."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-d-0079",
+   "skill": "science.method",
+   "diff": 7,
+   "stem": "A student wants to test whether a magnet's strength depends on the number of times a nail is wrapped with wire when connected to a battery. She tests with 5, 10 and 15 wraps, and counts the paper clips each can pick up. Which choice lists all variables correctly?",
+   "choices": [
+    "Independent: paper clips picked up; dependent: number of wraps; controlled: the nail, battery and wire",
+    "Independent: number of wraps; dependent: the battery; controlled: paper clips",
+    "Independent: the nail; dependent: number of wraps; controlled: paper clips",
+    "Independent: number of wraps; dependent: paper clips picked up; controlled: the nail, battery and wire"
+   ],
+   "answer": 3,
+   "rationale": "Independent means what you change on purpose. Dependent means what you measure. Controlled means what you keep the same.",
+   "notes": [
+    "These two are reversed: she changes wraps and measures clips.",
+    "The battery stays the same, and paper clips are what she counts.",
+    "The nail stays the same, and she changes the wraps.",
+    ""
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-d-0080",
+   "skill": "science.method",
+   "diff": 7,
+   "stem": "Frogs in a pond are counted each spring for four years: 40, 38, 25, 12. The pond was near a new factory built in year 3. A student says the factory caused the drop. What is the best evaluation?",
+   "choices": [
+    "The timing is a clue, but more evidence is needed to show the factory caused it",
+    "The factory definitely caused it because the time matches",
+    "The factory could not have caused it",
+    "Frogs always decrease over time"
+   ],
+   "answer": 0,
+   "rationale": "A pattern that matches in time suggests a cause but does not prove it. Other things (weather, disease, food) might also have changed. Further tests are needed.",
+   "notes": [
+    "",
+    "Timing alone does not prove cause.",
+    "The timing is a clue, so it cannot be ruled out.",
+    "The counts were stable before the drop, so this is not shown."
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-d-0081",
+   "skill": "science.method",
+   "diff": 8,
+   "stem": "A class grew bean plants under four conditions and recorded the average growth after two weeks.\n\nGroup A: full sun, no fertilizer: 10 cm\nGroup B: full sun, fertilizer: 15 cm\nGroup C: shade, no fertilizer: 4 cm\nGroup D: shade, fertilizer: 6 cm\n\nWhich conclusion is best supported?",
+   "choices": [
+    "Fertilizer made a bigger difference than light",
+    "In this test, light made a bigger difference to growth than fertilizer did",
+    "Fertilizer has no effect on plants",
+    "Shade is better for bean plants"
+   ],
+   "answer": 1,
+   "rationale": "Compare effects within pairs. Fertilizer adds 5 cm (A to B) and 2 cm (C to D). Sun versus shade adds 6 cm (C to A) and 9 cm (D to B). Light changed growth more.",
+   "notes": [
+    "Fertilizer added about 2 to 5 cm, while moving from shade to sun added about 6 to 9 cm.",
+    "",
+    "Both fertilized groups grew more than their unfertilized partners.",
+    "The shade groups grew the least."
+   ],
+   "time": 75
+  },
+  {
+   "id": "science-d-0082",
+   "skill": "science.method",
+   "diff": 8,
+   "stem": "A student's hypothesis is: \"Heavier balls fall faster than lighter balls of the same size.\" She drops a heavy ball and a light ball of the same size from the same height at the same moment. Which result would NOT support her hypothesis?",
+   "choices": [
+    "The heavy ball hits the ground first",
+    "The heavy ball hits the ground first in every one of 10 drops",
+    "The light ball is slower in five out of five drops",
+    "Both balls hit the ground at the same time"
+   ],
+   "answer": 3,
+   "rationale": "A good test can show an idea is wrong. If the two balls land together, the data do not support a weight effect for these balls.",
+   "notes": [
+    "This is what her hypothesis expects, so it supports her idea.",
+    "This would strongly support the hypothesis.",
+    "This also fits her hypothesis.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-d-0083",
+   "skill": "science.method",
+   "diff": 8,
+   "stem": "A bag holds 2.4 kg of soil. A student scoops out 650 g. How many grams of soil remain in the bag?",
+   "choices": [
+    "1,750 g",
+    "1,850 g",
+    "1,790 g",
+    "2,400 g"
+   ],
+   "answer": 0,
+   "rationale": "First change kilograms to grams: 2.4 kg = 2,400 g. Then subtract: 2,400 − 650 = 1,750 g. Always use the same unit before computing.",
+   "notes": [
+    "",
+    "2,400 − 650 is 1,750; 1,850 comes from a subtracting error.",
+    "This mixes up how to subtract 650 from 2,400.",
+    "This is the starting amount; some has been removed."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-d-0084",
+   "skill": "science.method",
+   "diff": 8,
+   "stem": "A teacher uses a cup of water and a cup of sand, each starting at a different temperature, and warms them under a lamp.\n\nCup of water: 15°C to 27°C\nCup of sand: 20°C to 35°C\n\nWhich statement is correct?",
+   "choices": [
+    "The water warmed up more because it started colder",
+    "Both warmed by the same amount",
+    "The sand warmed up more, by 15°C compared with 12°C for the water",
+    "The sand warmed up by 35°C"
+   ],
+   "answer": 2,
+   "rationale": "Compare the change, not the final reading: 35 − 20 = 15°C for sand and 27 − 15 = 12°C for water.",
+   "notes": [
+    "The change for water is 12°C, which is less than sand's 15°C.",
+    "The changes are 12°C and 15°C, which differ.",
+    "",
+    "35°C is its final temperature, not the change."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-d-0085",
+   "skill": "science.method",
+   "diff": 8,
+   "stem": "Plant A and Plant B were measured each week. Week 1: A 5 cm, B 3 cm. Week 2: A 8 cm, B 7 cm. Week 3: A 11 cm, B 11 cm. Week 4: A 14 cm, B 15 cm. Which statement is true?",
+   "choices": [
+    "Plant A was taller in every week",
+    "Plant B grew more slowly than A throughout",
+    "The plants were never the same height",
+    "Plant B started shorter but was taller by week 4"
+   ],
+   "answer": 3,
+   "rationale": "Read the table week by week. Each week, A grows 3 cm and B grows 4 cm, so B catches up in week 3 and passes A by week 4.",
+   "notes": [
+    "In week 4, B was taller, and they tied in week 3.",
+    "B grew 4 cm per week and A grew 3 cm per week, so B grew faster.",
+    "They were both 11 cm in week 3.",
+    ""
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-d-0086",
+   "skill": "science.method",
+   "diff": 8,
+   "stem": "Group X measured the length of a table in five trials: 100, 100, 101, 100, 100 cm. Group Y measured the same table: 90, 110, 95, 105, 100 cm. Both groups' averages are about 100 cm. Which statement is correct?",
+   "choices": [
+    "Group X's measurements were more consistent",
+    "Group Y's measurements were more consistent",
+    "The groups were equally consistent because their averages match",
+    "Group X's table must be longer"
+   ],
+   "answer": 0,
+   "rationale": "Averages can hide how spread out the data are. Group X's trials are all within 1 cm of each other; Group Y's differ by up to 20 cm.",
+   "notes": [
+    "",
+    "Group Y's numbers are spread widely between 90 and 110.",
+    "The averages match, but the spread of the numbers differs.",
+    "Both averages are about 100 cm, so the table is the same length."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-d-0087",
+   "skill": "science.method",
+   "diff": 8,
+   "stem": "Three bike-helmet designs were scored from 1 (poor) to 5 (excellent) on strength and cost. Strength counts double.\n\nDesign 1: strength 5, cost score 2\nDesign 2: strength 3, cost score 5\nDesign 3: strength 4, cost score 3\n\nWhich design gets the highest total?",
+   "choices": [
+    "Design 2",
+    "Design 3",
+    "Design 1",
+    "Designs 2 and 3 tie for first"
+   ],
+   "answer": 2,
+   "rationale": "Double the strength score, then add the cost score. Design 1: 5×2 + 2 = 12. Design 2: 3×2 + 5 = 11. Design 3: 4×2 + 3 = 11.",
+   "notes": [
+    "Design 2's total is 3×2 + 5 = 11, which is less than Design 1's 12.",
+    "Design 3's total is 4×2 + 3 = 11, which is less than Design 1's 12.",
+    "",
+    "They tie at 11, but Design 1 has 12."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-d-0088",
+   "skill": "science.method",
+   "diff": 8,
+   "stem": "A scientist who measures the height of bean plants knows which plants got the special plant food. Why might it be better for a helper who does not know the groups to take the measurements?",
+   "choices": [
+    "The helper has better rulers",
+    "The scientist's hopes might change how carefully or how generously they read the measurements",
+    "Special plant food makes plants hard to measure",
+    "Measurements do not matter when the groups are known"
+   ],
+   "answer": 1,
+   "rationale": "People can unintentionally let their expectations affect how they read results. Not knowing which group is which helps keep the data fair.",
+   "notes": [
+    "Both could use the same rulers, so tools are not the reason.",
+    "",
+    "Plant food has no effect on how a ruler works.",
+    "Measurements matter in every case, which is why bias must be avoided."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-d-0089",
+   "skill": "science.method",
+   "diff": 8,
+   "stem": "In a ramp test, a car rolled 40 cm when the ramp was 10 cm high and 80 cm when the ramp was 20 cm high. If the pattern is steady, about how far would the car roll from a ramp 15 cm high?",
+   "choices": [
+    "About 60 cm",
+    "About 45 cm",
+    "About 120 cm",
+    "About 30 cm"
+   ],
+   "answer": 0,
+   "rationale": "A 15 cm ramp is halfway between 10 cm and 20 cm. Estimating between measured values gives a number halfway between 40 and 80, or 60 cm.",
+   "notes": [
+    "",
+    "This is just above the 10 cm result and too low for a ramp halfway between.",
+    "This would match a 30 cm ramp.",
+    "This is less than the result for the 10 cm ramp."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-d-0090",
+   "skill": "science.method",
+   "diff": 8,
+   "stem": "A student models the Moon's phases with a lamp, a foam ball held at arm's length and her own head. Which is a limitation of this model?",
+   "choices": [
+    "The lamp cannot make light",
+    "The ball cannot reflect any light",
+    "The sizes and distances are not close to the real ones",
+    "Her head cannot represent Earth"
+   ],
+   "answer": 2,
+   "rationale": "Models show how something works but cannot match the real thing in every way. Here, the real Sun and Moon are far larger and farther away than a lamp and a ball.",
+   "notes": [
+    "The lamp does make light, which is the reason it is used.",
+    "A foam ball reflects light, which is how phases show up.",
+    "",
+    "Her head standing for Earth is a useful part of the model."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-d-0091",
+   "skill": "science.method",
+   "diff": 8,
+   "stem": "A leaky faucet drips 12 mL of water in 4 minutes at a steady rate. How long will it take to collect 45 mL?",
+   "choices": [
+    "12 minutes",
+    "15 minutes",
+    "45 minutes",
+    "11 minutes"
+   ],
+   "answer": 1,
+   "rationale": "The rate is 12 ÷ 4 = 3 mL per minute. Then 45 ÷ 3 = 15 minutes.",
+   "notes": [
+    "This uses the first volume rather than finding the rate of 3 mL per minute.",
+    "",
+    "This treats each mL as taking a minute, but the rate is 3 mL per minute.",
+    "This results from dividing by the wrong number."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-d-0092",
+   "skill": "science.method",
+   "diff": 8,
+   "stem": "A scale shows 3 g when nothing is on it. A student places a rock on it and reads 48 g. What is the best estimate of the rock's actual mass?",
+   "choices": [
+    "48 g",
+    "51 g",
+    "3 g",
+    "45 g"
+   ],
+   "answer": 3,
+   "rationale": "A scale that reads 3 g with nothing on it adds 3 g to every reading. Correct for the error by subtracting: 48 − 3 = 45 g.",
+   "notes": [
+    "This ignores the scale's error.",
+    "The scale reads too high, so the actual mass is lower than 48, not higher.",
+    "This is the scale's error, not the rock's mass.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-d-0093",
+   "skill": "science.method",
+   "diff": 8,
+   "stem": "Which experiment is the best test of the question, \"Does the color of a roof change how warm a model house gets?\"",
+   "choices": [
+    "One white house and one black house, each in a different room",
+    "A white house in the sun and a black house in the shade",
+    "Two identical model houses, one with a white roof and one with a black roof, placed in the same sunlight, with temperatures measured at the same times",
+    "One house with a white roof, measured once"
+   ],
+   "answer": 2,
+   "rationale": "A good test changes only the roof color. Houses, sunlight and timing must be identical so any temperature difference is due to color.",
+   "notes": [
+    "Different rooms differ in light and temperature, so the roof color is not the only change.",
+    "Sun and shade differ, which adds a second change.",
+    "",
+    "There is nothing to compare with, and one measure is not enough."
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-d-0094",
+   "skill": "science.method",
+   "diff": 8,
+   "stem": "A team tests parachute models by dropping them from a balcony and timing the fall in seconds.\n\nParachute 1 (small): 1.1 s\nParachute 2 (medium): 1.9 s\nParachute 3 (large): 2.8 s\n\nThe team wants a fall of at least 2.5 seconds. What does the data suggest?",
+   "choices": [
+    "The small parachute is the best because it is simplest",
+    "A large canopy is the most likely choice, since the falls slowed as canopy size went up",
+    "Parachute size has no effect",
+    "The medium parachute meets the goal"
+   ],
+   "answer": 1,
+   "rationale": "Match the data to the goal. Only the large parachute (2.8 s) meets 2.5 s or more, and the trend shows bigger canopies fall more slowly.",
+   "notes": [
+    "It fell in 1.1 s, much less than the 2.5 s goal.",
+    "",
+    "The fall times clearly differ with size.",
+    "At 1.9 s it falls short of the 2.5 s goal."
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-d-0095",
+   "skill": "science.method",
+   "diff": 9,
+   "stem": "A student notices that students with bigger shoe sizes tend to have better reading scores across a school. Which explanation best accounts for this pattern?",
+   "choices": [
+    "Larger feet cause better reading",
+    "Better reading makes feet grow",
+    "The data must be wrong",
+    "Older students have both larger feet and more reading practice"
+   ],
+   "answer": 3,
+   "rationale": "When two things go together, a hidden third factor can cause both. Age affects shoe size and reading skill, so shoe size does not cause reading scores.",
+   "notes": [
+    "There is no reason that foot size changes reading ability.",
+    "Reading does not affect how feet grow.",
+    "The pattern can be real; the explanation is a hidden third factor, age.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-d-0096",
+   "skill": "science.method",
+   "diff": 9,
+   "stem": "A scale model of a bridge is 1/50 the size of the real bridge. The model is 40 cm long. How long is the real bridge?",
+   "choices": [
+    "20 meters",
+    "2 meters",
+    "200 meters",
+    "90 centimeters"
+   ],
+   "answer": 0,
+   "rationale": "The real bridge is 50 times as long: 40 × 50 = 2,000 cm. Since 100 cm = 1 m, that is 20 m.",
+   "notes": [
+    "",
+    "This is off by a factor of 10 in the conversion; 2,000 cm is 20 m, not 2 m.",
+    "This misplaces the decimal; 40 × 50 = 2,000 cm = 20 m.",
+    "This adds the numbers instead of multiplying by the scale."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-d-0097",
+   "skill": "science.method",
+   "diff": 9,
+   "stem": "The time for ice cubes to melt at different room temperatures:\n\n10°C: 60 minutes\n20°C: 30 minutes\n40°C: 15 minutes\n\nWhich statement best describes the pattern?",
+   "choices": [
+    "The melting time dropped by 30 minutes for every 10°C",
+    "Each time the temperature doubled, the melting time was cut in half",
+    "Melting time did not change with temperature",
+    "Doubling the temperature doubled the melting time"
+   ],
+   "answer": 1,
+   "rationale": "Look for how the numbers relate. 10 to 20 is double, and 60 to 30 is half. 20 to 40 is double, and 30 to 15 is half.",
+   "notes": [
+    "From 20°C to 40°C, it dropped by only 15 minutes, not 60.",
+    "",
+    "The times differ at each temperature.",
+    "The time got shorter, not longer."
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-d-0098",
+   "skill": "science.method",
+   "diff": 9,
+   "stem": "A pest-control team plays a high-pitched sound near some gardens to see if it keeps mice away. They count mice in these gardens each night. What must they also do to decide if the sound works?",
+   "choices": [
+    "Count mice only in the gardens with the sound for more nights",
+    "Play the sound louder each night",
+    "Ask the gardeners if they like the sound",
+    "Count mice in similar gardens with no sound over the same nights"
+   ],
+   "answer": 3,
+   "rationale": "To show that something causes a change, compare with a control: the same situation without the treatment, measured at the same time.",
+   "notes": [
+    "Without comparison gardens, they cannot tell if the sound or some other change reduced mice.",
+    "This changes the sound more but does not give any comparison.",
+    "Opinions about the sound do not measure mice.",
+    ""
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-d-0099",
+   "skill": "science.method",
+   "diff": 9,
+   "stem": "A balance can measure to the nearest 0.1 g. A student finds a pebble's mass is 12.4137 g after dividing by a calculator. Which is the best way to report it?",
+   "choices": [
+    "12.4 g",
+    "12.4137 g",
+    "12 g",
+    "12.41 g"
+   ],
+   "answer": 0,
+   "rationale": "A result cannot be more precise than the tool. A balance that reads to 0.1 g supports a report to tenths of a gram.",
+   "notes": [
+    "",
+    "The balance cannot measure that finely, so the extra digits are not real information.",
+    "This throws away precision the balance really gives.",
+    "This claims a hundredths place the balance cannot measure."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-d-0100",
+   "skill": "science.method",
+   "diff": 9,
+   "stem": "Runner A ran 100 m in 20 s. Runner B ran 150 m in 25 s. Both ran at steady speeds. Which statement is correct?",
+   "choices": [
+    "Runner A was faster because the time was shorter",
+    "Runner A was faster at 5 meters per second compared with 4",
+    "Runner B was faster, at 6 meters per second compared with 5 meters per second",
+    "They ran at the same speed"
+   ],
+   "answer": 2,
+   "rationale": "Speed = distance ÷ time. A: 100 ÷ 20 = 5 m/s. B: 150 ÷ 25 = 6 m/s. Compare speeds, not just times or distances.",
+   "notes": [
+    "A's shorter time was for a shorter distance, so speed must be compared.",
+    "B's speed is 150 ÷ 25 = 6 m/s, not 4.",
+    "",
+    "The speeds are 5 m/s and 6 m/s."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-d-0101",
+   "skill": "science.method",
+   "diff": 9,
+   "stem": "Maya flips a coin 5 times and gets 4 heads. She says the coin is unfair and likes heads. What is the best response?",
+   "choices": [
+    "She is right because 4 is greater than 1",
+    "Coins can never be unfair",
+    "She should stop after 4 heads",
+    "Five flips is too few to decide; she should flip many more times"
+   ],
+   "answer": 3,
+   "rationale": "A small number of trials can easily come out lopsided by chance. More trials give a more dependable picture.",
+   "notes": [
+    "Small samples can differ from the true chance by luck.",
+    "A coin could be unfair, but 5 flips is not enough to show it.",
+    "Stopping when it looks good would give a biased result.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-d-0102",
+   "skill": "science.method",
+   "diff": 9,
+   "stem": "A student counts snails near the edge of a pond and finds many. She says, \"Snails are common everywhere in this forest.\" What is the main problem with her claim?",
+   "choices": [
+    "She only looked in one place that is good for snails, which may not represent the whole forest",
+    "She counted snails instead of birds",
+    "Ponds do not have any snails",
+    "She should have counted at night"
+   ],
+   "answer": 0,
+   "rationale": "A sample from one spot cannot describe a large area. To make claims about the forest, she must sample many different places.",
+   "notes": [
+    "",
+    "The subject chosen is not the problem; the location is.",
+    "Many ponds do have snails, which is why she found them.",
+    "Time of day may matter but the larger issue is where she looked."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-d-0103",
+   "skill": "science.method",
+   "diff": 9,
+   "stem": "A team's parachute lands too fast. They change the canopy size, the string length and the weight all at once. The new parachute falls more slowly. What is the main drawback of this approach?",
+   "choices": [
+    "The parachute is now too light",
+    "Parachutes should not be redesigned",
+    "They cannot tell which change helped",
+    "They should have used a heavier weight"
+   ],
+   "answer": 2,
+   "rationale": "Changing many things at once makes it impossible to say which change worked. Engineers improve a design by changing one thing at a time and testing again.",
+   "notes": [
+    "The result may well be better; the issue is knowing why.",
+    "Redesign is part of engineering; the way they did it is the problem.",
+    "",
+    "This is a guess, and the main issue is the three changes at once."
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-d-0104",
+   "skill": "science.method",
+   "diff": 9,
+   "stem": "Two students want to learn whether a lawn fertilizer harms stream life. Which plan is the safest and most reasonable?",
+   "choices": [
+    "Pour fertilizer directly into the stream and watch",
+    "Test small amounts in separate containers of stream water in a lab with adult supervision",
+    "Taste the water to see if it changed",
+    "Guess based on how the label looks"
+   ],
+   "answer": 1,
+   "rationale": "Scientists test possible harms in small controlled ways first, not in nature. Safe design includes protecting living things and people.",
+   "notes": [
+    "This could harm the stream before they know the effects.",
+    "",
+    "Never taste test materials.",
+    "A guess is not evidence."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-d-0105",
+   "skill": "science.method",
+   "diff": 9,
+   "stem": "A teacher gives two groups of students the same quiz. Group 1 studied with flash cards and scored an average of 85. Group 2 did not study and scored an average of 70. Group 1's students were chosen because they asked to take part. What is the biggest concern?",
+   "choices": [
+    "Students who volunteer may already be more motivated, so flash cards may not be the only difference",
+    "Flash cards cannot help with studying",
+    "Quizzes cannot measure learning",
+    "Averages should never be used"
+   ],
+   "answer": 0,
+   "rationale": "If people choose their own group, the groups may differ in other ways such as motivation. Random assignment makes groups similar.",
+   "notes": [
+    "",
+    "The concern is how groups were formed, not whether cards can help.",
+    "Quizzes can measure learning, which is not the issue.",
+    "Averages are useful; the issue is group selection."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-d-0106",
+   "skill": "science.method",
+   "diff": 9,
+   "stem": "Water was heated and its temperature was read each minute: 20°C, 30°C, 40°C, 50°C, 60°C. A student then claims the water will be 120°C after 10 minutes. What is the main flaw?",
+   "choices": [
+    "Water does not heat up",
+    "The first reading must have been a mistake",
+    "Water boils at about 100°C at sea level, so the steady pattern cannot continue past that",
+    "The temperature should have gone up by 5 each minute"
+   ],
+   "answer": 2,
+   "rationale": "Patterns may stop when a physical limit is reached. At normal pressure, liquid water cannot get hotter than boiling, about 100°C, so extending the line is risky.",
+   "notes": [
+    "The data show the temperature rising.",
+    "The readings follow a clear pattern.",
+    "",
+    "The data show 10 degrees per minute."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-d-0107",
+   "skill": "science.method",
+   "diff": 9,
+   "stem": "A group tests whether music helps plants. Group 1 plays classical music and grows 14 cm on average. Group 2 hears no music and grows 13 cm on average. Individual plants in each group ranged from 8 cm to 19 cm. What is the best interpretation?",
+   "choices": [
+    "Music clearly makes plants grow more",
+    "The 1 cm difference is small compared with the spread among plants, so it does not clearly show an effect of music",
+    "Music clearly makes plants grow less",
+    "The plants did not grow"
+   ],
+   "answer": 1,
+   "rationale": "When plants in the same group vary by 11 cm, a 1 cm difference between averages could easily be chance. Compare the size of a difference to the variation in the data.",
+   "notes": [
+    "The difference is small compared with natural variation.",
+    "",
+    "Group 1 had the higher average, and the difference is small anyway.",
+    "Both groups grew, with averages of 14 cm and 13 cm."
+   ],
+   "time": 75
+  },
+  {
+   "id": "science-d-0108",
+   "skill": "science.method",
+   "diff": 10,
+   "stem": "Plants were grown in four settings, and the average growth in cm was recorded.\n\nSun, lots of water: 20\nSun, little water: 8\nShade, lots of water: 6\nShade, little water: 5\n\nWhich statement is best supported?",
+   "choices": [
+    "Extra water helped by the same amount in sun and in shade",
+    "Water matters less than light in every situation",
+    "Shade plants grew more with little water than with lots",
+    "Extra water helped a lot in sun but made little difference in shade"
+   ],
+   "answer": 3,
+   "rationale": "The effect of one factor can depend on another. Compare pairs: sun gives 20 − 8 = 12 cm more with water, but shade gives only 6 − 5 = 1 cm more.",
+   "notes": [
+    "In sun the gain was 12 cm; in shade it was only 1 cm.",
+    "In sun, more water changed growth by 12 cm, which is more than the effect of light with little water (3 cm).",
+    "Shade plants grew 5 cm with little water and 6 cm with lots, so they grew slightly more with lots.",
+    ""
+   ],
+   "time": 80
+  },
+  {
+   "id": "science-d-0109",
+   "skill": "science.method",
+   "diff": 10,
+   "stem": "Seed A had a starting mass of 10 g and weighed 15 g after soaking in water. Seed B had a starting mass of 40 g and weighed 50 g after soaking. Which statement is best?",
+   "choices": [
+    "Seed B absorbed more water compared with its own starting mass",
+    "Seed A absorbed more grams of water than Seed B",
+    "Seed A absorbed more water compared with its own starting mass",
+    "Both seeds absorbed water in the same proportion"
+   ],
+   "answer": 2,
+   "rationale": "Grams gained: A 5 g, B 10 g. But compared with starting mass, A gained 5 ÷ 10 = 1/2, while B gained 10 ÷ 40 = 1/4. The question asks about the proportion.",
+   "notes": [
+    "B gained 25% of its starting mass, while A gained 50%.",
+    "A gained 5 g and B gained 10 g, so B gained more grams.",
+    "",
+    "A gained half its mass, B only a quarter."
+   ],
+   "time": 80
+  },
+  {
+   "id": "science-d-0110",
+   "skill": "science.method",
+   "diff": 10,
+   "stem": "Five timings of a falling ball are 2.1, 2.0, 2.2, 2.1 and 3.9 seconds. Which value best represents a typical time, and why?",
+   "choices": [
+    "2.46 seconds, the mean, because it uses every value",
+    "2.1 seconds, the middle value, because the odd 3.9 pulls the average up",
+    "3.9 seconds, the largest value, because it is safest",
+    "2.0 seconds, the smallest value, because it is the fastest"
+   ],
+   "answer": 1,
+   "rationale": "The median is the middle number when sorted: 2.0, 2.1, 2.1, 2.2, 3.9. When one value is very different, the median describes the typical result better than the mean (12.3 ÷ 5 = 2.46).",
+   "notes": [
+    "The mean is pulled up by the unusual 3.9 s, so it describes the typical trial less well.",
+    "",
+    "The largest value is the least typical here.",
+    "The smallest value ignores the other trials."
+   ],
+   "time": 80
+  },
+  {
+   "id": "science-d-0111",
+   "skill": "science.method",
+   "diff": 10,
+   "stem": "A school tests a reading app on students and reports that students who finished all 10 weeks improved a lot. Students who stopped using the app early are left out. Why might this be misleading?",
+   "choices": [
+    "Reading apps cannot help anyone",
+    "Ten weeks is too short to measure anything",
+    "Students should not use apps",
+    "Students who found the app unhelpful may have quit, so only success stories remain"
+   ],
+   "answer": 3,
+   "rationale": "Leaving out people who dropped out can hide failures and exaggerate success. A fair report counts everyone who started.",
+   "notes": [
+    "This claims the opposite of what the data show without evidence.",
+    "The length is not the main issue; leaving out dropouts is.",
+    "This is an opinion, not a flaw in the data.",
+    ""
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-d-0112",
+   "skill": "science.method",
+   "diff": 10,
+   "stem": "A student's hypothesis is: \"All metals are attracted to magnets.\" Which single observation would show the hypothesis is false?",
+   "choices": [
+    "A piece of aluminum foil is not attracted to a strong magnet",
+    "A steel paper clip is attracted to a magnet",
+    "An iron nail is attracted to a magnet",
+    "Many magnets attract each other"
+   ],
+   "answer": 0,
+   "rationale": "One reliable counterexample can show that an 'all' statement is false. Many examples that agree cannot prove 'all', but one that disagrees disproves it.",
+   "notes": [
+    "",
+    "This fits the hypothesis, so it does not disprove it.",
+    "This also fits the hypothesis.",
+    "This does not tell anything about all metals."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-d-0113",
+   "skill": "science.method",
+   "diff": 10,
+   "stem": "A model leaf is built with each length twice as long as the real leaf (2 × length and 2 × width). How many times larger is the area of the flat model leaf than the real leaf?",
+   "choices": [
+    "2 times as large",
+    "4 times as large",
+    "8 times as large",
+    "6 times as large"
+   ],
+   "answer": 1,
+   "rationale": "When both length and width double, area grows by 2 × 2 = 4. Scaling a model changes area more than length.",
+   "notes": [
+    "Area depends on length and width together, and both doubled.",
+    "",
+    "8 would apply to volume, which uses three dimensions.",
+    "This adds 2 + 2 + 2 instead of multiplying 2 × 2."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-d-0114",
+   "skill": "science.method",
+   "diff": 10,
+   "stem": "A farmer wants to find out which amount of fertilizer gives the best crop yield. Which plan would show the best amount most clearly?",
+   "choices": [
+    "Test only 0 g and 20 g",
+    "Test only 20 g and see if the crop looks good",
+    "Test 5 g on a single plot",
+    "Test several amounts, such as 0, 5, 10, 15 and 20 g, with several plots for each"
+   ],
+   "answer": 3,
+   "rationale": "To find a best amount, test a range of amounts. The data might rise, peak and then fall, and you can only see that with several levels and repeated plots.",
+   "notes": [
+    "With two points you cannot see if an in-between amount is better than both.",
+    "There is nothing to compare, and the best amount is unknown.",
+    "One amount on one plot says nothing about the best amount.",
+    ""
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-d-0115",
+   "skill": "science.method",
+   "diff": 10,
+   "stem": "A team's free-standing tower test results (same base for all):\n\nHeight 20 cm: stood\nHeight 30 cm: stood\nHeight 40 cm: fell\nHeight 50 cm: fell\n\nThe goal is a free-standing tower 45 cm tall. What is the best next step?",
+   "choices": [
+    "Make the base wider or the tower lighter at the top, then test 45 cm again",
+    "Glue the tower to the table",
+    "Build a 20 cm tower, since it stood",
+    "Test the 50 cm tower five more times"
+   ],
+   "answer": 0,
+   "rationale": "Engineers use test results to choose a change that targets the problem while still meeting every requirement. Taller towers fell, so a wider base is a logical change.",
+   "notes": [
+    "",
+    "The tower must be free-standing, so gluing breaks a requirement.",
+    "This does not meet the 45 cm goal.",
+    "It has already fallen, so repeating it will not help."
+   ],
+   "time": 75
+  },
+  {
+   "id": "science-d-0116",
+   "skill": "science.method",
+   "diff": 10,
+   "stem": "After a picnic, five children are checked. Foods eaten:\n\nKid 1 (got sick): salad, chicken, juice\nKid 2 (got sick): chicken, rice, juice\nKid 3 (got sick): chicken, salad, milk\nKid 4 (stayed well): salad, rice, juice\nKid 5 (stayed well): rice, milk, salad\n\nWhich food is the best first suspect?",
+   "choices": [
+    "Salad",
+    "Juice",
+    "Chicken",
+    "Rice"
+   ],
+   "answer": 2,
+   "rationale": "Look for the food all sick children ate and no well child ate. Only chicken fits both rules, so it is the best first suspect to investigate, though more testing is needed.",
+   "notes": [
+    "Kid 2 got sick without salad, and healthy kids 4 and 5 ate salad.",
+    "Kid 3 got sick without juice, and Kid 4 who drank juice stayed well.",
+    "",
+    "Kid 1 got sick without rice, and Kids 4 and 5 who ate rice stayed well."
+   ],
+   "time": 85
+  },
+  {
+   "id": "science-d-0117",
+   "skill": "science.method",
+   "diff": 10,
+   "stem": "Car P starts at 0 m and moves 10 meters every second. Car Q starts 15 m ahead and moves 5 meters every second. At what time are the two cars at the same place?",
+   "choices": [
+    "At 1.5 seconds",
+    "At 5 seconds",
+    "They are never at the same place",
+    "At 3 seconds, when both are 30 m from P's start"
+   ],
+   "answer": 3,
+   "rationale": "P's position is 10 × t. Q's position is 15 + 5 × t. P gains 5 m each second, so it closes the 15 m gap in 3 seconds, where both are at 30 m.",
+   "notes": [
+    "At 1.5 s, P is at 15 m and Q is at 22.5 m.",
+    "At 5 s, P is at 50 m and Q is at 40 m.",
+    "P gains 5 m per second on Q, and they meet when it has closed the 15 m gap.",
+    ""
+   ],
+   "time": 85
+  },
+  {
+   "id": "science-d-0118",
+   "skill": "science.method",
+   "diff": 10,
+   "stem": "A student tests three kinds of insulation on identical cups of hot water. After 20 minutes:\n\nCup 1: started 80°C, ended 60°C\nCup 2: started 70°C, ended 55°C\nCup 3: started 90°C, ended 65°C\n\nThe student says Cup 1 is the best insulator because it ended up warmer than Cup 2. What is the problem with this reasoning?",
+   "choices": [
+    "The cups started at different temperatures, so the temperature drops (20°C, 15°C and 25°C) should be compared instead",
+    "The test needed more cups",
+    "Cup 3 is the best insulator because it ended warmest",
+    "The comparison is fine, because Cup 1 ended warmer than Cup 2"
+   ],
+   "answer": 0,
+   "rationale": "A fair test starts every trial at the same temperature. When starting values differ, compare the change. The smallest drop belongs to Cup 2 (15°C), so it insulated best of the three.",
+   "notes": [
+    "",
+    "More cups would not fix the unequal starting temperatures.",
+    "Cup 3 started hottest, and its drop of 25°C was the largest of the three.",
+    "Cup 1 dropped 20°C and Cup 2 dropped only 15°C, so Cup 2 actually lost less heat."
+   ],
+   "time": 80
+  },
+  {
+   "id": "science-d-0119",
+   "skill": "science.method",
+   "diff": 10,
+   "stem": "Hana is designing a test of which paper plane design flies farthest. She will throw each of three designs 10 times and measure distance. Which set of steps best controls for the thrower?",
+   "choices": [
+    "Let each design be thrown by a different person who tries their hardest",
+    "Throw the best design last so it benefits from practice",
+    "Use a launcher or the same thrower with the same throwing method, and mix up the order of the designs",
+    "Throw each design only once, with the strongest thrower"
+   ],
+   "answer": 2,
+   "rationale": "Control the thrower (same person or a launcher) and vary the order so practice or tiredness does not favor one design. That keeps the design as the only systematic difference.",
+   "notes": [
+    "Different people throw differently, so thrower and design are mixed up.",
+    "This builds in a bias; practice would favor one design.",
+    "",
+    "One trial each cannot show consistent differences."
+   ],
+   "time": 85
+  }
+ ]
+}

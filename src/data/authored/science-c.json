@@ -1,0 +1,3639 @@
+{
+ "passages": {
+  "sc-002": {
+   "title": "Maya's Weather Log",
+   "text": "Maya kept a weather log for five days in October. Each entry was taken at 8:00 a.m.\n\nDay | Pressure (hPa) | Temp (°C) | Wind | Sky\nMon | 1022 | 14 | light, from the northwest | clear\nTue | 1016 | 16 | light, from the west | a few clouds\nWed | 1008 | 19 | moderate, from the south | thick clouds\nThu | 1001 | 20 | strong, from the south | heavy rain\nFri | 1014 | 11 | strong, from the northwest | clearing, cold\n\nMaya noticed that something big had changed between Thursday and Friday morning."
+  },
+  "sc-001": {
+   "title": "The Shrinking Beach",
+   "text": "Sandy Point is a narrow beach on the coast. In 1995, a row of beach houses stood 60 meters from the water. Each winter, strong storms send large waves crashing onto the beach. The waves pick up sand and carry it out to sea or along the shore. In calmer summer months, gentle waves push some sand back onto the beach, but not as much as the storms took away. By 2025, the water was only 24 meters from the houses.\n\nIn 2015, the town built a line of rock walls called groins that stick out into the water. Waves and currents move sand along the shore in one direction, from north to south. Since the groins were built, sand has piled up on the north side of each wall. Beaches just south of the walls, however, have grown thinner than before."
+  },
+  "sc-003": {
+   "title": "Ravi's Moon Journal",
+   "text": "Ravi wanted to see how the Moon changes, so he kept a journal.\n\nMonday, 7:00 p.m.: Sun just set. I saw a thin, curved sliver of Moon low in the western sky. The bright edge was curved toward the spot where the Sun went down.\n\nFollowing Monday, 7:00 p.m.: The Moon was high in the southern sky. This time exactly the right half of its face was bright, and the left half was dark.\n\nRavi's older sister told him that the Moon does not make its own light, and that the bright part is always the part facing the Sun."
+  }
+ },
+ "items": [
+  {
+   "id": "science-c-0001",
+   "skill": "science.earth-process",
+   "diff": 2,
+   "stem": "Which process forms igneous rock?",
+   "choices": [
+    "Layers of sand are pressed and glued together",
+    "Heat and pressure change one rock into another without melting it",
+    "Melted rock cools and hardens",
+    "Wind and water carry small pieces of rock away"
+   ],
+   "answer": 2,
+   "rationale": "Igneous rock forms when melted rock (magma underground or lava on the surface) cools and hardens. Granite and basalt are examples. Remember: igneous means 'from fire'.",
+   "notes": [
+    "That describes sedimentary rock, not igneous rock.",
+    "That describes metamorphic rock.",
+    "",
+    "That is erosion, which moves rock pieces but does not form a new rock type by itself."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-c-0002",
+   "skill": "science.earth-process",
+   "diff": 2,
+   "stem": "Fossils are most often found in which kind of rock?",
+   "choices": [
+    "Sedimentary rock",
+    "Igneous rock",
+    "Metamorphic rock",
+    "All rock types equally often"
+   ],
+   "answer": 0,
+   "rationale": "Plants and animals get buried in mud and sand, which slowly harden into sedimentary rock and keep their shapes. Sedimentary rock is where fossil hunters look.",
+   "notes": [
+    "",
+    "Igneous rock forms from very hot melted rock, which would destroy the remains of plants and animals.",
+    "The heat and squeezing that make metamorphic rock usually crush or destroy fossils.",
+    "Fossils are common in sedimentary rock but rare in the other two types, so they are not equally common."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-c-0003",
+   "skill": "science.earth-process",
+   "diff": 2,
+   "stem": "A rock from a fast-moving stream feels smooth and has rounded edges. What most likely made it smooth?",
+   "choices": [
+    "Melting and cooling again and again as the stream changes temperature",
+    "Being squeezed by layers of sand",
+    "Plants growing on it each spring and pushing its edges off",
+    "Bumping and scraping against other rocks as the water carried it"
+   ],
+   "answer": 3,
+   "rationale": "Moving water makes rocks tumble, bump and scrape. Over time this wears off sharp corners and makes pebbles round and smooth.",
+   "notes": [
+    "Rocks in a stream do not melt; melting needs far more heat than a stream has.",
+    "Squeezing helps make new rock, but it does not round a loose rock.",
+    "Plants can crack rocks, but they do not rub them smooth.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-c-0004",
+   "skill": "science.earth-process",
+   "diff": 2,
+   "stem": "A river has slowly cut a deep, narrow valley with steep rock walls. Which landform is this?",
+   "choices": [
+    "A plain",
+    "A dune",
+    "A delta",
+    "A canyon"
+   ],
+   "answer": 3,
+   "rationale": "A canyon is a deep valley with steep sides, often carved by a river wearing away rock for a very long time.",
+   "notes": [
+    "A plain is a large, flat area, not a deep cut with steep walls.",
+    "A dune is a hill of sand piled up by wind.",
+    "A delta is a fan of sand and mud where a river meets a lake or sea.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-c-0005",
+   "skill": "science.earth-process",
+   "diff": 2,
+   "stem": "A map uses a small tree drawing to show a park. Which part of the map tells you what the tree symbol means?",
+   "choices": [
+    "The compass rose",
+    "The map scale",
+    "The map key",
+    "The map title"
+   ],
+   "answer": 2,
+   "rationale": "A map key (also called a legend) explains the symbols and colors on a map. When you see an unfamiliar symbol, check the key.",
+   "notes": [
+    "The compass rose shows directions such as north and south.",
+    "The scale tells how map distances compare with real distances.",
+    "",
+    "The title tells what the map is about, not what each symbol means."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-c-0006",
+   "skill": "science.weather",
+   "diff": 2,
+   "stem": "Which of these is a renewable energy source?",
+   "choices": [
+    "Coal",
+    "Sunlight",
+    "Natural gas",
+    "Oil"
+   ],
+   "answer": 1,
+   "rationale": "A renewable resource is one that nature replaces quickly or never runs out. Sunlight, wind and flowing water are renewable. Fossil fuels are not.",
+   "notes": [
+    "Coal took millions of years to form and cannot be replaced quickly.",
+    "",
+    "Natural gas is a fossil fuel; once used it is gone for a very long time.",
+    "Oil is a fossil fuel, so it is nonrenewable."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-c-0007",
+   "skill": "science.weather",
+   "diff": 2,
+   "stem": "On a cool morning, water vapor in the air turns into tiny drops that form a cloud. What is this step of the water cycle called?",
+   "choices": [
+    "Evaporation",
+    "Condensation",
+    "Precipitation",
+    "Runoff"
+   ],
+   "answer": 1,
+   "rationale": "When water vapor cools it changes into liquid droplets. This is condensation, the step that forms clouds.",
+   "notes": [
+    "Evaporation is liquid water turning into a gas, the opposite direction.",
+    "",
+    "Precipitation is water falling from clouds as rain, snow, sleet or hail.",
+    "Runoff is water flowing over the ground."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-c-0008",
+   "skill": "science.weather",
+   "diff": 2,
+   "stem": "Which statement describes weather, not climate?",
+   "choices": [
+    "The town gets a lot of snow most winters",
+    "This afternoon a thunderstorm moved over the town",
+    "Summers in this desert are hot and dry",
+    "The rainforest gets rain almost every day of the year"
+   ],
+   "answer": 1,
+   "rationale": "Weather is what the air is doing at a certain place and time, such as today's storm. Climate is the usual pattern over many years.",
+   "notes": [
+    "'Most winters' describes a long-term pattern, which is climate.",
+    "",
+    "A usual pattern for a season is climate.",
+    "A pattern that holds over years is climate."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-c-0009",
+   "skill": "science.weather",
+   "diff": 2,
+   "stem": "Which tool measures how fast the wind is blowing?",
+   "choices": [
+    "An anemometer",
+    "A thermometer",
+    "A rain gauge",
+    "A barometer"
+   ],
+   "answer": 0,
+   "rationale": "Weather tools match what they measure: thermometer for temperature, rain gauge for rain, barometer for air pressure and anemometer for wind speed.",
+   "notes": [
+    "",
+    "A thermometer measures temperature.",
+    "A rain gauge measures how much rain falls.",
+    "A barometer measures air pressure."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-c-0010",
+   "skill": "science.weather",
+   "diff": 2,
+   "stem": "A tornado warning is announced while you are at home. What is the safest action?",
+   "choices": [
+    "Stand by a window to watch the storm",
+    "Go to a room on the lowest floor with no windows",
+    "Go outside to look for the tornado",
+    "Go to the top floor so you can see farther"
+   ],
+   "answer": 1,
+   "rationale": "In a tornado, get low and away from windows, in the most inner room. Flying objects cause most injuries.",
+   "notes": [
+    "Flying glass is very dangerous in a tornado.",
+    "",
+    "Staying outside leaves you exposed to flying objects.",
+    "Upper floors are much more dangerous in strong winds."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-c-0011",
+   "skill": "science.space",
+   "diff": 2,
+   "stem": "What causes day and night on Earth?",
+   "choices": [
+    "The Sun moves around Earth",
+    "The Moon blocks the Sun each night",
+    "Earth spins on its axis",
+    "Earth moves closer to and farther from the Sun each day"
+   ],
+   "answer": 2,
+   "rationale": "Earth spins once about every 24 hours. The side facing the Sun has day, and the side facing away has night.",
+   "notes": [
+    "Earth does the moving; it turns while the Sun stays put.",
+    "The Moon does not block the Sun every night.",
+    "",
+    "Earth's distance changes only slowly over a year."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-c-0012",
+   "skill": "science.space",
+   "diff": 2,
+   "stem": "What is the Sun?",
+   "choices": [
+    "A planet",
+    "A moon",
+    "A comet",
+    "A star"
+   ],
+   "answer": 3,
+   "rationale": "The Sun is a star, a huge glowing ball of hot gas. It is the closest star to Earth.",
+   "notes": [
+    "Planets do not make their own light.",
+    "A moon orbits a planet, and the Sun does not.",
+    "A comet is an icy object with a tail.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-c-0013",
+   "skill": "science.space",
+   "diff": 2,
+   "stem": "Which planet is closest to the Sun?",
+   "choices": [
+    "Venus",
+    "Earth",
+    "Mars",
+    "Mercury"
+   ],
+   "answer": 3,
+   "rationale": "The order from the Sun is Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+   "notes": [
+    "Venus is the second planet from the Sun.",
+    "Earth is the third planet from the Sun.",
+    "Mars is the fourth planet from the Sun.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-c-0014",
+   "skill": "science.space",
+   "diff": 2,
+   "stem": "Which object orbits Earth?",
+   "choices": [
+    "The Sun",
+    "The Moon",
+    "Jupiter",
+    "Polaris"
+   ],
+   "answer": 1,
+   "rationale": "The Moon is Earth's natural satellite. It travels in a path around Earth.",
+   "notes": [
+    "Earth orbits the Sun, not the other way around.",
+    "",
+    "Jupiter orbits the Sun.",
+    "Polaris is a star, far away."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-c-0015",
+   "skill": "science.space",
+   "diff": 2,
+   "stem": "A ball dropped from your hand falls to the floor. What force pulls it down?",
+   "choices": [
+    "Magnetism",
+    "Friction",
+    "Wind",
+    "Gravity"
+   ],
+   "answer": 3,
+   "rationale": "Gravity is the force that pulls objects toward Earth's center.",
+   "notes": [
+    "Magnets pull on iron, not on every ball.",
+    "Friction slows moving objects but does not pull things down.",
+    "Wind pushes sideways and it is not the cause of falling.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-c-0016",
+   "skill": "science.earth-process",
+   "diff": 3,
+   "stem": "Which is an example of erosion?",
+   "choices": [
+    "Rain washing soil down a hillside",
+    "Ice cracking a rock",
+    "Tree roots splitting a sidewalk",
+    "Lava hardening into stone"
+   ],
+   "answer": 0,
+   "rationale": "Weathering breaks rock into pieces. Erosion carries the pieces away, using water, wind, ice or gravity. Washing soil downhill is moving, so it is erosion.",
+   "notes": [
+    "",
+    "Cracking a rock in place is weathering. Erosion needs the pieces to be moved.",
+    "Roots break rock apart in place, which is weathering.",
+    "That is how igneous rock forms. It is not erosion."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-c-0017",
+   "skill": "science.earth-process",
+   "diff": 3,
+   "stem": "A hillside has layers of rock that have never been turned over or tilted. Where are the oldest layers?",
+   "choices": [
+    "At the top",
+    "In the middle only",
+    "At the bottom",
+    "They are all the same age"
+   ],
+   "answer": 2,
+   "rationale": "New sediment settles on top of older sediment. So in undisturbed layers, the bottom layer is oldest and the top layer is youngest.",
+   "notes": [
+    "The top layer was laid down last, so it is the youngest.",
+    "Age keeps getting older as you go down; it is not oldest in the middle.",
+    "",
+    "Each layer formed at a different time, one on top of the other."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-c-0018",
+   "skill": "science.earth-process",
+   "diff": 3,
+   "stem": "Which layer of Earth is the thin, rocky outer layer where people live?",
+   "choices": [
+    "The crust",
+    "The mantle",
+    "The outer core",
+    "The inner core"
+   ],
+   "answer": 0,
+   "rationale": "Earth has four main layers. From outside to inside they are the crust, mantle, outer core and inner core. We live on the crust.",
+   "notes": [
+    "",
+    "The mantle is the thick layer under the crust.",
+    "The outer core is deep inside Earth and is liquid metal.",
+    "The inner core is the solid center of Earth."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-c-0019",
+   "skill": "science.earth-process",
+   "diff": 3,
+   "stem": "What is melted rock called while it is still underground?",
+   "choices": [
+    "Magma",
+    "Lava",
+    "Sediment",
+    "Fossil"
+   ],
+   "answer": 0,
+   "rationale": "Melted rock under the ground is magma. When it comes out of a volcano onto the surface, it is called lava.",
+   "notes": [
+    "",
+    "Lava is the name once melted rock reaches Earth's surface.",
+    "Sediment is loose pieces of rock, sand or mud.",
+    "A fossil is the preserved remains or traces of a once-living thing."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-c-0020",
+   "skill": "science.earth-process",
+   "diff": 3,
+   "stem": "A fast river flows into a calm lake and slows down. The sand it was carrying settles to the bottom. What is this process called?",
+   "choices": [
+    "Erosion",
+    "Deposition",
+    "Evaporation",
+    "Weathering"
+   ],
+   "answer": 1,
+   "rationale": "Deposition is when moving water, wind or ice drops the material it was carrying. Slow water cannot carry as much, so it deposits sand and mud.",
+   "notes": [
+    "Erosion is picking up and carrying material away, but here the river is dropping its sand.",
+    "",
+    "Evaporation is liquid water turning into gas.",
+    "Weathering breaks rock down in place; it does not describe sand settling."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-c-0021",
+   "skill": "science.earth-process",
+   "diff": 3,
+   "stem": "Which of these is a sedimentary rock?",
+   "choices": [
+    "Granite",
+    "Sandstone",
+    "Obsidian",
+    "Slate"
+   ],
+   "answer": 1,
+   "rationale": "Sedimentary rocks form when layers of sediment such as sand are pressed and cemented together. Sandstone is made of sand grains.",
+   "notes": [
+    "Granite is an igneous rock that formed from cooled magma.",
+    "",
+    "Obsidian is an igneous rock, volcanic glass made from cooled lava.",
+    "Slate is a metamorphic rock formed from shale by heat and pressure."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-c-0022",
+   "skill": "science.earth-process",
+   "diff": 3,
+   "stem": "What most often causes an earthquake?",
+   "choices": [
+    "Strong winds blowing steadily across the mountains for days",
+    "Rock suddenly slipping along a crack in Earth's crust",
+    "Heavy rain soaking the ground",
+    "The Moon's gravity pulling on the oceans and the land"
+   ],
+   "answer": 1,
+   "rationale": "Earth's crust is broken into pieces. When rock along a crack, called a fault, suddenly slips, energy is released as shaking.",
+   "notes": [
+    "Wind does not shake the ground deep enough to cause an earthquake.",
+    "",
+    "Rain can cause landslides, but it does not cause earthquakes.",
+    "The Moon's pull causes tides, not earthquakes."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-c-0023",
+   "skill": "science.weather",
+   "diff": 3,
+   "stem": "Which of these is NOT a form of precipitation?",
+   "choices": [
+    "Snow",
+    "Hail",
+    "Rain",
+    "Fog"
+   ],
+   "answer": 3,
+   "rationale": "Precipitation is water that falls from clouds. Fog is a cloud made of tiny droplets that stays at ground level and does not fall.",
+   "notes": [
+    "Snow falls from clouds, so it is precipitation.",
+    "Hail falls from clouds, so it is precipitation.",
+    "Rain falls from clouds, so it is precipitation.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-c-0024",
+   "skill": "science.weather",
+   "diff": 3,
+   "stem": "Which resource can be used up faster than nature can replace it?",
+   "choices": [
+    "Wind",
+    "Sunlight",
+    "Flowing water",
+    "Oil"
+   ],
+   "answer": 3,
+   "rationale": "Oil formed over millions of years from ancient living things. We use it much faster than it forms, so it is nonrenewable.",
+   "notes": [
+    "Wind keeps blowing no matter how much we use.",
+    "The Sun keeps shining each day.",
+    "Rivers keep flowing as rain refills them.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-c-0025",
+   "skill": "science.weather",
+   "diff": 3,
+   "stem": "Hurricanes usually form over which kind of place?",
+   "choices": [
+    "Warm ocean water",
+    "Cold mountain tops",
+    "Dry deserts",
+    "Frozen lakes"
+   ],
+   "answer": 0,
+   "rationale": "Warm ocean water evaporates and gives hurricanes energy. When they move over cooler water or land, they weaken.",
+   "notes": [
+    "",
+    "Hurricanes need warm, moist air and cannot grow over cold land.",
+    "There is not enough water vapor over deserts.",
+    "Cold ice cannot supply the warm, moist air that feeds a hurricane."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-c-0026",
+   "skill": "science.weather",
+   "diff": 3,
+   "stem": "A rain gauge shows the daily rainfall.\n\nDay | Rain\nMon | 2 cm\nTue | 0 cm\nWed | 3 cm\nThu | 1 cm\n\nHow much rain fell in all four days?",
+   "choices": [
+    "3 cm",
+    "5 cm",
+    "6 cm",
+    "8 cm"
+   ],
+   "answer": 2,
+   "rationale": "Add the amounts for all four days: 2 + 0 + 3 + 1 = 6 cm.",
+   "notes": [
+    "That is only Wednesday's rainfall, the largest single day.",
+    "That leaves out one day's rain.",
+    "",
+    "That is too much. Add 2 + 0 + 3 + 1."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-c-0027",
+   "skill": "science.weather",
+   "diff": 3,
+   "stem": "After a heavy rain, water flows downhill over the ground and into a stream. What is this water called?",
+   "choices": [
+    "Condensation",
+    "Evaporation",
+    "Runoff",
+    "Transpiration"
+   ],
+   "answer": 2,
+   "rationale": "Runoff is rain or melted snow that flows over the ground into streams, rivers and lakes.",
+   "notes": [
+    "Condensation is vapor turning into liquid in the air.",
+    "Evaporation is liquid water changing into vapor.",
+    "",
+    "Transpiration is water vapor leaving a plant's leaves."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-c-0028",
+   "skill": "science.weather",
+   "diff": 3,
+   "stem": "The Sun warms a puddle on the street, and by afternoon the puddle is gone. Which step of the water cycle caused the puddle to disappear?",
+   "choices": [
+    "Condensation",
+    "Precipitation",
+    "Collection",
+    "Evaporation"
+   ],
+   "answer": 3,
+   "rationale": "Heat from the Sun changes liquid water into water vapor, a gas that goes into the air. That is evaporation.",
+   "notes": [
+    "Condensation would make the puddle bigger by making liquid from vapor.",
+    "Precipitation adds water to the ground.",
+    "Collection is water gathering in oceans, lakes and rivers.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-c-0029",
+   "skill": "science.space",
+   "diff": 3,
+   "stem": "About how long does it take Earth to orbit the Sun once?",
+   "choices": [
+    "One day",
+    "One month",
+    "One year",
+    "One week"
+   ],
+   "answer": 2,
+   "rationale": "Earth takes about 365 days to go around the Sun once. That is one year.",
+   "notes": [
+    "One day is the time for Earth to spin once.",
+    "One month is about how long the Moon takes to orbit Earth.",
+    "",
+    "A week has nothing to do with Earth's orbit."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-c-0030",
+   "skill": "science.space",
+   "diff": 3,
+   "stem": "Which is the largest planet in our solar system?",
+   "choices": [
+    "Earth",
+    "Jupiter",
+    "Mars",
+    "Venus"
+   ],
+   "answer": 1,
+   "rationale": "Jupiter is a gas giant bigger than all the other planets combined. More than 1,000 Earths could fit inside it.",
+   "notes": [
+    "Earth is much smaller than the gas giants.",
+    "",
+    "Mars is a small, rocky planet.",
+    "Venus is about Earth's size."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-c-0031",
+   "skill": "science.space",
+   "diff": 3,
+   "stem": "What do we see on the night of a full moon?",
+   "choices": [
+    "Only a thin sliver of the Moon is lit",
+    "The whole side of the Moon facing us is lit",
+    "The Moon is invisible",
+    "Half the Moon face is lit"
+   ],
+   "answer": 1,
+   "rationale": "At full moon, Earth is between the Sun and the Moon, so we see the Moon's whole lit side.",
+   "notes": [
+    "A sliver is a crescent.",
+    "",
+    "That is a new moon.",
+    "That is a quarter moon."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-c-0032",
+   "skill": "science.space",
+   "diff": 3,
+   "stem": "Which of these shines because it makes its own light?",
+   "choices": [
+    "The Sun",
+    "The Moon",
+    "Venus",
+    "Jupiter"
+   ],
+   "answer": 0,
+   "rationale": "Stars make their own light. Planets and moons only reflect light from a star.",
+   "notes": [
+    "",
+    "The Moon only reflects sunlight.",
+    "Venus is a planet and only reflects sunlight.",
+    "Jupiter is a planet and reflects light from the Sun."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-c-0033",
+   "skill": "science.space",
+   "diff": 3,
+   "stem": "Why can we see the Moon in the night sky?",
+   "choices": [
+    "It reflects light from the Sun",
+    "It makes its own light like the Sun does",
+    "It reflects light from Earth's cities",
+    "It glows from being hot"
+   ],
+   "answer": 0,
+   "rationale": "The Moon is bright because sunlight bounces off its surface and travels to our eyes.",
+   "notes": [
+    "",
+    "The Moon is a ball of rock that does not make light.",
+    "City lights are far too weak.",
+    "The Moon is not hot enough to glow."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-c-0034",
+   "skill": "science.space",
+   "diff": 3,
+   "stem": "Ana stands in the sun and sees her shadow. Why does she have a shadow?",
+   "choices": [
+    "Her body makes darkness",
+    "The Sun is cold",
+    "Her body blocks the light",
+    "Light bends around her"
+   ],
+   "answer": 2,
+   "rationale": "A shadow forms when an object blocks light. Light travels in straight lines.",
+   "notes": [
+    "Darkness is the absence of light, and she does not make any.",
+    "The Sun's temperature is not the cause.",
+    "",
+    "Light moves in straight lines, so it can't bend around her."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-c-0035",
+   "skill": "science.earth-process",
+   "diff": 4,
+   "stem": "Limestone buried deep underground is heated and squeezed, but it does not melt. It becomes marble. What type of rock is marble?",
+   "choices": [
+    "Igneous",
+    "Sedimentary",
+    "Volcanic",
+    "Metamorphic"
+   ],
+   "answer": 3,
+   "rationale": "Metamorphic means 'changed form.' Heat and pressure change an existing rock without melting it. Limestone becomes marble this way.",
+   "notes": [
+    "Igneous rock forms from melted rock. This limestone never melted.",
+    "Limestone was sedimentary, but heat and pressure changed it into something new.",
+    "Volcanic rock comes from lava. Marble does not.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-c-0036",
+   "skill": "science.earth-process",
+   "diff": 4,
+   "stem": "A dinosaur stepped in soft mud. The mud later hardened into rock with the footprint still in it. What kind of fossil is the footprint?",
+   "choices": [
+    "A body fossil",
+    "Petrified wood",
+    "A trace fossil",
+    "A mineral"
+   ],
+   "answer": 2,
+   "rationale": "A trace fossil records what an animal did, such as walking or burrowing. Footprints tell us how big it was and how it moved.",
+   "notes": [
+    "A body fossil is part of the animal itself, like a bone. A footprint is not part of its body.",
+    "Petrified wood is wood turned to stone, which has nothing to do with footprints.",
+    "",
+    "Minerals are non-living substances that make up rocks; a footprint shows an animal's activity."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-c-0037",
+   "skill": "science.earth-process",
+   "diff": 4,
+   "stem": "A marble statue outdoors has lost many of its fine details after 100 years of rain. Rainwater is slightly acidic. What kind of weathering is this mostly?",
+   "choices": [
+    "Physical weathering, because rain pounds the stone into dust",
+    "Erosion, because the statue was carried away",
+    "Chemical weathering, because the acid slowly dissolves the marble",
+    "Deposition, because rain adds new layers"
+   ],
+   "answer": 2,
+   "rationale": "Chemical weathering changes or dissolves rock through chemical reactions. Marble and limestone dissolve slowly in acidic water.",
+   "notes": [
+    "Raindrops are too gentle to pound stone to dust; the change here comes from the acid reacting.",
+    "The statue stayed in place; weathering changed it.",
+    "",
+    "Rain is dissolving material, not adding layers."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-c-0038",
+   "skill": "science.earth-process",
+   "diff": 4,
+   "stem": "In winter, water seeps into a crack in a rock and freezes. Over many winters the crack gets bigger. Why?",
+   "choices": [
+    "Ice is heavier than liquid water and falls down the crack",
+    "Water expands when it freezes and pushes the crack wider",
+    "Water shrinks when it freezes and pulls the rock apart",
+    "Ice melts the rock around it"
+   ],
+   "answer": 1,
+   "rationale": "Water takes up about 9% more space when it freezes. Pushing again and again on a crack makes it wider and breaks the rock. This is called frost wedging.",
+   "notes": [
+    "Ice is actually less dense than water, which is why it floats.",
+    "",
+    "Freezing water takes up more room, not less.",
+    "Ice does not melt rock; it pushes on it."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-c-0039",
+   "skill": "science.earth-process",
+   "diff": 4,
+   "stem": "Students poured the same amount of water on three tilted soil plots and measured how much soil washed away.\n\nPlot | Ground cover | Soil washed away\nA | bare soil | 120 g\nB | grass | 15 g\nC | wood chips | 40 g\n\nWhich conclusion is best supported by the data?",
+   "choices": [
+    "Bare soil lost the least soil",
+    "Wood chips stopped more soil loss than grass did",
+    "Grass cover reduced soil loss the most",
+    "All three covers worked equally well"
+   ],
+   "answer": 2,
+   "rationale": "Compare the numbers. The smaller the soil loss, the better the cover. Grass (15 g) beat wood chips (40 g) and bare soil (120 g). Plant roots hold soil in place.",
+   "notes": [
+    "Bare soil lost the most, 120 g, not the least.",
+    "40 g is more soil loss than 15 g, so grass did better.",
+    "",
+    "The amounts were very different, from 15 g to 120 g."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-c-0040",
+   "skill": "science.earth-process",
+   "diff": 4,
+   "stem": "A hiker finds fossils of seashells in a rock high on a mountain. What does this most likely tell us?",
+   "choices": [
+    "The rock formed in a sea long ago and was later pushed up",
+    "Sea animals once climbed the mountain to live there",
+    "Birds carried all the shells there last year",
+    "The mountain is made of living clams"
+   ],
+   "answer": 0,
+   "rationale": "Fossils show what an area was like long ago. Sea fossils on land mean that the rock formed under water, and movements of Earth's crust later lifted it high.",
+   "notes": [
+    "",
+    "Seashell animals such as clams cannot climb mountains.",
+    "The shells are fossils in solid rock, which takes a very long time to form.",
+    "Fossils are old remains in rock, not living animals."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-c-0041",
+   "skill": "science.earth-process",
+   "diff": 4,
+   "stem": "A map scale says 1 cm = 5 km. Two towns are 6 cm apart on the map. How far apart are they in real life?",
+   "choices": [
+    "11 km",
+    "1.2 km",
+    "25 km",
+    "30 km"
+   ],
+   "answer": 3,
+   "rationale": "Each centimeter on the map is 5 km in real life, so 6 cm is 6 × 5 = 30 km.",
+   "notes": [
+    "That adds 6 + 5. Each centimeter stands for 5 km, so you multiply.",
+    "That divides 6 by 5, but the scale needs multiplying.",
+    "That would be 5 cm on the map, not 6 cm.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-c-0042",
+   "skill": "science.weather",
+   "diff": 4,
+   "stem": "Daily high temperatures in a town were: Monday 12 °C, Tuesday 15 °C, Wednesday 18 °C, Thursday 14 °C, Friday 11 °C. Between which two days did the temperature change the most?",
+   "choices": [
+    "Monday to Tuesday",
+    "Tuesday to Wednesday",
+    "Thursday to Friday",
+    "Wednesday to Thursday"
+   ],
+   "answer": 3,
+   "rationale": "Find each change: +3, +3, −4, −3. The biggest, 4 °C, was between Wednesday and Thursday.",
+   "notes": [
+    "That was a 3 °C change, smaller than the one from Wednesday to Thursday.",
+    "That was also only 3 °C.",
+    "That was a 3 °C change, smaller than Wednesday to Thursday.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-c-0043",
+   "skill": "science.weather",
+   "diff": 4,
+   "stem": "A town beside a river floods every few years. Which change would best reduce flood damage to houses?",
+   "choices": [
+    "Painting the houses a bright color so they are easy to find",
+    "Planting flowers around the front door",
+    "Adding more windows so the rooms get more light",
+    "Building houses on tall supports above flood level"
+   ],
+   "answer": 3,
+   "rationale": "Engineers design solutions to match the problem. Lifting houses above flood level keeps water from getting inside.",
+   "notes": [
+    "Paint does not stop water from reaching the house.",
+    "Flowers will not hold back floodwater.",
+    "Windows do nothing to keep out water.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-c-0044",
+   "skill": "science.weather",
+   "diff": 4,
+   "stem": "A barometer reading drops steadily over a day. What weather change is most likely coming?",
+   "choices": [
+    "Stormy, cloudy weather",
+    "Clear, calm weather",
+    "No change at all",
+    "A tornado is certain"
+   ],
+   "answer": 0,
+   "rationale": "Falling air pressure usually means a low-pressure system with clouds and storms is moving in. Rising pressure usually brings fair weather.",
+   "notes": [
+    "",
+    "Clear skies usually come with rising or high pressure.",
+    "A falling reading is a sign that the air is changing.",
+    "A drop in pressure suggests storms, but it does not make any single storm certain."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-c-0045",
+   "skill": "science.weather",
+   "diff": 4,
+   "stem": "Why is it usually warmer near the equator than near the North Pole?",
+   "choices": [
+    "The equator is closer to the Moon",
+    "Sunlight hits the equator more directly",
+    "The equator is much closer to the Sun than the poles are",
+    "The poles get no sunlight at all"
+   ],
+   "answer": 1,
+   "rationale": "At the equator the Sun's rays strike nearly straight on and are concentrated. Near the poles, the same light spreads over a larger area and warms less.",
+   "notes": [
+    "The Moon does not warm Earth in any large way.",
+    "",
+    "The Sun is so far away that a few thousand kilometers make almost no difference.",
+    "Poles do get sunlight for part of the year; the light just comes in at a low angle."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-c-0046",
+   "skill": "science.weather",
+   "diff": 4,
+   "stem": "Cold air pushes quickly under a mass of warm air and forces the warm air upward. What weather often happens along this front?",
+   "choices": [
+    "Days of light drizzle followed by warmer air",
+    "Clear skies and rising temperatures",
+    "No weather change",
+    "Thunderstorms followed by cooler air"
+   ],
+   "answer": 3,
+   "rationale": "A cold front lifts warm air fast, making tall clouds and sometimes storms. After it passes, temperatures drop.",
+   "notes": [
+    "That is more typical of a warm front.",
+    "A cold front brings cooler weather, not warming.",
+    "Fronts are where the air masses meet, and that is where weather changes happen.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-c-0047",
+   "skill": "science.weather",
+   "diff": 4,
+   "stem": "During a drought, a town asks people to save water. Which action helps most?",
+   "choices": [
+    "Leaving the water running while brushing teeth",
+    "Fixing leaky faucets and watering lawns less",
+    "Washing the car every day",
+    "Filling a pool to the top"
+   ],
+   "answer": 1,
+   "rationale": "When water is limited, solutions reduce how much we use. Fixing leaks and watering less are simple ways to use less.",
+   "notes": [
+    "That wastes water.",
+    "",
+    "That uses more water.",
+    "That uses a large amount of water."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-c-0048",
+   "skill": "science.weather",
+   "diff": 4,
+   "stem": "Look at Maya's weather log. What happened to the air pressure from Monday through Thursday?",
+   "choices": [
+    "It rose each day",
+    "It stayed the same",
+    "It dropped, then rose, then dropped again",
+    "It dropped each day"
+   ],
+   "answer": 3,
+   "rationale": "Reading a table in order: 1022, 1016, 1008, 1001. Each number is smaller, so the pressure fell steadily. Falling pressure often comes before storms.",
+   "notes": [
+    "The numbers went down from 1022 to 1001.",
+    "The readings were different every day.",
+    "The pressure only went in one direction until Friday.",
+    ""
+   ],
+   "passage": "sc-002",
+   "time": 60
+  },
+  {
+   "id": "science-c-0049",
+   "skill": "science.space",
+   "diff": 4,
+   "stem": "Why is it summer in the Northern Hemisphere in June?",
+   "choices": [
+    "Earth is closest to the Sun in June",
+    "The Sun gets hotter in June",
+    "That half of Earth is tilted toward the Sun",
+    "The Moon is closer to Earth in June"
+   ],
+   "answer": 2,
+   "rationale": "Earth's axis is tilted. When the northern half tilts toward the Sun, sunlight is more direct and days are longer, so it is warmer.",
+   "notes": [
+    "Earth is actually farthest from the Sun in early July. Distance is not what causes seasons.",
+    "The Sun's output stays nearly the same all year.",
+    "",
+    "The Moon does not control the seasons."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-c-0050",
+   "skill": "science.space",
+   "diff": 4,
+   "stem": "A student measures the shadow of a 1-meter stick several times on a sunny day.\n\nTime | Shadow length\n9 a.m. | 1.8 m\n12 noon | 0.5 m\n3 p.m. | 1.7 m\n\nWhat does the data show?",
+   "choices": [
+    "The shadow is shortest when the Sun is highest, at noon",
+    "The shadow is longest at noon, when the Sun is overhead",
+    "The shadow stays the same length all day",
+    "The shadow is shortest in the morning, when the Sun has just risen"
+   ],
+   "answer": 0,
+   "rationale": "When the Sun is high, its light comes steeply from above and the shadow is short. Low sun makes long shadows.",
+   "notes": [
+    "",
+    "Noon has the shortest shadow at 0.5 m.",
+    "The lengths changed a lot.",
+    "The morning shadow was 1.8 m, one of the longest."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-c-0051",
+   "skill": "science.space",
+   "diff": 4,
+   "stem": "After a new moon, which phase comes next as the lit part grows?",
+   "choices": [
+    "A waxing crescent",
+    "A full moon",
+    "A waning crescent",
+    "A last quarter"
+   ],
+   "answer": 0,
+   "rationale": "The phases go new moon, waxing crescent, first quarter, waxing gibbous, full moon, and then waning back to new.",
+   "notes": [
+    "",
+    "Full moon comes about two weeks later.",
+    "Waning crescents come before the next new moon, when the lit part shrinks.",
+    "Last quarter comes after the full moon."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-c-0052",
+   "skill": "science.space",
+   "diff": 4,
+   "stem": "At sunrise, a flagpole's shadow points toward the west. Why?",
+   "choices": [
+    "The flagpole leans toward the west a little",
+    "The Sun rises in the west",
+    "The Sun is in the east, so the shadow falls to the west",
+    "Shadows always point west, no matter where the Sun is"
+   ],
+   "answer": 2,
+   "rationale": "A shadow falls away from the light source. At sunrise the Sun is in the east, so shadows point west.",
+   "notes": [
+    "The shadow direction depends on where the light comes from.",
+    "The Sun rises in the east.",
+    "",
+    "A shadow always points away from the light."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-c-0053",
+   "skill": "science.space",
+   "diff": 4,
+   "stem": "An astronaut can jump much higher on the Moon than on Earth. Why?",
+   "choices": [
+    "The Moon has no gravity at all",
+    "The Moon's gravity is weaker than Earth's",
+    "The Moon's gravity is stronger than Earth's",
+    "Astronauts weigh more on the Moon"
+   ],
+   "answer": 1,
+   "rationale": "Gravity depends on mass. The Moon has far less mass than Earth, so it pulls less and a jump goes higher.",
+   "notes": [
+    "If the Moon had no gravity, astronauts would float away.",
+    "",
+    "Stronger gravity would make jumping lower.",
+    "They weigh about one sixth as much."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-c-0054",
+   "skill": "science.space",
+   "diff": 4,
+   "stem": "The Big Dipper is a group of stars that people see as a pattern in the sky. What is such a pattern called?",
+   "choices": [
+    "A galaxy",
+    "A planet",
+    "A comet",
+    "A constellation"
+   ],
+   "answer": 3,
+   "rationale": "A constellation is a pattern of stars people imagine as a picture. The stars may be very far apart from each other.",
+   "notes": [
+    "A galaxy is a huge system of billions of stars.",
+    "A planet orbits a star.",
+    "A comet is an icy object with a tail.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-c-0055",
+   "skill": "science.space",
+   "diff": 4,
+   "stem": "A table of planets and the time each takes to orbit the Sun.\n\nPlanet | Distance from Sun | Year length\nMercury | 58 million km | 88 days\nVenus | 108 million km | 225 days\nEarth | 150 million km | 365 days\nMars | 228 million km | 687 days\n\nWhat pattern does the table show?",
+   "choices": [
+    "Planets closer to the Sun have longer years",
+    "Distance and year length are not related",
+    "All the planets have the same length of year",
+    "Planets farther from the Sun have longer years"
+   ],
+   "answer": 3,
+   "rationale": "Farther planets travel a longer path, and move slower. Both effects make the year longer.",
+   "notes": [
+    "Mercury is closest and has the shortest year.",
+    "The year length rises with every step.",
+    "Years range from 88 to 687 days.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-c-0056",
+   "skill": "science.earth-process",
+   "diff": 5,
+   "stem": "Two plates, each carrying a continent, push slowly toward each other. Neither plate sinks easily. What landform is most likely to form over millions of years?",
+   "choices": [
+    "A deep ocean trench",
+    "A new ocean",
+    "A mountain range",
+    "A flat plain"
+   ],
+   "answer": 2,
+   "rationale": "When two continental plates collide, the crust has nowhere to go but up. The Himalayas formed this way.",
+   "notes": [
+    "Trenches form when a dense ocean plate sinks under another plate.",
+    "New oceans form where plates move apart, not together.",
+    "",
+    "Pushing together crumples and lifts the crust instead of flattening it."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-c-0057",
+   "skill": "science.earth-process",
+   "diff": 5,
+   "stem": "Sand sits on the bottom of an ancient lake. More and more sediment piles on top. Which two steps help turn the sand into sandstone?",
+   "choices": [
+    "Melting and cooling again",
+    "Evaporation and then condensation of water",
+    "Bending and folding",
+    "Compaction (squeezing) and cementation (gluing)"
+   ],
+   "answer": 3,
+   "rationale": "The weight of upper layers squeezes the sand grains. Minerals in water then glue the grains together. Squeezing plus gluing makes sedimentary rock.",
+   "notes": [
+    "Melting and cooling make igneous rock.",
+    "Those are water-cycle steps and do not make rock.",
+    "Folding can happen to rock layers, but it does not turn sand into sandstone.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-c-0058",
+   "skill": "science.earth-process",
+   "diff": 5,
+   "stem": "A student tested three rocks.\n\nRock | Scratches glass? | Scratched by a copper coin?\nP | yes | no\nQ | no | yes\nR | no | no\n\nWhich rock is the hardest?",
+   "choices": [
+    "Rock Q",
+    "Rock P",
+    "Rock R",
+    "They are equally hard"
+   ],
+   "answer": 1,
+   "rationale": "A harder material scratches a softer one. P scratches glass, which neither Q nor R can do, so P is the hardest.",
+   "notes": [
+    "Q can be scratched by a coin and cannot scratch glass, so it is the softest.",
+    "",
+    "R cannot scratch glass, so it is softer than glass.",
+    "The tests gave different results, so the rocks differ in hardness."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-c-0059",
+   "skill": "science.earth-process",
+   "diff": 5,
+   "stem": "After an earthquake, scientists find the spot underground where the rock first slipped. What do they call the point on Earth's surface directly above that spot?",
+   "choices": [
+    "The focus",
+    "The seismograph",
+    "The vent",
+    "The epicenter"
+   ],
+   "answer": 3,
+   "rationale": "The focus is where the quake begins deep underground. The epicenter is the spot on the surface straight above it, and it usually feels the strongest shaking.",
+   "notes": [
+    "The focus is the underground spot where the quake starts, not the point above it.",
+    "A seismograph is an instrument that records shaking.",
+    "A vent is an opening where a volcano erupts.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-c-0060",
+   "skill": "science.earth-process",
+   "diff": 5,
+   "stem": "Fossils of tropical ferns are found in rock in a place that has freezing winters today. What does this suggest?",
+   "choices": [
+    "Ferns have always preferred freezing weather",
+    "The place once had a warmer, wetter climate",
+    "The rock formed only a few years ago",
+    "Fossils cannot tell us anything about climate"
+   ],
+   "answer": 1,
+   "rationale": "Scientists use fossils as clues. If a plant that needs warmth lived there, the climate must have been warm long ago, and it has changed since.",
+   "notes": [
+    "Tropical ferns need warmth and wet conditions.",
+    "",
+    "Fossil-bearing rock usually takes thousands to millions of years to form.",
+    "Fossils of living things that need certain conditions give clues about past climates."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-c-0061",
+   "skill": "science.earth-process",
+   "diff": 5,
+   "stem": "Why do many sedimentary rocks show stripes or layers?",
+   "choices": [
+    "Lava poured out over the sand in separate stripes",
+    "Earthquakes cracked stripes into the rocks over time",
+    "Fossils inside the rock make dark stripes through it",
+    "Sediments settled in layers at different times"
+   ],
+   "answer": 3,
+   "rationale": "Sediments settle in layers. Color and size of grains change with the conditions each time, so layers show up as stripes.",
+   "notes": [
+    "Lava makes igneous rock, not layered sedimentary rock.",
+    "Earthquakes shake or break rock; they do not paint layers.",
+    "Many layered rocks have no fossils at all.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-c-0062",
+   "skill": "science.earth-process",
+   "diff": 5,
+   "stem": "Read the passage and answer: Which best explains why the beach at Sandy Point got smaller?",
+   "choices": [
+    "Summer waves took the sand away, and nothing replaced it",
+    "The weight of the houses pushed the sand out into the sea",
+    "Winter storms removed more sand than summer waves returned",
+    "Sand turned into water over time"
+   ],
+   "answer": 2,
+   "rationale": "Erosion removed sand faster than deposition replaced it. When more leaves than returns, the beach shrinks.",
+   "notes": [
+    "The passage says summer waves gently pushed sand back onto the beach.",
+    "The passage gives no sign that the houses moved any sand.",
+    "",
+    "Sand does not turn into water."
+   ],
+   "passage": "sc-001",
+   "time": 65
+  },
+  {
+   "id": "science-c-0063",
+   "skill": "science.weather",
+   "diff": 5,
+   "stem": "A warm air mass slides slowly up and over a mass of cold air. What weather does this front usually bring?",
+   "choices": [
+    "Short, violent thunderstorms with a quick cool-off",
+    "Clouds and long periods of light to steady rain",
+    "Clear skies and cold air for days",
+    "Tornadoes with no warning"
+   ],
+   "answer": 1,
+   "rationale": "Warm air rises gradually over the cold air, making wide layers of cloud and steady rain. After a warm front passes, the air is warmer.",
+   "notes": [
+    "That is more typical of a cold front.",
+    "",
+    "Warm fronts bring clouds and rain, and then warmer air.",
+    "Warm fronts are usually gentle."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-c-0064",
+   "skill": "science.weather",
+   "diff": 5,
+   "stem": "Which list contains only renewable energy sources?",
+   "choices": [
+    "Wind, sunlight, flowing water",
+    "Wind, sunlight, coal",
+    "Oil, sunlight, flowing water",
+    "Natural gas, wind, flowing water"
+   ],
+   "answer": 0,
+   "rationale": "Renewable sources are replaced by nature as we use them. Wind, sunlight and moving water qualify. Coal, oil and natural gas do not.",
+   "notes": [
+    "",
+    "Coal is a fossil fuel that cannot be quickly replaced.",
+    "Oil is a nonrenewable fossil fuel.",
+    "Natural gas is a fossil fuel."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-c-0065",
+   "skill": "science.weather",
+   "diff": 5,
+   "stem": "A weather map shows a large H over a city. What weather is most likely there?",
+   "choices": [
+    "Heavy rain and strong winds",
+    "A hurricane forming over cold, dry air",
+    "Clear skies and calm weather",
+    "Thick fog and thunder every hour"
+   ],
+   "answer": 2,
+   "rationale": "H stands for high pressure. Air sinks in a high, which dries and warms it so clouds do not grow.",
+   "notes": [
+    "Those come with low pressure (L).",
+    "Hurricanes are very strong low-pressure systems.",
+    "",
+    "High pressure usually means sinking, drying air."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-c-0066",
+   "skill": "science.weather",
+   "diff": 5,
+   "stem": "Two cities' climate data.\n\nCity | Avg Jan temp | Avg Jul temp | Rain per year\nA | 2 °C | 24 °C | 100 cm\nB | 20 °C | 27 °C | 20 cm\n\nWhich description fits City B best?",
+   "choices": [
+    "Wet with cold winters",
+    "Dry with mild winters",
+    "Wet with warm winters",
+    "Cold and dry year round"
+   ],
+   "answer": 1,
+   "rationale": "Use the numbers. 20 cm of rain is little, so it is dry. A January average of 20 °C is mild.",
+   "notes": [
+    "That fits City A's 100 cm of rain and 2 °C winters better.",
+    "",
+    "City B only gets 20 cm of rain.",
+    "City B's average January temperature is 20 °C."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-c-0067",
+   "skill": "science.weather",
+   "diff": 5,
+   "stem": "A plant's roots take in water and its leaves release water vapor into the air. Which part of the water cycle is this?",
+   "choices": [
+    "Condensation",
+    "Runoff",
+    "Deposition",
+    "Transpiration"
+   ],
+   "answer": 3,
+   "rationale": "Plants move water from their roots to their leaves, then release it as vapor. This is transpiration, and it adds water vapor to the air.",
+   "notes": [
+    "Condensation is vapor turning into liquid droplets.",
+    "Runoff is water flowing over the ground.",
+    "Deposition in rocks means settling of sediment.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-c-0068",
+   "skill": "science.weather",
+   "diff": 5,
+   "stem": "Engineers are designing a school in an area with frequent earthquakes. Which design feature helps most?",
+   "choices": [
+    "A strong, flexible frame that can sway without breaking",
+    "Very heavy, rigid stone walls that do not flex at all",
+    "A tall, narrow tower with a heavy roof",
+    "Large glass walls on all sides so there are many windows"
+   ],
+   "answer": 0,
+   "rationale": "Buildings that flex a little handle shaking better than ones that are stiff and brittle. Engineers also use strong joints and a solid foundation.",
+   "notes": [
+    "",
+    "Rigid walls can crack when the ground shakes.",
+    "A top-heavy building is more likely to tip.",
+    "Glass shatters easily in strong shaking."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-c-0069",
+   "skill": "science.weather",
+   "diff": 5,
+   "stem": "Different energy sources compared.\n\nSource | Renewable? | Works at night?\nSolar panels | yes | no\nWind turbines | yes | yes, if windy\nNatural gas | no | yes\n\nWhich source is nonrenewable and works at night?",
+   "choices": [
+    "Natural gas",
+    "Solar panels",
+    "Wind turbines",
+    "None of them"
+   ],
+   "answer": 0,
+   "rationale": "Check both parts of the question. Natural gas is the only 'no' in the Renewable column and 'yes' under Works at night.",
+   "notes": [
+    "",
+    "Solar is renewable, and does not work at night.",
+    "Wind turbines are renewable.",
+    "Natural gas fits both parts of the question."
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-c-0070",
+   "skill": "science.weather",
+   "diff": 5,
+   "stem": "A town must choose a site for a new library. Floods reach any land below 10 m in elevation.\n\nSite | Elevation\nP | 4 m\nQ | 8 m\nR | 14 m\nS | 6 m\n\nWhich site is safest from floods?",
+   "choices": [
+    "Site P",
+    "Site Q",
+    "Site S",
+    "Site R"
+   ],
+   "answer": 3,
+   "rationale": "Only R, at 14 m, is above 10 m.",
+   "notes": [
+    "At 4 m, it is below the 10 m flood line.",
+    "At 8 m, it is still below 10 m.",
+    "At 6 m, it is below the flood line.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-c-0071",
+   "skill": "science.space",
+   "diff": 5,
+   "stem": "When it is summer in the Northern Hemisphere, what season is it in the Southern Hemisphere?",
+   "choices": [
+    "Summer",
+    "Winter",
+    "Spring",
+    "Fall"
+   ],
+   "answer": 1,
+   "rationale": "When the north tilts toward the Sun, the south tilts away. Seasons are opposite in the two hemispheres.",
+   "notes": [
+    "The two halves tilt in opposite directions relative to the Sun.",
+    "",
+    "Spring occurs in other months.",
+    "Fall occurs in other months."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-c-0072",
+   "skill": "science.space",
+   "diff": 5,
+   "stem": "Over a night, stars appear to move across the sky from east to west. What causes this?",
+   "choices": [
+    "The stars orbit Earth once a day",
+    "Earth moves in a straight line through space",
+    "Earth rotates from west to east",
+    "The Moon pushes the stars"
+   ],
+   "answer": 2,
+   "rationale": "As Earth turns toward the east, the sky appears to turn the other way, like trees outside a car window seeming to move backward.",
+   "notes": [
+    "The stars are very far away and do not circle Earth.",
+    "Earth orbits and spins; it does not travel in a straight line.",
+    "",
+    "The Moon does not move stars."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-c-0073",
+   "skill": "science.space",
+   "diff": 5,
+   "stem": "During a lunar eclipse, what is the order of the objects?",
+   "choices": [
+    "Sun, Moon, Earth",
+    "Sun, Earth, Moon",
+    "Earth, Sun, Moon",
+    "Moon, Sun, Earth"
+   ],
+   "answer": 1,
+   "rationale": "A lunar eclipse happens when Earth blocks sunlight from reaching the Moon. Earth must be in the middle.",
+   "notes": [
+    "That order gives a solar eclipse.",
+    "",
+    "Earth must sit between the Sun and the Moon to cast a shadow on it.",
+    "That doesn't line the Moon in Earth's shadow."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-c-0074",
+   "skill": "science.space",
+   "diff": 5,
+   "stem": "Which group lists only small, rocky planets?",
+   "choices": [
+    "Mercury, Venus, Earth, Mars",
+    "Jupiter, Saturn, Uranus, Neptune",
+    "Earth, Mars, Jupiter, Saturn",
+    "Venus, Earth, Uranus, Neptune"
+   ],
+   "answer": 0,
+   "rationale": "The four inner planets are rocky. The four outer planets are much larger and made mostly of gas and ice.",
+   "notes": [
+    "",
+    "These are the giant planets made mostly of gas and ice.",
+    "Jupiter and Saturn are gas giants.",
+    "Uranus and Neptune are giants."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-c-0075",
+   "skill": "science.space",
+   "diff": 5,
+   "stem": "From Earth we always see the same side of the Moon. What is the reason?",
+   "choices": [
+    "The Moon spins once for each orbit around Earth",
+    "The Moon does not spin at all, so one side always faces us",
+    "The Moon only has one side, like a flat disk",
+    "Earth's shadow always blocks the other side from our view"
+   ],
+   "answer": 0,
+   "rationale": "The Moon spins once for each trip around Earth, so the same face always points toward us.",
+   "notes": [
+    "",
+    "If it did not spin, we would eventually see all sides.",
+    "The Moon is a ball with a far side.",
+    "Earth is not hiding it; the Moon's rotation matches its orbit."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-c-0076",
+   "skill": "science.space",
+   "diff": 5,
+   "stem": "A vertical stick is used as a sundial. In the Northern Hemisphere (in the United States), at 10 a.m. its shadow points northwest. Which way will it point and how will the length change at 2 p.m.?",
+   "choices": [
+    "It will still point northwest, but the shadow will be much longer",
+    "It will point northeast and be about the same length",
+    "It will point southeast, but the shadow will be shorter",
+    "It will point west and be much longer"
+   ],
+   "answer": 1,
+   "rationale": "The Sun moves from east to west. Shadows move the opposite way, swinging from west through north to east. 10 a.m. and 2 p.m. are equally far from noon, so the lengths match.",
+   "notes": [
+    "By 2 p.m. the Sun has moved to the other side, so the shadow flips direction.",
+    "",
+    "In the afternoon the Sun is in the southwest, so a shadow cannot point southeast.",
+    "West would mean the Sun is in the east, which is a morning position, not 2 p.m."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-c-0077",
+   "skill": "science.space",
+   "diff": 5,
+   "stem": "Look at Ravi's journal. On the first Monday, Ravi saw a thin curved sliver low in the west just after sunset. Which phase is this?",
+   "choices": [
+    "Waning crescent",
+    "New moon",
+    "Full moon",
+    "Waxing crescent"
+   ],
+   "answer": 3,
+   "rationale": "A thin crescent in the evening sky after sunset is a waxing crescent, a few days after new moon.",
+   "notes": [
+    "A waning crescent is seen in the east before sunrise.",
+    "At new moon we can't see the Moon at all.",
+    "A full moon would be a bright circle rising near sunset in the east.",
+    ""
+   ],
+   "passage": "sc-003",
+   "time": 65
+  },
+  {
+   "id": "science-c-0078",
+   "skill": "science.earth-process",
+   "diff": 6,
+   "stem": "Layers of rock have not been tilted or flipped. A scientist records the fossils found in each layer.\n\nLayer | Fossil\n1 (top) | snail shells\n2 | fern leaves\n3 | fish bones\n4 (bottom) | worm burrows\n\nWhich fossil is the oldest?",
+   "choices": [
+    "The snail shells in Layer 1",
+    "The worm burrows in Layer 4",
+    "The fern leaves in Layer 2",
+    "The fish bones in Layer 3"
+   ],
+   "answer": 1,
+   "rationale": "In undisturbed layers, deeper means older. The worm burrows are at the very bottom, so they are the oldest.",
+   "notes": [
+    "The top layer is the youngest, so these are the newest fossils.",
+    "",
+    "Layers 3 and 4 are older.",
+    "Layer 4 lies below Layer 3, so it is older."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-c-0079",
+   "skill": "science.earth-process",
+   "diff": 6,
+   "stem": "A mountain made of igneous rock slowly breaks down. The pieces are washed into a lake and buried. Which list shows the best order of steps that could turn the pieces into a new rock?",
+   "choices": [
+    "Erosion, melting, cooling, and then weathering",
+    "Deposition, weathering, heating, and then erosion",
+    "Weathering, erosion, deposition, compaction and cementation",
+    "Cementation, weathering, erosion, deposition"
+   ],
+   "answer": 2,
+   "rationale": "First rock breaks (weathering), then pieces move (erosion), then they settle (deposition), and finally they are squeezed and glued (compaction and cementation) into sedimentary rock.",
+   "notes": [
+    "Melting would make an igneous rock again, not a rock made of sediments.",
+    "Rock must break down and be carried before it can settle, so the order is wrong.",
+    "",
+    "Pieces must exist before they can be glued, so cementation comes last."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-c-0080",
+   "skill": "science.earth-process",
+   "diff": 6,
+   "stem": "A map shows where earthquakes happened over 50 years. The dots form long narrow lines, not random spots. What does this suggest?",
+   "choices": [
+    "Earthquakes only happen in the middle of deserts",
+    "Earthquakes are caused by the Moon pulling on the land",
+    "Earthquakes happen only near the coast of an ocean",
+    "Most earthquakes happen along plate edges"
+   ],
+   "answer": 3,
+   "rationale": "Plates push, pull and slide past each other at their edges. Most earthquakes occur along these edges, forming lines on a map.",
+   "notes": [
+    "Earthquakes happen in many places, including oceans and mountains.",
+    "The Moon causes tides, not earthquakes.",
+    "Many earthquake belts run through the middle of land areas too.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-c-0081",
+   "skill": "science.earth-process",
+   "diff": 6,
+   "stem": "Which layer of Earth is made of liquid metal?",
+   "choices": [
+    "The crust",
+    "The mantle",
+    "The outer core",
+    "The inner core"
+   ],
+   "answer": 2,
+   "rationale": "Earth's outer core is liquid iron and nickel. The inner core is solid even though it is hotter, because the pressure there is so high.",
+   "notes": [
+    "The crust is solid rock.",
+    "The mantle is hot rock that is solid but can flow very slowly.",
+    "",
+    "The inner core is solid because of extreme pressure."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-c-0082",
+   "skill": "science.earth-process",
+   "diff": 6,
+   "stem": "On a map with contour lines, an area has lines packed close together. What does this tell you about the land?",
+   "choices": [
+    "The land is flat there",
+    "The land is underwater",
+    "The land has many fossils",
+    "The land is steep there"
+   ],
+   "answer": 3,
+   "rationale": "Each contour line connects points with the same height. Lines close together mean the height changes quickly over a short distance, so it is steep.",
+   "notes": [
+    "Flat land would have lines far apart.",
+    "Contour lines show height, not water.",
+    "Contour lines show the shape of the land, not what is inside it.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-c-0083",
+   "skill": "science.earth-process",
+   "diff": 6,
+   "stem": "Why does a river drop its sand and mud where it flows into a calm lake?",
+   "choices": [
+    "The river speeds up and pushes the sand down",
+    "Slower water has less energy to carry material",
+    "Lake water is cold and freezes the sand in place",
+    "Sand gets heavier in lake water"
+   ],
+   "answer": 1,
+   "rationale": "Fast water can carry more and larger pieces. When it slows, it can no longer hold them and deposits sediment, building up a delta.",
+   "notes": [
+    "The river slows down at the lake, it does not speed up.",
+    "",
+    "Water temperature does not freeze sand in place.",
+    "The sand grains do not change weight, but the moving water that carried them slows."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-c-0084",
+   "skill": "science.earth-process",
+   "diff": 6,
+   "stem": "Mud settles in a quiet bay at a rate of 1 cm every 100 years. A layer of mud is now 30 cm thick. About how long did it take to form?",
+   "choices": [
+    "300 years",
+    "30,000 years",
+    "130 years",
+    "3,000 years"
+   ],
+   "answer": 3,
+   "rationale": "Each centimeter takes 100 years, so 30 cm takes 30 × 100 = 3,000 years.",
+   "notes": [
+    "That divides 30 by 100 instead of multiplying 30 × 100.",
+    "That would be 300 cm of mud.",
+    "That adds 30 + 100; each centimeter takes 100 years, so multiply.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-c-0085",
+   "skill": "science.earth-process",
+   "diff": 6,
+   "stem": "The shoreline at Sandy Point moved from 60 meters to 24 meters from the houses between 1995 and 2025. About how many meters did it move each year, on average?",
+   "choices": [
+    "0.83 meters",
+    "1.2 meters",
+    "2 meters",
+    "12 meters"
+   ],
+   "answer": 1,
+   "rationale": "The shoreline moved 60 − 24 = 36 meters in 30 years. 36 ÷ 30 = 1.2 meters per year.",
+   "notes": [
+    "That divides 30 by 36, the wrong way around.",
+    "",
+    "That is about 60 divided by 30, which ignores the 24 meters left.",
+    "That is ten times too big."
+   ],
+   "passage": "sc-001",
+   "time": 70
+  },
+  {
+   "id": "science-c-0086",
+   "skill": "science.weather",
+   "diff": 6,
+   "stem": "A large air mass forms over the warm Gulf of Mexico in summer. What are its properties likely to be?",
+   "choices": [
+    "Cold and dry",
+    "Warm and dry",
+    "Warm and moist",
+    "Cold and moist"
+   ],
+   "answer": 2,
+   "rationale": "An air mass takes on the temperature and wetness of the place it forms. Warm water gives warm, humid air.",
+   "notes": [
+    "That fits an air mass forming over northern land in winter.",
+    "Air over a warm ocean picks up lots of water vapor, so it is not dry.",
+    "",
+    "The Gulf is warm, so the air above it is warm."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-c-0087",
+   "skill": "science.weather",
+   "diff": 6,
+   "stem": "A weather front stops moving and stays over a town for three days. What weather would you expect?",
+   "choices": [
+    "Several days of clouds and rain",
+    "One short storm, then clear skies",
+    "Clear and sunny weather",
+    "Constant, strong winds from the north"
+   ],
+   "answer": 0,
+   "rationale": "A stationary front doesn't move, so the clouds and rain stay over the same place.",
+   "notes": [
+    "",
+    "A moving cold front would do that, but this front has stalled.",
+    "Fronts are where air masses meet and make clouds.",
+    "A stalled front mostly makes steady, wet weather."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-c-0088",
+   "skill": "science.weather",
+   "diff": 6,
+   "stem": "At 2:00 p.m. the temperature was 24 °C and the wind was from the south. At 3:00 p.m. a brief heavy shower fell, and by 4:00 p.m. the temperature was 15 °C and the wind was from the northwest. What happened?",
+   "choices": [
+    "A warm front passed",
+    "A hurricane formed",
+    "A cold front passed",
+    "The Sun came out"
+   ],
+   "answer": 2,
+   "rationale": "A quick shower, a sharp drop in temperature and a shift to the northwest wind are the signs of a cold front.",
+   "notes": [
+    "A warm front would raise the temperature, not drop it.",
+    "A hurricane would not pass in two hours.",
+    "",
+    "The Sun does not cause a 9 °C drop and a wind shift."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-c-0089",
+   "skill": "science.weather",
+   "diff": 6,
+   "stem": "You see a flash of lightning, and count 10 seconds before you hear the thunder. Sound travels about 1 mile in 5 seconds. About how far away was the lightning?",
+   "choices": [
+    "2 miles",
+    "10 miles",
+    "5 miles",
+    "0.5 miles"
+   ],
+   "answer": 0,
+   "rationale": "Divide the time by 5: 10 ÷ 5 = 2 miles. Light arrives almost at once, so the delay comes from the speed of sound.",
+   "notes": [
+    "",
+    "That treats each second as a mile.",
+    "That divides by 2 instead of by 5, ignoring the 5-seconds-per-mile rule.",
+    "That divides 5 by 10, the opposite of dividing 10 by 5."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-c-0090",
+   "skill": "science.weather",
+   "diff": 6,
+   "stem": "Monthly rainfall for a town.\n\nMonth | Rain\nJan | 5 cm\nApr | 6 cm\nJul | 30 cm\nOct | 28 cm\n\nWhich statement is best supported?",
+   "choices": [
+    "The wettest months are in July and October",
+    "January is the wettest month",
+    "April is the wettest month",
+    "It rains the same amount each month"
+   ],
+   "answer": 0,
+   "rationale": "Compare the amounts: 30 and 28 are much larger than 5 and 6, so July and October are the wet months.",
+   "notes": [
+    "",
+    "January had the least rain shown.",
+    "April had only 6 cm.",
+    "The amounts are very different."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-c-0091",
+   "skill": "science.weather",
+   "diff": 6,
+   "stem": "Which action would reduce a household's use of nonrenewable fuels the most?",
+   "choices": [
+    "Leaving lights on all day",
+    "Running the heating with the windows open",
+    "Adding insulation so the heating system runs less",
+    "Buying a larger heater"
+   ],
+   "answer": 2,
+   "rationale": "Insulation keeps heat inside so you burn less oil or gas. Saving energy is one of the best ways to conserve resources.",
+   "notes": [
+    "That increases electricity use.",
+    "That wastes more energy.",
+    "",
+    "A bigger heater generally burns more fuel."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-c-0092",
+   "skill": "science.weather",
+   "diff": 6,
+   "stem": "Which puddle would likely dry up the fastest?",
+   "choices": [
+    "A shallow, wide puddle on a warm, sunny, windy day",
+    "A deep puddle in the shade on a cool, still day",
+    "A deep puddle in the sun on a calm day",
+    "A shallow puddle on a cloudy, still night"
+   ],
+   "answer": 0,
+   "rationale": "Evaporation is fastest with more heat, more wind and more surface area.",
+   "notes": [
+    "",
+    "Cool, still and shaded conditions slow evaporation.",
+    "Depth and calm air make it slower than the shallow windy one.",
+    "No sunlight and no wind slow evaporation."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-c-0093",
+   "skill": "science.space",
+   "diff": 6,
+   "stem": "Why are summer days warmer and longer than winter days in the Northern Hemisphere?",
+   "choices": [
+    "The Sun is higher, so its rays are more direct and the days are longer",
+    "The Sun puts out much more heat in summer than in winter",
+    "Earth is much closer to the Sun in summer than in winter",
+    "The Moon adds extra heat to Earth in summer"
+   ],
+   "answer": 0,
+   "rationale": "A higher Sun means more direct light and more hours above the horizon. More hours of strong sunlight make days warmer.",
+   "notes": [
+    "",
+    "The Sun's energy output is about the same.",
+    "Earth is slightly farther from the Sun in July.",
+    "The Moon reflects very little heat to Earth."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-c-0094",
+   "skill": "science.space",
+   "diff": 6,
+   "stem": "A rover weighs 600 N on Earth. Mars's gravity is about 2/5 as strong as Earth's. About how much would the rover weigh on Mars?",
+   "choices": [
+    "1,500 N",
+    "360 N",
+    "240 N",
+    "120 N"
+   ],
+   "answer": 2,
+   "rationale": "Take 2/5 of 600: 600 ÷ 5 = 120, and 120 × 2 = 240 N.",
+   "notes": [
+    "That divides 600 by 2/5, which makes it heavier.",
+    "That subtracts 2/5 of 600 and so uses 3/5.",
+    "",
+    "That takes 1/5 of the weight."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-c-0095",
+   "skill": "science.space",
+   "diff": 6,
+   "stem": "At new moon, where is the Moon in relation to Earth and the Sun?",
+   "choices": [
+    "Between Earth and the Sun, with its lit side facing away",
+    "Behind Earth, so its whole lit side faces us",
+    "Far away from Earth, hiding inside Earth's shadow",
+    "It disappears from space for about two weeks"
+   ],
+   "answer": 0,
+   "rationale": "The Moon's sunlit half always faces the Sun. At new moon that is the far side, so we see the dark side.",
+   "notes": [
+    "",
+    "That is when we see a full moon.",
+    "Being in Earth's shadow causes an eclipse, not a new moon.",
+    "It only looks dark for about a day or two."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-c-0096",
+   "skill": "science.space",
+   "diff": 6,
+   "stem": "On Monday, the Moon rises at 8:00 p.m. The Moon rises about 50 minutes later each day. About when does it rise on Tuesday?",
+   "choices": [
+    "7:10 p.m.",
+    "8:05 p.m.",
+    "9:30 p.m.",
+    "8:50 p.m."
+   ],
+   "answer": 3,
+   "rationale": "The Moon moves along its orbit while Earth spins, so it rises later. 8:00 p.m. plus 50 minutes is 8:50 p.m.",
+   "notes": [
+    "That is 50 minutes earlier, not later.",
+    "That adds only 5 minutes.",
+    "That adds 90 minutes.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-c-0097",
+   "skill": "science.space",
+   "diff": 6,
+   "stem": "A light-year is a unit used in astronomy. What does it measure?",
+   "choices": [
+    "Time",
+    "Distance",
+    "Brightness",
+    "Speed"
+   ],
+   "answer": 1,
+   "rationale": "A light-year is the distance light travels in one year, about 9.5 trillion kilometers.",
+   "notes": [
+    "Despite the word year, it is a distance.",
+    "",
+    "Brightness is measured differently.",
+    "Light's speed is fixed; light-year is the distance it covers in a year."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-c-0098",
+   "skill": "science.space",
+   "diff": 6,
+   "stem": "Why does the Sun look so much bigger and brighter than other stars at night?",
+   "choices": [
+    "It is a different kind of object than stars",
+    "It is the biggest star in the universe",
+    "It is much closer to Earth than any other star",
+    "The other stars give no light"
+   ],
+   "answer": 2,
+   "rationale": "The Sun is about 150 million km away. The next nearest star is more than 250,000 times farther.",
+   "notes": [
+    "The Sun is a star.",
+    "Many stars are much larger, but they are far away.",
+    "",
+    "They do give light, but they are very far."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-c-0099",
+   "skill": "science.space",
+   "diff": 6,
+   "stem": "The lengths of a 1 m stick's shadow were measured each hour.\n\nTime | Shadow\n10 a.m. | 1.2 m\n11 a.m. | 0.8 m\n12 p.m. | 0.6 m\n1 p.m. | 0.8 m\n\nAt about what time was the Sun at its highest?",
+   "choices": [
+    "10 a.m.",
+    "11 a.m.",
+    "1 p.m.",
+    "12 p.m."
+   ],
+   "answer": 3,
+   "rationale": "The Sun is highest when the shadow is shortest. The shortest shadow, 0.6 m, was at 12 p.m.",
+   "notes": [
+    "The longest shadow means the Sun was lowest.",
+    "The shadow was still getting shorter.",
+    "The shadow was getting longer again.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-c-0100",
+   "skill": "science.earth-process",
+   "diff": 7,
+   "stem": "A student placed 50 g of each rock in weak acid for a week.\n\nRock | Mass before | Mass after\nLimestone | 50 g | 46 g\nGranite | 50 g | 49.9 g\nQuartz sandstone | 50 g | 49.8 g\n\nWhich conclusion is best supported?",
+   "choices": [
+    "Limestone reacts with acid and wears away the most",
+    "Granite wore away the most because it is the hardest",
+    "The acid changed all three rocks by about the same amount",
+    "Quartz sandstone lost the most mass"
+   ],
+   "answer": 0,
+   "rationale": "Limestone contains calcium carbonate, which dissolves in acid. This is why limestone statues and buildings weather faster in acid rain than granite does.",
+   "notes": [
+    "",
+    "Granite lost the least. Hardness is not the same as how much it reacts with acid.",
+    "Limestone lost 4 g while the others lost under 0.3 g.",
+    "Quartz sandstone lost 0.2 g, far less than limestone's 4 g."
+   ],
+   "time": 75
+  },
+  {
+   "id": "science-c-0101",
+   "skill": "science.earth-process",
+   "diff": 7,
+   "stem": "Scientists measure that a tectonic plate moves about 3 cm per year. If it keeps this speed, about how far will it move in 1,000 years?",
+   "choices": [
+    "3 meters",
+    "300 meters",
+    "30 meters",
+    "3 kilometers"
+   ],
+   "answer": 2,
+   "rationale": "3 cm × 1,000 years = 3,000 cm. There are 100 cm in a meter, so 3,000 ÷ 100 = 30 meters.",
+   "notes": [
+    "3 meters would be only 300 cm, ten times too small.",
+    "That is ten times too big. Check: 3,000 cm is 30 m.",
+    "",
+    "3 km is 300,000 cm, far more than 3,000 cm."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-c-0102",
+   "skill": "science.earth-process",
+   "diff": 7,
+   "stem": "A band of igneous rock cuts straight through three layers of sandstone. What can a scientist conclude?",
+   "choices": [
+    "The igneous rock is younger than the layers it cuts",
+    "The igneous rock is older than the sandstone it cuts across",
+    "They both formed at exactly the same moment",
+    "No ages can be told from the pattern of the rocks"
+   ],
+   "answer": 0,
+   "rationale": "Magma squeezed through cracks in layers that were already there. The rule is that a rock that cuts through others is younger than they are.",
+   "notes": [
+    "",
+    "A rock must be there before something can cut across it. The cutting rock came later.",
+    "The sandstone layers formed first and the magma pushed through later.",
+    "A cross-cutting rock is a standard clue: it is younger than whatever it cuts."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-c-0103",
+   "skill": "science.earth-process",
+   "diff": 7,
+   "stem": "Pebbles found near the foot of a mountain stream are sharp and angular. Pebbles 80 km downstream are smooth and round. What is the best explanation?",
+   "choices": [
+    "The downstream pebbles bumped and scraped for longer on their trip",
+    "The downstream pebbles are made of a different material that is always round",
+    "Mountain pebbles are newly formed and will stay sharp forever",
+    "Round pebbles formed from melting upstream"
+   ],
+   "answer": 0,
+   "rationale": "The farther a pebble travels, the more it collides with other rocks. Each bump wears off corners, so distance traveled leads to rounder pebbles.",
+   "notes": [
+    "",
+    "Both sets came from the same mountain rock; the difference comes from the trip.",
+    "Given time and travel, those sharp pebbles would also become rounded.",
+    "Melting does not happen in a stream and would not round pebbles."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-c-0104",
+   "skill": "science.earth-process",
+   "diff": 7,
+   "stem": "Shale, a soft sedimentary rock, was buried deep and heated and squeezed for millions of years until it became slate. Which describes the change?",
+   "choices": [
+    "Sedimentary rock changed into metamorphic rock",
+    "Igneous rock changed into metamorphic rock",
+    "Metamorphic rock changed into sedimentary rock",
+    "Sedimentary rock changed into igneous rock"
+   ],
+   "answer": 0,
+   "rationale": "Heat and pressure without melting turn an existing rock into metamorphic rock. Shale was sedimentary, and slate is metamorphic.",
+   "notes": [
+    "",
+    "Shale was sedimentary at the start, not igneous.",
+    "The change goes the other way, from sedimentary to metamorphic.",
+    "Igneous rock needs melting and slate never melted."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-c-0105",
+   "skill": "science.earth-process",
+   "diff": 7,
+   "stem": "Why do steep mountain slopes often have only a thin layer of soil?",
+   "choices": [
+    "Mountains are made of rock that cannot make soil",
+    "No living thing can survive on a mountain, so no soil can form",
+    "Gravity and water pull loose material downhill faster than soil forms",
+    "Soil only forms at the bottom of hills because of the Sun"
+   ],
+   "answer": 2,
+   "rationale": "Soil forms slowly from weathered rock. On a steep slope, rain and gravity pull loose bits down, so less soil builds up.",
+   "notes": [
+    "Mountain rock weathers into soil like any other rock, just slowly.",
+    "Many plants and animals live on mountains.",
+    "",
+    "Soil forms wherever rock weathers; on steep slopes it just does not stay."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-c-0106",
+   "skill": "science.weather",
+   "diff": 7,
+   "stem": "Based on the weather log, between Thursday and Friday morning, what most likely passed over Maya's town?",
+   "choices": [
+    "A warm front",
+    "A cold front",
+    "A hurricane forming over cold, dry air",
+    "A high-pressure area staying in place"
+   ],
+   "answer": 1,
+   "rationale": "Cold fronts bring a wind shift (south to northwest), a drop in temperature (20 to 11 °C), a rise in pressure, and clearing skies. All those clues appear in the log.",
+   "notes": [
+    "A warm front would bring rising temperatures, not a 9 °C drop.",
+    "",
+    "A hurricane would be much stronger and would not leave clear, cold air.",
+    "The pressure was falling until Thursday, so a high was not there before."
+   ],
+   "passage": "sc-002",
+   "time": 75
+  },
+  {
+   "id": "science-c-0107",
+   "skill": "science.space",
+   "diff": 7,
+   "stem": "In Ravi's second journal entry, the Moon was high in the southern sky at sunset with its right half lit. Which phase did he see?",
+   "choices": [
+    "Last quarter",
+    "First quarter",
+    "Full moon",
+    "New moon"
+   ],
+   "answer": 1,
+   "rationale": "A half-lit Moon one week after a thin crescent is at first quarter. It is a quarter of the way around its orbit, and we see half its lit side.",
+   "notes": [
+    "At last quarter the left half is lit and the Moon is high at sunrise, not sunset.",
+    "",
+    "A full moon would show the whole face lit.",
+    "At a new moon the lit side faces away from us, so we see almost nothing."
+   ],
+   "passage": "sc-003",
+   "time": 75
+  },
+  {
+   "id": "science-c-0108",
+   "skill": "science.weather",
+   "diff": 7,
+   "stem": "Air at 20 °C contains water vapor. Its dew point is 15 °C. If it cools overnight to 12 °C, what will probably form?",
+   "choices": [
+    "Nothing, because it was dry",
+    "A tornado",
+    "Dew or fog",
+    "Hail"
+   ],
+   "answer": 2,
+   "rationale": "The dew point is the temperature at which air becomes full of water vapor. Cooling below it makes vapor condense into dew or fog.",
+   "notes": [
+    "The air was cooled below its dew point, so vapor must condense.",
+    "Tornadoes come from severe storms, not cooling air.",
+    "",
+    "Hail forms inside strong thunderstorms."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-c-0109",
+   "skill": "science.weather",
+   "diff": 7,
+   "stem": "A coastal town wants to reduce damage from storm surge during hurricanes. Which plan is best?",
+   "choices": [
+    "Plant shade trees along the downtown streets",
+    "Paint all the houses in light colors",
+    "Add more parking spaces near the beach",
+    "Rebuild dunes and wetlands and build a sea wall"
+   ],
+   "answer": 3,
+   "rationale": "A good solution matches the hazard. Dunes, wetlands and walls absorb or block surging seawater.",
+   "notes": [
+    "Shade trees do not stop ocean water.",
+    "Paint does not stop flooding.",
+    "Parking spaces do nothing about storm surge.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-c-0110",
+   "skill": "science.weather",
+   "diff": 7,
+   "stem": "On a weather map, lines joining places with equal air pressure are packed very close together in one area. What does this suggest?",
+   "choices": [
+    "Strong winds there",
+    "Calm winds there",
+    "No clouds there",
+    "The temperature is exactly the same everywhere there"
+   ],
+   "answer": 0,
+   "rationale": "A big pressure change over a short distance pushes air hard. Closely packed pressure lines mean strong wind.",
+   "notes": [
+    "",
+    "Calm winds come with lines far apart.",
+    "Close lines say nothing about clouds.",
+    "These lines show pressure, not temperature."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-c-0111",
+   "skill": "science.weather",
+   "diff": 7,
+   "stem": "How is a hurricane different from a tornado?",
+   "choices": [
+    "A hurricane is narrow and lasts only minutes, while a tornado is hundreds of kilometers wide and lasts days",
+    "Hurricanes form over dry land, and tornadoes form over warm oceans",
+    "They are the same kind of storm with two different names",
+    "A hurricane is hundreds of kilometers wide and lasts days, while a tornado is narrow and lasts minutes"
+   ],
+   "answer": 3,
+   "rationale": "Hurricanes are huge storms fed by warm oceans. Tornadoes are small, fast spinning columns of air that touch down for short periods.",
+   "notes": [
+    "This swaps them.",
+    "Hurricanes form over warm oceans.",
+    "They are different storms of very different size.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-c-0112",
+   "skill": "science.weather",
+   "diff": 7,
+   "stem": "A student seals a jar with water and a small plant in it and measures the whole jar's mass: 500 g. After a week, water droplets cover the lid and the jar's mass is measured again. Which is true?",
+   "choices": [
+    "The mass is less, because some water evaporated away",
+    "The mass is still 500 g, because nothing left or entered the jar",
+    "The mass is more, because water condensed on the lid",
+    "The mass is zero, because the water changed form"
+   ],
+   "answer": 1,
+   "rationale": "Water just changes place and form inside a closed jar. Matter is conserved, so the total mass remains the same.",
+   "notes": [
+    "Vapor stays inside the sealed jar, so it still counts.",
+    "",
+    "Condensing moves water within the jar; it does not add any.",
+    "Nothing disappears."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-c-0113",
+   "skill": "science.weather",
+   "diff": 7,
+   "stem": "A scientist says the climate of a city is 'cold and snowy.' Which information would best support that claim?",
+   "choices": [
+    "The weather on one cold, snowy afternoon in January",
+    "Average temperature and snowfall over the last 30 years",
+    "How much snow fell last night in the town",
+    "A forecast for tomorrow's weather in the town"
+   ],
+   "answer": 1,
+   "rationale": "Climate describes average conditions over many years, often 30 or more, so long-term records are the best evidence.",
+   "notes": [
+    "One day is weather, not climate.",
+    "",
+    "That is just one event.",
+    "Forecasts are about the near future."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-c-0114",
+   "skill": "science.weather",
+   "diff": 7,
+   "stem": "A wind farm makes more electricity on windy days and almost none on still days. Which is the best way to make sure a town has power on still days?",
+   "choices": [
+    "Build many more turbines in the same windy place",
+    "Turn all the turbines to face the Sun",
+    "Ask everyone to stop using electricity on still days",
+    "Store extra electricity in batteries or add another source"
+   ],
+   "answer": 3,
+   "rationale": "A weakness of wind is that it varies. Engineers fix it with storage or by adding sources that do not depend on the wind.",
+   "notes": [
+    "More turbines do not help when there is no wind.",
+    "Turbines catch wind, not sunlight.",
+    "That is not a practical engineering solution.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-c-0115",
+   "skill": "science.space",
+   "diff": 7,
+   "stem": "Solar eclipses do not happen every month, even though the Moon passes between Earth and the Sun every month. Why?",
+   "choices": [
+    "The Moon is too small to ever block the Sun from view",
+    "The Moon stops orbiting Earth for part of the year",
+    "The Moon's orbit is tilted, so its shadow usually misses Earth",
+    "Earth blocks the Moon's shadow so it can't reach us"
+   ],
+   "answer": 2,
+   "rationale": "The Moon's orbit is tilted about 5° from Earth's path around the Sun. Most months the shadow passes above or below Earth.",
+   "notes": [
+    "The Moon can exactly cover the Sun's disk as seen from Earth.",
+    "The Moon is always orbiting.",
+    "",
+    "Earth does not stop the Moon's shadow; the tilt determines where it falls."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-c-0116",
+   "skill": "science.space",
+   "diff": 7,
+   "stem": "Ocean tides rise and fall about twice a day. Which is the main cause?",
+   "choices": [
+    "Earth's wind blowing waves in and out",
+    "The Sun heating the ocean",
+    "Earthquakes under the ocean",
+    "The gravity of the Moon pulling on the oceans"
+   ],
+   "answer": 3,
+   "rationale": "The Moon's gravity pulls on water on the side facing it, and the ocean bulges. As Earth turns through the bulges, we get high and low tides.",
+   "notes": [
+    "Wind makes waves but not daily tides.",
+    "Heat does not explain the regular rise and fall.",
+    "Earthquakes don't happen twice a day.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-c-0117",
+   "skill": "science.space",
+   "diff": 7,
+   "stem": "Orion is easy to see on winter evenings but is not visible in the evening sky in summer. Why?",
+   "choices": [
+    "Earth's orbit changes which stars face the night side",
+    "Orion moves away to another galaxy in summer",
+    "Orion burns out in summer and relights in winter",
+    "The Moon hides Orion from view in summer"
+   ],
+   "answer": 0,
+   "rationale": "As Earth orbits the Sun, the night side faces different parts of space during the year. In summer, Orion is in the daytime sky.",
+   "notes": [
+    "",
+    "Stars do not move that way.",
+    "Stars last millions or billions of years.",
+    "The Moon cannot hide a constellation for months."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-c-0118",
+   "skill": "science.space",
+   "diff": 7,
+   "stem": "In a scale model, the Sun is a ball 1.1 m wide and Earth is a bead 1 cm wide. The Moon's width is about one fourth of Earth's. How wide is the Moon in this model?",
+   "choices": [
+    "About 2.5 mm",
+    "About 4 cm",
+    "About 25 mm",
+    "About 0.25 mm"
+   ],
+   "answer": 0,
+   "rationale": "One fourth of 1 cm is 0.25 cm. Each centimeter is 10 mm, so 0.25 cm is 2.5 mm.",
+   "notes": [
+    "",
+    "That is four times Earth's width, not one fourth.",
+    "That is 2.5 cm, ten times too big.",
+    "That is 10 times too small."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-c-0119",
+   "skill": "science.space",
+   "diff": 7,
+   "stem": "Planets orbit the Sun, and the table shows their orbit time.\n\nPlanet | Distance (AU) | Year (Earth years)\nEarth | 1 | 1\nJupiter | 5.2 | 11.9\nSaturn | 9.5 | 29.5\n\nNeptune is 30 AU from the Sun. Which is the best estimate of Neptune's year?",
+   "choices": [
+    "About 30 Earth years",
+    "About 165 Earth years",
+    "About 15 Earth years",
+    "About 5 Earth years"
+   ],
+   "answer": 1,
+   "rationale": "Year length grows faster than distance: tripling Saturn's distance more than triples its year. Neptune's actual year is about 165 Earth years.",
+   "notes": [
+    "Saturn at 9.5 AU already takes 29.5 years, so Neptune must be longer.",
+    "",
+    "That is less than Saturn's year.",
+    "That is shorter than Jupiter's year."
+   ],
+   "time": 75
+  },
+  {
+   "id": "science-c-0120",
+   "skill": "science.space",
+   "diff": 7,
+   "stem": "If you travel to the Moon, which quantity would NOT change?",
+   "choices": [
+    "Your weight",
+    "How high you can jump",
+    "How hard it is to lift a 10 kg rock",
+    "Your mass"
+   ],
+   "answer": 3,
+   "rationale": "Mass is the amount of matter in you. Weight is the pull of gravity on your mass. Mass stays the same wherever you go.",
+   "notes": [
+    "Weight depends on gravity, which is weaker on the Moon.",
+    "Jumps go higher on the Moon because of weaker gravity.",
+    "Rocks weigh less, so they're easier to lift.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-c-0121",
+   "skill": "science.space",
+   "diff": 7,
+   "stem": "In Ravi's journal, the thin crescent had its bright edge curved toward the spot where the Sun had set. What does this show?",
+   "choices": [
+    "The Moon makes its own light on one side",
+    "The Sun's light bends around Earth to the Moon",
+    "The bright side of the Moon is the side facing the Sun",
+    "The Moon turns to face Earth's lights"
+   ],
+   "answer": 2,
+   "rationale": "The Moon's lit part always points toward the Sun, which here is below the western horizon.",
+   "notes": [
+    "The Moon doesn't make light.",
+    "Light does not bend that way.",
+    "",
+    "Earth's lights are much too weak."
+   ],
+   "passage": "sc-003",
+   "time": 75
+  },
+  {
+   "id": "science-c-0122",
+   "skill": "science.earth-process",
+   "diff": 8,
+   "stem": "A table shows elevations of four places along one river that flows from point C to point D, passing A and B.\n\nPoint | Elevation\nA | 420 m\nB | 150 m\nC | 610 m\nD | 35 m\n\nIn which order does the river flow past the points?",
+   "choices": [
+    "C, A, B, D",
+    "D, B, A, C",
+    "C, B, A, D",
+    "A, C, B, D"
+   ],
+   "answer": 0,
+   "rationale": "Rivers flow downhill. Put the elevations from highest to lowest: 610, 420, 150, 35 is C, A, B, D.",
+   "notes": [
+    "",
+    "That is the reverse; rivers do not flow uphill.",
+    "The river would have to climb from B (150 m) to A (420 m).",
+    "The river starts at C, so it cannot reach A before C."
+   ],
+   "time": 80
+  },
+  {
+   "id": "science-c-0123",
+   "skill": "science.earth-process",
+   "diff": 8,
+   "stem": "A geologist finds layers of sandstone that are tilted at a steep angle. Sandstone layers normally form flat. What can the geologist conclude?",
+   "choices": [
+    "The layers were tilted after they formed",
+    "The layers were laid down at a steep angle",
+    "The layers are older than the oldest rock layers on Earth",
+    "The sandstone was once melted rock that cooled and hardened"
+   ],
+   "answer": 0,
+   "rationale": "Gravity makes sediment settle in flat layers. If layers are tilted or folded, something later pushed them, such as plate movement.",
+   "notes": [
+    "",
+    "Sediment settles flat, because of gravity.",
+    "There is no support for that. Tilt tells about movement, not age alone.",
+    "Sandstone forms from sand, not from melted rock."
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-c-0124",
+   "skill": "science.earth-process",
+   "diff": 8,
+   "stem": "A stream's speed and the biggest pieces it carries at four spots are listed.\n\nSpot | Speed | Largest pieces\nMountain | 3.0 m/s | boulders\nFoothills | 1.5 m/s | gravel\nPlain | 0.5 m/s | sand\nNear lake | 0.1 m/s | mud\n\nWhich statement is best supported?",
+   "choices": [
+    "Slow water carries the biggest pieces",
+    "Speed has no effect on the size of the pieces",
+    "Slower water carries only smaller pieces",
+    "The stream gets faster as it nears the lake"
+   ],
+   "answer": 2,
+   "rationale": "Faster water has more energy and moves bigger pieces. As the speed drops, bigger pieces are dropped first, so the sediment gets finer downstream.",
+   "notes": [
+    "The data show the slowest water, near the lake, carries only mud.",
+    "Piece size drops steadily as speed drops.",
+    "",
+    "The speed falls from 3.0 to 0.1 m/s."
+   ],
+   "time": 80
+  },
+  {
+   "id": "science-c-0125",
+   "skill": "science.earth-process",
+   "diff": 8,
+   "stem": "A small freshwater reptile that could not survive in salt water left fossils in South America and in Africa. The two continents are now separated by a salty ocean. Which idea best explains this?",
+   "choices": [
+    "The reptile swam across the ocean",
+    "The continents were once joined and later moved apart",
+    "Fossils form in the same places all over the world",
+    "The two continents were always as far apart as today"
+   ],
+   "answer": 1,
+   "rationale": "Matching fossils on continents that are far apart are evidence that they were once connected and drifted apart. This supports plate tectonics.",
+   "notes": [
+    "The stem says it could not live in salt water.",
+    "",
+    "Fossils form where animals actually lived and were buried.",
+    "That cannot explain the same freshwater animal in both places."
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-c-0126",
+   "skill": "science.earth-process",
+   "diff": 8,
+   "stem": "Granite and basalt are both igneous rocks. Granite has large crystals you can see, but basalt has tiny crystals. What best explains this?",
+   "choices": [
+    "Granite cooled quickly at the surface and basalt cooled slowly underground",
+    "Basalt is a metamorphic rock made by heat and pressure",
+    "Granite formed from squeezed sand and then hardened",
+    "Granite cooled slowly underground and basalt cooled quickly at the surface"
+   ],
+   "answer": 3,
+   "rationale": "Crystals need time to grow. Magma deep underground cools slowly and grows big crystals, while lava cools fast in air or water and makes tiny ones.",
+   "notes": [
+    "Slow cooling gives crystals time to grow big, so this is backwards.",
+    "Basalt is igneous, formed from cooled lava.",
+    "That would make a sedimentary rock.",
+    ""
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-c-0127",
+   "skill": "science.earth-process",
+   "diff": 8,
+   "stem": "A cemetery has two gravestones from 1850. One is marble and its words are almost gone. One is granite and is still easy to read. What is the best explanation?",
+   "choices": [
+    "Granite is softer than marble and absorbs the rain",
+    "Marble dissolves more easily in slightly acidic rain than granite",
+    "The marble stone was placed in a very different year",
+    "Rain only falls on the marble stones in the cemetery"
+   ],
+   "answer": 1,
+   "rationale": "Marble is mostly calcium carbonate, which reacts with acid in rain and dissolves slowly. Granite contains minerals that resist this.",
+   "notes": [
+    "Granite is hard and resists weathering.",
+    "",
+    "The stem says both were from 1850.",
+    "Rain falls on both stones."
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-c-0128",
+   "skill": "science.earth-process",
+   "diff": 8,
+   "stem": "At Sandy Point, sand piles up on the north side of each rock wall, but beaches south of the walls got thinner. Which explanation fits the passage?",
+   "choices": [
+    "The walls create new sand on the north side of each wall as waves hit them",
+    "Waves and currents move the sand from south to north along the shore",
+    "The south beaches get many more storms than the north beaches",
+    "The walls trap sand moving south, so it builds up on the north side"
+   ],
+   "answer": 3,
+   "rationale": "Moving sand hits the walls and settles on the side it came from. Beaches farther along are cut off from the supply, so erosion wins there.",
+   "notes": [
+    "Walls do not make sand; they trap sand that is already moving.",
+    "The passage says sand moves from north to south.",
+    "The passage does not say that. Walls change where sand is dropped.",
+    ""
+   ],
+   "passage": "sc-001",
+   "time": 80
+  },
+  {
+   "id": "science-c-0129",
+   "skill": "science.weather",
+   "diff": 8,
+   "stem": "A coastal city and an inland city sit at the same latitude. The coastal city has milder temperatures year round. What best explains this?",
+   "choices": [
+    "Land holds heat longer than the ocean does",
+    "Water warms and cools more slowly than land",
+    "The ocean is closer to the Sun",
+    "The ocean creates its own sunlight"
+   ],
+   "answer": 1,
+   "rationale": "Large bodies of water take a lot of energy to warm and cool, so they keep nearby land from getting too hot or cold.",
+   "notes": [
+    "It is the other way around.",
+    "",
+    "Both cities are the same distance from the Sun.",
+    "The ocean only reflects and absorbs sunlight."
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-c-0130",
+   "skill": "science.weather",
+   "diff": 8,
+   "stem": "An hourly log from a weather station.\n\nTime | Pressure | Temp | Wind\n1 pm | 1010 | 22 °C | south\n2 pm | 1006 | 23 °C | south\n3 pm | 1002 | 24 °C | south\n4 pm | 1003 | 17 °C | northwest\n5 pm | 1008 | 15 °C | northwest\n\nAbout when did a cold front pass?",
+   "choices": [
+    "Between 1 pm and 2 pm",
+    "Between 2 pm and 3 pm",
+    "Between 3 pm and 4 pm",
+    "After 5 pm"
+   ],
+   "answer": 2,
+   "rationale": "Look for a big change in temperature and wind direction together with pressure rising again. That happened between 3 pm (24 °C, south) and 4 pm (17 °C, northwest).",
+   "notes": [
+    "Conditions were steady and the wind was still from the south.",
+    "The wind stayed southerly and it was getting warmer.",
+    "",
+    "The changes already happened by 4 pm."
+   ],
+   "time": 80
+  },
+  {
+   "id": "science-c-0131",
+   "skill": "science.weather",
+   "diff": 8,
+   "stem": "A forecast says there is a 30% chance of rain tomorrow. What does that mean?",
+   "choices": [
+    "It will rain for 30% of the day, about 7 hours",
+    "It will rain over about 30% of the area of the town",
+    "On about 3 of 10 days with conditions like this, it rains",
+    "It will definitely not rain at all tomorrow"
+   ],
+   "answer": 2,
+   "rationale": "A probability describes how often something happens in similar conditions. 30% means 3 out of 10.",
+   "notes": [
+    "The percent is a chance, not a length of time.",
+    "The percent is not how much area is covered.",
+    "",
+    "A 30% chance is not zero."
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-c-0132",
+   "skill": "science.weather",
+   "diff": 8,
+   "stem": "Why do engineers design tall buildings in earthquake zones to sway a little?",
+   "choices": [
+    "A flexible building absorbs the shaking instead of snapping",
+    "Swaying makes the earthquake stop sooner than it would",
+    "Swaying lets the building lean over for good",
+    "Swaying makes the building weigh less"
+   ],
+   "answer": 0,
+   "rationale": "A stiff, brittle building cracks. A flexible one spreads out the energy of the shaking and survives.",
+   "notes": [
+    "",
+    "Buildings do not control earthquakes.",
+    "A well designed building returns to its original position.",
+    "Swaying does not change weight."
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-c-0133",
+   "skill": "science.weather",
+   "diff": 8,
+   "stem": "City centers are often several degrees warmer than nearby farms on summer nights. Which is the best explanation?",
+   "choices": [
+    "City centers are a little closer to the Sun than farms are",
+    "Farmland produces its own heat at night from the crops",
+    "Pavement and buildings store heat in the day and release it slowly",
+    "Cities have fewer people outdoors at night"
+   ],
+   "answer": 2,
+   "rationale": "Dark pavement and buildings store lots of heat and plants help cool air through transpiration. The result is the urban heat island effect.",
+   "notes": [
+    "A few hundred meters of height make no difference to how much sunlight arrives.",
+    "Fields lose heat faster.",
+    "",
+    "Number of people is not the main cause."
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-c-0134",
+   "skill": "science.weather",
+   "diff": 8,
+   "stem": "A patio is 4 m long and 3 m wide. A storm drops 5 cm of rain on it. About how much water landed on the patio? (1 cubic meter = 1,000 liters)",
+   "choices": [
+    "60 liters",
+    "600 liters",
+    "6,000 liters",
+    "12 liters"
+   ],
+   "answer": 1,
+   "rationale": "The area is 4 × 3 = 12 square meters. 5 cm is 0.05 m, so the volume is 12 × 0.05 = 0.6 cubic meters, or 600 liters.",
+   "notes": [
+    "That is ten times too small.",
+    "",
+    "That is ten times too big.",
+    "That multiplies 12 by 1 and skips the 5 cm."
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-c-0135",
+   "skill": "science.weather",
+   "diff": 8,
+   "stem": "The weather log shows pressure rising and clear skies on Friday, with strong northwest winds. Which prediction for Saturday is best?",
+   "choices": [
+    "Heavy rain and warm winds from the south",
+    "A hurricane forming over cold, dry air",
+    "Cool, clear weather as the high pressure builds",
+    "Falling pressure and thick clouds returning soon"
+   ],
+   "answer": 2,
+   "rationale": "A rising barometer after a cold front means high pressure is arriving. High pressure brings clear, calm, cool air.",
+   "notes": [
+    "The log shows the storm already passed.",
+    "Hurricanes do not form from cold, clear air.",
+    "",
+    "That would need a new low pressure system, but the trend now points to fair weather."
+   ],
+   "passage": "sc-002",
+   "time": 80
+  },
+  {
+   "id": "science-c-0136",
+   "skill": "science.space",
+   "diff": 8,
+   "stem": "A first-quarter moon is highest in the sky at sunset. About when does it set?",
+   "choices": [
+    "Around midnight",
+    "Around sunset",
+    "Around noon",
+    "Around sunrise"
+   ],
+   "answer": 0,
+   "rationale": "A first-quarter Moon is a quarter orbit ahead of the Sun. Earth turns about 6 hours more before it sets, which is near midnight.",
+   "notes": [
+    "",
+    "That is when a new moon sets.",
+    "That is when it rises.",
+    "That is when a full moon sets."
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-c-0137",
+   "skill": "science.space",
+   "diff": 8,
+   "stem": "Venus is farther from the Sun than Mercury but has a hotter surface. What best explains this?",
+   "choices": [
+    "Venus has a very thick atmosphere that traps heat",
+    "Venus is closer to the Sun than Mercury is, so it is hotter",
+    "Venus has no atmosphere at all to trap anything",
+    "Venus spins faster than Mercury does"
+   ],
+   "answer": 0,
+   "rationale": "Venus's thick carbon dioxide atmosphere traps heat. Its surface is about 465 °C, hotter than any place on Mercury.",
+   "notes": [
+    "",
+    "Mercury is closer.",
+    "Venus has a thick atmosphere, which is the reason it's hot.",
+    "Spin speed does not explain surface temperature."
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-c-0138",
+   "skill": "science.space",
+   "diff": 8,
+   "stem": "An astronaut has a mass of 90 kg on Earth. The Moon's gravity is about one sixth of Earth's. Which statement is correct on the Moon?",
+   "choices": [
+    "Her mass is 15 kg and her weight is the same",
+    "Her mass is still 90 kg, but she weighs about 1/6 as much",
+    "Her mass is 540 kg and she weighs six times as much",
+    "Both her mass and her weight are zero"
+   ],
+   "answer": 1,
+   "rationale": "Mass is the matter in her body and stays 90 kg. Weight is the pull of gravity, which is 1/6 as strong on the Moon.",
+   "notes": [
+    "Mass does not change with location.",
+    "",
+    "Weaker gravity doesn't increase mass.",
+    "She still has both."
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-c-0139",
+   "skill": "science.space",
+   "diff": 8,
+   "stem": "At the North Pole in late June, the Sun stays above the horizon all day. What is the cause?",
+   "choices": [
+    "Earth's axis tilts the North Pole toward the Sun",
+    "Earth stops spinning in June",
+    "The North Pole is closest to the Sun",
+    "The Moon reflects extra light on the pole"
+   ],
+   "answer": 0,
+   "rationale": "In June, the Northern Hemisphere tilts toward the Sun. Near the pole the Sun circles around the sky without setting.",
+   "notes": [
+    "",
+    "Earth keeps spinning.",
+    "The Sun is almost the same distance for everyone on Earth.",
+    "The Moon doesn't provide all-day sunlight."
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-c-0140",
+   "skill": "science.space",
+   "diff": 8,
+   "stem": "Stars look like tiny points even though they're huge. Which is the best reason?",
+   "choices": [
+    "They are actually tiny",
+    "They are just reflections of the Sun",
+    "They are close, but very dim",
+    "They are extremely far away"
+   ],
+   "answer": 3,
+   "rationale": "The Sun looks big because it is only 150 million km away. Other stars are trillions of km farther, so they look like points.",
+   "notes": [
+    "Many stars are larger than the Sun.",
+    "Stars shine with their own light.",
+    "Nearly all stars are very far from us.",
+    ""
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-c-0141",
+   "skill": "science.space",
+   "diff": 8,
+   "stem": "At the equinox, day and night are about equal. Which statement is true?",
+   "choices": [
+    "Earth's axis stops being tilted for a few days",
+    "Earth is closest to the Sun on the day of the equinox",
+    "The Moon is exactly overhead everywhere on Earth at once",
+    "The axis tilts sideways to the Sun, so neither pole leans toward it"
+   ],
+   "answer": 3,
+   "rationale": "The tilt stays the same, but twice a year it points neither toward nor away from the Sun, so day and night are nearly equal everywhere.",
+   "notes": [
+    "Earth's axis keeps the same tilt all year.",
+    "Distance has nothing to do with equinoxes.",
+    "The Moon's position has nothing to do with it.",
+    ""
+   ],
+   "time": 65
+  },
+  {
+   "id": "science-c-0142",
+   "skill": "science.earth-process",
+   "diff": 9,
+   "stem": "A volcanic hot spot sits under a plate that moves at a steady speed. Each island is made when the plate is over the hot spot, so older islands lie farther away.\n\nIsland | Age | Distance from hot spot\nA | 0 million years | 0 km\nB | 1 million years | 90 km\nC | 3 million years | 270 km\nD | 8 million years | ?\n\nAbout how far from the hot spot should Island D be?",
+   "choices": [
+    "540 km",
+    "720 km",
+    "810 km",
+    "640 km"
+   ],
+   "answer": 1,
+   "rationale": "The data show 90 km per million years (270 ÷ 3 = 90). For 8 million years: 8 × 90 = 720 km. The same rate gives distance from age.",
+   "notes": [
+    "That uses 6 million years of travel, not 8.",
+    "",
+    "That uses 9 million years of travel, not 8.",
+    "That assumes 80 km per million years, but the data show 90."
+   ],
+   "time": 85
+  },
+  {
+   "id": "science-c-0143",
+   "skill": "science.earth-process",
+   "diff": 9,
+   "stem": "Fossil X lived from 420 to 380 million years ago. Fossil Y lived from 390 to 340 million years ago. A rock layer contains both fossils. Between which times was the layer most likely formed?",
+   "choices": [
+    "390 to 380 million years ago",
+    "420 to 380 million years ago",
+    "390 to 340 million years ago",
+    "420 to 340 million years ago"
+   ],
+   "answer": 0,
+   "rationale": "A layer holding both fossils must be from the time the two lifespans overlap. X lasted until 380 and Y began at 390, so the overlap is 390 to 380 million years ago.",
+   "notes": [
+    "",
+    "That is only fossil X's span; Y was not alive for all of it.",
+    "That is only Y's span; X was gone before 380.",
+    "That is the combined span, but the layer must be where both lived."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-c-0144",
+   "skill": "science.earth-process",
+   "diff": 9,
+   "stem": "Three rock layers lie flat: A (oldest, at the bottom), B (middle), and C (top). A band of igneous rock cuts through A and B but stops at the bottom of C. Which order is correct, from oldest to youngest?",
+   "choices": [
+    "A, B, the igneous band, C",
+    "A, B, C, the igneous band",
+    "The igneous band, A, B, C",
+    "A, the igneous band, B, C"
+   ],
+   "answer": 0,
+   "rationale": "The band is younger than A and B because it cuts them. It does not cut C, so C must have formed after the band. This gives A, B, band, C.",
+   "notes": [
+    "",
+    "The band does not cut C, so C was not there yet when the magma pushed in.",
+    "The band cuts through A and B, so they were there first.",
+    "The band cuts through B too, so B came earlier."
+   ],
+   "time": 85
+  },
+  {
+   "id": "science-c-0145",
+   "skill": "science.earth-process",
+   "diff": 9,
+   "stem": "Which statement about the rock cycle is true?",
+   "choices": [
+    "Rocks must change in the exact order igneous, sedimentary, metamorphic",
+    "A metamorphic rock can melt and become an igneous rock",
+    "Once a rock becomes metamorphic it stays that way forever",
+    "Sedimentary rocks can only come from igneous rocks"
+   ],
+   "answer": 1,
+   "rationale": "The rock cycle has no fixed order. Any rock can be weathered into sediment, heated and squeezed, or melted and cooled, depending on what happens to it.",
+   "notes": [
+    "The cycle has many paths; a rock can skip steps.",
+    "",
+    "Over time it can be weathered, melted or changed again.",
+    "Sediments can come from any rock type, including old sedimentary rock."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-c-0146",
+   "skill": "science.earth-process",
+   "diff": 9,
+   "stem": "A scientist finds thousands of clam shell fossils in a rock layer but only a handful of jellyfish fossils. Which statement is the best explanation?",
+   "choices": [
+    "Hard shells are much more likely to be preserved than soft bodies",
+    "Jellyfish were too rare to ever live in oceans",
+    "Clams are older than all other kinds of animals",
+    "Fossils only form from animals that lived on land, not in the sea"
+   ],
+   "answer": 0,
+   "rationale": "Soft bodies decay or get eaten quickly. Hard parts like shells last long enough to be buried and turned into fossils, so the fossil record is biased toward them.",
+   "notes": [
+    "",
+    "Jellyfish have lived in oceans for a very long time; the issue is preservation.",
+    "Age does not explain how many fossils were kept.",
+    "Clam fossils are sea animals, so this is false."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-c-0147",
+   "skill": "science.earth-process",
+   "diff": 9,
+   "stem": "Three seismograph stations record the gap in arrival time between the first wave (P) and the slower second wave (S). The farther a station is from the quake, the longer the gap.\n\nStation | Gap\nJonesboro | 24 s\nKellen | 9 s\nLund | 42 s\n\nWhich list goes from nearest to farthest?",
+   "choices": [
+    "Lund, Jonesboro, Kellen",
+    "Jonesboro, Kellen, Lund",
+    "Kellen, Lund, Jonesboro",
+    "Kellen, Jonesboro, Lund"
+   ],
+   "answer": 3,
+   "rationale": "P waves outrun S waves. The longer they travel, the more the gap grows. Sort the gaps from smallest (9 s) to largest (42 s) to sort the distances.",
+   "notes": [
+    "That is farthest to nearest.",
+    "Kellen's gap is shorter than Jonesboro's, so Kellen is nearer.",
+    "Lund has the longest gap, so it is the farthest.",
+    ""
+   ],
+   "time": 85
+  },
+  {
+   "id": "science-c-0148",
+   "skill": "science.earth-process",
+   "diff": 9,
+   "stem": "Mountain range M is low and rounded. Mountain range N is tall and jagged. Both are made of similar rock. Which is the best explanation for the difference?",
+   "choices": [
+    "Range M is much older, so erosion has had more time to wear it down",
+    "Range M is younger and is still growing taller",
+    "Range N has been worn down by erosion for a longer time than M",
+    "Rounded mountains are always made by volcanoes"
+   ],
+   "answer": 0,
+   "rationale": "Over millions of years, weathering and erosion smooth jagged peaks. Low, rounded mountains such as the Appalachians are very old.",
+   "notes": [
+    "",
+    "Young ranges are usually tall and jagged. Old ranges are worn down.",
+    "If N were worn down for longer, it would be rounded.",
+    "Rounded shape comes from erosion over time, not from volcanoes."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-c-0149",
+   "skill": "science.weather",
+   "diff": 9,
+   "stem": "Winds blow moist air from the ocean toward a tall mountain range. City P is on the ocean side of the mountains and gets 200 cm of rain per year. City Q is just on the other side and gets 30 cm. Which explains the difference?",
+   "choices": [
+    "Air cools and drops rain on the ocean side, then sinks and dries",
+    "City Q is closer to the ocean than City P is",
+    "Mountains make rain on both sides of the range equally",
+    "Air sinking on the ocean side adds water to the air and makes it rain on P"
+   ],
+   "answer": 0,
+   "rationale": "This is the rain shadow effect. Rising air cools and condenses so it rains on the windward side. By the time the air crosses the peak it is dry.",
+   "notes": [
+    "",
+    "Q is on the far side from the ocean.",
+    "The data show very different amounts.",
+    "Sinking air warms and dries, which is why Q is dry."
+   ],
+   "time": 85
+  },
+  {
+   "id": "science-c-0150",
+   "skill": "science.weather",
+   "diff": 9,
+   "stem": "After a snowstorm, a student says, 'It snowed yesterday, so our climate must be getting colder.' What is the best reply?",
+   "choices": [
+    "That is correct, because snow always means the climate is changing",
+    "Snow can't happen in cold climates, only in warm ones",
+    "One day of weather does not show climate, which takes decades of data",
+    "Climate is just what the weather is like today"
+   ],
+   "answer": 2,
+   "rationale": "Weather changes day to day. To say the climate changed, scientists compare averages over many years.",
+   "notes": [
+    "One event does not show a trend.",
+    "Snow is common in cold climates.",
+    "",
+    "That is the definition of weather."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-c-0151",
+   "skill": "science.weather",
+   "diff": 9,
+   "stem": "Average yearly temperature for a city, by decade.\n\nDecade | Average\n1950s | 11.2 °C\n1980s | 11.8 °C\n2010s | 12.5 °C\n\nWhich statement is best supported?",
+   "choices": [
+    "The temperature fell steadily over the decades",
+    "The average rose by 12.5 °C from decade to decade",
+    "The average rose about 1.3 °C from the 1950s to the 2010s",
+    "The temperature did not change at all over the decades"
+   ],
+   "answer": 2,
+   "rationale": "Subtract the earliest from the latest: 12.5 − 11.2 = 1.3 °C.",
+   "notes": [
+    "The averages rose.",
+    "That is the 2010s average, not the change.",
+    "",
+    "The numbers went up in every decade shown."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-c-0152",
+   "skill": "science.weather",
+   "diff": 9,
+   "stem": "A home uses 30 kWh of electricity per day, for 30 days. Each rooftop solar panel makes 5 kWh per day on average. How many panels are needed to cover the month's use?",
+   "choices": [
+    "6 panels",
+    "5 panels",
+    "30 panels",
+    "900 panels"
+   ],
+   "answer": 0,
+   "rationale": "Daily need divided by daily output per panel: 30 ÷ 5 = 6 panels. The number of days is the same on both sides.",
+   "notes": [
+    "",
+    "That would supply 25 kWh per day, less than the 30 needed.",
+    "That makes 150 kWh per day, five times too much.",
+    "That is the total monthly kWh, not the number of panels."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-c-0153",
+   "skill": "science.weather",
+   "diff": 9,
+   "stem": "Hailstones often show layers like an onion when cut open. What best explains the layers?",
+   "choices": [
+    "They are built up from thin layers of sand and dust",
+    "They melted and refroze once after landing on the ground",
+    "Lightning makes layers in the ice as it passes through",
+    "Updrafts carry them up and down, adding a new coat of ice each trip"
+   ],
+   "answer": 3,
+   "rationale": "Updrafts lift hailstones into very cold air, where they gain a layer of ice before falling. Strong updrafts repeat this until the hail is too heavy.",
+   "notes": [
+    "Hailstones are made of ice.",
+    "The layers form inside the cloud.",
+    "Lightning does not make the layers.",
+    ""
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-c-0154",
+   "skill": "science.weather",
+   "diff": 9,
+   "stem": "Two cities are at the same latitude.\n\nCity | Jan avg | Jul avg\nM | 4 °C | 20 °C\nN | −10 °C | 28 °C\n\nWhich statement best explains the data?",
+   "choices": [
+    "City N is nearer the ocean than City M is",
+    "City M is much closer to the Sun than City N is",
+    "Both are surrounded by the same large body of water",
+    "City M is by the ocean and City N is inland"
+   ],
+   "answer": 3,
+   "rationale": "City M's temperatures stay within 16 °C of each other; N swings 38 °C. Ocean water warms and cools slowly, so coastal cities have smaller swings.",
+   "notes": [
+    "N has bigger swings, which fits a location far from the ocean.",
+    "They share the same latitude.",
+    "Their ranges are 16 °C and 38 °C, so they are not alike.",
+    ""
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-c-0155",
+   "skill": "science.space",
+   "diff": 9,
+   "stem": "Light from the Sun takes about 8.3 minutes (8 minutes 20 seconds) to reach Earth. Saturn is about 9.5 times farther from the Sun than Earth is. About how long does sunlight take to reach Saturn?",
+   "choices": [
+    "About 8 minutes",
+    "About 17.5 minutes",
+    "About 9.5 minutes",
+    "About 79 minutes"
+   ],
+   "answer": 3,
+   "rationale": "Light's time is proportional to distance. 8.3 × 9.5 ≈ 79 minutes, which is about an hour and 19 minutes.",
+   "notes": [
+    "That is the time to Earth.",
+    "That adds 9.5 to 8.",
+    "That is the distance ratio, not the time.",
+    ""
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-c-0156",
+   "skill": "science.space",
+   "diff": 9,
+   "stem": "Earth is closest to the Sun in early January, yet that is winter in the Northern Hemisphere. What best explains this?",
+   "choices": [
+    "Earth is actually farthest from the Sun in January",
+    "The Sun gives off much less energy in January",
+    "Seasons depend on Earth's tilt, not its distance from the Sun",
+    "Winter is caused by the Moon's changing phases"
+   ],
+   "answer": 2,
+   "rationale": "Earth's distance varies only about 3%. The 23.5° tilt controls how directly sunlight hits each half.",
+   "notes": [
+    "It is closest in January.",
+    "The Sun's output barely changes.",
+    "",
+    "Moon phases don't cause seasons."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-c-0157",
+   "skill": "science.space",
+   "diff": 9,
+   "stem": "A camera takes a long exposure of the night sky pointed at Polaris. The stars make circles around Polaris. Earth turns 360° in 24 hours. How much of a circle does a star draw in 6 hours?",
+   "choices": [
+    "A full circle (360°)",
+    "Half a circle (180°)",
+    "A quarter of a circle (90°)",
+    "One twelfth of a circle (30°)"
+   ],
+   "answer": 2,
+   "rationale": "360° ÷ 24 hours = 15° each hour. In 6 hours, 6 × 15 = 90°, one quarter of a circle.",
+   "notes": [
+    "A full circle takes about a day.",
+    "That takes 12 hours.",
+    "",
+    "That would be about 2 hours."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-c-0158",
+   "skill": "science.space",
+   "diff": 9,
+   "stem": "You see a thin waning crescent Moon in the sky. When and where would you most likely see it?",
+   "choices": [
+    "In the western sky just after sunset",
+    "In the eastern sky just before sunrise",
+    "High overhead at midnight",
+    "It cannot be seen"
+   ],
+   "answer": 1,
+   "rationale": "A waning crescent is a few days before new moon, so it is close to the Sun. It rises just before the Sun in the east.",
+   "notes": [
+    "That is where a waxing crescent appears.",
+    "",
+    "A full moon is high at midnight.",
+    "Thin crescents are visible near the Sun at dawn or dusk."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-c-0159",
+   "skill": "science.space",
+   "diff": 9,
+   "stem": "Star A and Star B are equally bright. Light spreads out, so if a star's distance doubles it looks 4 times dimmer. Star A looks 9 times dimmer than Star B. How many times farther away is A than B?",
+   "choices": [
+    "9 times",
+    "4.5 times",
+    "3 times",
+    "81 times"
+   ],
+   "answer": 2,
+   "rationale": "Dimness = (distance ratio) × (distance ratio). 3 × 3 = 9, so A is 3 times as far.",
+   "notes": [
+    "Dimming goes with the square of distance, so 9 times dimmer is not 9 times farther.",
+    "Dimming does not change by half like that.",
+    "",
+    "That squares the dimming again, which is not part of the rule."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-c-0160",
+   "skill": "science.space",
+   "diff": 9,
+   "stem": "Mars has a thin atmosphere and Venus has a thick one. Which pair of statements is correct?",
+   "choices": [
+    "Mars is hotter than Venus because it is thin and dry",
+    "Venus's atmosphere traps heat, and Mars's thin air holds little heat",
+    "Both have no atmosphere, so heat escapes from both",
+    "A thin atmosphere traps more heat than a thick atmosphere can"
+   ],
+   "answer": 1,
+   "rationale": "Atmospheres act like a blanket. A thick blanket (Venus) keeps heat in, while a thin one (Mars) lets heat escape to space.",
+   "notes": [
+    "Venus is the hottest planet.",
+    "",
+    "Both have atmospheres, but they differ a lot.",
+    "A thick atmosphere traps more."
+   ],
+   "time": 70
+  },
+  {
+   "id": "science-c-0161",
+   "skill": "science.earth-process",
+   "diff": 10,
+   "stem": "A dense ocean plate meets a lighter continental plate. Which describes what happens and why?",
+   "choices": [
+    "The continental plate sinks because it is larger",
+    "Both plates fold upward equally because they have the same density",
+    "The ocean plate sinks because it is denser",
+    "Both plates stop moving because they push equally"
+   ],
+   "answer": 2,
+   "rationale": "Denser rock sinks. Ocean plates are denser than continental plates, so when they meet the ocean plate dives down. This is called subduction, and it can cause volcanoes and deep trenches.",
+   "notes": [
+    "Density, not size alone, decides which sinks, and the continental plate is lighter.",
+    "They do not have the same density, which is the key difference.",
+    "",
+    "Plates keep creeping; the denser plate gets pulled under."
+   ],
+   "time": 75
+  },
+  {
+   "id": "science-c-0162",
+   "skill": "science.earth-process",
+   "diff": 10,
+   "stem": "A river cuts its channel down about 2 mm each year. If it keeps this rate, about how deep is the cut after 500,000 years?",
+   "choices": [
+    "100 meters",
+    "10,000 meters",
+    "1,000,000 meters",
+    "1,000 meters"
+   ],
+   "answer": 3,
+   "rationale": "2 mm × 500,000 = 1,000,000 mm. There are 1,000 mm in a meter, so 1,000,000 ÷ 1,000 = 1,000 meters.",
+   "notes": [
+    "That is ten times too small.",
+    "That is ten times too big.",
+    "That forgot to change millimeters to meters (there are 1,000 mm in a meter).",
+    ""
+   ],
+   "time": 75
+  },
+  {
+   "id": "science-c-0163",
+   "skill": "science.earth-process",
+   "diff": 10,
+   "stem": "A geologist finds a layer of sandstone with several rounded granite pebbles inside it. What is the best conclusion?",
+   "choices": [
+    "The sandstone is older because it surrounds the granite",
+    "The granite is older than the sandstone",
+    "They formed at the same time",
+    "The granite is younger because it is smaller"
+   ],
+   "answer": 1,
+   "rationale": "Pebbles in sedimentary rock come from rock that was weathered, eroded and carried earlier. So the source rock, here granite, is older than the sandstone.",
+   "notes": [
+    "The pebbles had to be broken off a granite body first, so the granite existed before.",
+    "",
+    "The pebbles are rounded, which means they traveled and were worn down before they were buried.",
+    "Size does not tell age; the order of events does."
+   ],
+   "time": 75
+  },
+  {
+   "id": "science-c-0164",
+   "skill": "science.earth-process",
+   "diff": 10,
+   "stem": "The rainfall record of a town for 10 years in centimeters is: 62, 58, 65, 20, 60, 63, 59, 64, 61, 57. Which statement is best supported by the data?",
+   "choices": [
+    "The climate has become twice as dry as it used to be",
+    "Normal rainfall is about 60 cm; the 20 cm year was unusually dry",
+    "Rainfall was exactly 60 cm in every one of the 10 years",
+    "The 20 cm year proves rain will never come back to the town"
+   ],
+   "answer": 1,
+   "rationale": "Climate is the long-term pattern and weather is what happens in a particular time. One unusual year (a drought) does not change a pattern that held in the other nine years.",
+   "notes": [
+    "Only one year was dry. The other nine years stayed close to 60 cm.",
+    "",
+    "The numbers vary from 57 to 65, apart from the 20.",
+    "Rain returned in the very next year."
+   ],
+   "time": 75
+  },
+  {
+   "id": "science-c-0165",
+   "skill": "science.weather",
+   "diff": 10,
+   "stem": "Rising air cools by about 1 °C for every 100 m it climbs. Assume the dew point stays at 15 °C. On the ground, the air is 25 °C. At about what height will a cloud start to form?",
+   "choices": [
+    "100 m",
+    "1,000 m",
+    "250 m",
+    "2,500 m"
+   ],
+   "answer": 1,
+   "rationale": "A cloud forms when the air cools to its dew point. That is a drop of 25 − 15 = 10 °C. At 1 °C per 100 m, that takes 1,000 m.",
+   "notes": [
+    "That is for a 1 °C drop only.",
+    "",
+    "That treats the drop as only 2.5 °C.",
+    "That assumes the air has to cool all the way to 0 °C."
+   ],
+   "time": 75
+  },
+  {
+   "id": "science-c-0166",
+   "skill": "science.weather",
+   "diff": 10,
+   "stem": "Engineers test three roof designs for hurricane winds. Which test is the fairest way to compare them?",
+   "choices": [
+    "Test each roof with a different wind speed to see which holds",
+    "Use same-size model houses and the same wind speed for each",
+    "Test only the roof design you like best, many times",
+    "Use bigger houses for the roofs that look stronger"
+   ],
+   "answer": 1,
+   "rationale": "A fair test changes just one thing (the roof design) and keeps everything else the same.",
+   "notes": [
+    "Changing the wind speed would hide the real differences.",
+    "",
+    "A fair comparison needs every design tested the same way.",
+    "Changing size changes more than one thing."
+   ],
+   "time": 75
+  },
+  {
+   "id": "science-c-0167",
+   "skill": "science.weather",
+   "diff": 10,
+   "stem": "Air holds a limited amount of water vapor. At 30 °C, air can hold up to 30 g/m³. At 20 °C, 17 g/m³. At 10 °C, 9 g/m³. A cubic meter of air at 30 °C contains 17 g of vapor. If it cools to 10 °C, about how much liquid water forms per cubic meter?",
+   "choices": [
+    "8 g",
+    "17 g",
+    "9 g",
+    "21 g"
+   ],
+   "answer": 0,
+   "rationale": "The air had 17 g of vapor and at 10 °C can hold only 9 g. The extra 17 − 9 = 8 g condenses into droplets.",
+   "notes": [
+    "",
+    "That is the starting amount of vapor.",
+    "That is the most vapor the cooled air can still hold.",
+    "That is 30 − 9, which starts from the wrong number."
+   ],
+   "time": 90
+  },
+  {
+   "id": "science-c-0168",
+   "skill": "science.weather",
+   "diff": 10,
+   "stem": "At 9:00 a.m., a cold front is 300 km west of a town and is moving east at a steady 40 km/h. At about what time will the front reach the town?",
+   "choices": [
+    "4:00 p.m.",
+    "5:00 p.m.",
+    "4:30 p.m.",
+    "12:30 p.m."
+   ],
+   "answer": 2,
+   "rationale": "Time = distance ÷ speed = 300 ÷ 40 = 7.5 hours. 7.5 hours after 9:00 a.m. is 4:30 p.m.",
+   "notes": [
+    "In 7 hours the front travels only 280 km, so it is still short of the town.",
+    "In 8 hours the front would travel 320 km, which is past the town.",
+    "",
+    "That is 3.5 hours, which is only 140 km of travel."
+   ],
+   "time": 75
+  },
+  {
+   "id": "science-c-0169",
+   "skill": "science.space",
+   "diff": 10,
+   "stem": "The Moon takes about 27.3 days to circle Earth once, but the cycle of phases takes about 29.5 days. What best explains the extra two days?",
+   "choices": [
+    "The Moon slows down after each full orbit and takes longer to finish",
+    "The Moon is hidden by clouds on those two extra days",
+    "Earth stops spinning for two days each month",
+    "Earth also moves along its orbit, so the Moon needs extra days to line up"
+   ],
+   "answer": 3,
+   "rationale": "While the Moon orbits, Earth moves about 27° around the Sun. The Moon needs about two more days to catch up to the same Sun alignment.",
+   "notes": [
+    "The Moon's speed doesn't change like that.",
+    "Clouds don't change the true cycle.",
+    "Earth spins at a constant rate.",
+    ""
+   ],
+   "time": 75
+  },
+  {
+   "id": "science-c-0170",
+   "skill": "science.space",
+   "diff": 10,
+   "stem": "The pull of gravity gets 4 times weaker when your distance from Earth's center doubles. A satellite is 3 Earth radii from Earth's center. Compared to the pull at the surface (1 radius from the center), how strong is gravity there?",
+   "choices": [
+    "1/3 as strong",
+    "1/6 as strong",
+    "1/9 as strong",
+    "1/4 as strong"
+   ],
+   "answer": 2,
+   "rationale": "Three times the distance gives 3 × 3 = 9 times weaker gravity, so the pull is 1/9 as strong.",
+   "notes": [
+    "Gravity gets weaker with the square of distance, not the distance.",
+    "That is 1/(3 × 2), which does not fit the rule.",
+    "",
+    "That is the pull at 2 radii."
+   ],
+   "time": 90
+  },
+  {
+   "id": "science-c-0171",
+   "skill": "science.space",
+   "diff": 10,
+   "stem": "Why can places near the North Pole see the Sun at midnight in June?",
+   "choices": [
+    "Earth turns more slowly near the pole in the summer",
+    "Near the pole, Earth's tilt keeps the Sun up all day",
+    "Earth's air bends the light so the Sun never seems to set",
+    "Earth is much closer to the Sun at the pole than at the equator"
+   ],
+   "answer": 1,
+   "rationale": "Because of the 23.5° tilt, places near the pole point toward the Sun all day. As Earth turns, the Sun circles the sky without dipping below the horizon.",
+   "notes": [
+    "Earth turns at one steady rate.",
+    "",
+    "Bending makes the Sun look slightly higher, but it can't keep it up for weeks.",
+    "The distance is nearly the same everywhere."
+   ],
+   "time": 75
+  },
+  {
+   "id": "science-c-0172",
+   "skill": "science.space",
+   "diff": 10,
+   "stem": "Earth's axis is tilted 23.5°. Suppose a planet like Earth had NO tilt at all. Which statement would be true?",
+   "choices": [
+    "Seasons would nearly disappear, and days would be about 12 hours all year",
+    "Summers would be even hotter and winters even colder than now",
+    "The poles would have six months of daylight and six of night",
+    "The planet would stop orbiting its star and drift away"
+   ],
+   "answer": 0,
+   "rationale": "Seasons come from the tilt of the axis, not from distance. Without tilt, each place would get the same sunlight year round, with equal days and nights.",
+   "notes": [
+    "",
+    "A larger tilt makes seasons more extreme; no tilt removes them.",
+    "Months-long days come from a tilt, which this planet lacks.",
+    "Tilt does not control whether a planet orbits."
+   ],
+   "time": 75
+  }
+ ]
+}

@@ -1,0 +1,3630 @@
+{
+ "passages": {
+  "r-b-001": {
+   "title": "The Keeper of Gull Rock",
+   "text": "Old Mr. Okafor had tended the lighthouse on Gull Rock for thirty years, and he was meticulous about his work. Every morning he polished the great lens until it gleamed, and every evening he checked the lamp three times. His neighbors on the mainland thought he was solitary, because he rarely left the rock, but he said the sea was company enough. When a young girl named Priya came to deliver supplies, she was reluctant to climb the slippery stairs, gripping the rail with both hands. Mr. Okafor smiled and told her to take her time. At the top, she gasped. The lens threw dazzling beams across the waves, and far below, a small fishing boat crept toward the harbor, guided by the light. \"That is why I am so vigilant,\" he said quietly. \"One careless night, and someone could be lost.\""
+  },
+  "r-b-002": {
+   "title": "Seeds That Wait",
+   "text": "Many seeds are dormant, which means they are alive but not growing. A desert wildflower seed may lie dormant in the dry sand for years. It does not sprout until a heavy rain soaks the ground. This delay is an adaptation that protects the plant: if the seed sprouted after only a light drizzle, the seedling would soon wither in the dry heat. Some forest seeds are even more stubborn. The seeds of certain pine trees are sealed inside cones with a sticky resin, and they remain trapped until a wildfire melts the resin. Although fire is destructive to the adult trees, it clears away competing plants and leaves the soil rich with ash. In this way, the pine cones turn a disaster into an opportunity. Scientists who study these seeds marvel at how precisely they respond to their surroundings. Their patience is not random; it is a strategy that has helped them endure for millions of years."
+  },
+  "r-b-003": {
+   "title": "The Old Oak",
+   "text": "When Dara claimed that the school's old oak tree was over two hundred years old, her classmate Felix was skeptical. \"That seems implausible,\" he said. \"The school was built only ninety years ago.\" Dara did not take offense. Instead, she measured the trunk with a tape, did some calculations from a library book, and returned with a calm, thorough explanation: oaks of that width usually take about two centuries to grow. Felix examined her figures, searching for a flaw, but could not find one. At last he conceded that she was probably right. \"I was too quick to dismiss it,\" he admitted. Their teacher, who had been listening, praised them both: Dara for backing her claim with evidence, and Felix for being willing to change his mind. \"A good thinker,\" she said, \"is never obstinate about being right.\""
+  },
+  "r-b-004": {
+   "title": "The Trader of Hallow Creek",
+   "text": "The village of Hallow Creek was austere: its houses were plain stone, its meals simple, and its festivals brief. So when the wealthy trader Ambrose arrived with a glittering carriage and a parade of servants, the villagers found his ostentatious display almost embarrassing. Ambrose, however, was in a magnanimous mood. He announced that he would repair the village well, which had been dry for two summers, at his own cost. Some villagers murmured that his generosity was merely a way of boasting. Old Wren, the baker, was more charitable. \"Whatever his reasons,\" she said, \"a full well is a full well.\" By autumn, clear water flowed once more, and even the most suspicious neighbors had to admit that Ambrose's gift, however showy, had been real."
+  },
+  "r-b-005": {
+   "title": "Noon at the Library",
+   "text": "By noon the heat was a heavy blanket draped over the whole town. The sidewalk sizzled, and Jonah's shadow shrank to a puddle at his feet. He had walked a hundred miles, or so it felt, to reach the library, and the cool air that rushed from its doors greeted him like an old friend. Inside, the books stood shoulder to shoulder on their shelves, whispering secrets to anyone who would listen. Jonah sank into a chair as soft as a marshmallow, and as he opened his book, the afternoon slipped away on tiptoe."
+  },
+  "r-b-006": {
+   "title": "Grandma Ines and the Garden of Words",
+   "text": "Grandma Ines said that words were seeds. \"Plant a kind one,\" she liked to say, \"and you may be surprised what blooms.\" Mateo thought this was just one of her many sayings, along with \"Don't put all your eggs in one basket\" and \"The early bird gets the worm,\" which she repeated so often they had worn smooth like river stones. But the week his team lost the championship, something changed. In the locker room, angry words sprouted like weeds: Mateo blamed the goalie, the goalie blamed the coach, and soon the whole room was a thicket of thorns. Mateo remembered his grandmother's garden. He took a breath, swallowed the sharp thing he had been about to say, and told the goalie, \"That last save was incredible.\" The air in the room seemed to loosen its grip. One by one, teammates began to gather around, and the thorns gave way to something softer. It was not a trophy, but Mateo felt, for the first time all day, that something good had taken root."
+  },
+  "r-b-007": {
+   "title": "Rain on the Roof",
+   "text": "Pitter, patter, tap and drum,\nThe rain is playing, here it comes.\nThe gutters gurgle, the puddles gleam,\nThe gray clouds grumble, a grouchy team.\nThe wind runs by with a whistling shout\nAnd tosses the leaves all about."
+  },
+  "r-b-008": {
+   "title": "The Debate",
+   "text": "The debate was a chess match played with words. Nadia opened cautiously, advancing a small fact like a pawn, and Owen answered with one of his own. For ten minutes neither gave ground. Then Nadia did something unexpected: she admitted that one of Owen's points was correct. The audience murmured, certain she had just handed over a queen. But Nadia had only given up a pawn. By agreeing with Owen's smaller point, she made his larger argument look shaky, and when she finally announced her conclusion, there was no piece left to defend it. Owen stared at the table as though the board had rearranged itself while he blinked."
+  }
+ },
+ "items": [
+  {
+   "id": "reading-b-0001",
+   "skill": "reading.vocab-context",
+   "diff": 2,
+   "stem": "Mia waited to taste the soup because it was scalding. What does scalding mean?",
+   "choices": [
+    "slightly cool",
+    "very salty",
+    "so hot it could burn",
+    "thick and lumpy"
+   ],
+   "answer": 2,
+   "rationale": "Mia waited before tasting, which tells us the soup was dangerous to eat right away. Use the actions in a sentence as clues: people wait when food is hot enough to burn.",
+   "notes": [
+    "Cool soup would not make her wait.",
+    "Salty soup might be unpleasant, but it would not make her wait to taste it.",
+    "",
+    "Thick soup is not a reason to wait."
+   ],
+   "time": 23,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0002",
+   "skill": "reading.vocab-context",
+   "diff": 2,
+   "stem": "Dad felt weary after hiking all day, so he fell asleep early. What does weary mean?",
+   "choices": [
+    "very tired",
+    "very hungry",
+    "very cheerful",
+    "very nervous"
+   ],
+   "answer": 0,
+   "rationale": "Hiking all day and falling asleep early are clues that Dad was worn out. Look at what happens next to figure out a word.",
+   "notes": [
+    "",
+    "Hunger is not connected to falling asleep early.",
+    "A cheerful person would not usually fall asleep early because of a long hike.",
+    "Nervous people usually have trouble sleeping, the opposite of what happened."
+   ],
+   "time": 23,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0003",
+   "skill": "reading.vocab-context",
+   "diff": 2,
+   "stem": "The timid kitten hid behind the couch when guests arrived. What does timid mean?",
+   "choices": [
+    "sleepy and slow",
+    "hungry and curious",
+    "loud and playful",
+    "shy and easily frightened"
+   ],
+   "answer": 3,
+   "rationale": "Hiding from visitors shows the kitten was afraid or shy. A behavior in the sentence can reveal a word's meaning.",
+   "notes": [
+    "Nothing in the sentence says the kitten was sleepy.",
+    "A curious kitten would come to see the guests.",
+    "A playful kitten would come out, not hide.",
+    ""
+   ],
+   "time": 23,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0004",
+   "skill": "reading.vocab-context",
+   "diff": 3,
+   "stem": "The aroma of fresh bread drifted down the street and made everyone hungry. What does aroma mean?",
+   "choices": [
+    "a crowd",
+    "a sound",
+    "a color",
+    "a smell"
+   ],
+   "answer": 3,
+   "rationale": "Something that drifts and makes people hungry is a smell. Think about which sense the clues point to.",
+   "notes": [
+    "A crowd is made of people, not bread.",
+    "Bread can make a sound, but a sound would not drift and make people hungry.",
+    "A color would not drift down a street.",
+    ""
+   ],
+   "time": 27,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0005",
+   "skill": "reading.vocab-context",
+   "diff": 3,
+   "stem": "The magician's trick baffled the whole audience; no one could explain how it was done. What does baffled mean?",
+   "choices": [
+    "frightened",
+    "confused",
+    "bored",
+    "angry"
+   ],
+   "answer": 1,
+   "rationale": "The clue after the semicolon says no one could explain the trick, so the audience was puzzled. Punctuation like a semicolon often introduces an explanation.",
+   "notes": [
+    "Nothing suggests the trick scared anyone.",
+    "",
+    "Bored people would not be trying to explain it.",
+    "Being unable to explain something does not mean people were angry."
+   ],
+   "time": 27,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0006",
+   "skill": "reading.vocab-context",
+   "diff": 3,
+   "stem": "The explorers crossed a vast desert that stretched farther than they could see. What does vast mean?",
+   "choices": [
+    "very large",
+    "very empty",
+    "very dry",
+    "very hot"
+   ],
+   "answer": 0,
+   "rationale": "The phrase 'farther than they could see' describes size. Desert might be hot, dry or empty, but only 'very large' matches the clue.",
+   "notes": [
+    "",
+    "The clue is about size, not whether anything was there.",
+    "Deserts are dry, but the clue is about how far it stretches.",
+    "Deserts are hot, but the clue is about distance, not temperature."
+   ],
+   "time": 27,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0007",
+   "skill": "reading.vocab-context",
+   "diff": 4,
+   "stem": "The wooden bridge was so fragile that the sign allowed only one person to cross at a time. What does fragile mean?",
+   "choices": [
+    "newly built",
+    "easily broken",
+    "very long",
+    "brightly painted"
+   ],
+   "answer": 1,
+   "rationale": "A sign limiting the number of people suggests the bridge could not hold much weight, so it could break easily. Ask what problem the sign is trying to prevent.",
+   "notes": [
+    "A newly built bridge would not need such a warning.",
+    "",
+    "Length would not limit crossings to one person.",
+    "Paint color is unrelated to strength."
+   ],
+   "time": 31,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0008",
+   "skill": "reading.vocab-context",
+   "diff": 4,
+   "stem": "After the storm, the farmer surveyed his fields to see how much damage had been done. What does surveyed mean?",
+   "choices": [
+    "looked over carefully",
+    "sold quickly",
+    "cleaned up",
+    "planted again"
+   ],
+   "answer": 0,
+   "rationale": "The farmer wanted to 'see how much damage' there was, so he looked at the whole area carefully. The purpose after 'to' tells you the meaning.",
+   "notes": [
+    "",
+    "Selling is not mentioned.",
+    "Cleaning would be a later step, not a way of seeing the damage.",
+    "Planting would come after he knew the damage."
+   ],
+   "time": 31,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0009",
+   "skill": "reading.vocab-context",
+   "diff": 4,
+   "stem": "The fisherman rested on the bank of the river while his line floated in the water. What does bank mean here?",
+   "choices": [
+    "a long row of switches",
+    "to tilt an airplane to one side",
+    "the land along the edge of a river",
+    "a place where people keep money"
+   ],
+   "answer": 2,
+   "rationale": "Many words have several meanings. Here the words 'river' and 'rested' show that bank means the sloping land beside the water.",
+   "notes": [
+    "A row of switches does not fit with fishing.",
+    "This meaning belongs with airplanes, not rivers.",
+    "",
+    "That meaning is real, but it does not fit a fisherman resting by a river."
+   ],
+   "time": 31,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0010",
+   "skill": "reading.vocab-context",
+   "diff": 3,
+   "stem": "In the passage, the lens 'gleamed.' What does gleamed mean?",
+   "choices": [
+    "cracked loudly",
+    "grew cold",
+    "shone brightly",
+    "disappeared"
+   ],
+   "answer": 2,
+   "rationale": "He polished the lens until it gleamed, so the result of polishing is a shiny, bright lens. Polishing makes things shine.",
+   "notes": [
+    "Polishing would not make glass crack.",
+    "Temperature is not mentioned.",
+    "",
+    "Polishing makes something clearer, not gone."
+   ],
+   "passage": "r-b-001",
+   "time": 40,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0011",
+   "skill": "reading.vocab-context",
+   "diff": 4,
+   "stem": "In the passage, Priya is 'reluctant' to climb the slippery stairs. What does reluctant mean?",
+   "choices": [
+    "unwilling or hesitant",
+    "tired and sleepy",
+    "excited and eager",
+    "polite and quiet"
+   ],
+   "answer": 0,
+   "rationale": "She gripped the rail with both hands because the stairs were slippery, which shows she hesitated. When a character is cautious, look for a word that means unwilling.",
+   "notes": [
+    "",
+    "Nothing says she was sleepy.",
+    "Gripping the rail shows caution, not excitement.",
+    "Her manners are not the issue; her hesitation is."
+   ],
+   "passage": "r-b-001",
+   "time": 45,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0012",
+   "skill": "reading.vocab-context",
+   "diff": 4,
+   "stem": "In the passage, the lens throws 'dazzling' beams across the waves. What does dazzling mean?",
+   "choices": [
+    "dim and flickering",
+    "loud and echoing",
+    "so bright it is almost hard to look at",
+    "soft and colorful"
+   ],
+   "answer": 2,
+   "rationale": "The beams guide boats from far away, so they must be very bright. 'Dazzling' describes light that overwhelms the eyes.",
+   "notes": [
+    "A dim light could not guide a boat from far away.",
+    "Light has no sound.",
+    "",
+    "Nothing in the passage mentions color."
+   ],
+   "passage": "r-b-001",
+   "time": 45,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0013",
+   "skill": "reading.vocab-context",
+   "diff": 5,
+   "stem": "The mayor's speech was concise: she covered every important point in just two minutes. What does concise mean?",
+   "choices": [
+    "short but complete",
+    "loud and angry",
+    "careful but slow",
+    "long and boring"
+   ],
+   "answer": 0,
+   "rationale": "She covered every point in only two minutes, so the speech was brief and still complete. The clue after the colon explains the word.",
+   "notes": [
+    "",
+    "Nothing suggests anger.",
+    "Two minutes is not slow.",
+    "The speech was only two minutes long."
+   ],
+   "time": 35,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0014",
+   "skill": "reading.vocab-context",
+   "diff": 5,
+   "stem": "Ice covered the mountain road and made it treacherous, so drivers crept along at a crawl. What does treacherous mean?",
+   "choices": [
+    "unfamiliar",
+    "steep",
+    "dangerous",
+    "crowded"
+   ],
+   "answer": 2,
+   "rationale": "Drivers slowed to a crawl because ice made driving risky. A reaction like 'crept along' signals danger.",
+   "notes": [
+    "Familiarity is not mentioned.",
+    "The road may be steep, but ice is what makes it risky.",
+    "",
+    "Traffic jams are not described; the drivers are slow by choice."
+   ],
+   "time": 35,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0015",
+   "skill": "reading.vocab-context",
+   "diff": 5,
+   "stem": "By Friday the campers' supplies were dwindling; they had only a handful of crackers left. What does dwindling mean?",
+   "choices": [
+    "growing larger",
+    "gradually getting smaller",
+    "suddenly spoiling",
+    "being shared"
+   ],
+   "answer": 1,
+   "rationale": "Having only 'a handful of crackers' left by Friday shows that the supplies were slowly running out.",
+   "notes": [
+    "Having only a handful left is the opposite of growing.",
+    "",
+    "Spoiling is not mentioned.",
+    "Sharing is not the point; the amount is shrinking."
+   ],
+   "time": 35,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0016",
+   "skill": "reading.vocab-context",
+   "diff": 5,
+   "stem": "In the passage, Mr. Okafor is 'meticulous' about his work. What does meticulous mean?",
+   "choices": [
+    "extremely careful about small details",
+    "quick and hurried",
+    "proud and boastful",
+    "easily bored"
+   ],
+   "answer": 0,
+   "rationale": "He polishes the lens until it gleams and checks the lamp three times, which shows careful attention to details.",
+   "notes": [
+    "",
+    "Checking three times is the opposite of hurried.",
+    "He is quiet, not boastful.",
+    "Repeating tasks every day shows he is not easily bored."
+   ],
+   "passage": "r-b-001",
+   "time": 50,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0017",
+   "skill": "reading.vocab-context",
+   "diff": 5,
+   "stem": "In the passage, fire is described as 'destructive' to the adult trees. What does destructive mean?",
+   "choices": [
+    "helping growth",
+    "causing great damage",
+    "providing shade",
+    "changing color"
+   ],
+   "answer": 1,
+   "rationale": "The sentence begins with 'Although,' signaling a contrast: fire helps seeds, but it harms the adult trees.",
+   "notes": [
+    "'Although' signals the opposite: it does not help the adult trees.",
+    "",
+    "Shade is not mentioned.",
+    "Color change is not discussed."
+   ],
+   "passage": "r-b-002",
+   "time": 50,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0018",
+   "skill": "reading.vocab-context",
+   "diff": 6,
+   "stem": "Because Tomas was frugal, he saved part of every allowance and rarely bought anything he did not need. What does frugal mean?",
+   "choices": [
+    "careful about spending money",
+    "generous with gifts",
+    "easily embarrassed",
+    "quick to anger"
+   ],
+   "answer": 0,
+   "rationale": "The details about saving and not buying extras define the word.",
+   "notes": [
+    "",
+    "A generous person would spend more, the opposite of Tomas.",
+    "Nothing suggests embarrassment.",
+    "Anger is not mentioned."
+   ],
+   "time": 39,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0019",
+   "skill": "reading.vocab-context",
+   "diff": 6,
+   "stem": "The judge was impartial; she listened to both sides equally and favored neither. What does impartial mean?",
+   "choices": [
+    "forgetful and slow",
+    "strict and harsh",
+    "fair and not taking sides",
+    "friendly and talkative"
+   ],
+   "answer": 2,
+   "rationale": "The words after the semicolon explain the word: she favored neither side.",
+   "notes": [
+    "Listening to both sides shows she was attentive.",
+    "Strictness is not what 'favored neither' means.",
+    "",
+    "Friendliness does not describe how she treated both sides."
+   ],
+   "time": 39,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0020",
+   "skill": "reading.vocab-context",
+   "diff": 6,
+   "stem": "In the passage, the old man is described as 'solitary.' What does solitary mean?",
+   "choices": [
+    "spending time alone",
+    "lonely and sad",
+    "afraid of the sea",
+    "rude to neighbors"
+   ],
+   "answer": 0,
+   "rationale": "He rarely left the rock, and he said the sea was company enough, so he was comfortable alone. 'Lonely and sad' is tempting, but the passage says he is content.",
+   "notes": [
+    "",
+    "He says the sea is company enough, so he is not sad.",
+    "He lives on a rock in the sea; he is not afraid of it.",
+    "The passage does not say he is rude."
+   ],
+   "passage": "r-b-001",
+   "time": 55,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0021",
+   "skill": "reading.vocab-context",
+   "diff": 6,
+   "stem": "In the passage, a desert wildflower seed 'may lie dormant in the dry sand for years.' What does dormant mean?",
+   "choices": [
+    "dead and useless",
+    "alive but not growing",
+    "carried away by wind",
+    "growing quickly"
+   ],
+   "answer": 1,
+   "rationale": "The first sentence defines it: 'alive but not growing.' Authors often define key words right in the text.",
+   "notes": [
+    "The passage says the seed is alive.",
+    "",
+    "The seed stays in the sand.",
+    "It does not sprout until a heavy rain."
+   ],
+   "passage": "r-b-002",
+   "time": 55,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0022",
+   "skill": "reading.vocab-context",
+   "diff": 6,
+   "stem": "In the passage, Felix is 'skeptical' of Dara's claim. What does skeptical mean?",
+   "choices": [
+    "angry and rude",
+    "amazed and thrilled",
+    "doubtful and not ready to believe",
+    "tired and bored"
+   ],
+   "answer": 2,
+   "rationale": "He says her claim seems implausible and later takes time to search for a flaw in her figures, so he doubted it.",
+   "notes": [
+    "He examines her figures calmly rather than losing his temper.",
+    "He is not delighted; he questions her.",
+    "",
+    "Searching for a flaw takes energy and interest."
+   ],
+   "passage": "r-b-003",
+   "time": 55,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0023",
+   "skill": "reading.vocab-context",
+   "diff": 6,
+   "stem": "In the passage, Dara returns with a 'thorough' explanation. What does thorough mean?",
+   "choices": [
+    "complete and covering all the details",
+    "funny and friendly",
+    "confusing and long",
+    "quick and careless"
+   ],
+   "answer": 0,
+   "rationale": "She measured, calculated, and gave a calm explanation that Felix could not fault. A thorough explanation leaves nothing important out.",
+   "notes": [
+    "",
+    "Humor is not mentioned.",
+    "Felix could not find a flaw, so it was not confusing.",
+    "Measuring and calculating is not careless."
+   ],
+   "passage": "r-b-003",
+   "time": 55,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0024",
+   "skill": "reading.vocab-context",
+   "diff": 7,
+   "stem": "The diplomat's tactful reply calmed the angry crowd without insulting anyone. What does tactful mean?",
+   "choices": [
+    "long and detailed",
+    "secretive and sly",
+    "careful not to offend people",
+    "very loud and bold"
+   ],
+   "answer": 2,
+   "rationale": "She calmed an angry crowd without insulting anyone, so her words were chosen with care for people's feelings.",
+   "notes": [
+    "Length is not the clue; the effect on feelings is.",
+    "Nothing suggests she hid anything.",
+    "",
+    "A loud reply would more likely have angered the crowd."
+   ],
+   "time": 43,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0025",
+   "skill": "reading.vocab-context",
+   "diff": 7,
+   "stem": "Even as chaos erupted around her, Aiko's expression stayed serene. What does serene mean?",
+   "choices": [
+    "stern",
+    "puzzled",
+    "calm and peaceful",
+    "tearful"
+   ],
+   "answer": 2,
+   "rationale": "'Even as chaos erupted' signals a contrast: despite the chaos, her face stayed calm.",
+   "notes": [
+    "Stern means serious and strict, not peaceful.",
+    "A puzzled face would show a reaction to the chaos.",
+    "",
+    "Crying would be a reaction to chaos."
+   ],
+   "time": 43,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0026",
+   "skill": "reading.vocab-context",
+   "diff": 7,
+   "stem": "The directions were ambiguous; they could be read two different ways, and we ended up on the wrong road. What does ambiguous mean?",
+   "choices": [
+    "too long to read",
+    "completely wrong",
+    "written in code",
+    "having more than one possible meaning"
+   ],
+   "answer": 3,
+   "rationale": "The clue after the semicolon says they could be read two ways. That is what ambiguous means.",
+   "notes": [
+    "Length is not the issue.",
+    "The directions could be read correctly one way, so they are unclear rather than wrong.",
+    "Code is not mentioned.",
+    ""
+   ],
+   "time": 43,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0027",
+   "skill": "reading.vocab-context",
+   "diff": 7,
+   "stem": "In the passage, Mr. Okafor says he must be 'vigilant.' What does vigilant mean?",
+   "choices": [
+    "lucky and cheerful",
+    "rich and generous",
+    "watchful and alert to danger",
+    "strong and fast"
+   ],
+   "answer": 2,
+   "rationale": "He explains that one careless night could mean someone is lost, so he must stay alert.",
+   "notes": [
+    "Luck is not the same as staying alert.",
+    "Money is not mentioned.",
+    "",
+    "Strength is not required to be watchful."
+   ],
+   "passage": "r-b-001",
+   "time": 60,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0028",
+   "skill": "reading.vocab-context",
+   "diff": 7,
+   "stem": "In the passage, the seedling would 'wither' in the dry heat. What does wither mean?",
+   "choices": [
+    "dry up and droop",
+    "freeze solid",
+    "grow tall and strong",
+    "bloom with flowers"
+   ],
+   "answer": 0,
+   "rationale": "A seedling that sprouted after only a light drizzle would not have enough water, so it would dry out. 'Dry heat' is the clue.",
+   "notes": [
+    "",
+    "The passage mentions heat, not freezing.",
+    "With too little water it would not grow tall.",
+    "A plant that is drying out will not bloom."
+   ],
+   "passage": "r-b-002",
+   "time": 60,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0029",
+   "skill": "reading.vocab-context",
+   "diff": 7,
+   "stem": "In the passage, a seed's delay is an 'adaptation.' What does adaptation mean?",
+   "choices": [
+    "a trait that helps a living thing survive",
+    "a kind of desert",
+    "a type of seed",
+    "a change in the weather"
+   ],
+   "answer": 0,
+   "rationale": "The delay protects the plant, so it is a feature that helps the plant live. An adaptation is any feature that helps a living thing survive.",
+   "notes": [
+    "",
+    "A desert is a place, not a trait.",
+    "The passage uses the word to describe the delay.",
+    "The weather is outside the plant; an adaptation is part of the plant."
+   ],
+   "passage": "r-b-002",
+   "time": 60,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0030",
+   "skill": "reading.vocab-context",
+   "diff": 8,
+   "stem": "The speaker was eloquent; her words flowed so smoothly and powerfully that the audience was spellbound. What does eloquent mean?",
+   "choices": [
+    "easy to forget",
+    "quick to argue",
+    "skilled at speaking clearly and persuasively",
+    "unable to speak"
+   ],
+   "answer": 2,
+   "rationale": "The audience was spellbound by smooth, powerful words, which describes skillful speaking.",
+   "notes": [
+    "Spellbound listeners would not forget.",
+    "Arguing is different from speaking beautifully.",
+    "",
+    "The speaker clearly could speak."
+   ],
+   "time": 47,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0031",
+   "skill": "reading.vocab-context",
+   "diff": 8,
+   "stem": "Lena was tenacious: after losing fifty times, she still refused to quit. What does tenacious mean?",
+   "choices": [
+    "easily discouraged",
+    "forgetful",
+    "stubbornly determined",
+    "clumsy"
+   ],
+   "answer": 2,
+   "rationale": "She kept going after fifty losses, so she holds on to her goal. The colon introduces an example that explains the word.",
+   "notes": [
+    "Someone who is easily discouraged would have quit.",
+    "Memory is not the point.",
+    "",
+    "Losing does not show clumsiness."
+   ],
+   "time": 47,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0032",
+   "skill": "reading.vocab-context",
+   "diff": 8,
+   "stem": "Typewriters have become obsolete; almost no one uses them now that computers are everywhere. What does obsolete mean?",
+   "choices": [
+    "very expensive",
+    "no longer used because something better exists",
+    "illegal to own",
+    "newly invented"
+   ],
+   "answer": 1,
+   "rationale": "'Almost no one uses them' and 'now that computers are everywhere' show they were replaced.",
+   "notes": [
+    "Price is not mentioned.",
+    "",
+    "Nothing suggests a law.",
+    "They are old, not new."
+   ],
+   "time": 47,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0033",
+   "skill": "reading.vocab-context",
+   "diff": 8,
+   "stem": "In the passage, Felix says Dara's claim is 'implausible.' What does implausible mean?",
+   "choices": [
+    "unfair to others",
+    "too difficult to measure",
+    "hard to believe",
+    "against the rules"
+   ],
+   "answer": 2,
+   "rationale": "He explains that the school is only ninety years old, so a tree over two hundred seems unlikely. Implausible means unlikely to be true.",
+   "notes": [
+    "He is questioning accuracy, not fairness.",
+    "Dara measures the trunk easily, so measuring is not the problem.",
+    "",
+    "No rule is mentioned."
+   ],
+   "passage": "r-b-003",
+   "time": 65,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0034",
+   "skill": "reading.vocab-context",
+   "diff": 8,
+   "stem": "In the passage, Felix 'conceded' that Dara was probably right. What does conceded mean?",
+   "choices": [
+    "gave away a belonging",
+    "admitted something was true after first resisting",
+    "argued harder",
+    "left the room"
+   ],
+   "answer": 1,
+   "rationale": "He searched for a flaw, could not find one, and 'admitted' he was too quick to dismiss it.",
+   "notes": [
+    "Concede can mean give up, but here he gives up an argument.",
+    "",
+    "He stopped arguing, which is the opposite of arguing harder.",
+    "Nothing suggests leaving."
+   ],
+   "passage": "r-b-003",
+   "time": 65,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0035",
+   "skill": "reading.vocab-context",
+   "diff": 8,
+   "stem": "In the passage, the pine seeds 'endure' for millions of years. What does endure mean?",
+   "choices": [
+    "be forgotten",
+    "travel far",
+    "last through a long time",
+    "change into something new"
+   ],
+   "answer": 2,
+   "rationale": "The passage ends by saying their patience 'has helped them' for millions of years. To endure is to survive.",
+   "notes": [
+    "Seeds that survive are not forgotten.",
+    "Seeds are described as staying put.",
+    "",
+    "The seeds stay seeds."
+   ],
+   "passage": "r-b-002",
+   "time": 65,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0036",
+   "skill": "reading.vocab-context",
+   "diff": 9,
+   "stem": "Smartphones have become ubiquitous: you see them in shops, parks, buses and classrooms. What does ubiquitous mean?",
+   "choices": [
+    "easy to break",
+    "quickly outdated",
+    "very expensive",
+    "found everywhere"
+   ],
+   "answer": 3,
+   "rationale": "The list of places shows that they appear everywhere. When a sentence lists many places, the word usually means widespread.",
+   "notes": [
+    "Fragility is not discussed.",
+    "The sentence is about where they are, not how fast they change.",
+    "Price is not discussed.",
+    ""
+   ],
+   "time": 51,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0037",
+   "skill": "reading.vocab-context",
+   "diff": 9,
+   "stem": "Planting trees along the street helped ameliorate the harsh summer heat. What does ameliorate mean?",
+   "choices": [
+    "measure carefully",
+    "completely remove",
+    "make worse",
+    "make a bad situation better"
+   ],
+   "answer": 3,
+   "rationale": "Trees give shade, so they make the heat easier to bear but do not remove it. Ameliorate means improve.",
+   "notes": [
+    "Measuring is not what trees do.",
+    "Shade lessens heat but does not remove it entirely.",
+    "Trees help, not harm.",
+    ""
+   ],
+   "time": 51,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0038",
+   "skill": "reading.vocab-context",
+   "diff": 9,
+   "stem": "In the passage, Hallow Creek is described as 'austere.' What does austere mean?",
+   "choices": [
+    "plain and simple, without luxury",
+    "dirty and neglected",
+    "wealthy and busy",
+    "friendly and warm"
+   ],
+   "answer": 0,
+   "rationale": "The sentence after the colon gives examples: plain stone houses, simple meals and brief festivals.",
+   "notes": [
+    "",
+    "Plain does not mean dirty.",
+    "A village with plain houses and simple meals is not rich.",
+    "Nothing is said about warmth."
+   ],
+   "passage": "r-b-004",
+   "time": 70,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0039",
+   "skill": "reading.vocab-context",
+   "diff": 9,
+   "stem": "In the passage, the villagers find Ambrose's 'ostentatious' display almost embarrassing. What does ostentatious mean?",
+   "choices": [
+    "quiet and shy",
+    "showy and meant to impress",
+    "dangerous",
+    "old-fashioned"
+   ],
+   "answer": 1,
+   "rationale": "He arrives with a glittering carriage and a parade of servants, and the villagers think it is embarrassing, so it is flashy.",
+   "notes": [
+    "A parade of servants is not quiet.",
+    "",
+    "Nothing suggests danger.",
+    "The display is flashy, not old."
+   ],
+   "passage": "r-b-004",
+   "time": 70,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0040",
+   "skill": "reading.vocab-context",
+   "diff": 9,
+   "stem": "In the passage, Wren is 'charitable' in how she judges Ambrose. What does charitable mean here?",
+   "choices": [
+    "willing to think kindly of someone",
+    "rich and powerful",
+    "careless with money",
+    "eager to complain"
+   ],
+   "answer": 0,
+   "rationale": "While others suspect Ambrose of boasting, Wren says a full well is a full well, so she is generous in her view.",
+   "notes": [
+    "",
+    "Wren is a baker; the passage says nothing about wealth.",
+    "The word describes her opinions, not her spending.",
+    "She is the one who does not complain."
+   ],
+   "passage": "r-b-004",
+   "time": 70,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0041",
+   "skill": "reading.vocab-context",
+   "diff": 9,
+   "stem": "In the passage, the teacher says a good thinker is never 'obstinate.' What does obstinate mean?",
+   "choices": [
+    "nervous around others",
+    "forgetful of facts",
+    "stubbornly refusing to change one's mind",
+    "curious about everything"
+   ],
+   "answer": 2,
+   "rationale": "Felix is praised for being willing to change his mind, so the opposite is stubborn.",
+   "notes": [
+    "Nervousness is not the quality that opposes changing your mind.",
+    "Memory is not discussed.",
+    "",
+    "Curious people tend to change their minds when they learn something."
+   ],
+   "passage": "r-b-003",
+   "time": 70,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0042",
+   "skill": "reading.vocab-context",
+   "diff": 10,
+   "stem": "We admired the ephemeral beauty of the cherry blossoms; within a week, the petals had fallen. What does ephemeral mean?",
+   "choices": [
+    "bright and colorful",
+    "rare and expensive",
+    "difficult to see",
+    "lasting only a very short time"
+   ],
+   "answer": 3,
+   "rationale": "The clue after the semicolon is that the petals fell within a week. Ephemeral things do not last.",
+   "notes": [
+    "Blossoms are colorful, but the clue is about time.",
+    "Rare does not mean short-lived.",
+    "Nothing suggests they were hard to see.",
+    ""
+   ],
+   "time": 55,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0043",
+   "skill": "reading.vocab-context",
+   "diff": 10,
+   "stem": "The chess master's face was inscrutable; no one in the room could tell if he was winning or losing. What does inscrutable mean?",
+   "choices": [
+    "very handsome",
+    "easily recognized",
+    "impossible to read or understand",
+    "full of anger"
+   ],
+   "answer": 2,
+   "rationale": "Nobody could tell what he was thinking, so his face did not give anything away.",
+   "notes": [
+    "Appearance is not the issue.",
+    "The opposite: no one could read it.",
+    "",
+    "Anger would be visible."
+   ],
+   "time": 55,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0044",
+   "skill": "reading.vocab-context",
+   "diff": 10,
+   "stem": "When Raj asked if she had enjoyed the long concert, Kiri gave a laconic reply: 'Yes.' What does laconic mean?",
+   "choices": [
+    "rude and loud",
+    "dishonest",
+    "using very few words",
+    "full of details"
+   ],
+   "answer": 2,
+   "rationale": "Her whole answer was one word. Laconic describes brief speech.",
+   "notes": [
+    "Saying 'Yes' is not loud or rude.",
+    "She answered his question truthfully.",
+    "",
+    "One word has no details."
+   ],
+   "time": 55,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0045",
+   "skill": "reading.vocab-context",
+   "diff": 10,
+   "stem": "The capricious wind changed direction every few minutes, so the sailors never knew what to expect. What does capricious mean?",
+   "choices": [
+    "unpredictable and changing suddenly",
+    "strong and loud",
+    "cold and wet",
+    "gentle and steady"
+   ],
+   "answer": 0,
+   "rationale": "Changing direction every few minutes and never knowing what to expect are clues to unpredictability.",
+   "notes": [
+    "",
+    "Strength is not the clue.",
+    "Nothing is said about temperature or rain.",
+    "Steady is the opposite."
+   ],
+   "time": 55,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0046",
+   "skill": "reading.vocab-context",
+   "diff": 10,
+   "stem": "In the passage, Ambrose is in a 'magnanimous' mood. What does magnanimous mean?",
+   "choices": [
+    "worried and anxious",
+    "greedy and selfish",
+    "stern and strict",
+    "generous and noble in spirit"
+   ],
+   "answer": 3,
+   "rationale": "He volunteers to repair the village well at his own cost. Magnanimous means generous, especially toward others.",
+   "notes": [
+    "Nothing suggests he is worried.",
+    "Paying for the well is not greedy.",
+    "He offers help, which is not stern.",
+    ""
+   ],
+   "passage": "r-b-004",
+   "time": 75,
+   "tags": [
+    "vocab-context"
+   ]
+  },
+  {
+   "id": "reading-b-0047",
+   "skill": "reading.word-parts",
+   "diff": 2,
+   "stem": "The prefix un- means 'not.' What does the word unhappy mean?",
+   "choices": [
+    "happy before",
+    "not happy",
+    "very happy",
+    "happy again"
+   ],
+   "answer": 1,
+   "rationale": "Un- means 'not,' so unhappy means 'not happy.' Take off the prefix and think about what it adds.",
+   "notes": [
+    "Before would be pre-.",
+    "",
+    "That would be a word like 'overjoyed'; un- reverses meaning.",
+    "Again would be re-, as in 'rehappy' (not a word)."
+   ],
+   "time": 23,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0048",
+   "skill": "reading.word-parts",
+   "diff": 2,
+   "stem": "The prefix re- means 'again.' What does the word rewrite mean?",
+   "choices": [
+    "write badly",
+    "write first",
+    "stop writing",
+    "write again"
+   ],
+   "answer": 3,
+   "rationale": "Re- means again, so rewrite is to write something one more time.",
+   "notes": [
+    "Badly would be mis-, as in 'miswrite.'",
+    "First would be a different prefix such as pre-.",
+    "Stopping is not part of re-.",
+    ""
+   ],
+   "time": 23,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0049",
+   "skill": "reading.word-parts",
+   "diff": 2,
+   "stem": "The suffix -less means 'without.' What does the word careless mean?",
+   "choices": [
+    "full of care",
+    "without care",
+    "caring again",
+    "more caring"
+   ],
+   "answer": 1,
+   "rationale": "The suffix -less at the end means 'without,' so careless means 'without care.'",
+   "notes": [
+    "Full of would be the suffix -ful, as in 'careful.'",
+    "",
+    "Again is re-, and it is a prefix, not a suffix.",
+    "More would be -er."
+   ],
+   "time": 23,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0050",
+   "skill": "reading.word-parts",
+   "diff": 3,
+   "stem": "The suffix -ful means 'full of.' Which word means 'full of joy'?",
+   "choices": [
+    "rejoy",
+    "joyless",
+    "unjoy",
+    "joyful"
+   ],
+   "answer": 3,
+   "rationale": "-ful at the end means full of, so joyful means full of joy.",
+   "notes": [
+    "Re- adds 'again,' and 'rejoy' is not a real word.",
+    "-less would mean without joy.",
+    "Un- means not, and 'unjoy' is not a real word.",
+    ""
+   ],
+   "time": 27,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0051",
+   "skill": "reading.word-parts",
+   "diff": 3,
+   "stem": "The prefix pre- means 'before.' What does preview mean?",
+   "choices": [
+    "to look away",
+    "to look at beforehand",
+    "to look carefully",
+    "to look again"
+   ],
+   "answer": 1,
+   "rationale": "Pre- means before and view means to see, so a preview is a look beforehand, like a movie preview.",
+   "notes": [
+    "Nothing in the word means away.",
+    "",
+    "Carefully is not a part of the word.",
+    "Looking again would be re-view."
+   ],
+   "time": 27,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0052",
+   "skill": "reading.word-parts",
+   "diff": 3,
+   "stem": "The prefix mis- means 'wrongly.' What does misspell mean?",
+   "choices": [
+    "to spell again",
+    "to spell loudly",
+    "to spell wrongly",
+    "to spell with help"
+   ],
+   "answer": 2,
+   "rationale": "Mis- means wrongly, so misspell means to spell something the wrong way.",
+   "notes": [
+    "Again is re-.",
+    "Loudly is not in mis-.",
+    "",
+    "Help is not in the word."
+   ],
+   "time": 27,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0053",
+   "skill": "reading.word-parts",
+   "diff": 3,
+   "stem": "The suffix -er can mean 'one who does something.' What is a baker?",
+   "choices": [
+    "a place for baking",
+    "something baked twice",
+    "a person who bakes",
+    "a thing that is baked"
+   ],
+   "answer": 2,
+   "rationale": "Bake plus -er names the person who does the baking, like teacher or singer.",
+   "notes": [
+    "A place would be a word like 'bakery.'",
+    "Twice would be a prefix such as bi-.",
+    "",
+    "The thing baked is a different word, such as 'bread.'"
+   ],
+   "time": 27,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0054",
+   "skill": "reading.word-parts",
+   "diff": 4,
+   "stem": "The root bio means 'life.' What does a biography tell about?",
+   "choices": [
+    "the study of rocks",
+    "the story of a person's life",
+    "the history of a country",
+    "the weather this week"
+   ],
+   "answer": 1,
+   "rationale": "Bio means life and graph means write, so a biography is writing about someone's life.",
+   "notes": [
+    "Rocks are connected to geo.",
+    "",
+    "Country history is a different kind of book.",
+    "Weather is not connected to bio."
+   ],
+   "time": 31,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0055",
+   "skill": "reading.word-parts",
+   "diff": 4,
+   "stem": "The root geo means 'Earth.' What does a geologist most likely study?",
+   "choices": [
+    "the stars",
+    "ocean animals",
+    "ancient languages",
+    "the Earth and its rocks"
+   ],
+   "answer": 3,
+   "rationale": "Geo means Earth, and -logist means one who studies, so a geologist studies the Earth.",
+   "notes": [
+    "Stars would be astro.",
+    "Animals would be zoo or bio.",
+    "Languages are connected to a different root.",
+    ""
+   ],
+   "time": 31,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0056",
+   "skill": "reading.word-parts",
+   "diff": 4,
+   "stem": "The prefix tele- means 'far.' Which tool lets you see things that are far away?",
+   "choices": [
+    "stethoscope",
+    "thermometer",
+    "microscope",
+    "telescope"
+   ],
+   "answer": 3,
+   "rationale": "Tele (far) plus scope (look) means 'look far.'",
+   "notes": [
+    "Steth is connected to the chest.",
+    "Thermo means heat.",
+    "Micro means small.",
+    ""
+   ],
+   "time": 31,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0057",
+   "skill": "reading.word-parts",
+   "diff": 4,
+   "stem": "The root port means 'carry.' What does the word transport mean?",
+   "choices": [
+    "to carry from one place to another",
+    "to hold in place",
+    "to build quickly",
+    "to wait patiently"
+   ],
+   "answer": 0,
+   "rationale": "Trans means across, and port means carry, so transport is to carry across.",
+   "notes": [
+    "",
+    "Holding still is the opposite.",
+    "Building is not in the word.",
+    "Waiting is not in the word."
+   ],
+   "time": 31,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0058",
+   "skill": "reading.word-parts",
+   "diff": 4,
+   "stem": "The prefix inter- means 'between.' Which sentence uses interact correctly?",
+   "choices": [
+    "The puppy runs away from home.",
+    "The two puppies interact by playing with each other.",
+    "The puppy eats before the others.",
+    "The puppy sleeps all day alone."
+   ],
+   "answer": 1,
+   "rationale": "To interact is to act between or with each other, so it needs at least two.",
+   "notes": [
+    "Running away is not interacting.",
+    "",
+    "Eating first is not acting between others.",
+    "Sleeping alone is not acting with another."
+   ],
+   "time": 31,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0059",
+   "skill": "reading.word-parts",
+   "diff": 5,
+   "stem": "The root struct means 'build.' What does construct mean?",
+   "choices": [
+    "to measure",
+    "to build",
+    "to hide",
+    "to break"
+   ],
+   "answer": 1,
+   "rationale": "Con- means together, struct means build, so construct means to build something by putting pieces together.",
+   "notes": [
+    "Nothing in the root means measure.",
+    "",
+    "Nothing in the root means hide.",
+    "Breaking would be rupt."
+   ],
+   "time": 35,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0060",
+   "skill": "reading.word-parts",
+   "diff": 5,
+   "stem": "The root spect means 'look' or 'see.' What is a spectator?",
+   "choices": [
+    "a person who speaks",
+    "a person who plays",
+    "a person who watches",
+    "a person who builds"
+   ],
+   "answer": 2,
+   "rationale": "A spectator is someone who looks on, like a person watching a game.",
+   "notes": [
+    "Dict is the root for say.",
+    "A player is a participant.",
+    "",
+    "Struct is the root for build."
+   ],
+   "time": 35,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0061",
+   "skill": "reading.word-parts",
+   "diff": 5,
+   "stem": "The root dict means 'say' or 'speak.' What does it mean to predict something?",
+   "choices": [
+    "to remember what happened",
+    "to say it again",
+    "to say it loudly",
+    "to say what will happen before it happens"
+   ],
+   "answer": 3,
+   "rationale": "Pre- means before and dict means say, so predict means say beforehand.",
+   "notes": [
+    "Remembering is about the past; predict is about the future.",
+    "Saying again would be re-.",
+    "Nothing in the word means loud.",
+    ""
+   ],
+   "time": 35,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0062",
+   "skill": "reading.word-parts",
+   "diff": 5,
+   "stem": "The root aud means 'hear.' Which place is built for people to hear performances?",
+   "choices": [
+    "auditorium",
+    "museum",
+    "stadium",
+    "aquarium"
+   ],
+   "answer": 0,
+   "rationale": "An auditorium has aud in it, and its purpose is for hearing a performance.",
+   "notes": [
+    "",
+    "Museum is for viewing displays.",
+    "Stadium is for watching events.",
+    "Aquarium relates to water."
+   ],
+   "time": 35,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0063",
+   "skill": "reading.word-parts",
+   "diff": 5,
+   "stem": "The suffix -able means 'can be.' What does breakable mean?",
+   "choices": [
+    "breaking again",
+    "able to be broken",
+    "unable to break",
+    "full of breaks"
+   ],
+   "answer": 1,
+   "rationale": "Break plus -able means something that can be broken.",
+   "notes": [
+    "Again would be re-.",
+    "",
+    "That would be unbreakable.",
+    "Full of would be -ful."
+   ],
+   "time": 35,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0064",
+   "skill": "reading.word-parts",
+   "diff": 6,
+   "stem": "The root chron means 'time.' What does it mean when events are listed in chronological order?",
+   "choices": [
+    "in alphabetical order",
+    "by how important they are",
+    "from largest to smallest",
+    "in the order they happened in time"
+   ],
+   "answer": 3,
+   "rationale": "Chron means time, so chronological order follows time from first to last.",
+   "notes": [
+    "Alphabetical order depends on letters.",
+    "Importance is not the order of time.",
+    "Size has nothing to do with time.",
+    ""
+   ],
+   "time": 39,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0065",
+   "skill": "reading.word-parts",
+   "diff": 6,
+   "stem": "The root scrib or script means 'write.' What does a scribe do?",
+   "choices": [
+    "teaches students",
+    "draws maps",
+    "sings songs",
+    "writes or copies documents"
+   ],
+   "answer": 3,
+   "rationale": "Scribe has the root scrib, which means write.",
+   "notes": [
+    "Teaching is not part of scrib.",
+    "Maps would be connected to a root like cartography.",
+    "Singing is not part of scrib.",
+    ""
+   ],
+   "time": 39,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0066",
+   "skill": "reading.word-parts",
+   "diff": 6,
+   "stem": "The root rupt means 'break.' What does it mean to interrupt someone?",
+   "choices": [
+    "to listen carefully",
+    "to break into what they are saying or doing",
+    "to agree with them",
+    "to repeat what they say"
+   ],
+   "answer": 1,
+   "rationale": "Inter- means between and rupt means break, so interrupt means to break in between.",
+   "notes": [
+    "Listening is the opposite.",
+    "",
+    "Agreeing is not in the word.",
+    "Repeating is not in the word."
+   ],
+   "time": 39,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0067",
+   "skill": "reading.word-parts",
+   "diff": 6,
+   "stem": "The root aqua means 'water.' Which word most likely names a channel that carries water?",
+   "choices": [
+    "spectacle",
+    "portable",
+    "auditorium",
+    "aqueduct"
+   ],
+   "answer": 3,
+   "rationale": "Aqu means water and duct means lead or carry, so an aqueduct carries water.",
+   "notes": [
+    "Spectacle comes from spect, to look.",
+    "Portable comes from port, to carry.",
+    "Auditorium comes from aud, to hear.",
+    ""
+   ],
+   "time": 39,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0068",
+   "skill": "reading.word-parts",
+   "diff": 6,
+   "stem": "The prefix anti- means 'against.' What does an antifreeze liquid do?",
+   "choices": [
+    "causes freezing",
+    "works against freezing",
+    "cools down slowly",
+    "freezes twice"
+   ],
+   "answer": 1,
+   "rationale": "Anti- means against, so antifreeze works against freezing.",
+   "notes": [
+    "That is the opposite.",
+    "",
+    "Nothing in the word means cooling slowly.",
+    "Twice would be bi-."
+   ],
+   "time": 39,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0069",
+   "skill": "reading.word-parts",
+   "diff": 6,
+   "stem": "Which word does NOT contain a root that means 'see'?",
+   "choices": [
+    "vacation",
+    "video",
+    "spectacle",
+    "vision"
+   ],
+   "answer": 0,
+   "rationale": "Spectacle (spect), vision (vis) and video (vid) all come from roots meaning see. Vacation comes from a root that means 'empty.'",
+   "notes": [
+    "",
+    "Video has vid, which means see.",
+    "Spectacle has spect, which means look.",
+    "Vision has vis, which means see."
+   ],
+   "time": 39,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0070",
+   "skill": "reading.word-parts",
+   "diff": 7,
+   "stem": "The prefix bene- means 'good' and fact means 'do.' What is a benefactor?",
+   "choices": [
+    "a person who tells stories",
+    "a person who makes machines",
+    "a person who finds mistakes",
+    "a person who does good by giving help"
+   ],
+   "answer": 3,
+   "rationale": "Bene (good) plus fact (do) names someone who does good, especially by giving money or help.",
+   "notes": [
+    "Stories are connected to a different word.",
+    "Facts and factories are related, but machines are not the point.",
+    "Finding mistakes is not part of the word.",
+    ""
+   ],
+   "time": 43,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0071",
+   "skill": "reading.word-parts",
+   "diff": 7,
+   "stem": "The prefix mal- means 'bad' or 'badly.' What does it mean when a machine malfunctions?",
+   "choices": [
+    "it works better than before",
+    "it is turned off on purpose",
+    "it works badly or fails",
+    "it is built again"
+   ],
+   "answer": 2,
+   "rationale": "Mal means badly and function means work, so malfunction means to work badly.",
+   "notes": [
+    "Better is the opposite.",
+    "Malfunctions are not on purpose.",
+    "",
+    "Rebuilding is not part of mal-."
+   ],
+   "time": 43,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0072",
+   "skill": "reading.word-parts",
+   "diff": 7,
+   "stem": "The prefix re- means 'back' and ject means 'throw.' What does reject literally mean?",
+   "choices": [
+    "to throw back",
+    "to throw twice",
+    "to throw forward",
+    "to throw away quietly"
+   ],
+   "answer": 0,
+   "rationale": "Re (back) plus ject (throw) means to throw back, which gives us 'refuse.'",
+   "notes": [
+    "",
+    "Twice is not in the parts.",
+    "Forward would be pro-, as in project.",
+    "Quiet is not in the parts."
+   ],
+   "time": 43,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0073",
+   "skill": "reading.word-parts",
+   "diff": 7,
+   "stem": "The root cede means 'go.' What does it mean when floodwater begins to recede?",
+   "choices": [
+    "to go back",
+    "to go up",
+    "to go around",
+    "to go faster"
+   ],
+   "answer": 0,
+   "rationale": "Re- here means back, and cede means go, so recede means to go back.",
+   "notes": [
+    "",
+    "Rising is the opposite of what floodwater does when it recedes.",
+    "Around is circum-.",
+    "Speed is not part of the word."
+   ],
+   "time": 43,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0074",
+   "skill": "reading.word-parts",
+   "diff": 7,
+   "stem": "The prefix syn- means 'together' and chron means 'time.' When two clocks are synchronized, what is true?",
+   "choices": [
+    "they are broken",
+    "they show the same time together",
+    "they run slower",
+    "they are very old"
+   ],
+   "answer": 1,
+   "rationale": "Syn (together) plus chron (time) means 'same time.'",
+   "notes": [
+    "Broken clocks would not match.",
+    "",
+    "Slower is not part of the parts.",
+    "Age is not in the parts."
+   ],
+   "time": 43,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0075",
+   "skill": "reading.word-parts",
+   "diff": 7,
+   "stem": "The prefix in- can mean 'not' (as in invisible) or 'into' (as in inject). In which word does in- mean 'not'?",
+   "choices": [
+    "incredible",
+    "include",
+    "inject",
+    "inspect"
+   ],
+   "answer": 0,
+   "rationale": "Incredible means not believable. The other words use in- to mean into.",
+   "notes": [
+    "",
+    "Include means to close within.",
+    "Inject means to throw into.",
+    "Inspect uses spect (look) with in- meaning into."
+   ],
+   "time": 43,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0076",
+   "skill": "reading.word-parts",
+   "diff": 8,
+   "stem": "The prefix omni- means 'all' and potent means 'powerful.' What does omnipotent mean?",
+   "choices": [
+    "all-powerful",
+    "all-seeing",
+    "all-knowing",
+    "all-welcoming"
+   ],
+   "answer": 0,
+   "rationale": "Omni (all) plus potent (powerful) means having all power.",
+   "notes": [
+    "",
+    "All-seeing would use vis or spect.",
+    "All-knowing is omniscient.",
+    "Welcoming is not in the parts."
+   ],
+   "time": 47,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0077",
+   "skill": "reading.word-parts",
+   "diff": 8,
+   "stem": "The prefix ambi- means 'both' and dexter means 'right-handed or skillful.' What does ambidextrous mean?",
+   "choices": [
+    "able to see in the dark",
+    "able to use both hands equally well",
+    "able to speak two languages",
+    "able to run very fast"
+   ],
+   "answer": 1,
+   "rationale": "Ambi (both) plus dexter (right-hand skill) means skill with both hands.",
+   "notes": [
+    "Seeing is not part of the word.",
+    "",
+    "Languages would be a different prefix, such as bi-.",
+    "Speed is not part of the word."
+   ],
+   "time": 47,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0078",
+   "skill": "reading.word-parts",
+   "diff": 8,
+   "stem": "The root loqu means 'speak.' Which word is closest in meaning to loquacious?",
+   "choices": [
+    "confused",
+    "talkative",
+    "silent",
+    "careful"
+   ],
+   "answer": 1,
+   "rationale": "Loqu means speak, and the -ous ending means full of, so loquacious means full of talk.",
+   "notes": [
+    "Nothing in the word means confused.",
+    "",
+    "Silent is the opposite.",
+    "Nothing in the word means careful."
+   ],
+   "time": 47,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0079",
+   "skill": "reading.word-parts",
+   "diff": 8,
+   "stem": "The prefix a- means 'without' and path means 'feeling.' What does apathy mean?",
+   "choices": [
+    "a strong dislike",
+    "a lack of interest or feeling",
+    "great excitement",
+    "deep sorrow"
+   ],
+   "answer": 1,
+   "rationale": "A- (without) plus path (feeling) means without feeling.",
+   "notes": [
+    "Dislike is a strong feeling, the opposite of without feeling.",
+    "",
+    "Excitement is a feeling.",
+    "Sorrow is a feeling."
+   ],
+   "time": 47,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0080",
+   "skill": "reading.word-parts",
+   "diff": 8,
+   "stem": "The root phil means 'love' and anthrop means 'human.' What is a philanthropist?",
+   "choices": [
+    "someone who helps humankind, often by giving",
+    "someone who dislikes people",
+    "someone who sells books",
+    "someone who studies ancient cities"
+   ],
+   "answer": 0,
+   "rationale": "Phil (love) plus anthrop (human) names a person who loves people and shows it by helping them.",
+   "notes": [
+    "",
+    "That would be a misanthrope.",
+    "Books are connected to biblio.",
+    "Studying ancient cities is not in the parts."
+   ],
+   "time": 47,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0081",
+   "skill": "reading.word-parts",
+   "diff": 8,
+   "stem": "The prefix mono- means 'one.' Why might a speaker's voice be called monotonous?",
+   "choices": [
+    "it is extremely beautiful",
+    "it stays at one tone and never changes",
+    "it is very loud",
+    "it comes from a distance"
+   ],
+   "answer": 1,
+   "rationale": "Mono (one) plus tone means a single tone, which usually sounds dull.",
+   "notes": [
+    "Beauty is not the clue.",
+    "",
+    "Loudness is not the clue.",
+    "Distance would be tele."
+   ],
+   "time": 47,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0082",
+   "skill": "reading.word-parts",
+   "diff": 9,
+   "stem": "The root bell means 'war.' What kind of person is belligerent?",
+   "choices": [
+    "one who is good at singing",
+    "one who is always late",
+    "one who is afraid to fight",
+    "one who is eager to fight"
+   ],
+   "answer": 3,
+   "rationale": "Belligerent comes from bell, war, and means hostile or ready to quarrel.",
+   "notes": [
+    "Bell here is not a musical bell.",
+    "Lateness is not in the word.",
+    "Afraid is the opposite.",
+    ""
+   ],
+   "time": 51,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0083",
+   "skill": "reading.word-parts",
+   "diff": 9,
+   "stem": "The root vol means 'wish.' Mal means 'bad.' What does malevolent mean?",
+   "choices": [
+    "wishing to help",
+    "wishing for food",
+    "wishing to learn",
+    "wishing harm to others"
+   ],
+   "answer": 3,
+   "rationale": "Mal (bad) plus vol (wish) means wishing bad things on others.",
+   "notes": [
+    "Helping is benevolent, the opposite.",
+    "Food is not in the parts.",
+    "Nothing about learning is in the parts.",
+    ""
+   ],
+   "time": 51,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0084",
+   "skill": "reading.word-parts",
+   "diff": 9,
+   "stem": "The prefix circum- means 'around' and spect means 'look.' What does circumspect mean?",
+   "choices": [
+    "round in shape",
+    "extremely curious",
+    "careful and watchful of possible consequences",
+    "shy and silent"
+   ],
+   "answer": 2,
+   "rationale": "Circum (around) plus spect (look) means looking around before acting, being careful.",
+   "notes": [
+    "Circum- does not mean round in this word.",
+    "Curious is not in the parts.",
+    "",
+    "Silence is not in the parts."
+   ],
+   "time": 51,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0085",
+   "skill": "reading.word-parts",
+   "diff": 9,
+   "stem": "The prefix retro- means 'backward' and spect means 'look.' What does it mean when someone says, 'In retrospect, I should have studied more'?",
+   "choices": [
+    "looking back on what happened",
+    "looking away",
+    "looking around carefully",
+    "planning for the future"
+   ],
+   "answer": 0,
+   "rationale": "Retro (back) plus spect (look) means looking back at the past.",
+   "notes": [
+    "",
+    "Away is not in the parts.",
+    "That would be circumspect.",
+    "Future would use pre-."
+   ],
+   "time": 51,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0086",
+   "skill": "reading.word-parts",
+   "diff": 9,
+   "stem": "The Greek word part mis- (or miso-) means 'hate' and anthrop means 'human.' What is a misanthrope?",
+   "choices": [
+    "a person who loves animals",
+    "a person who dislikes other people",
+    "a person who studies humans",
+    "a person who helps strangers"
+   ],
+   "answer": 1,
+   "rationale": "Mis (hate) plus anthrop (human) names someone who dislikes humankind.",
+   "notes": [
+    "Animals are not in the parts.",
+    "",
+    "Studying humans would be an anthropologist.",
+    "That is a philanthropist."
+   ],
+   "time": 51,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0087",
+   "skill": "reading.word-parts",
+   "diff": 9,
+   "stem": "The prefix uni- means 'one' and anim means 'mind' or 'spirit.' What does it mean when a vote is unanimous?",
+   "choices": [
+    "everyone agrees",
+    "most people agree",
+    "the vote is secret",
+    "no one votes"
+   ],
+   "answer": 0,
+   "rationale": "Uni (one) plus anim (mind) means everyone has one mind.",
+   "notes": [
+    "",
+    "Most is a majority, not unanimous.",
+    "Secrecy is not in the parts.",
+    "No one votes is not in the parts."
+   ],
+   "time": 51,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0088",
+   "skill": "reading.word-parts",
+   "diff": 10,
+   "stem": "The prefix ana- can mean 'back' or 'against,' and chron means 'time.' Which is the best example of an anachronism?",
+   "choices": [
+    "a clock that is five minutes slow",
+    "a calendar that lists every month",
+    "a medieval knight wearing a wristwatch in a story",
+    "an old book in a library"
+   ],
+   "answer": 2,
+   "rationale": "An anachronism is something out of its proper time, like a wristwatch in a medieval story.",
+   "notes": [
+    "A slow clock is a mistake, not out of time.",
+    "A normal calendar is not out of its time.",
+    "",
+    "Old books in libraries are normal."
+   ],
+   "time": 55,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0089",
+   "skill": "reading.word-parts",
+   "diff": 10,
+   "stem": "The prefix omni- means 'all' and vor means 'eat.' What does the phrase 'an omnivorous reader' most likely mean?",
+   "choices": [
+    "someone who reads very slowly",
+    "someone who dislikes reading",
+    "someone who reads almost everything",
+    "someone who reads only one kind of book"
+   ],
+   "answer": 2,
+   "rationale": "Omni (all) plus vor (eat) means eating all kinds, and here it means reading all kinds.",
+   "notes": [
+    "Speed is not in the parts.",
+    "It is the opposite.",
+    "",
+    "That would be a narrow reader."
+   ],
+   "time": 55,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0090",
+   "skill": "reading.word-parts",
+   "diff": 10,
+   "stem": "The prefix circum- means 'around' and scrib means 'write' or 'draw.' What does it mean to circumscribe something?",
+   "choices": [
+    "to write about it repeatedly",
+    "to hide it completely",
+    "to measure it exactly",
+    "to draw a boundary around it and limit it"
+   ],
+   "answer": 3,
+   "rationale": "Circum (around) plus scrib (draw) means draw a line around, so it limits something.",
+   "notes": [
+    "Repeating is not in the parts.",
+    "Hiding is not in the parts.",
+    "Measurement is not in the parts.",
+    ""
+   ],
+   "time": 55,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0091",
+   "skill": "reading.word-parts",
+   "diff": 10,
+   "stem": "The root ver means 'true' and dict means 'say.' What is a verdict in a trial?",
+   "choices": [
+    "a witness's promise",
+    "the official decision about what is true",
+    "the rules of the court",
+    "a lawyer's opening speech"
+   ],
+   "answer": 1,
+   "rationale": "Ver (true) plus dict (say) means a statement of the truth, the decision of a jury or judge.",
+   "notes": [
+    "A promise by a witness is an oath.",
+    "",
+    "Rules are different.",
+    "Opening speeches are different."
+   ],
+   "time": 55,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0092",
+   "skill": "reading.word-parts",
+   "diff": 10,
+   "stem": "The prefix ambi- means 'both' and val means 'strength' or 'worth.' If someone is ambivalent about moving, what are they likely feeling?",
+   "choices": [
+    "great excitement",
+    "mixed feelings, pulled in two directions",
+    "total boredom",
+    "complete certainty"
+   ],
+   "answer": 1,
+   "rationale": "Ambi (both) plus val suggests both sides pulling at once, so mixed feelings.",
+   "notes": [
+    "Excitement is one feeling.",
+    "",
+    "Boredom is not mixed feelings.",
+    "Certainty is the opposite."
+   ],
+   "time": 55,
+   "tags": [
+    "word-parts"
+   ]
+  },
+  {
+   "id": "reading-b-0093",
+   "skill": "reading.figurative",
+   "diff": 2,
+   "stem": "Which sentence is a simile?",
+   "choices": [
+    "The pillow was a cloud.",
+    "The pillow was as soft as a cloud.",
+    "The pillow was on the bed.",
+    "The pillow was very soft."
+   ],
+   "answer": 1,
+   "rationale": "A simile compares two things using like or as. 'As soft as a cloud' uses 'as,' so it is a simile.",
+   "notes": [
+    "This compares without like or as, so it is a metaphor.",
+    "",
+    "It tells where the pillow is, with no comparison.",
+    "It describes the pillow but does not compare it to something else."
+   ],
+   "time": 23,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0094",
+   "skill": "reading.figurative",
+   "diff": 2,
+   "stem": "Which word from the sentence is an example of onomatopoeia (a word that sounds like its meaning)? 'The bee buzzed near the flower.'",
+   "choices": [
+    "flower",
+    "bee",
+    "near",
+    "buzzed"
+   ],
+   "answer": 3,
+   "rationale": "Onomatopoeia words imitate sounds. 'Buzzed' sounds like the noise a bee makes.",
+   "notes": [
+    "Flower names a plant.",
+    "Bee names an insect; it does not imitate a sound.",
+    "Near tells where.",
+    ""
+   ],
+   "time": 23,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0095",
+   "skill": "reading.figurative",
+   "diff": 2,
+   "stem": "Which phrase uses alliteration (repeating the same beginning sound)?",
+   "choices": [
+    "a warm, sunny day",
+    "the little brown dog",
+    "walking along the path",
+    "slippery snakes slither slowly"
+   ],
+   "answer": 3,
+   "rationale": "Alliteration repeats the starting sound. Slippery, snakes, slither and slowly all start with s.",
+   "notes": [
+    "The beginning sounds are different.",
+    "The beginning sounds are different.",
+    "The beginning sounds are different.",
+    ""
+   ],
+   "time": 23,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0096",
+   "skill": "reading.figurative",
+   "diff": 3,
+   "stem": "'It was raining cats and dogs when we left school.' What does this idiom mean?",
+   "choices": [
+    "A pet show was being held outside.",
+    "It was raining only a little.",
+    "Animals were falling from the sky.",
+    "It was raining very hard."
+   ],
+   "answer": 3,
+   "rationale": "An idiom means something different from its words. 'Raining cats and dogs' means raining heavily.",
+   "notes": [
+    "The idiom has nothing to do with a pet show.",
+    "The idiom suggests the opposite.",
+    "That is the literal meaning, not the idiom.",
+    ""
+   ],
+   "time": 27,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0097",
+   "skill": "reading.figurative",
+   "diff": 3,
+   "stem": "'The classroom was a zoo after the substitute left.' What does this metaphor suggest?",
+   "choices": [
+    "The room was clean and neat.",
+    "The room was full of animals.",
+    "The room was noisy and out of control.",
+    "The room was very quiet."
+   ],
+   "answer": 2,
+   "rationale": "A metaphor says one thing is another. A zoo is loud and wild, so the classroom was chaotic.",
+   "notes": [
+    "Nothing about a zoo suggests neatness.",
+    "That is the literal reading, but the metaphor is about behavior.",
+    "",
+    "A zoo is not quiet."
+   ],
+   "time": 27,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0098",
+   "skill": "reading.figurative",
+   "diff": 3,
+   "stem": "Which sentence uses personification (giving human traits to something not human)?",
+   "choices": [
+    "The sun rose at six.",
+    "The sun was very bright.",
+    "The sun is a star.",
+    "The sun smiled down on the picnic."
+   ],
+   "answer": 3,
+   "rationale": "Only people smile. Saying the sun smiled gives it a human trait.",
+   "notes": [
+    "This is a fact about time.",
+    "This describes the sun but gives no human trait.",
+    "This is a fact.",
+    ""
+   ],
+   "time": 27,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0099",
+   "skill": "reading.figurative",
+   "diff": 3,
+   "stem": "'I've told you a million times to clean your room!' What does 'a million times' mean?",
+   "choices": [
+    "exactly 1,000,000 times",
+    "many, many times, an exaggeration",
+    "only a few times",
+    "one time only"
+   ],
+   "answer": 1,
+   "rationale": "This is hyperbole: a big exaggeration to make a point. Nobody counts a million times.",
+   "notes": [
+    "No one could say something exactly a million times in a lifetime.",
+    "",
+    "A few times would not need exaggeration.",
+    "The speaker wants to say it was repeated often."
+   ],
+   "time": 27,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0100",
+   "skill": "reading.figurative",
+   "diff": 4,
+   "stem": "At the party, Sam told a joke to break the ice. What does 'break the ice' mean?",
+   "choices": [
+    "smash frozen water",
+    "end the party early",
+    "make people feel more comfortable",
+    "start an argument"
+   ],
+   "answer": 2,
+   "rationale": "To break the ice is to help people relax at the beginning of a meeting. A joke is a common way to do that.",
+   "notes": [
+    "That is the literal meaning.",
+    "A joke would not end a party.",
+    "",
+    "The joke is meant to be friendly."
+   ],
+   "time": 31,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0101",
+   "skill": "reading.figurative",
+   "diff": 4,
+   "stem": "What does the proverb 'A stitch in time saves nine' mean?",
+   "choices": [
+    "You should always hurry.",
+    "Sewing is the best hobby.",
+    "Nine stitches take less time than one.",
+    "Fixing a small problem early prevents a bigger one."
+   ],
+   "answer": 3,
+   "rationale": "A tiny repair now stops a rip from growing and needing nine stitches later. Proverbs give advice through everyday images.",
+   "notes": [
+    "It says act early, not rush.",
+    "The proverb is not about hobbies.",
+    "The numbers are not meant literally.",
+    ""
+   ],
+   "time": 31,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0102",
+   "skill": "reading.figurative",
+   "diff": 4,
+   "stem": "The bat hung upside down in the cave. Which sentence uses bat the same way?",
+   "choices": [
+    "He bought a new bat for baseball.",
+    "It was Leo's turn to bat.",
+    "Mina swung the bat and hit a home run.",
+    "A bat flew out of the old barn at dusk."
+   ],
+   "answer": 3,
+   "rationale": "In the first sentence, bat is a flying animal. Only one answer also uses it for the animal.",
+   "notes": [
+    "This is sports equipment.",
+    "This is a verb meaning to hit with a bat.",
+    "This bat is sports equipment.",
+    ""
+   ],
+   "time": 31,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0103",
+   "skill": "reading.figurative",
+   "diff": 4,
+   "stem": "'Zoe was as swift as a cheetah in the race.' What does this simile tell you?",
+   "choices": [
+    "Zoe lives in Africa.",
+    "A cheetah raced against Zoe.",
+    "Zoe was spotted.",
+    "Zoe ran very fast."
+   ],
+   "answer": 3,
+   "rationale": "A cheetah is known for speed, so the simile says Zoe was very fast.",
+   "notes": [
+    "The simile does not tell where she lives.",
+    "It compares Zoe to a cheetah but does not say it was in the race.",
+    "Spots belong to a cheetah, not Zoe.",
+    ""
+   ],
+   "time": 31,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0104",
+   "skill": "reading.figurative",
+   "diff": 4,
+   "stem": "What does the proverb 'Don't count your chickens before they hatch' mean?",
+   "choices": [
+    "Chickens hatch early.",
+    "Be gentle with baby animals.",
+    "Share your food with others.",
+    "Do not plan on something until it actually happens."
+   ],
+   "answer": 3,
+   "rationale": "Eggs may not hatch, so you shouldn't count chicks yet. Good things are not certain until they happen.",
+   "notes": [
+    "It is not about how soon chicks hatch.",
+    "The proverb is not about animal care.",
+    "Sharing is not part of the saying.",
+    ""
+   ],
+   "time": 31,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0105",
+   "skill": "reading.figurative",
+   "diff": 4,
+   "stem": "In the passage, the chair is 'as soft as a marshmallow.' What does this simile suggest?",
+   "choices": [
+    "The chair was very soft and comfortable.",
+    "The chair was sticky.",
+    "The chair was white.",
+    "The chair was small."
+   ],
+   "answer": 0,
+   "rationale": "The simile compares softness, the main feature of a marshmallow.",
+   "notes": [
+    "",
+    "Marshmallows can be sticky, but the comparison is about softness.",
+    "Color is not the point.",
+    "Size is not the point."
+   ],
+   "passage": "r-b-005",
+   "time": 45,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0106",
+   "skill": "reading.figurative",
+   "diff": 4,
+   "stem": "Which group of words from the poem are examples of onomatopoeia?",
+   "choices": [
+    "gray, grouchy, gleam",
+    "roof, clouds, leaves",
+    "pitter, patter, gurgle",
+    "playing, running, tossing"
+   ],
+   "answer": 2,
+   "rationale": "Pitter, patter and gurgle imitate real sounds of rain and water.",
+   "notes": [
+    "These are descriptive words that do not copy sounds.",
+    "These are nouns that name things.",
+    "",
+    "These are action words, but they do not imitate sounds."
+   ],
+   "passage": "r-b-007",
+   "time": 45,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0107",
+   "skill": "reading.figurative",
+   "diff": 5,
+   "stem": "'Ari accidentally spilled the beans about the surprise party.' What does 'spilled the beans' mean?",
+   "choices": [
+    "planned the party",
+    "revealed a secret",
+    "cooked dinner",
+    "dropped some food"
+   ],
+   "answer": 1,
+   "rationale": "To spill the beans is to tell something that was meant to stay secret.",
+   "notes": [
+    "The idiom says he told the secret, not planned it.",
+    "",
+    "Cooking is not part of the idiom.",
+    "That is the literal meaning."
+   ],
+   "time": 35,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0108",
+   "skill": "reading.figurative",
+   "diff": 5,
+   "stem": "'The singer's voice was velvet.' What does this metaphor suggest about her voice?",
+   "choices": [
+    "It was loud and rough.",
+    "It was made of cloth.",
+    "It was expensive.",
+    "It was smooth and soft."
+   ],
+   "answer": 3,
+   "rationale": "Velvet feels smooth and soft, so the voice sounds that way.",
+   "notes": [
+    "That is the opposite of velvet.",
+    "That is the literal reading.",
+    "The metaphor is about quality, not price.",
+    ""
+   ],
+   "time": 35,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0109",
+   "skill": "reading.figurative",
+   "diff": 5,
+   "stem": "'I'm so hungry I could eat a horse!' Why does the speaker say this?",
+   "choices": [
+    "to explain a recipe",
+    "to show being extremely hungry",
+    "to show they just finished a meal",
+    "to say that horses are tasty"
+   ],
+   "answer": 1,
+   "rationale": "This is hyperbole. No one really wants to eat a horse; it shows how big the hunger is.",
+   "notes": [
+    "No recipe is involved.",
+    "",
+    "Someone who just ate would not be this hungry.",
+    "The speaker is not talking about food choices."
+   ],
+   "time": 35,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0110",
+   "skill": "reading.figurative",
+   "diff": 5,
+   "stem": "What does the saying 'Actions speak louder than words' mean?",
+   "choices": [
+    "Talking is never useful.",
+    "Loud actions are rude.",
+    "What people do shows more than what they say.",
+    "People who shout win arguments."
+   ],
+   "answer": 2,
+   "rationale": "Anyone can say something, but behavior shows what is true.",
+   "notes": [
+    "It says actions matter more, not that talk is useless.",
+    "'Louder' is figurative, not about noise.",
+    "",
+    "The saying is not about volume."
+   ],
+   "time": 35,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0111",
+   "skill": "reading.figurative",
+   "diff": 5,
+   "stem": "The box was so light that Ana lifted it with one finger. Which sentence uses light in the same way?",
+   "choices": [
+    "She chose a light blue shirt.",
+    "The room was filled with light.",
+    "The backpack felt light after she took out the books.",
+    "Please turn on the light."
+   ],
+   "answer": 2,
+   "rationale": "In the first sentence, light means not heavy. Check which sentence is also about weight.",
+   "notes": [
+    "Here light describes a pale color.",
+    "Here light means brightness.",
+    "",
+    "Here light is a noun for something that makes brightness."
+   ],
+   "time": 35,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0112",
+   "skill": "reading.figurative",
+   "diff": 5,
+   "stem": "'The pancakes sizzled in the pan, and the syrup plopped onto the plate.' Which words are examples of onomatopoeia?",
+   "choices": [
+    "sizzled and plopped",
+    "in and onto",
+    "pan and plate",
+    "pancakes and syrup"
+   ],
+   "answer": 0,
+   "rationale": "Sizzled and plopped imitate sounds.",
+   "notes": [
+    "",
+    "These are small connecting words.",
+    "These name objects.",
+    "These name foods."
+   ],
+   "time": 35,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0113",
+   "skill": "reading.figurative",
+   "diff": 5,
+   "stem": "'Grandpa is feeling under the weather today, so he is staying in bed.' What does 'under the weather' mean?",
+   "choices": [
+    "feeling very happy",
+    "feeling sick",
+    "sleeping outside",
+    "standing in the rain"
+   ],
+   "answer": 1,
+   "rationale": "The idiom means slightly ill. Staying in bed is the clue.",
+   "notes": [
+    "A happy person would not stay in bed.",
+    "",
+    "He is in bed, not outside.",
+    "That is the literal meaning."
+   ],
+   "time": 35,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0114",
+   "skill": "reading.figurative",
+   "diff": 5,
+   "stem": "The narrator says Jonah 'had walked a hundred miles, or so it felt.' What is the effect of this exaggeration?",
+   "choices": [
+    "It shows the library was in another state.",
+    "It gives the exact distance.",
+    "It shows how long and tiring the walk felt.",
+    "It proves Jonah enjoys walking."
+   ],
+   "answer": 2,
+   "rationale": "Hyperbole stretches the truth to show a feeling. 'Or so it felt' signals exaggeration.",
+   "notes": [
+    "Walking to a town library cannot be that far.",
+    "No one would measure a hundred miles that way.",
+    "",
+    "Nothing suggests he enjoys it."
+   ],
+   "passage": "r-b-005",
+   "time": 50,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0115",
+   "skill": "reading.figurative",
+   "diff": 5,
+   "stem": "Why does the poet use the words 'Pitter, patter, tap and drum'?",
+   "choices": [
+    "to help the reader hear the rain",
+    "to name musical instruments",
+    "to show rain is dangerous",
+    "to tell the time"
+   ],
+   "answer": 0,
+   "rationale": "Sound words create a picture in the ear. They imitate the noise of raindrops.",
+   "notes": [
+    "",
+    "'Drum' is the sound of a drum in the line, but the poem is about rain.",
+    "The tone is playful.",
+    "Nothing about time is stated."
+   ],
+   "passage": "r-b-007",
+   "time": 50,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0116",
+   "skill": "reading.figurative",
+   "diff": 6,
+   "stem": "Which two sentences use the word fine in the same way? 1: The librarian charged a fine of fifty cents. 2: The sand on the beach was fine as powder. 3: Mr. Lopez paid a fine for parking in the wrong place. 4: 'I'm fine, thank you,' said Amir.",
+   "choices": [
+    "2 and 3",
+    "1 and 4",
+    "1 and 3",
+    "2 and 4"
+   ],
+   "answer": 2,
+   "rationale": "In 1 and 3, fine is a noun meaning money paid as a penalty. In 2, it means very small grains, and in 4 it means well.",
+   "notes": [
+    "Sentence 2 means tiny grains and 3 is a penalty.",
+    "Sentence 4 means well or okay.",
+    "",
+    "Sentence 2 means tiny grains and 4 means well."
+   ],
+   "time": 39,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0117",
+   "skill": "reading.figurative",
+   "diff": 6,
+   "stem": "What does the proverb 'The early bird gets the worm' mean?",
+   "choices": [
+    "People who act early have the best chance of success.",
+    "Worms are best found at night.",
+    "Sleeping late is a sign of laziness.",
+    "Birds eat only in the morning."
+   ],
+   "answer": 0,
+   "rationale": "The first bird gets the best food. The saying advises starting early.",
+   "notes": [
+    "",
+    "It is about success, not worms' habits.",
+    "It praises acting early rather than criticizing sleeping.",
+    "It is about people, not birds."
+   ],
+   "time": 39,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0118",
+   "skill": "reading.figurative",
+   "diff": 6,
+   "stem": "What does the proverb 'Where there's smoke, there's fire' suggest?",
+   "choices": [
+    "Smoke should be avoided at camp.",
+    "Fires always make smoke.",
+    "Signs of trouble usually mean something real is happening.",
+    "People should run from fire."
+   ],
+   "answer": 2,
+   "rationale": "Smoke is a sign of fire, so signs of trouble usually mean there is a real cause.",
+   "notes": [
+    "It is advice about signs, not camping.",
+    "The meaning goes beyond literal fire.",
+    "",
+    "The saying is not about running away."
+   ],
+   "time": 39,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0119",
+   "skill": "reading.figurative",
+   "diff": 6,
+   "stem": "Grandma Ines often said, 'Don't put all your eggs in one basket.' What does this saying advise?",
+   "choices": [
+    "Share your eggs with friends.",
+    "Always carry a basket.",
+    "Eggs break easily.",
+    "Do not risk everything on a single plan."
+   ],
+   "answer": 3,
+   "rationale": "If one basket drops, all the eggs break. It advises spreading out your chances.",
+   "notes": [
+    "It is not about sharing.",
+    "It is not about baskets.",
+    "It uses eggs as an image, not as a warning about eggs.",
+    ""
+   ],
+   "time": 39,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0120",
+   "skill": "reading.figurative",
+   "diff": 6,
+   "stem": "In the passage, 'the heat was a heavy blanket draped over the whole town.' What does this metaphor suggest?",
+   "choices": [
+    "The heat lasted only a moment.",
+    "The heat was cozy.",
+    "The heat felt thick and weighed everyone down.",
+    "The town was covered in fabric."
+   ],
+   "answer": 2,
+   "rationale": "A heavy blanket is thick and hard to escape. The metaphor shows the heat pressing on everyone.",
+   "notes": [
+    "The metaphor gives no clue about time.",
+    "A blanket can be cozy, but 'heavy' is the clue to discomfort.",
+    "",
+    "That is literal."
+   ],
+   "passage": "r-b-005",
+   "time": 55,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0121",
+   "skill": "reading.figurative",
+   "diff": 6,
+   "stem": "In the passage, the cool air 'greeted him like an old friend.' What does this simile suggest?",
+   "choices": [
+    "The air was noisy.",
+    "The cool air felt welcoming and comforting.",
+    "The air recognized Jonah.",
+    "The library was crowded."
+   ],
+   "answer": 1,
+   "rationale": "A friend's greeting is warm and welcoming; the simile tells how the cool air felt to Jonah.",
+   "notes": [
+    "Nothing in the simile suggests noise.",
+    "",
+    "Air cannot know someone.",
+    "Crowds are not mentioned."
+   ],
+   "passage": "r-b-005",
+   "time": 55,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0122",
+   "skill": "reading.figurative",
+   "diff": 6,
+   "stem": "In the line 'The wind runs by with a whistling shout,' the poet makes the wind seem like",
+   "choices": [
+    "a person running and shouting",
+    "a child calling from nearby",
+    "a gentle breeze",
+    "a machine that makes whistles"
+   ],
+   "answer": 0,
+   "rationale": "Runs and shouts are things people do, so the wind is personified.",
+   "notes": [
+    "",
+    "The wind is not a real child.",
+    "'Shout' suggests force, not gentleness.",
+    "Nothing suggests a machine."
+   ],
+   "passage": "r-b-007",
+   "time": 55,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0123",
+   "skill": "reading.figurative",
+   "diff": 7,
+   "stem": "'Jo agreed to lead three clubs and join two teams; she had bitten off more than she could chew.' What does the idiom mean?",
+   "choices": [
+    "She had taken on too much.",
+    "She was in a hurry.",
+    "She ate too fast.",
+    "She was too greedy."
+   ],
+   "answer": 0,
+   "rationale": "The semicolon introduces what happened. Taking on too many activities is overreaching.",
+   "notes": [
+    "",
+    "It is about too many commitments, not rushing.",
+    "The idiom is not literal.",
+    "It describes workload, not greed."
+   ],
+   "time": 43,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0124",
+   "skill": "reading.figurative",
+   "diff": 7,
+   "stem": "'The coach's sharp reply made the team flinch.' What does sharp mean in this sentence?",
+   "choices": [
+    "clear and bright",
+    "having a pointed edge",
+    "harsh and sudden",
+    "very clever"
+   ],
+   "answer": 2,
+   "rationale": "The team flinched, which shows the words hurt. Sharp can describe tone as well as edges.",
+   "notes": [
+    "Clear and bright describes a picture, not a reply.",
+    "That meaning does not fit a reply.",
+    "",
+    "Clever does not explain why the team flinched."
+   ],
+   "time": 43,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0125",
+   "skill": "reading.figurative",
+   "diff": 7,
+   "stem": "In the passage, 'Jonah's shadow shrank to a puddle at his feet.' What does this metaphor show?",
+   "choices": [
+    "It had just rained.",
+    "At noon the sun made his shadow very small.",
+    "Jonah was growing smaller.",
+    "Jonah stepped in water."
+   ],
+   "answer": 1,
+   "rationale": "At noon the sun is high, so a shadow is short and pooled at the feet like a puddle.",
+   "notes": [
+    "The passage is about heat.",
+    "",
+    "Shrinking refers to the shadow, not Jonah.",
+    "The puddle is a comparison."
+   ],
+   "passage": "r-b-005",
+   "time": 60,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0126",
+   "skill": "reading.figurative",
+   "diff": 7,
+   "stem": "In the passage, the books are 'whispering secrets to anyone who would listen.' What does this personification suggest?",
+   "choices": [
+    "The library is noisy.",
+    "The library is quiet and full of stories to discover.",
+    "Jonah hears voices.",
+    "The books can talk."
+   ],
+   "answer": 1,
+   "rationale": "Whispering gives the books human behavior and suggests the quiet joy of finding stories.",
+   "notes": [
+    "Whispers are quiet.",
+    "",
+    "Whispering is figurative.",
+    "That is literal."
+   ],
+   "passage": "r-b-005",
+   "time": 60,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0127",
+   "skill": "reading.figurative",
+   "diff": 7,
+   "stem": "What does Grandma Ines mean when she says 'words were seeds'?",
+   "choices": [
+    "Words are small and easily forgotten.",
+    "People should plant gardens.",
+    "Only long words matter.",
+    "What people say can grow into good or bad results."
+   ],
+   "answer": 3,
+   "rationale": "Seeds grow into plants, so the metaphor says words grow into results. The seed she mentions is kind.",
+   "notes": [
+    "Seeds do not stay forgotten.",
+    "The garden is the metaphor, not the lesson.",
+    "Length is not mentioned.",
+    ""
+   ],
+   "passage": "r-b-006",
+   "time": 60,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0128",
+   "skill": "reading.figurative",
+   "diff": 7,
+   "stem": "Why does the author compare the debate to 'a chess match played with words'?",
+   "choices": [
+    "Both are quiet games.",
+    "Both are won by speed.",
+    "Both involve planning moves ahead and answering an opponent.",
+    "Both are played on a board."
+   ],
+   "answer": 2,
+   "rationale": "Chess and debate require strategy, one move at a time.",
+   "notes": [
+    "Debates are spoken.",
+    "Careful planning, not speed, decides the winner.",
+    "",
+    "The debate has no board."
+   ],
+   "passage": "r-b-008",
+   "time": 60,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0129",
+   "skill": "reading.figurative",
+   "diff": 8,
+   "stem": "In the passage, Grandma's sayings 'had worn smooth like river stones.' What does this suggest?",
+   "choices": [
+    "They had been repeated so often that they felt ordinary.",
+    "They were forgotten.",
+    "They were cold and hard.",
+    "They were precious and valuable."
+   ],
+   "answer": 0,
+   "rationale": "River stones are smoothed by water over time. Sayings repeated again and again become familiar and lose their surprise.",
+   "notes": [
+    "",
+    "She repeated them constantly.",
+    "Smooth does not mean cold.",
+    "'Worn' suggests used up, not valuable."
+   ],
+   "passage": "r-b-006",
+   "time": 65,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0130",
+   "skill": "reading.figurative",
+   "diff": 8,
+   "stem": "In the passage, 'the whole room was a thicket of thorns.' What does this metaphor suggest?",
+   "choices": [
+    "The room was crowded.",
+    "The room was tense with hurtful, prickly words.",
+    "The room was full of plants.",
+    "The room was silent."
+   ],
+   "answer": 1,
+   "rationale": "Thorns hurt when touched. The metaphor shows everyone being hurt by angry words.",
+   "notes": [
+    "Crowding is not mentioned.",
+    "",
+    "Nothing is literal.",
+    "Blaming means people were talking."
+   ],
+   "passage": "r-b-006",
+   "time": 65,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0131",
+   "skill": "reading.figurative",
+   "diff": 8,
+   "stem": "In the passage, 'the afternoon slipped away on tiptoe.' What does this suggest?",
+   "choices": [
+    "Jonah was tiptoeing.",
+    "The afternoon was dangerous.",
+    "The afternoon felt very long.",
+    "Time passed quietly and Jonah barely noticed."
+   ],
+   "answer": 3,
+   "rationale": "Tiptoeing is quiet and unnoticed, so the afternoon passed without Jonah noticing.",
+   "notes": [
+    "The afternoon is described as tiptoeing.",
+    "Nothing suggests danger.",
+    "'Slipped away' means it passed quickly.",
+    ""
+   ],
+   "passage": "r-b-005",
+   "time": 65,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0132",
+   "skill": "reading.figurative",
+   "diff": 8,
+   "stem": "Six students each tried to direct the school play, and the result was chaos. Which proverb fits best?",
+   "choices": [
+    "Actions speak louder than words.",
+    "The early bird gets the worm.",
+    "A stitch in time saves nine.",
+    "Too many cooks spoil the broth."
+   ],
+   "answer": 3,
+   "rationale": "Too many people running one job can ruin it.",
+   "notes": [
+    "That is about behavior.",
+    "That is about acting first.",
+    "That is about fixing small problems.",
+    ""
+   ],
+   "time": 47,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0133",
+   "skill": "reading.figurative",
+   "diff": 8,
+   "stem": "'Mom told me to let sleeping dogs lie when I wanted to bring up last week's argument.' What does the idiom mean?",
+   "choices": [
+    "Be quiet at night.",
+    "Do not wake the pets.",
+    "Dogs sleep a lot.",
+    "Do not stir up an old problem."
+   ],
+   "answer": 3,
+   "rationale": "Waking a sleeping dog may cause trouble. Bringing up an old argument could restart it.",
+   "notes": [
+    "It is about an argument, not noise.",
+    "That is literal.",
+    "It is not about dogs.",
+    ""
+   ],
+   "time": 47,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0134",
+   "skill": "reading.figurative",
+   "diff": 8,
+   "stem": "'The mountain wore a crown of clouds.' What does this suggest?",
+   "choices": [
+    "The mountain was too cold to climb.",
+    "Clouds circled the peak, making it look majestic.",
+    "A king lived on the mountain.",
+    "The clouds were made of gold."
+   ],
+   "answer": 1,
+   "rationale": "A crown sits on top and signals importance, so the clouds made the peak look grand.",
+   "notes": [
+    "Nothing mentions climbing.",
+    "",
+    "The mountain is not literally a person.",
+    "The crown is a comparison."
+   ],
+   "time": 47,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0135",
+   "skill": "reading.figurative",
+   "diff": 8,
+   "stem": "What does the saying 'The pen is mightier than the sword' mean?",
+   "choices": [
+    "Pens are sharper than swords.",
+    "Words and ideas can be more powerful than force.",
+    "Swords are old-fashioned.",
+    "Writers are strong fighters."
+   ],
+   "answer": 1,
+   "rationale": "A sword stands for force and a pen for writing. Ideas can change the world more than weapons.",
+   "notes": [
+    "The saying is not about sharpness.",
+    "",
+    "It is not about age.",
+    "It is not about fighters."
+   ],
+   "time": 47,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0136",
+   "skill": "reading.figurative",
+   "diff": 9,
+   "stem": "In the passage, 'The air in the room seemed to loosen its grip.' What does this show?",
+   "choices": [
+    "Someone left the room.",
+    "The air was heavy.",
+    "A real wind blew.",
+    "The tension in the room eased."
+   ],
+   "answer": 3,
+   "rationale": "Air cannot grip, so this is personification. It signals that the tension had been tight and then relaxed.",
+   "notes": [
+    "The next sentence says teammates gathered.",
+    "Loosening shows easing.",
+    "The line is a comparison.",
+    ""
+   ],
+   "passage": "r-b-006",
+   "time": 70,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0137",
+   "skill": "reading.figurative",
+   "diff": 9,
+   "stem": "In the passage, Mateo feels that 'something good had taken root.' How does this connect to the rest of the passage?",
+   "choices": [
+    "It shows Mateo planted a tree.",
+    "It means the team won.",
+    "It continues the garden comparison by suggesting a good feeling began to grow.",
+    "It means the locker room was dirty."
+   ],
+   "answer": 2,
+   "rationale": "Seeds, weeds and thorns have been used earlier, so 'taken root' continues the idea.",
+   "notes": [
+    "Mateo is not gardening.",
+    "The text says it was not a trophy.",
+    "",
+    "Dirt is not the point."
+   ],
+   "passage": "r-b-006",
+   "time": 70,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0138",
+   "skill": "reading.figurative",
+   "diff": 9,
+   "stem": "The audience thinks Nadia 'had just handed over a queen.' What did they believe?",
+   "choices": [
+    "that she wanted to play chess",
+    "that she had won",
+    "that she had given up something very valuable",
+    "that Owen had cheated"
+   ],
+   "answer": 2,
+   "rationale": "In chess, the queen is the most powerful piece, so the audience thought she lost a major point.",
+   "notes": [
+    "The chess comparison is figurative.",
+    "They are surprised, not cheering.",
+    "",
+    "Cheating is not mentioned."
+   ],
+   "passage": "r-b-008",
+   "time": 70,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0139",
+   "skill": "reading.figurative",
+   "diff": 9,
+   "stem": "'Hana's smile was a locked door.' What does this metaphor suggest?",
+   "choices": [
+    "She was shy about doors.",
+    "Her smile was warm and welcoming.",
+    "She smiled only at home.",
+    "Her smile hid her real feelings."
+   ],
+   "answer": 3,
+   "rationale": "A locked door keeps others out. A smile that is a locked door hides what is inside.",
+   "notes": [
+    "The door is a comparison.",
+    "Welcoming is the opposite.",
+    "No place is mentioned.",
+    ""
+   ],
+   "time": 51,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0140",
+   "skill": "reading.figurative",
+   "diff": 9,
+   "stem": "'Everyone avoided talking about Dad's lost job; it was the elephant in the room.' What does the idiom mean?",
+   "choices": [
+    "a small mistake",
+    "a very large guest",
+    "a funny joke",
+    "an obvious problem that nobody wants to discuss"
+   ],
+   "answer": 3,
+   "rationale": "An elephant in a room is impossible to miss, yet everyone pretends it is not there.",
+   "notes": [
+    "The elephant is large, not small.",
+    "It is not literal.",
+    "Nothing is funny here.",
+    ""
+   ],
+   "time": 51,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0141",
+   "skill": "reading.figurative",
+   "diff": 9,
+   "stem": "'The town needed a million dollars for a new bridge, and the twenty dollars raised at the bake sale was a drop in the bucket.' What does 'a drop in the bucket' mean?",
+   "choices": [
+    "a tiny amount compared with what is needed",
+    "enough to finish the job",
+    "water for a bridge",
+    "a gift that was wasted"
+   ],
+   "answer": 0,
+   "rationale": "One drop barely changes how full a bucket is, so twenty dollars is tiny compared with a million.",
+   "notes": [
+    "",
+    "It is the opposite.",
+    "No water is involved.",
+    "Being small does not mean wasted."
+   ],
+   "time": 51,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0142",
+   "skill": "reading.figurative",
+   "diff": 9,
+   "stem": "'The new game console was a double-edged sword for the Kim family: it brought them together on rainy days, but it also pulled everyone away from homework.' What does the phrase suggest?",
+   "choices": [
+    "It had both good and bad effects.",
+    "It was too complicated to use.",
+    "It was dangerous.",
+    "It was very expensive."
+   ],
+   "answer": 0,
+   "rationale": "A double-edged sword cuts both ways. The sentence lists a benefit and a problem.",
+   "notes": [
+    "",
+    "Nothing in the sentence says it was hard to use.",
+    "It is not about harm.",
+    "Cost is not mentioned."
+   ],
+   "time": 51,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0143",
+   "skill": "reading.figurative",
+   "diff": 9,
+   "stem": "'The doctor wore a grave expression as she entered the room.' What does grave mean here?",
+   "choices": [
+    "a place where someone is buried",
+    "dull and boring",
+    "carved into stone",
+    "serious and worried"
+   ],
+   "answer": 3,
+   "rationale": "Grave can mean serious. A doctor entering with a worried face fits that meaning.",
+   "notes": [
+    "That is a different meaning of grave.",
+    "Nothing suggests boredom.",
+    "That is not the meaning here.",
+    ""
+   ],
+   "time": 51,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0144",
+   "skill": "reading.figurative",
+   "diff": 10,
+   "stem": "How do the images of seeds, weeds, thorns and roots help express the story's message?",
+   "choices": [
+    "They show Grandma Ines is a gardener.",
+    "They show kind words can lead to good outcomes while harsh words spread harm.",
+    "They show Mateo likes gardening.",
+    "They show the team plays outdoors."
+   ],
+   "answer": 1,
+   "rationale": "The garden is used as a pattern for words. The message is that how we speak shapes what grows.",
+   "notes": [
+    "Gardening is background, not the message.",
+    "",
+    "Mateo is not gardening.",
+    "The setting is a locker room."
+   ],
+   "passage": "r-b-006",
+   "time": 75,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0145",
+   "skill": "reading.figurative",
+   "diff": 10,
+   "stem": "Nadia admits that one of Owen's points was correct, yet 'had only given up a pawn.' What is the writer saying about her strategy?",
+   "choices": [
+    "She gave up a small point to weaken Owen's main argument.",
+    "She had given up the debate.",
+    "She was not prepared.",
+    "She wanted to end it early."
+   ],
+   "answer": 0,
+   "rationale": "A pawn is the weakest piece. She sacrificed a small point to gain advantage.",
+   "notes": [
+    "",
+    "The passage says she gave up only a pawn.",
+    "Her plan worked, so she was prepared.",
+    "She went on for several minutes."
+   ],
+   "passage": "r-b-008",
+   "time": 75,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0146",
+   "skill": "reading.figurative",
+   "diff": 10,
+   "stem": "'Owen stared at the table as though the board had rearranged itself while he blinked.' What does this suggest?",
+   "choices": [
+    "The situation changed against him so fast he could not follow it.",
+    "He was sleepy.",
+    "He was angry at the referee.",
+    "He lost real pieces."
+   ],
+   "answer": 0,
+   "rationale": "The board rearranging while blinking is exaggeration for how quickly his position collapsed.",
+   "notes": [
+    "",
+    "Blinking is part of the image.",
+    "No referee is mentioned.",
+    "There is no real board."
+   ],
+   "passage": "r-b-008",
+   "time": 75,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0147",
+   "skill": "reading.figurative",
+   "diff": 10,
+   "stem": "After a hurricane flattened half the town, Mr. Bell shrugged and said, 'Well, we had a bit of weather.' Which describes his statement?",
+   "choices": [
+    "Understatement: he makes something huge sound small for dry humor.",
+    "Hyperbole: he exaggerates how bad the storm was.",
+    "Simile: he compares the storm to weather.",
+    "Personification: he gives the weather human traits."
+   ],
+   "answer": 0,
+   "rationale": "Understatement describes something big as small, which can create humor or show calm.",
+   "notes": [
+    "",
+    "Hyperbole exaggerates upward.",
+    "A simile uses like or as.",
+    "Weather is not acting like a person."
+   ],
+   "time": 55,
+   "tags": [
+    "figurative"
+   ]
+  },
+  {
+   "id": "reading-b-0148",
+   "skill": "reading.figurative",
+   "diff": 10,
+   "stem": "'Mr. Alder's garden was his autobiography; every bed was a chapter he had never needed words to write.' What does this metaphor suggest?",
+   "choices": [
+    "The garden showed his life and character without his speaking.",
+    "The beds were numbered like chapters.",
+    "He could not read or write.",
+    "He was writing a gardening book."
+   ],
+   "answer": 0,
+   "rationale": "An autobiography is the story of one's life. The metaphor says his garden told his story.",
+   "notes": [
+    "",
+    "A literal reading of 'chapter.'",
+    "'Never needed words' means not necessary, not unable.",
+    "A literal reading."
+   ],
+   "time": 55,
+   "tags": [
+    "figurative"
+   ]
+  }
+ ]
+}
