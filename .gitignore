@@ -5,3 +5,9 @@ dist
 .wrangler
 *.log
 .DS_Store
+
+# secrets (never commit)
+.dev.vars
+*.vars
+.env.*
+!.env.example
