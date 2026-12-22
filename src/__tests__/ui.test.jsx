@@ -17,7 +17,7 @@ beforeAll(() => {
 });
 
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
-async function until(fn, ms = 4000) { const t = Date.now(); for (;;) { const v = fn(); if (v) return v; if (Date.now() - t > ms) throw new Error('timeout waiting for UI :: ' + (document.body.textContent||'').slice(0,100) + ' DBG ' + (globalThis.__dbg||[]).filter((x) => /FINISH/.test(x)).slice(-3).join(' | ')); await wait(25); } }
+async function until(fn, ms = 4000) { const t = Date.now(); for (;;) { const v = fn(); if (v) return v; if (Date.now() - t > ms) throw new Error('timeout waiting for UI'); await wait(25); } }
 
 describe('UI smoke: a child plays a whole quest', () => {
   it('answers questions, reads feedback, finishes and earns rewards', async () => {

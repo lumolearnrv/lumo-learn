@@ -113,7 +113,7 @@ export function Play({ c, dim }) {
   useEffect(() => {
     if (!item) return;
     setSh(shuffleChoices(item)); setPicked(null); setLast(null); setAi({ busy: false, text: '' }); setFlagged(false);
-    t0.current = nowMs(); learned.current = false; lock.current = false; nextLock.current = false; setPhase((p) => (p === 'fixintro' ? p : 'ask'));
+    t0.current = nowMs(); learned.current = false; lock.current = false; nextLock.current = false; setPhase((p) => (p === 'fixintro' || p === 'results' ? p : 'ask'));
   }, [item?.id]);
 
   const choose = useCallback((k) => {
@@ -136,7 +136,6 @@ export function Play({ c, dim }) {
   }, [phase, item, sh, isFix, retry, fix]);
 
   function next() {
-    globalThis.__dbg = (globalThis.__dbg||[]); globalThis.__dbg.push(JSON.stringify({phase,canContinue,nl:nextLock.current,fin:finished.current,retry:!!retry,fix:fix&&[fix.i,fix.list.length],pos}));
     if (phase !== 'feedback' || !canContinue || nextLock.current) return;
     nextLock.current = true;
     // Learning XP is earned by passing the similar question. Only if no similar question exists does reading the explanation earn it.
@@ -153,12 +152,11 @@ export function Play({ c, dim }) {
     if (plan.length) { setFix({ list: plan, i: 0 }); setPhase('fixintro'); } else finish();
   }
   function finish() {
-    globalThis.__dbg = (globalThis.__dbg||[]); globalThis.__dbg.push('FINISH '+phase+' '+(new Error().stack.split('\n')[2]||'').trim().slice(0,90)+' fix='+JSON.stringify(fix&&[fix.i,fix.list.length])+' pos='+pos);
     if (finished.current) return; finished.current = true;
     const cur = getChild(getState(), c.id).progress;
     const s = sessRef.current;
     const out = finishSession(cur, { ...s, answers: s.answers }, dayKey());
-    setProgress(c.id, out.progress); setRes(out.summary); setFix(null); setPhase('results');
+    setProgress(c.id, out.progress); setRes(out.summary); setPhase('results');
   }
   function quit() { if (sess && sess.answers.length >= 1 && !confirm('Stop now? Your answers so far are saved.')) return; if (sess?.answers.length) finish(); else go('/home'); }
 
