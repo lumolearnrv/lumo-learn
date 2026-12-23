@@ -7,7 +7,7 @@
 import { DIM_IDS, SKILLS, skillsOf } from './taxonomy.js';
 import { dayKey, addDays, nowMs } from './time.js';
 
-export const START_R = 4.0;      // grade-4 on-level
+export const START_R = 4.0;      // on-level for the child's own grade (each grade has its own bank, difficulty is relative to grade)
 const SLOPE = 0.75;
 const TARGET_P = 0.75;
 export const REVIEW_BOXES = [1, 3, 7, 14]; // days
@@ -44,11 +44,12 @@ export const strongestDim = (progress) => DIM_IDS.reduce((a, b) => (dimensionSco
 export const weakestSkills = (progress, k = 3, minN = 1) => Object.entries(progress.skills || {}).filter(([, s]) => s.n >= minN).sort((a, b) => a[1].r - b[1].r).slice(0, k).map(([id]) => id);
 
 /** Overall "level" indicator for parents: dimension score mapped to a grade-equivalent label. */
-export function gradeLabel(r) {
-  if (r < 2.5) return 'Grade 2-3 level';
-  if (r < 4) return 'Approaching grade 4';
-  if (r < 6) return 'Grade 4 level';
-  if (r < 7.5) return 'Grade 5 level';
+export function gradeLabel(r, grade = 4) {
+  const g = Number(grade) || 4;
+  if (r < 2.5) return `Below grade ${g}`;
+  if (r < 4) return `Approaching grade ${g}`;
+  if (r < 6) return `Grade ${g} level`;
+  if (r < 7.5) return `Grade ${g + 1} level`;
   return 'Advanced (ALP stretch)';
 }
 

@@ -1,0 +1,2255 @@
+{
+ "passages": {},
+ "items": [
+  {
+   "id": "g3-science-a-0001",
+   "skill": "science.energy",
+   "diff": 1,
+   "stem": "Jon kicks a soccer ball across the grass. What kind of force is the kick?",
+   "choices": [
+    "A pull",
+    "A magnet force",
+    "A push",
+    "A balanced force"
+   ],
+   "answer": 2,
+   "rationale": "A push moves an object away from you. Your foot pushes the ball away, so the kick is a push.",
+   "notes": [
+    "A pull brings something toward you, but the ball moves away from the foot.",
+    "No magnet is involved; a ball is not attracted to a foot.",
+    "",
+    "A balanced force would keep the ball still; the ball moved."
+   ],
+   "time": 25,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0002",
+   "skill": "science.energy",
+   "diff": 1,
+   "stem": "Ana grabs the handle of a drawer and opens it toward herself. What kind of force does she use?",
+   "choices": [
+    "A pull",
+    "A push",
+    "No force at all",
+    "Only gravity"
+   ],
+   "answer": 0,
+   "rationale": "A pull moves something toward you. The drawer comes toward Ana, so she pulls it.",
+   "notes": [
+    "",
+    "A push would send the drawer away from her.",
+    "Moving the drawer takes a force, so some force is used.",
+    "Gravity pulls down, but the drawer moved sideways because Ana pulled it."
+   ],
+   "time": 25,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0003",
+   "skill": "science.energy",
+   "diff": 1,
+   "stem": "A pencil slips off a desk and drops to the floor. What force pulls it down?",
+   "choices": [
+    "Magnetism",
+    "Wind",
+    "Friction",
+    "Gravity"
+   ],
+   "answer": 3,
+   "rationale": "Gravity is the pull of Earth on everything. It pulls objects toward the ground.",
+   "notes": [
+    "A pencil is not a magnet and is not pulled by one here.",
+    "Wind pushes sideways and was not needed for the pencil to fall.",
+    "Friction slows sliding things; it does not pull things down.",
+    ""
+   ],
+   "time": 25,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0004",
+   "skill": "science.energy",
+   "diff": 2,
+   "stem": "Which object would a magnet pick up?",
+   "choices": [
+    "A wooden pencil",
+    "A steel paper clip",
+    "A rubber eraser",
+    "A glass marble"
+   ],
+   "answer": 1,
+   "rationale": "Magnets attract things made of iron or steel. A paper clip is steel, so it sticks.",
+   "notes": [
+    "Wood is not attracted to magnets.",
+    "",
+    "Rubber is not attracted to magnets.",
+    "Glass is not attracted to magnets."
+   ],
+   "time": 30,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0005",
+   "skill": "science.energy",
+   "diff": 2,
+   "stem": "Sam holds a ball up high and lets go. In which direction does the ball move?",
+   "choices": [
+    "Up toward the ceiling",
+    "Down toward the ground",
+    "Sideways to the left",
+    "It stays in the air"
+   ],
+   "answer": 1,
+   "rationale": "Gravity pulls objects toward the center of Earth, which for us means down.",
+   "notes": [
+    "Nothing pushes the ball up once it is let go.",
+    "",
+    "Gravity does not pull sideways.",
+    "Once the hand lets go, nothing holds the ball up."
+   ],
+   "time": 30,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0006",
+   "skill": "science.energy",
+   "diff": 2,
+   "stem": "What two things does the Sun give to Earth that we can feel and see?",
+   "choices": [
+    "Sound and wind",
+    "Rain and snow",
+    "Gravity and magnets",
+    "Heat and light"
+   ],
+   "answer": 3,
+   "rationale": "The Sun sends out light, which we see, and heat, which makes us feel warm.",
+   "notes": [
+    "The Sun does not make sound, and wind comes from moving air.",
+    "Rain and snow come from clouds and weather.",
+    "Gravity and magnets are forces, not energy from the Sun.",
+    ""
+   ],
+   "time": 30,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0007",
+   "skill": "science.energy",
+   "diff": 3,
+   "stem": "Two children push on opposite sides of a heavy box. Each pushes with the same strength. The box does not move. What does this tell you?",
+   "choices": [
+    "The forces are balanced",
+    "The forces are unbalanced",
+    "There are no forces on the box",
+    "Gravity has stopped"
+   ],
+   "answer": 0,
+   "rationale": "When two equal forces push in opposite directions, they cancel and the object does not change its motion. That is balanced forces.",
+   "notes": [
+    "",
+    "Unbalanced forces would make the box start moving.",
+    "Each child is pushing, so forces are there; they just cancel.",
+    "Gravity is always pulling; it did not stop."
+   ],
+   "time": 35,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0008",
+   "skill": "science.energy",
+   "diff": 3,
+   "stem": "A toy car is rolled across a smooth wood floor and then across a thick rug. On which does it slow down faster?",
+   "choices": [
+    "The floor, because it has more friction",
+    "The rug, because it has less gravity",
+    "The rug, because it has more friction",
+    "Both the same"
+   ],
+   "answer": 2,
+   "rationale": "Rough surfaces have more friction. Friction pushes against motion, so the car stops sooner on the rug.",
+   "notes": [
+    "The smooth floor has less friction than the rug.",
+    "Gravity is the same on both surfaces.",
+    "",
+    "The surfaces are different, so the friction is different."
+   ],
+   "time": 35,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0009",
+   "skill": "science.energy",
+   "diff": 3,
+   "stem": "Two magnets are held so that a north pole faces a south pole. What happens?",
+   "choices": [
+    "They push away from each other",
+    "Nothing happens",
+    "They both lose their magnetism",
+    "They pull toward each other"
+   ],
+   "answer": 3,
+   "rationale": "Opposite poles attract. North and south pull together.",
+   "notes": [
+    "Pushing apart happens when like poles (N and N, or S and S) face each other.",
+    "Magnets always act on each other when close enough.",
+    "Magnets do not lose their magnetism just by touching.",
+    ""
+   ],
+   "time": 35,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0010",
+   "skill": "science.energy",
+   "diff": 4,
+   "stem": "In a tug of war, both teams pull with 100 units of force and the rope does not move. Then Team A pulls with 120 units while Team B still pulls with 100. What happens?",
+   "choices": [
+    "The rope moves toward Team B",
+    "The rope moves toward Team A",
+    "The rope still does not move",
+    "The rope moves up"
+   ],
+   "answer": 1,
+   "rationale": "The bigger force wins. Now the forces are unbalanced, and the rope moves in the direction of the larger pull, toward Team A.",
+   "notes": [
+    "Team B is pulling less, so the rope does not go their way.",
+    "",
+    "The forces are no longer equal, so the rope moves.",
+    "Both pulls are sideways; nothing lifts the rope."
+   ],
+   "time": 55,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0011",
+   "skill": "science.energy",
+   "diff": 4,
+   "stem": "A toy car rolls across a table after a push, then slowly stops. What mainly makes it stop?",
+   "choices": [
+    "Magnetism pulling it into the table",
+    "The push getting stronger over time",
+    "Friction between wheels and table",
+    "The car getting tired of rolling"
+   ],
+   "answer": 2,
+   "rationale": "Friction acts against motion whenever surfaces rub. With nothing pushing it forward, friction slows the car until it stops.",
+   "notes": [
+    "A wooden table does not attract a toy car.",
+    "A push does not grow stronger after it ends.",
+    "",
+    "Objects do not get tired; a force must slow them."
+   ],
+   "time": 40,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0012",
+   "skill": "science.energy",
+   "diff": 4,
+   "stem": "On a sunny day, Lena wears a black shirt and her friend wears a white shirt. Which is most likely to feel warmer after an hour in the Sun?",
+   "choices": [
+    "The black shirt",
+    "The white shirt",
+    "They feel exactly the same",
+    "Neither, since the Sun gives only light"
+   ],
+   "answer": 0,
+   "rationale": "Dark colors take in more of the Sun's light and change it to heat. White colors reflect more light, so they stay cooler.",
+   "notes": [
+    "",
+    "White reflects more light, so it warms less.",
+    "Colors take in different amounts of light and warm differently.",
+    "The Sun gives heat as well as light."
+   ],
+   "time": 40,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0013",
+   "skill": "science.energy",
+   "diff": 5,
+   "stem": "A swing goes forward, then back, then forward, then back, again and again, taking about the same time for each trip. If you watch it for a while, what will the swing most likely do next?",
+   "choices": [
+    "Keep swinging back and forth",
+    "Stop all at once for no reason",
+    "Start moving around in circles",
+    "Speed up faster and faster each trip"
+   ],
+   "answer": 0,
+   "rationale": "Some motions repeat in a pattern. A swing moves back and forth in a regular way, so you can predict it will keep doing that until forces slow it down.",
+   "notes": [
+    "",
+    "Nothing in the pattern shows a sudden stop.",
+    "A swing is held by ropes, so it moves along an arc, not in circles.",
+    "The pattern was steady; nothing is adding extra push."
+   ],
+   "time": 60,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0014",
+   "skill": "science.energy",
+   "diff": 5,
+   "stem": "A ball is rolled the same way across three surfaces.\nTile floor: rolled 8 meters\nGrass: rolled 4 meters\nSand: rolled 1 meter\nWhich surface has the most friction?",
+   "choices": [
+    "Tile floor",
+    "Grass",
+    "Sand",
+    "All the same"
+   ],
+   "answer": 2,
+   "rationale": "The ball stopped soonest on the sand. The more friction a surface has, the sooner a rolling object slows down.",
+   "notes": [
+    "The ball rolled farthest on tile, so tile has the least friction.",
+    "Grass slowed the ball more than tile but less than sand.",
+    "",
+    "The distances were different, so the surfaces are not equal."
+   ],
+   "time": 60,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0015",
+   "skill": "science.energy",
+   "diff": 5,
+   "stem": "A magnet can pick up a paper clip even when a sheet of paper is between them. What does this show?",
+   "choices": [
+    "Paper is made of iron like the clip",
+    "Magnetic force can act without touching",
+    "Magnets only work on paper and cloth",
+    "Gravity is always stronger than magnetism"
+   ],
+   "answer": 1,
+   "rationale": "The paper clip is pulled through the paper. Magnetic force can push or pull without touching.",
+   "notes": [
+    "Paper is not iron; the magnet pulls the clip, not the paper.",
+    "",
+    "Magnets do not work only on paper; the clip is the steel part.",
+    "This does not compare gravity and magnetism."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0016",
+   "skill": "science.energy",
+   "diff": 6,
+   "stem": "A box sits still on the floor. A girl pushes it to the right with 5 units of force. Friction pushes on the box to the left with 5 units of force. What happens to the box?",
+   "choices": [
+    "It moves right, because she is pushing it",
+    "It moves left, because friction is there",
+    "It floats up off the floor",
+    "It stays still; the forces balance"
+   ],
+   "answer": 3,
+   "rationale": "Equal forces in opposite directions cancel. The box does not start to move.",
+   "notes": [
+    "She pushes, but friction pushes back just as hard.",
+    "Friction is not stronger than her push, so the box does not go left.",
+    "Nothing pulls or pushes the box up.",
+    ""
+   ],
+   "time": 65,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0017",
+   "skill": "science.energy",
+   "diff": 6,
+   "stem": "Two children push a cart. Dev pushes to the right with 10 units of force. Mia pushes to the left with 4 units of force. What will the cart do?",
+   "choices": [
+    "Move to the right",
+    "Move to the left",
+    "Stay still",
+    "Move in a circle"
+   ],
+   "answer": 0,
+   "rationale": "The forces are in opposite directions and unequal, so they are unbalanced. The cart moves in the direction of the bigger force, to the right.",
+   "notes": [
+    "",
+    "Mia's push is the smaller one, so the cart does not go her way.",
+    "Staying still needs equal forces.",
+    "Two pushes in a straight line do not turn the cart in circles."
+   ],
+   "time": 50,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0018",
+   "skill": "science.energy",
+   "diff": 6,
+   "stem": "When a cyclist squeezes the brake handles, the rubber pads press on the wheels and the bike slows down. Which force does this use?",
+   "choices": [
+    "Magnetism",
+    "Gravity pulling up",
+    "A balanced pull",
+    "Friction"
+   ],
+   "answer": 3,
+   "rationale": "The pads rub against the wheel. The rubbing creates friction, which works against the motion and slows the bike.",
+   "notes": [
+    "Brake pads work by rubbing, not by magnets.",
+    "Gravity pulls down, never up.",
+    "The brakes make forces unbalanced so the bike slows.",
+    ""
+   ],
+   "time": 50,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0019",
+   "skill": "science.energy",
+   "diff": 7,
+   "stem": "A pendulum clock swings once back and forth every 2 seconds. How many complete back-and-forth swings will it make in 10 seconds?",
+   "choices": [
+    "2",
+    "5",
+    "8",
+    "20"
+   ],
+   "answer": 1,
+   "rationale": "Each swing takes 2 seconds. Count by 2s up to 10: 2, 4, 6, 8, 10. That is 5 swings.",
+   "notes": [
+    "2 is the seconds for one swing, not the number of swings in 10 seconds.",
+    "",
+    "8 comes from subtracting 10 - 2 instead of dividing.",
+    "20 comes from multiplying 10 × 2 instead of dividing."
+   ],
+   "time": 55,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0020",
+   "skill": "science.energy",
+   "diff": 7,
+   "stem": "Sofia tests three magnets by seeing how many paper clips each lifts.\nMagnet A: 6 clips\nMagnet B: 2 clips\nMagnet C: 9 clips\nWhat does the data show?",
+   "choices": [
+    "Magnet B is the largest magnet",
+    "Magnet C has the strongest pull of the three",
+    "Magnet A is the strongest magnet",
+    "All three magnets have the same strength"
+   ],
+   "answer": 1,
+   "rationale": "The magnet that lifts the most clips has the strongest force. Magnet C lifted 9, more than the others.",
+   "notes": [
+    "The data show strength, not size.",
+    "",
+    "A lifted 6, which is fewer than C.",
+    "The numbers are different, so the strengths are different."
+   ],
+   "time": 55,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0021",
+   "skill": "science.energy",
+   "diff": 7,
+   "stem": "A heavy box is hard to slide across a rough floor. Which change would make the box easiest to move?",
+   "choices": [
+    "Add more heavy books to the box",
+    "Slide it across a rough rug",
+    "Make the bottom of the box sandy",
+    "Put the box on a cart with wheels"
+   ],
+   "answer": 3,
+   "rationale": "Wheels roll instead of rub, so there is much less friction. Less friction means less push is needed.",
+   "notes": [
+    "More weight makes friction greater, not smaller.",
+    "A rug has more friction than a smooth floor.",
+    "Sand makes the bottom rougher and adds friction.",
+    ""
+   ],
+   "time": 55,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0022",
+   "skill": "science.energy",
+   "diff": 8,
+   "stem": "Mia throws a ball straight up. It slows down, stops for an instant at the top, and then falls. Which force pulls on the ball the whole time it is in the air?",
+   "choices": [
+    "Gravity",
+    "The push from her hand",
+    "Magnetism",
+    "Friction with the ground"
+   ],
+   "answer": 0,
+   "rationale": "Gravity pulls on the ball constantly. It slows the ball on the way up and speeds it up on the way down. Her hand's push ended when the ball left it.",
+   "notes": [
+    "",
+    "Her hand stopped pushing as soon as the ball left it.",
+    "A ball is not attracted by a magnet.",
+    "The ball is not touching the ground while it is in the air."
+   ],
+   "time": 60,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0023",
+   "skill": "science.energy",
+   "diff": 8,
+   "stem": "Alex gives an empty cart a push. Then he gives the same cart, now full of books, the same size push from the same place. What is most likely?",
+   "choices": [
+    "The full cart speeds up more",
+    "Both carts speed up the same amount",
+    "The empty cart speeds up more",
+    "Neither cart moves"
+   ],
+   "answer": 2,
+   "rationale": "The same push changes the motion of a lighter object more. A heavier cart needs a bigger push to change its motion by the same amount.",
+   "notes": [
+    "Extra books make the cart harder to speed up.",
+    "The masses differ, so the results differ.",
+    "",
+    "Both are pushed, so both will move."
+   ],
+   "time": 60,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0024",
+   "skill": "science.energy",
+   "diff": 8,
+   "stem": "Which example shows light energy from the Sun changing into heat?",
+   "choices": [
+    "A battery makes a bulb glow",
+    "Wind spins a pinwheel",
+    "A rolling ball hits another ball",
+    "A dark car seat warms up in sunshine"
+   ],
+   "answer": 3,
+   "rationale": "Sunlight shines on the dark seat, is taken in, and warms it. That is light turning into heat.",
+   "notes": [
+    "A battery bulb changes stored electrical energy to light, not sunlight to heat.",
+    "Moving air is pushing the pinwheel; no sunlight is changed to heat.",
+    "This is moving energy passed between balls.",
+    ""
+   ],
+   "time": 60,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0025",
+   "skill": "science.energy",
+   "diff": 9,
+   "stem": "A crate is on the floor. One student pushes it to the right with 8 units of force. Friction pushes it to the left with 3 units. A second student pushes it to the left with 2 units. What happens to the crate?",
+   "choices": [
+    "It moves left, because 3 + 2 is more than 2 units",
+    "It moves right, with a net force of 3 units",
+    "It stays still, because all the pushes cancel out",
+    "It moves right, because the net force is 8 units"
+   ],
+   "answer": 1,
+   "rationale": "Add the forces on each side. Left side: 3 + 2 = 5. Right side: 8. The difference is 3 units to the right, so the crate moves right.",
+   "notes": [
+    "Left forces total 5, which is less than 8, so it does not move left.",
+    "",
+    "Forces cancel only when each side adds to the same amount; here it is 8 against 5.",
+    "The 8 units is partly cancelled by 5 units to the left."
+   ],
+   "time": 80,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0026",
+   "skill": "science.energy",
+   "diff": 9,
+   "stem": "The north end of magnet P is held near magnet Q's end, and they push apart. The other end of magnet Q is then held near the same north end of P. What will happen?",
+   "choices": [
+    "They push apart again",
+    "Nothing will happen",
+    "They pull toward each other",
+    "They will spin"
+   ],
+   "answer": 2,
+   "rationale": "Pushing apart means like poles, so Q's first end is also north. Its other end must be south, and a south pole attracts a north pole.",
+   "notes": [
+    "The second end of Q is the opposite pole, so it attracts.",
+    "The two ends are close enough for magnetic force.",
+    "",
+    "A force along a line makes pulling, not spinning."
+   ],
+   "time": 80,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0027",
+   "skill": "science.energy",
+   "diff": 9,
+   "stem": "A parachute helps a skydiver fall slowly. Which force does the open parachute make bigger?",
+   "choices": [
+    "The push of air upward against the parachute",
+    "The pull of gravity",
+    "Friction between the diver and the ground",
+    "A magnetic pull from the Earth"
+   ],
+   "answer": 0,
+   "rationale": "The wide parachute catches lots of air. The air pushes up on it, which opposes gravity and slows the fall.",
+   "notes": [
+    "",
+    "Gravity stays the same; the parachute does not make Earth pull harder.",
+    "The skydiver is in the air, not touching the ground.",
+    "Magnetism does not slow the fall."
+   ],
+   "time": 65,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0028",
+   "skill": "science.energy",
+   "diff": 10,
+   "stem": "A cart is timed as it rolls down a hill.\nAfter 1 second: 2 meters from the start\nAfter 2 seconds: 6 meters\nAfter 3 seconds: 12 meters\nAfter 4 seconds: 20 meters\nWhich statement is true?",
+   "choices": [
+    "The cart is speeding up; about 30 meters at 5 seconds",
+    "The cart moves at a steady speed; at 5 seconds it will be 28 meters away",
+    "The cart is slowing down; at 5 seconds it will be 22 meters away",
+    "The cart is speeding up; at 5 seconds it will be about 24 meters away"
+   ],
+   "answer": 0,
+   "rationale": "Each second the cart covers more distance: 4, 6, then 8 meters. The extra is growing by 2, so the next second adds 10 meters, giving 20 + 10 = 30 meters.",
+   "notes": [
+    "",
+    "A steady speed would add the same distance each second.",
+    "Distance each second is growing, so the cart is not slowing.",
+    "Adding just 4 more is not following the pattern of 4, 6, 8, so the next is 10."
+   ],
+   "time": 85,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0029",
+   "skill": "science.energy",
+   "diff": 10,
+   "stem": "Maya pushes a heavy box across the floor and it moves at a steady speed. She pushes with 6 units of force to the right. How much friction pushes on the box, and in which direction?",
+   "choices": [
+    "0 units",
+    "3 units to the left",
+    "6 units to the left",
+    "6 units to the right"
+   ],
+   "answer": 2,
+   "rationale": "A steady speed means the forces are balanced. So friction must equal her push in size and point the other way: 6 units left.",
+   "notes": [
+    "With no friction, the box would speed up.",
+    "3 units is smaller than her push, so the box would be speeding up.",
+    "",
+    "Friction never pushes in the direction of motion; it opposes it."
+   ],
+   "time": 85,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0030",
+   "skill": "science.energy",
+   "diff": 10,
+   "stem": "Which observation is the best evidence that the forces on a moving object are balanced?",
+   "choices": [
+    "It is moving across the floor",
+    "It goes straight at constant speed",
+    "It is a very heavy object",
+    "It is slowing down after a push"
+   ],
+   "answer": 1,
+   "rationale": "Balanced forces cause no change in motion. An object keeps going straight at the same speed, so there is no speeding up, slowing down or turning.",
+   "notes": [
+    "Moving objects can be speeding up or slowing down.",
+    "",
+    "Weight does not tell whether the forces balance.",
+    "Slowing down means the forces are unbalanced."
+   ],
+   "time": 70,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-a-0031",
+   "skill": "science.waves",
+   "diff": 1,
+   "stem": "Which of these gives off its own light?",
+   "choices": [
+    "The Moon",
+    "A mirror",
+    "A book",
+    "The Sun"
+   ],
+   "answer": 3,
+   "rationale": "The Sun is a source of light: it makes its own. The Moon, mirrors and books only bounce light from somewhere else.",
+   "notes": [
+    "The Moon shines because it reflects sunlight.",
+    "A mirror only reflects light that hits it.",
+    "A book is seen because light bounces off it.",
+    ""
+   ],
+   "time": 25,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0032",
+   "skill": "science.waves",
+   "diff": 1,
+   "stem": "A drum is hit and you hear a sound. What is the drum doing to make the sound?",
+   "choices": [
+    "Melting",
+    "Glowing",
+    "Vibrating",
+    "Freezing"
+   ],
+   "answer": 2,
+   "rationale": "Sound is made when something vibrates, which means it moves back and forth very fast.",
+   "notes": [
+    "Melting is a change from solid to liquid and does not make sound.",
+    "A drum does not give off light.",
+    "",
+    "Freezing is about cold and has nothing to do with sound."
+   ],
+   "time": 25,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0033",
+   "skill": "science.waves",
+   "diff": 1,
+   "stem": "Which sound is the softest?",
+   "choices": [
+    "A shout",
+    "A siren",
+    "A drum bang",
+    "A whisper"
+   ],
+   "answer": 3,
+   "rationale": "Soft means quiet. A whisper is a very quiet sound.",
+   "notes": [
+    "A shout is loud.",
+    "A siren is made to be very loud.",
+    "A drum bang is loud.",
+    ""
+   ],
+   "time": 25,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0034",
+   "skill": "science.waves",
+   "diff": 2,
+   "stem": "What forms a shadow?",
+   "choices": [
+    "Light gets brighter",
+    "An object blocks the light",
+    "Sound hits a wall",
+    "The object makes its own light"
+   ],
+   "answer": 1,
+   "rationale": "A shadow is a dark area made when something blocks the path of light.",
+   "notes": [
+    "Brighter light would make less shadow, not a shadow.",
+    "",
+    "Sound is not light and cannot make a shadow.",
+    "An object that makes its own light would not be a shadow-maker."
+   ],
+   "time": 30,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0035",
+   "skill": "science.waves",
+   "diff": 2,
+   "stem": "Ben plucks a guitar string and then lightly touches the string with his finger. The sound stops. Why?",
+   "choices": [
+    "The string got warmer and tighter",
+    "His finger stopped the vibrating",
+    "The string stopped glowing and humming",
+    "The air around the guitar disappeared"
+   ],
+   "answer": 1,
+   "rationale": "Sound needs vibration. When the finger holds the string still, there is no vibration, so there is no sound.",
+   "notes": [
+    "Warmth is not what makes the sound stop.",
+    "",
+    "Strings do not glow to make sound.",
+    "Air is still all around the guitar."
+   ],
+   "time": 30,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0036",
+   "skill": "science.waves",
+   "diff": 2,
+   "stem": "Which material is transparent, so you can see clearly through it?",
+   "choices": [
+    "A wooden door",
+    "A thick book",
+    "A metal pan",
+    "A clean window"
+   ],
+   "answer": 3,
+   "rationale": "Transparent materials let almost all light pass through, so you can see through them.",
+   "notes": [
+    "Wood blocks light.",
+    "A book blocks light.",
+    "Metal blocks light.",
+    ""
+   ],
+   "time": 30,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0037",
+   "skill": "science.waves",
+   "diff": 3,
+   "stem": "Which of these sounds has a high pitch?",
+   "choices": [
+    "A mouse's squeak",
+    "A lion's roar",
+    "Thunder",
+    "A bass drum"
+   ],
+   "answer": 0,
+   "rationale": "Pitch is how high or low a sound is. A squeak is a high sound; roars, thunder and big drums are low sounds.",
+   "notes": [
+    "",
+    "A roar is a low sound.",
+    "Thunder rumbles low.",
+    "A big bass drum has a low sound."
+   ],
+   "time": 35,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0038",
+   "skill": "science.waves",
+   "diff": 3,
+   "stem": "Mina makes shadows with four different sheets held in front of a lamp. Which sheet makes the darkest shadow?",
+   "choices": [
+    "A sheet of clear plastic",
+    "A sheet of wax paper",
+    "A sheet of cardboard",
+    "A sheet of clean glass"
+   ],
+   "answer": 2,
+   "rationale": "Cardboard is opaque, so it blocks all light. Opaque materials make the darkest shadows.",
+   "notes": [
+    "Clear plastic lets light through, so the shadow is faint.",
+    "Wax paper lets some light through and makes a light shadow.",
+    "",
+    "Glass lets light through, so the shadow is faint."
+   ],
+   "time": 35,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0039",
+   "skill": "science.waves",
+   "diff": 3,
+   "stem": "Lila puts her fingers lightly on her throat and hums. She feels a tickle or buzz. What does that show?",
+   "choices": [
+    "Sound is made by light",
+    "Sound is made only by wind",
+    "Sound is made only by hot things",
+    "Sound is made by vibrations"
+   ],
+   "answer": 3,
+   "rationale": "The buzz she feels is her throat vibrating. Vibrations make sound.",
+   "notes": [
+    "Light does not make the buzz she feels.",
+    "She is not using wind; she is humming in still air.",
+    "Sound does not need heat.",
+    ""
+   ],
+   "time": 35,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0040",
+   "skill": "science.waves",
+   "diff": 4,
+   "stem": "Ravi measures the shadow of a flagpole at different times of day. When is the shadow longest?",
+   "choices": [
+    "At noon, when the Sun is high",
+    "Late afternoon, when the Sun is low",
+    "It is always the same length",
+    "When the Sun is straight overhead"
+   ],
+   "answer": 1,
+   "rationale": "When the Sun is low in the sky, shadows stretch out and are long. When it is high, shadows are short.",
+   "notes": [
+    "At noon the Sun is high, so shadows are short.",
+    "",
+    "Shadows change as the Sun moves across the sky.",
+    "When the Sun is straight overhead, shadows are shortest."
+   ],
+   "time": 40,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0041",
+   "skill": "science.waves",
+   "diff": 4,
+   "stem": "A flashlight is pointed at a mirror, and a bright spot shows on the wall. What did the mirror do to the light?",
+   "choices": [
+    "Used it up",
+    "Made it slower",
+    "Reflected it",
+    "Turned it into sound"
+   ],
+   "answer": 2,
+   "rationale": "A mirror reflects light. This means the light bounces off it and goes in a new direction.",
+   "notes": [
+    "Light is not used up by a mirror; it bounces off.",
+    "Mirrors change direction, not speed.",
+    "",
+    "Light does not turn into sound."
+   ],
+   "time": 40,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0042",
+   "skill": "science.waves",
+   "diff": 4,
+   "stem": "Ellie holds a ruler over the edge of a desk, pulls the end down, and lets go. She wants it to make a quieter sound. What should she do?",
+   "choices": [
+    "Pull the end down just a little",
+    "Pull the end down as far as she can",
+    "Hit it with a hammer",
+    "Hold it away from her ear"
+   ],
+   "answer": 0,
+   "rationale": "A small pull makes small vibrations, which make a soft sound. Big vibrations make a loud sound.",
+   "notes": [
+    "",
+    "A big pull makes bigger vibrations and a louder sound.",
+    "Hitting harder would make the sound louder.",
+    "Holding it away would only change how loud it seems to her, not how it is made."
+   ],
+   "time": 40,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0043",
+   "skill": "science.waves",
+   "diff": 5,
+   "stem": "Hana shines a flashlight on a wall. She holds a toy at different distances from the flashlight and measures the shadow on the wall.\nToy 20 cm from the light: shadow 12 cm tall\nToy 40 cm from the light: shadow 8 cm tall\nToy 60 cm from the light: shadow 6 cm tall\nWhat is the pattern?",
+   "choices": [
+    "The farther the toy is from the light, the smaller the shadow",
+    "The farther the toy is from the light, the bigger the shadow",
+    "The shadow always stays 8 cm",
+    "The closer the toy is to the light, the smaller the shadow"
+   ],
+   "answer": 0,
+   "rationale": "Read the table in order: as the distance goes up (20, 40, 60), the shadow height goes down (12, 8, 6).",
+   "notes": [
+    "",
+    "The numbers for the shadow are getting smaller, not bigger.",
+    "The shadow changes in each row.",
+    "The 20 cm row has the tallest shadow, so close means bigger."
+   ],
+   "time": 60,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0044",
+   "skill": "science.waves",
+   "diff": 5,
+   "stem": "Why can you not see anything inside a room with no windows and the lights off?",
+   "choices": [
+    "Your eyes make less light in a dark room",
+    "Darkness makes things invisible by itself",
+    "No light bounces off things to your eyes",
+    "Things stop reflecting heat when it is dark"
+   ],
+   "answer": 2,
+   "rationale": "We see objects when light bounces off them and enters our eyes. With no light, nothing can bounce, so we see nothing.",
+   "notes": [
+    "Eyes do not make light.",
+    "The dark is just a lack of light, so nothing is lit to be seen.",
+    "",
+    "Seeing is about light, not heat."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0045",
+   "skill": "science.waves",
+   "diff": 5,
+   "stem": "Kai stretches two rubber bands across a box. One is short and tight; one is long and tight. He plucks each. Which will probably sound higher?",
+   "choices": [
+    "The long one",
+    "The short one",
+    "They will sound the same",
+    "Neither will make a sound"
+   ],
+   "answer": 1,
+   "rationale": "Shorter strings vibrate faster and make higher sounds. Longer ones vibrate more slowly and sound lower.",
+   "notes": [
+    "Longer strings sound lower.",
+    "",
+    "Different lengths make different pitches.",
+    "A plucked rubber band vibrates and makes sound."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0046",
+   "skill": "science.waves",
+   "diff": 6,
+   "stem": "Zoe holds a plastic ruler so that part sticks out over the edge of a desk. She plucks it with 5 cm sticking out, then with 20 cm sticking out. What will she most likely notice?",
+   "choices": [
+    "The 20 cm part makes a higher sound than the 5 cm part",
+    "Both parts make the same sound",
+    "The 5 cm part makes no sound",
+    "The 20 cm part makes a lower sound than the 5 cm part"
+   ],
+   "answer": 3,
+   "rationale": "A longer part of the ruler vibrates slowly, so the pitch is lower. A shorter part vibrates faster, so the pitch is higher.",
+   "notes": [
+    "It is the short part that sounds higher.",
+    "Changing the length changes the pitch.",
+    "Even a short part vibrates and makes sound.",
+    ""
+   ],
+   "time": 65,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0047",
+   "skill": "science.waves",
+   "diff": 6,
+   "stem": "A sheet of wax paper is held between a lamp and a wall. A faint, fuzzy shadow appears. How can wax paper be described?",
+   "choices": [
+    "Transparent, because it lets all light through",
+    "Opaque, because it blocks all light",
+    "Translucent, because it lets some light through",
+    "Reflective, because it is a mirror"
+   ],
+   "answer": 2,
+   "rationale": "Translucent materials let some light through but you cannot see clearly through them. Wax paper does this.",
+   "notes": [
+    "With a transparent material, you could see clearly through it, with almost no shadow.",
+    "An opaque material would make a dark, sharp shadow.",
+    "",
+    "A mirror would bounce the light back, not let it pass."
+   ],
+   "time": 50,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0048",
+   "skill": "science.waves",
+   "diff": 6,
+   "stem": "Jo taps a bell gently, then taps it hard. The second sound is louder. What is different about the bell's vibrations?",
+   "choices": [
+    "They are bigger",
+    "They are warmer",
+    "They are brighter",
+    "They are slower and quieter"
+   ],
+   "answer": 0,
+   "rationale": "A hard tap makes the bell move back and forth farther, which makes bigger vibrations and a louder sound.",
+   "notes": [
+    "",
+    "Warmth is not what makes a sound louder.",
+    "Brightness has to do with light, not sound.",
+    "Quieter sounds come from smaller vibrations."
+   ],
+   "time": 50,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0049",
+   "skill": "science.waves",
+   "diff": 7,
+   "stem": "A bell rings inside a glass jar on a table. You can hear it. Then a pump removes all the air from the jar, and you can hardly hear the bell, even though it is still shaking. Why?",
+   "choices": [
+    "The bell stopped vibrating when the pump started",
+    "Sound needs something, such as air, to travel through",
+    "Sound travels best where there is no air at all",
+    "The light in the jar blocks the sound"
+   ],
+   "answer": 1,
+   "rationale": "Sound moves by making matter such as air vibrate. With the air removed, little sound reaches your ear.",
+   "notes": [
+    "The bell is still shaking, so it is still vibrating.",
+    "",
+    "Sound needs air or another material.",
+    "Light does not block sound."
+   ],
+   "time": 70,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0050",
+   "skill": "science.waves",
+   "diff": 7,
+   "stem": "Theo's shadow puppet is held between a lamp and a screen. How can he make the shadow on the screen larger without moving the lamp or screen?",
+   "choices": [
+    "Move the puppet closer to the screen",
+    "Move the puppet closer to the lamp",
+    "Turn off the lamp",
+    "Make the puppet quieter"
+   ],
+   "answer": 1,
+   "rationale": "The closer an object is to the light, the more of the light it blocks, so the shadow is larger.",
+   "notes": [
+    "Near the screen the shadow is smaller and sharper.",
+    "",
+    "With the lamp off there is no shadow.",
+    "Sound has no effect on a shadow."
+   ],
+   "time": 55,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0051",
+   "skill": "science.waves",
+   "diff": 7,
+   "stem": "Nia puts three sheets between a flashlight and a wall, and records how bright the spot on the wall is.\nCardboard: no spot\nWax paper: dim spot\nClear plastic: bright spot\nWhich list goes from letting the MOST light through to the LEAST?",
+   "choices": [
+    "Cardboard, wax paper, clear plastic",
+    "Wax paper, clear plastic, cardboard",
+    "Clear plastic, cardboard, wax paper",
+    "Clear plastic, wax paper, cardboard"
+   ],
+   "answer": 3,
+   "rationale": "A brighter spot means more light got through. Bright (plastic), dim (wax paper), none (cardboard).",
+   "notes": [
+    "This list is backward: it starts with the one that lets the least light through.",
+    "Wax paper gave a dimmer spot than clear plastic, so it is second.",
+    "Cardboard gave no spot, so it is last, not second.",
+    ""
+   ],
+   "time": 70,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0052",
+   "skill": "science.waves",
+   "diff": 8,
+   "stem": "Omar plucks the end of a ruler stuck out over a desk and records the pitch.\n5 cm sticking out: high sound\n10 cm sticking out: medium sound\n20 cm sticking out: low sound\nWhich prediction is best for 15 cm sticking out?",
+   "choices": [
+    "Between the 10 cm and 20 cm sounds",
+    "Higher than the 5 cm sound and the 10 cm sound",
+    "The same as the 5 cm sound at the start",
+    "Lower than the 20 cm sound and the 10 cm sound"
+   ],
+   "answer": 0,
+   "rationale": "The longer the part sticking out, the lower the pitch. 15 cm is between 10 cm and 20 cm, so the pitch should be between those two.",
+   "notes": [
+    "",
+    "That would be shorter than 5 cm.",
+    "15 cm is far longer than 5 cm, so the sound is different.",
+    "That would take a length longer than 20 cm."
+   ],
+   "time": 75,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0053",
+   "skill": "science.waves",
+   "diff": 8,
+   "stem": "Pri puts her ear on a wooden table while a friend taps on the other end. She hears the taps clearly. When she lifts her head and listens through the air, the taps are much quieter. What is the best conclusion?",
+   "choices": [
+    "Sound cannot travel through air",
+    "Wood makes the tapping louder by making light",
+    "Sound can travel well through a solid such as wood",
+    "Only quiet sounds travel through tables"
+   ],
+   "answer": 2,
+   "rationale": "Sound travels through solids, liquids and gases. The solid wood carried the vibrations to her ear better than the air did.",
+   "notes": [
+    "Sound does travel through air, only more weakly here.",
+    "Light has nothing to do with the sound.",
+    "",
+    "Her results do not say anything about only quiet sounds."
+   ],
+   "time": 75,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0054",
+   "skill": "science.waves",
+   "diff": 8,
+   "stem": "Kim aims a flashlight at a mirror on a table, and a bright spot appears on a wall to the side. Which best describes what the light did?",
+   "choices": [
+    "It curved all the way from the flashlight to the wall",
+    "It went through the mirror and stayed inside the table",
+    "It turned into sound when it reached the mirror",
+    "It went straight to the mirror, then bounced"
+   ],
+   "answer": 3,
+   "rationale": "Light travels in straight lines. A mirror reflects it, so it bounces off and goes in a new straight line to the wall.",
+   "notes": [
+    "Light does not curve on its own.",
+    "A mirror reflects light instead of letting it pass.",
+    "Light does not change into sound.",
+    ""
+   ],
+   "time": 60,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0055",
+   "skill": "science.waves",
+   "diff": 9,
+   "stem": "You can hear a friend talking around the corner of a building, but you cannot see them. What is the best explanation?",
+   "choices": [
+    "Sound travels faster than light does, so it gets there first",
+    "Sound spreads around corners; light goes straight",
+    "Light cannot travel through air, so it gets blocked",
+    "Sound is really a kind of light that we cannot see"
+   ],
+   "answer": 1,
+   "rationale": "Light moves in straight lines, so the building blocks it. Sound waves spread out and bend around corners, so you can still hear.",
+   "notes": [
+    "Light is faster than sound, so speed is not the reason.",
+    "",
+    "Light travels very well through air.",
+    "Sound and light are different things."
+   ],
+   "time": 65,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0056",
+   "skill": "science.waves",
+   "diff": 9,
+   "stem": "A drummer hits the same drum twice. The first hit is soft. The second hit is hard. Which statement is true?",
+   "choices": [
+    "The second sound is higher in pitch, but the same loudness",
+    "The second sound is both higher and softer",
+    "The second sound is louder, but the pitch is about the same",
+    "Both hits have the same loudness"
+   ],
+   "answer": 2,
+   "rationale": "Hitting harder makes bigger vibrations, which makes louder sound. The drum is the same size and tightness, so its pitch stays about the same.",
+   "notes": [
+    "Pitch depends on how fast it vibrates, not on how hard it is hit.",
+    "A harder hit does not make a softer sound.",
+    "",
+    "Different hits make different loudness."
+   ],
+   "time": 65,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0057",
+   "skill": "science.waves",
+   "diff": 9,
+   "stem": "Sam says, \"The Moon makes its own light, because it glows in the night sky.\" Which is the best response?",
+   "choices": [
+    "The Moon is bright because it reflects light from the Sun",
+    "He is right, because the Moon is hot",
+    "The Moon is bright because it reflects light from stars only",
+    "The Moon is bright because it burns gas"
+   ],
+   "answer": 0,
+   "rationale": "The Moon does not make light. It reflects sunlight that hits it, and some of that light reaches our eyes.",
+   "notes": [
+    "",
+    "The Moon is not a hot glowing object.",
+    "Sunlight is the main light the Moon reflects.",
+    "The Moon does not burn."
+   ],
+   "time": 65,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0058",
+   "skill": "science.waves",
+   "diff": 10,
+   "stem": "Two tuning forks are struck. Fork A vibrates 440 times each second. Fork B vibrates 220 times each second. Which statement is correct?",
+   "choices": [
+    "Fork A has a higher pitch, because it vibrates faster",
+    "Fork B has a higher pitch, because it vibrates slower",
+    "Fork A is louder, because it vibrates more",
+    "Both have the same pitch, because both vibrate"
+   ],
+   "answer": 0,
+   "rationale": "Pitch depends on how fast something vibrates. More vibrations per second gives a higher pitch.",
+   "notes": [
+    "",
+    "Slower vibrations give a lower pitch.",
+    "Loudness depends on the size of the vibrations, not how many per second.",
+    "Different speeds of vibrating give different pitches."
+   ],
+   "time": 70,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0059",
+   "skill": "science.waves",
+   "diff": 10,
+   "stem": "During one storm, Ava sees lightning and hears thunder 6 seconds later. During another storm, she sees lightning and hears thunder 3 seconds later. Which storm was closer, and why?",
+   "choices": [
+    "The first storm, because the sound took longer",
+    "They were the same distance, because lightning is fast",
+    "The second storm; the sound traveled less far",
+    "The second storm, because light travels slower than sound"
+   ],
+   "answer": 2,
+   "rationale": "Light reaches us almost at once, but sound is slower. A shorter wait means the sound only had a short trip, so the storm was closer.",
+   "notes": [
+    "A longer wait means a farther storm, not a closer one.",
+    "The waiting time is different, so distances differ.",
+    "",
+    "Light travels much faster than sound, not slower."
+   ],
+   "time": 85,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0060",
+   "skill": "science.waves",
+   "diff": 10,
+   "stem": "At the same time of day, a 2 meter pole casts a 3 meter shadow. A tree next to it casts a 12 meter shadow. About how tall is the tree?",
+   "choices": [
+    "6 meters",
+    "8 meters",
+    "12 meters",
+    "18 meters"
+   ],
+   "answer": 1,
+   "rationale": "The tree's shadow is 4 times as long as the pole's (12 ÷ 3 = 4). So the tree is 4 times as tall as the pole: 2 × 4 = 8 meters.",
+   "notes": [
+    "6 comes from halving 12 instead of using the 2-to-3 shadow ratio.",
+    "",
+    "12 meters is just the length of the tree's shadow, not its height.",
+    "18 comes from using the ratio upside down: 12 × 3 ÷ 2."
+   ],
+   "time": 70,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-a-0061",
+   "skill": "science.method",
+   "diff": 1,
+   "stem": "Which tool would you use to measure how long a pencil is?",
+   "choices": [
+    "A thermometer",
+    "A clock",
+    "A measuring cup",
+    "A ruler"
+   ],
+   "answer": 3,
+   "rationale": "A ruler measures length. Pick the tool that matches what you are measuring.",
+   "notes": [
+    "A thermometer measures temperature.",
+    "A clock measures time.",
+    "A measuring cup measures how much liquid.",
+    ""
+   ],
+   "time": 25,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0062",
+   "skill": "science.method",
+   "diff": 1,
+   "stem": "Which tool tells you how hot or cold the water is?",
+   "choices": [
+    "A ruler",
+    "A scale",
+    "A thermometer",
+    "A magnifying glass"
+   ],
+   "answer": 2,
+   "rationale": "A thermometer measures temperature, how warm or cool something is.",
+   "notes": [
+    "A ruler measures length.",
+    "A scale measures how heavy something is.",
+    "",
+    "A magnifying glass makes small things look bigger."
+   ],
+   "time": 25,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0063",
+   "skill": "science.method",
+   "diff": 1,
+   "stem": "A prediction is...",
+   "choices": [
+    "A guess about what will happen",
+    "The final answer you get after a test",
+    "A tool that is used for measuring",
+    "A picture that shows the results"
+   ],
+   "answer": 0,
+   "rationale": "Before testing, scientists use what they already know to predict what will happen. Then they test to see if they were right.",
+   "notes": [
+    "",
+    "The answer after a test is a result or conclusion.",
+    "Predictions are ideas, not tools.",
+    "A prediction is made before the test, not a picture of the results."
+   ],
+   "time": 25,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0064",
+   "skill": "science.method",
+   "diff": 2,
+   "stem": "Which tool is best for finding out how heavy a small rock is?",
+   "choices": [
+    "A ruler",
+    "A thermometer",
+    "A clock",
+    "A balance or scale"
+   ],
+   "answer": 3,
+   "rationale": "Mass or weight is measured with a balance or scale.",
+   "notes": [
+    "A ruler measures length, not heaviness.",
+    "A thermometer measures temperature.",
+    "A clock measures time.",
+    ""
+   ],
+   "time": 30,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0065",
+   "skill": "science.method",
+   "diff": 2,
+   "stem": "A table shows the height of a bean plant.\nMonday: 2 cm\nTuesday: 3 cm\nWednesday: 5 cm\nHow tall was the plant on Tuesday?",
+   "choices": [
+    "2 cm",
+    "3 cm",
+    "5 cm",
+    "8 cm"
+   ],
+   "answer": 1,
+   "rationale": "Find the row labeled Tuesday and read across: 3 cm.",
+   "notes": [
+    "2 cm is Monday's height.",
+    "",
+    "5 cm is Wednesday's height.",
+    "8 cm comes from adding numbers that should not be added."
+   ],
+   "time": 30,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0066",
+   "skill": "science.method",
+   "diff": 2,
+   "stem": "A bar graph shows votes for favorite fruit.\nApples: 7 votes\nBananas: 4 votes\nGrapes: 9 votes\nWhich fruit got the most votes?",
+   "choices": [
+    "Apples",
+    "Bananas",
+    "They are tied",
+    "Grapes"
+   ],
+   "answer": 3,
+   "rationale": "The tallest bar has the most votes. Grapes has 9, which is the largest number.",
+   "notes": [
+    "Apples got 7, which is less than 9.",
+    "Bananas got only 4.",
+    "The votes are different numbers, so they are not tied.",
+    ""
+   ],
+   "time": 30,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0067",
+   "skill": "science.method",
+   "diff": 3,
+   "stem": "Mia wants to find out which brand of paper towel soaks up the most water. She tests three kinds. What should she keep the same in each test?",
+   "choices": [
+    "The amount of water poured",
+    "The kind of paper towel",
+    "The result she hopes for",
+    "The amount of water soaked up"
+   ],
+   "answer": 0,
+   "rationale": "In a fair test, only one thing changes. Here the paper towel kind changes, so everything else, such as the amount of water, stays the same.",
+   "notes": [
+    "",
+    "The kind of towel is what she is changing.",
+    "A result is not set ahead of time.",
+    "How much water is soaked up is what she measures; it should be free to change."
+   ],
+   "time": 35,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0068",
+   "skill": "science.method",
+   "diff": 3,
+   "stem": "Which of these is an observation, not an opinion?",
+   "choices": [
+    "Ice cubes are boring",
+    "Melting is the best thing to watch",
+    "The ice cube melted in 10 minutes",
+    "The ice cube looks prettier than snow"
+   ],
+   "answer": 2,
+   "rationale": "An observation is something you can see or measure that others can check. Words like boring, best, and prettier are opinions.",
+   "notes": [
+    "Boring is a feeling that differs from person to person.",
+    "Best is an opinion.",
+    "",
+    "Prettier is an opinion."
+   ],
+   "time": 35,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0069",
+   "skill": "science.method",
+   "diff": 3,
+   "stem": "A table shows the height of a sunflower.\nWeek 1: 4 cm\nWeek 2: 7 cm\nHow much did the plant grow from Week 1 to Week 2?",
+   "choices": [
+    "4 cm",
+    "7 cm",
+    "11 cm",
+    "3 cm"
+   ],
+   "answer": 3,
+   "rationale": "To find how much it grew, subtract the earlier height from the later one: 7 - 4 = 3 cm.",
+   "notes": [
+    "4 cm is the Week 1 height, not the growth.",
+    "7 cm is the height at Week 2, not the growth.",
+    "11 cm adds the heights, which does not tell the growth.",
+    ""
+   ],
+   "time": 35,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0070",
+   "skill": "science.method",
+   "diff": 4,
+   "stem": "Ben wants to test whether paper airplanes with bigger wings fly farther. He makes planes with small wings and big wings. What is the one thing he changes on purpose?",
+   "choices": [
+    "The distance the planes fly",
+    "The size of the wings",
+    "The person who throws",
+    "The kind of paper"
+   ],
+   "answer": 1,
+   "rationale": "The one thing a scientist changes is the variable being tested. Ben changes the wing size.",
+   "notes": [
+    "The flight distance is what he measures, not what he changes.",
+    "",
+    "The thrower should stay the same in a fair test.",
+    "The paper should stay the same in a fair test."
+   ],
+   "time": 55,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0071",
+   "skill": "science.method",
+   "diff": 4,
+   "stem": "In Ben's paper airplane test (he changes the wing size and keeps everything else the same), what should he measure?",
+   "choices": [
+    "How big each plane's wings are",
+    "What color the paper is",
+    "How far each plane flies",
+    "How tired the thrower is"
+   ],
+   "answer": 2,
+   "rationale": "The measurement shows the effect of the change. Ben is asking whether wing size changes how far a plane flies, so he measures the distance.",
+   "notes": [
+    "Wing size is what he changes, so he already knows it.",
+    "Color is not part of the question.",
+    "",
+    "Tiredness is not part of the question."
+   ],
+   "time": 40,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0072",
+   "skill": "science.method",
+   "diff": 4,
+   "stem": "Which sentence is a prediction?",
+   "choices": [
+    "I think the ice in the sun will melt faster",
+    "The ice cube in the sun melted in 12 minutes flat",
+    "The experiment needs two ice cubes and two plates",
+    "Ice cubes are very cold when they come from a freezer"
+   ],
+   "answer": 0,
+   "rationale": "A prediction says what you think will happen later. The other choices tell about something already measured or known.",
+   "notes": [
+    "",
+    "This is a result that already happened.",
+    "This is a plan or a step in the test.",
+    "This is a fact, not a guess about what will happen."
+   ],
+   "time": 40,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0073",
+   "skill": "science.method",
+   "diff": 5,
+   "stem": "Dev has two bean plants. Plant A gets sunlight and water. Plant B is kept in the dark and gets no water. Plant A grows taller. Why is this not a fair test of whether sunlight helps plants grow?",
+   "choices": [
+    "He changed two things at once",
+    "He used two plants instead of just one",
+    "Plant A grew taller than Plant B did",
+    "Plants need water in order to grow"
+   ],
+   "answer": 0,
+   "rationale": "A fair test changes only one thing. Since both light and water differ, you cannot tell which one caused the difference.",
+   "notes": [
+    "",
+    "Using two plants is fine for comparing.",
+    "How the result turned out does not decide if the test was fair.",
+    "Plants do need water, but that is why water must be the same for both."
+   ],
+   "time": 60,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0074",
+   "skill": "science.method",
+   "diff": 5,
+   "stem": "A toy car is rolled down a ramp at different heights.\nRamp 10 cm high: car rolled 50 cm\nRamp 20 cm high: car rolled 90 cm\nRamp 30 cm high: car rolled 130 cm\nWhat pattern does the table show?",
+   "choices": [
+    "The higher the ramp, the shorter the roll",
+    "The car always rolled 90 cm",
+    "The higher the ramp, the farther it rolled",
+    "The car rolled the same on every ramp"
+   ],
+   "answer": 2,
+   "rationale": "Compare the rows: as the ramp height goes up (10, 20, 30), the rolling distance goes up (50, 90, 130).",
+   "notes": [
+    "The distances increased, not decreased.",
+    "90 cm is only the middle row.",
+    "",
+    "The distances were different on each ramp."
+   ],
+   "time": 60,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0075",
+   "skill": "science.method",
+   "diff": 5,
+   "stem": "A bar graph of books read has a scale where each square equals 2 books. The bar for Group A is 5 squares tall. How many books did Group A read?",
+   "choices": [
+    "5",
+    "10",
+    "7",
+    "25"
+   ],
+   "answer": 1,
+   "rationale": "Each square is worth 2 books, so count by 2s five times: 2 × 5 = 10.",
+   "notes": [
+    "5 is the number of squares, not the number of books.",
+    "",
+    "7 comes from adding 5 + 2, which is not how scales work.",
+    "25 comes from multiplying by 5 twice."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0076",
+   "skill": "science.method",
+   "diff": 6,
+   "stem": "A student drops a ball from the same height and measures how high it bounces. She does it 3 times and writes down each bounce. Why does she repeat the test?",
+   "choices": [
+    "Because doing a test only once is never allowed",
+    "To make the ball bounce higher each time",
+    "To use up more of the science class time",
+    "To make sure her result was not luck"
+   ],
+   "answer": 3,
+   "rationale": "Repeating a test gives more trials. If results are close, you can trust them more.",
+   "notes": [
+    "One test is allowed, but it is less trustworthy.",
+    "Repeating does not change how high the ball bounces.",
+    "Time is not the goal; trustworthy data are.",
+    ""
+   ],
+   "time": 50,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0077",
+   "skill": "science.method",
+   "diff": 6,
+   "stem": "Jada rolls a marble down a ramp three times and measures how far it rolls.\nTrial 1: 12 cm\nTrial 2: 12 cm\nTrial 3: 30 cm\nWhich result is probably a mistake or an odd one, and what is the best next step?",
+   "choices": [
+    "Trial 1; throw it out",
+    "Trial 2; throw it out",
+    "Trial 3; do the test again",
+    "All of them; stop the test"
+   ],
+   "answer": 2,
+   "rationale": "Trials 1 and 2 agree. Trial 3 is very different, so something may have gone wrong. The best step is to repeat the trial.",
+   "notes": [
+    "Trial 1 matches Trial 2.",
+    "Trial 2 matches Trial 1.",
+    "",
+    "Two results agree, so the test is not useless."
+   ],
+   "time": 65,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0078",
+   "skill": "science.method",
+   "diff": 6,
+   "stem": "A class records the height of a plant each week.\nWeek 1: 2 cm\nWeek 2: 4 cm\nWeek 3: 6 cm\nWeek 4: 8 cm\nIf the pattern continues, how tall will it be in Week 5?",
+   "choices": [
+    "10 cm",
+    "9 cm",
+    "12 cm",
+    "16 cm"
+   ],
+   "answer": 0,
+   "rationale": "The plant grows 2 cm each week. Week 4 is 8 cm, so Week 5 is 8 + 2 = 10 cm.",
+   "notes": [
+    "",
+    "9 cm adds only 1, but the pattern adds 2.",
+    "12 cm adds 4, which skips a week.",
+    "16 cm doubles 8, but the pattern is adding, not doubling."
+   ],
+   "time": 50,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0079",
+   "skill": "science.method",
+   "diff": 7,
+   "stem": "Maria tests whether the amount of sunlight changes how tall bean plants grow. She gives one group 4 hours of light and another group 8 hours. What should she keep the same for both groups?",
+   "choices": [
+    "The hours of light",
+    "The final height of each plant",
+    "How many leaves she hopes to see",
+    "The amount of water each plant gets"
+   ],
+   "answer": 3,
+   "rationale": "Only the hours of light should change. The water, soil, pots and kind of bean all need to be the same to keep the test fair.",
+   "notes": [
+    "The hours of light are what she changes.",
+    "Height is what she measures at the end.",
+    "What she hopes to see is not a part of the setup.",
+    ""
+   ],
+   "time": 70,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0080",
+   "skill": "science.method",
+   "diff": 7,
+   "stem": "Ravi rolls the same toy car down the same ramp onto four surfaces and measures how far it rolls.\nCarpet: 20 cm\nSandpaper: 35 cm\nWood: 90 cm\nPlastic: 130 cm\nWhich conclusion do the data support?",
+   "choices": [
+    "The car rolled farther on rougher surfaces",
+    "The car rolled farther on smoother surfaces",
+    "Carpet is the best surface for rolling",
+    "The car got faster each time it was tested"
+   ],
+   "answer": 1,
+   "rationale": "The two smooth surfaces, wood and plastic, had the longest rolls. The rough ones had the shortest, so smoother surfaces let the car roll farther.",
+   "notes": [
+    "The rough surfaces gave the shortest distances.",
+    "",
+    "Carpet had the shortest distance.",
+    "The table compares surfaces, not repeated runs of the same surface."
+   ],
+   "time": 70,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0081",
+   "skill": "science.method",
+   "diff": 7,
+   "stem": "Three balls were dropped and the bounce heights recorded.\nBall A: 60 cm\nBall B: 45 cm\nBall C: 30 cm\nWhich statement is supported by the data?",
+   "choices": [
+    "Heavier balls always bounce higher than light ones",
+    "Ball C is the smallest ball of the three",
+    "All rubber balls bounce higher than 40 cm",
+    "Ball A bounced the highest of the three balls tested"
+   ],
+   "answer": 3,
+   "rationale": "A good conclusion uses only what the table shows. The table shows that A's bounce was the highest.",
+   "notes": [
+    "The table never gives the weights of the balls.",
+    "The table does not tell the size of the balls.",
+    "Only three balls were tested, so we cannot say anything about all rubber balls.",
+    ""
+   ],
+   "time": 55,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0082",
+   "skill": "science.method",
+   "diff": 8,
+   "stem": "A student tests a plant food. Plant 1 gets plant food and Plant 2 gets none. Everything else is the same. Why is Plant 2 in the test?",
+   "choices": [
+    "To show what happens without plant food",
+    "To prove for sure that the plant food works",
+    "To give the first plant some company to grow",
+    "To use up the extra soil that was left over"
+   ],
+   "answer": 0,
+   "rationale": "Plant 2 is the comparison, or control. Without it you cannot tell whether the plant food made a difference.",
+   "notes": [
+    "",
+    "The test is meant to find out, not to prove an answer in advance.",
+    "Plants do not need company for growth tests.",
+    "The extra soil is not a reason for the plant."
+   ],
+   "time": 60,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0083",
+   "skill": "science.method",
+   "diff": 8,
+   "stem": "Lena wants to find out whether the height of a ramp changes how far a toy car rolls. Which plan is a fair test?",
+   "choices": [
+    "Use a different car on each ramp height",
+    "Use a different floor for each ramp height",
+    "Same car, same floor, and only the ramp height changed",
+    "Change the ramp height and the car weight together"
+   ],
+   "answer": 2,
+   "rationale": "Only one thing, the ramp height, should change. The car and floor stay the same so that any difference comes from the ramp height.",
+   "notes": [
+    "Different cars add another change.",
+    "Different floors add another change.",
+    "",
+    "Changing two things at once makes the results unclear."
+   ],
+   "time": 60,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0084",
+   "skill": "science.method",
+   "diff": 8,
+   "stem": "Ana makes three identical paper airplanes. She throws each one once. The blue plane flies 8 m, the red plane 5 m, and the green plane 6 m. Ana says, \"Blue paper makes planes fly the farthest.\" Why is her conclusion weak?",
+   "choices": [
+    "Blue is not a good color for a plane to be",
+    "Paper cannot affect how far planes can fly",
+    "Eight is a bigger number than five or six",
+    "She tested each plane only once"
+   ],
+   "answer": 3,
+   "rationale": "With one throw each, a gust of wind or a harder throw could explain the difference. More trials are needed before drawing a conclusion.",
+   "notes": [
+    "Color is not the issue; the number of trials is.",
+    "Paper kind could matter, but one throw proves little.",
+    "A bigger number alone does not prove why the plane flew farther.",
+    ""
+   ],
+   "time": 75,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0085",
+   "skill": "science.method",
+   "diff": 9,
+   "stem": "A student grows three plants.\nPlant 1: sunlight, 1 cup of water a week, 12 cm tall\nPlant 2: sunlight, 2 cups of water a week, 15 cm tall\nPlant 3: no sunlight, 2 cups of water a week, 6 cm tall\nWhich two plants should be compared to learn about the effect of sunlight?",
+   "choices": [
+    "Plant 1 and Plant 2",
+    "Plant 2 and Plant 3",
+    "Plant 1 and Plant 3",
+    "All three plants at once"
+   ],
+   "answer": 1,
+   "rationale": "To test sunlight, the plants must differ only in sunlight. Plants 2 and 3 both get 2 cups of water, but only Plant 2 gets sun.",
+   "notes": [
+    "These plants differ in water, not in sunlight.",
+    "",
+    "These differ in both sunlight and water.",
+    "With three plants, two things change, so the answer is unclear."
+   ],
+   "time": 80,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0086",
+   "skill": "science.method",
+   "diff": 9,
+   "stem": "A bar graph shows kilograms of recycling collected.\nMonday: 12 kg\nTuesday: 8 kg\nWednesday: 20 kg\nThursday: 16 kg\nWhich two days together collected exactly the same amount as Wednesday?",
+   "choices": [
+    "Monday and Thursday",
+    "Tuesday and Thursday",
+    "Monday and Tuesday",
+    "Tuesday and Wednesday"
+   ],
+   "answer": 2,
+   "rationale": "Monday plus Tuesday is 12 + 8 = 20 kg. That equals Wednesday's 20 kg.",
+   "notes": [
+    "12 + 16 = 28, not 20.",
+    "8 + 16 = 24, not 20.",
+    "",
+    "8 + 20 = 28, not 20."
+   ],
+   "time": 80,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0087",
+   "skill": "science.method",
+   "diff": 9,
+   "stem": "Two students each test whether warm water helps a seed sprout sooner. Student A uses 1 seed in warm water and 1 seed in cool water. Student B uses 10 seeds in each. Whose results are more trustworthy, and why?",
+   "choices": [
+    "Student B, because more seeds give more reliable data",
+    "Student A, because fewer seeds are easier to count",
+    "They are equally good, because both used two groups",
+    "Student A, because one seed is enough"
+   ],
+   "answer": 0,
+   "rationale": "One seed might sprout early or late for other reasons. With 10 seeds in each group, a pattern is easier to trust.",
+   "notes": [
+    "",
+    "Easy counting does not make the data more reliable.",
+    "The sizes of the groups matter, not just having two groups.",
+    "One seed can be unusual, so it is not enough evidence."
+   ],
+   "time": 80,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0088",
+   "skill": "science.method",
+   "diff": 10,
+   "stem": "Mei predicts, \"Sugar dissolves faster in warm water than in cool water.\" She runs a fair test. Which result would show that her prediction was wrong?",
+   "choices": [
+    "Sugar dissolved in 90 seconds in warm water and 40 seconds in cool water",
+    "Sugar dissolved in 20 seconds in warm water and 60 seconds in cool water",
+    "Sugar dissolved in 25 seconds in warm water and 50 seconds in cool water",
+    "Sugar dissolved in 35 seconds in warm water and 70 seconds in cool water"
+   ],
+   "answer": 0,
+   "rationale": "Her prediction says warm is faster, so it is wrong if the warm water took longer. 90 seconds is longer than 40 seconds.",
+   "notes": [
+    "",
+    "Here warm water was faster (20 s vs 60 s), which fits her prediction.",
+    "Warm water was faster here (25 s vs 50 s), which fits her prediction.",
+    "Warm water was faster here (35 s vs 70 s), which fits her prediction."
+   ],
+   "time": 70,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0089",
+   "skill": "science.method",
+   "diff": 10,
+   "stem": "Omar tests materials to block the sound of an alarm clock. He measures how far away he can walk before he can no longer hear it.\nNo cover: 20 m\nTowel: 8 m\nFoam: 5 m\nCardboard box: 12 m\nWhich material blocked the sound better than the cardboard box, but not as well as foam?",
+   "choices": [
+    "The foam",
+    "No cover",
+    "The towel",
+    "Nothing fits"
+   ],
+   "answer": 2,
+   "rationale": "The shorter the distance at which the sound disappears, the better the blocker. Foam 5 m is best, towel 8 m is next, and the box 12 m is weaker. So the towel fits between.",
+   "notes": [
+    "Foam is the best blocker, not second best.",
+    "With no cover, the sound traveled farthest, so it blocks nothing.",
+    "",
+    "The towel's 8 m is between 5 m and 12 m."
+   ],
+   "time": 85,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  },
+  {
+   "id": "g3-science-a-0090",
+   "skill": "science.method",
+   "diff": 10,
+   "stem": "A student puts a plant in a dark closet and it dies. She writes, \"Plants do not need soil to live.\" What is wrong with her conclusion?",
+   "choices": [
+    "Plants never die when they are kept in a closet",
+    "She never tested soil, only light",
+    "She should have used a much bigger closet",
+    "Soil is always dark, so light does not matter"
+   ],
+   "answer": 1,
+   "rationale": "A conclusion must match what was tested. She did not test soil at all, so her data cannot say whether plants need it.",
+   "notes": [
+    "The plant died, so that is not the problem; the test is.",
+    "",
+    "The size of the closet is not the issue.",
+    "The color of soil is not the issue."
+   ],
+   "time": 70,
+   "tags": [
+    "grade3",
+    "method"
+   ]
+  }
+ ]
+}

@@ -182,3 +182,4 @@ a.card:hover, button.card:hover, .dim-tile:hover, .reward:hover { box-shadow: va
   .topbar { padding: .45rem .75rem; } .qcard { padding: 1.1rem .95rem; } .choice { padding: .65rem .8rem; }
 }
 .code { font-family: ui-monospace, Consolas, monospace; font-size: 1.4rem; letter-spacing: .15em; background: var(--brand-l); color: var(--brand-d); border-radius: 12px; padding: .2rem .8rem; }
+.grade-pick { display: flex; align-items: center; gap: .4rem; margin: 0; font-size: .85rem; } .grade-pick select { width: auto; min-height: 36px; padding: .2rem .5rem; }

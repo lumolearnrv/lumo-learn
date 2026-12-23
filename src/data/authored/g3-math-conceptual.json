@@ -1,0 +1,3701 @@
+{
+ "passages": {},
+ "items": [
+  {
+   "id": "g3-math-conceptual-0001",
+   "skill": "math.place-value",
+   "diff": 1,
+   "stem": "What is the value of the digit 7 in the number 372?",
+   "choices": [
+    "7",
+    "700",
+    "70",
+    "77"
+   ],
+   "answer": 2,
+   "rationale": "The 7 is in the tens place, so it stands for 7 tens, which is 70.",
+   "notes": [
+    "The digit is 7, but its value depends on the place it sits in.",
+    "700 would be the value if the 7 were in the hundreds place.",
+    "",
+    "77 uses the digit twice; only one 7 is in the number."
+   ],
+   "time": 25
+  },
+  {
+   "id": "g3-math-conceptual-0002",
+   "skill": "math.place-value",
+   "diff": 2,
+   "stem": "Which number is exactly 100 more than 458?",
+   "choices": [
+    "468",
+    "459",
+    "558",
+    "448"
+   ],
+   "answer": 2,
+   "rationale": "Adding 100 changes only the hundreds digit, from 4 to 5. So 458 + 100 = 558.",
+   "notes": [
+    "468 is 10 more, not 100 more.",
+    "459 is only 1 more.",
+    "",
+    "448 is 10 less."
+   ],
+   "time": 25
+  },
+  {
+   "id": "g3-math-conceptual-0003",
+   "skill": "math.place-value",
+   "diff": 3,
+   "stem": "Which number has a 5 in the tens place?",
+   "choices": [
+    "532",
+    "325",
+    "253",
+    "523"
+   ],
+   "answer": 2,
+   "rationale": "The tens place is the middle digit of a 3-digit number. Only 253 has 5 in the middle.",
+   "notes": [
+    "In 532 the 5 is in the hundreds place.",
+    "In 325 the 5 is in the ones place.",
+    "",
+    "In 523 the 5 is in the hundreds place; the tens digit is 2."
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-math-conceptual-0004",
+   "skill": "math.place-value",
+   "diff": 4,
+   "stem": "Round 347 to the nearest ten.",
+   "choices": [
+    "340",
+    "300",
+    "350",
+    "400"
+   ],
+   "answer": 2,
+   "rationale": "Look at the ones digit. 7 is 5 or more, so round the tens digit up. 347 is closer to 350 than to 340.",
+   "notes": [
+    "340 is what you get by cutting off the 7 instead of rounding up.",
+    "300 is the nearest hundred, not the nearest ten.",
+    "",
+    "400 is the nearest hundred rounded the wrong way, not the nearest ten."
+   ],
+   "time": 25
+  },
+  {
+   "id": "g3-math-conceptual-0005",
+   "skill": "math.place-value",
+   "diff": 4,
+   "stem": "Round 650 to the nearest hundred.",
+   "choices": [
+    "600",
+    "700",
+    "650",
+    "660"
+   ],
+   "answer": 1,
+   "rationale": "650 is exactly halfway between 600 and 700. The rule is that halfway numbers round up, so the answer is 700.",
+   "notes": [
+    "600 would be correct only if halfway numbers rounded down, but they round up.",
+    "",
+    "650 is the number we started with; rounding must move to a multiple of 100.",
+    "660 is a multiple of 10, not a multiple of 100."
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-math-conceptual-0006",
+   "skill": "math.place-value",
+   "diff": 5,
+   "stem": "A number is made of 4 hundreds, 12 tens, and 3 ones. What is the number?",
+   "choices": [
+    "523",
+    "4123",
+    "415",
+    "433"
+   ],
+   "answer": 0,
+   "rationale": "12 tens is 120. So 400 + 120 + 3 = 523.",
+   "notes": [
+    "",
+    "4123 just writes the digits side by side, but 12 tens is 120 and must be added.",
+    "415 counts the 12 as 12 ones instead of 12 tens.",
+    "433 treats the 12 tens as only 3 tens."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-math-conceptual-0007",
+   "skill": "math.place-value",
+   "diff": 6,
+   "stem": "Which number rounds to 300 when rounded to the nearest hundred?",
+   "choices": [
+    "249",
+    "251",
+    "351",
+    "199"
+   ],
+   "answer": 1,
+   "rationale": "Numbers from 250 to 349 round to 300. Only 251 is in that range.",
+   "notes": [
+    "249 is just under halfway, so it rounds down to 200.",
+    "",
+    "351 is over halfway to 400, so it rounds to 400.",
+    "199 is close to 200, so it rounds to 200."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-math-conceptual-0008",
+   "skill": "math.place-value",
+   "diff": 6,
+   "stem": "Use the digits 4, 0 and 7 once each to make a 3-digit number. Which is the smallest number you can make?",
+   "choices": [
+    "407",
+    "470",
+    "704",
+    "740"
+   ],
+   "answer": 0,
+   "rationale": "A 3-digit number cannot start with 0. Put the smallest nonzero digit (4) first, then 0, then 7. That makes 407.",
+   "notes": [
+    "",
+    "470 has the 7 before the 0; swapping them makes a smaller number.",
+    "704 starts with the biggest digit, so it is bigger than 407.",
+    "740 is the greatest number, not the smallest."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-math-conceptual-0009",
+   "skill": "math.place-value",
+   "diff": 6,
+   "stem": "How many tens are in 560?",
+   "choices": [
+    "5",
+    "6",
+    "560",
+    "56"
+   ],
+   "answer": 3,
+   "rationale": "560 is the same as 56 tens, because 56 × 10 = 560. Another way: cover the ones digit and read the rest.",
+   "notes": [
+    "5 is the number of hundreds, not the total number of tens.",
+    "6 is only the digit in the tens place; the hundreds hold tens too.",
+    "560 is the number of ones.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-math-conceptual-0010",
+   "skill": "math.place-value",
+   "diff": 7,
+   "stem": "I am a 2-digit number. When you round me to the nearest ten, you get 60. My tens digit is twice my ones digit. What number am I?",
+   "choices": [
+    "36",
+    "66",
+    "42",
+    "63"
+   ],
+   "answer": 3,
+   "rationale": "Numbers with tens digit twice the ones digit are 21, 42, 63 and 84. Of these only 63 rounds to 60.",
+   "notes": [
+    "36 has its ones digit twice its tens digit, and it rounds to 40.",
+    "66 does not have a tens digit that is twice its ones digit.",
+    "42 follows the digit rule, but it rounds to 40.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "g3-math-conceptual-0011",
+   "skill": "math.place-value",
+   "diff": 8,
+   "stem": "A number rounds to 450 when rounded to the nearest ten. It rounds to 400 when rounded to the nearest hundred. Which number could it be?",
+   "choices": [
+    "451",
+    "454",
+    "440",
+    "446"
+   ],
+   "answer": 3,
+   "rationale": "Rounding to 400 means it is below 450. Rounding to 450 for tens means it is 445 to 454. Both are true only for 445 to 449, so 446 works.",
+   "notes": [
+    "451 rounds to 450 for tens, but it rounds to 500 for hundreds.",
+    "454 rounds to 450 for tens, but it rounds to 500 for hundreds.",
+    "440 rounds to 440 for tens, not 450.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "g3-math-conceptual-0012",
+   "skill": "math.place-value",
+   "diff": 9,
+   "stem": "What is the greatest whole number that rounds to 700 when rounded to the nearest hundred?",
+   "choices": [
+    "750",
+    "700",
+    "799",
+    "749"
+   ],
+   "answer": 3,
+   "rationale": "Numbers 650 to 749 round to 700. Once you reach 750 the number rounds up to 800. So 749 is the greatest.",
+   "notes": [
+    "750 is halfway to 800 and rounds up to 800.",
+    "700 is in the group, but it is not the greatest.",
+    "799 is much closer to 800 than to 700.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "g3-math-conceptual-0013",
+   "skill": "math.place-value",
+   "diff": 10,
+   "stem": "Jo writes every counting number from 1 to 99 in a row, like 123456789101112... How many digits does Jo write in all?",
+   "choices": [
+    "189",
+    "198",
+    "99",
+    "180"
+   ],
+   "answer": 0,
+   "rationale": "Numbers 1 to 9 use 9 digits. Numbers 10 to 99 are 90 numbers with 2 digits each, which is 180 digits. 9 + 180 = 189.",
+   "notes": [
+    "",
+    "198 counts 99 numbers as if each had 2 digits.",
+    "99 counts numbers, not digits.",
+    "180 forgets the 9 digits from the one-digit numbers."
+   ],
+   "time": 75
+  },
+  {
+   "id": "g3-math-conceptual-0014",
+   "skill": "math.add-sub",
+   "diff": 1,
+   "stem": "Which subtraction fact belongs to the same fact family as 8 + 5 = 13?",
+   "choices": [
+    "13 + 5 = 18",
+    "13 − 5 = 8",
+    "8 + 13 = 21",
+    "5 − 8 = 13"
+   ],
+   "answer": 1,
+   "rationale": "A fact family uses the same three numbers, 5, 8 and 13. The total is 13, so you subtract a part from 13.",
+   "notes": [
+    "13 + 5 adds when the family needs a subtraction.",
+    "",
+    "8 + 13 adds the total to a part.",
+    "5 − 8 starts with a smaller number and does not equal 13."
+   ],
+   "time": 25
+  },
+  {
+   "id": "g3-math-conceptual-0015",
+   "skill": "math.add-sub",
+   "diff": 2,
+   "stem": "Which way helps you find 28 + 7 quickly in your head?",
+   "choices": [
+    "Add 2 to make 30, then add 5 more",
+    "Subtract 7 from 28",
+    "Add 3 to make 31, then add 7",
+    "Add 28 and 70"
+   ],
+   "answer": 0,
+   "rationale": "Making a ten is a friendly strategy. 28 + 2 = 30, and the 5 left over makes 35.",
+   "notes": [
+    "",
+    "Subtracting changes the problem; the problem is to add.",
+    "Adding 3 and then 7 adds 10 in total, which is too much.",
+    "28 + 70 is a different problem."
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-math-conceptual-0016",
+   "skill": "math.add-sub",
+   "diff": 3,
+   "stem": "The sum of two numbers is 150. One of the numbers is 68. Which number sentence finds the other number?",
+   "choices": [
+    "150 + 68 = ?",
+    "150 − 68 = ?",
+    "68 − 150 = ?",
+    "150 − 100 = ?"
+   ],
+   "answer": 1,
+   "rationale": "The total is 150 and one part is 68. To find the missing part, subtract the known part from the total.",
+   "notes": [
+    "Adding makes a number larger than the total.",
+    "",
+    "You cannot take 150 away from 68 and stay with whole numbers.",
+    "This takes away 100 instead of the known part, 68."
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-math-conceptual-0017",
+   "skill": "math.add-sub",
+   "diff": 4,
+   "stem": "Tom says 52 − 27 = 35. Which check shows that he made a mistake?",
+   "choices": [
+    "52 + 27 = 79, and 79 is not 35",
+    "35 − 27 = 8, and 8 is not 52",
+    "27 + 35 = 62, and 62 is not 52",
+    "His answer ends in 5, so it must be right"
+   ],
+   "answer": 2,
+   "rationale": "You can check subtraction with addition. The answer plus the number you took away should give the starting number. 35 + 27 = 62, not 52.",
+   "notes": [
+    "Adding the two numbers from the problem does not check a subtraction.",
+    "This subtracts in a way that does not test the problem.",
+    "",
+    "The ones digit alone cannot prove an answer is right."
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-math-conceptual-0018",
+   "skill": "math.add-sub",
+   "diff": 5,
+   "stem": "Which is the best estimate for how much greater 612 is than 389?",
+   "choices": [
+    "300",
+    "100",
+    "200",
+    "1,000"
+   ],
+   "answer": 2,
+   "rationale": "Round to the nearest hundred: 600 − 400 = 200. The exact answer is 223, which is close to 200.",
+   "notes": [
+    "300 would be a good estimate if the numbers were 700 and 400.",
+    "100 is too small; the numbers are far apart.",
+    "",
+    "1,000 is about the sum, not the difference."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-math-conceptual-0019",
+   "skill": "math.add-sub",
+   "diff": 5,
+   "stem": "What number makes this true?  ? − 138 = 262",
+   "choices": [
+    "124",
+    "390",
+    "400",
+    "410"
+   ],
+   "answer": 2,
+   "rationale": "Subtraction undoes addition. The missing starting number is 262 + 138 = 400.",
+   "notes": [
+    "124 is 262 − 138, which subtracts instead of adding.",
+    "390 adds 262 and 128 by mistake.",
+    "",
+    "410 adds 10 too many when carrying."
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-math-conceptual-0020",
+   "skill": "math.add-sub",
+   "diff": 6,
+   "stem": "I think of a number. I add 47, then subtract 19, and I get 100. What was my number?",
+   "choices": [
+    "128",
+    "34",
+    "72",
+    "166"
+   ],
+   "answer": 2,
+   "rationale": "Work backward. Undo subtracting 19 by adding 19: 100 + 19 = 119. Undo adding 47 by subtracting 47: 119 − 47 = 72.",
+   "notes": [
+    "128 does 100 + 47 − 19, which goes forward from the end.",
+    "34 subtracts both numbers from 100.",
+    "",
+    "166 adds both numbers to 100."
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-math-conceptual-0021",
+   "skill": "math.add-sub",
+   "diff": 7,
+   "stem": "Which subtraction has the same answer as 400 − 167?",
+   "choices": [
+    "401 − 167",
+    "399 − 166",
+    "400 − 166",
+    "399 − 167"
+   ],
+   "answer": 1,
+   "rationale": "If you lower both numbers by 1, the gap between them stays the same. 399 − 166 has the same difference as 400 − 167, which is 233.",
+   "notes": [
+    "401 − 167 is 234; only the first number went up.",
+    "",
+    "400 − 166 is 234; only the second number went down.",
+    "399 − 167 is 232; only the first number went down."
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-math-conceptual-0022",
+   "skill": "math.add-sub",
+   "diff": 7,
+   "stem": "Use the digits 1, 2, 3 and 4 once each to make two 2-digit numbers. What is the greatest sum you can make?",
+   "choices": [
+    "73",
+    "64",
+    "55",
+    "100"
+   ],
+   "answer": 0,
+   "rationale": "Put the two biggest digits in the tens places and the two smallest in the ones places. 41 + 32 = 73, or 40 + 30 + 1 + 2 = 73.",
+   "notes": [
+    "",
+    "64 comes from 43 + 21, which puts a small digit in a tens place.",
+    "55 can be made with 31 + 24, which does not use the biggest tens digits.",
+    "100 is not possible with these four digits."
+   ],
+   "time": 60
+  },
+  {
+   "id": "g3-math-conceptual-0023",
+   "skill": "math.add-sub",
+   "diff": 8,
+   "stem": "Leah finds 1 + 2 + 3 + ... + 20 by pairing numbers from the ends: 1 + 20, 2 + 19, 3 + 18, and so on. What is the total?",
+   "choices": [
+    "200",
+    "210",
+    "420",
+    "190"
+   ],
+   "answer": 1,
+   "rationale": "Every pair adds to 21. There are 20 numbers, so 10 pairs. 10 × 21 = 210.",
+   "notes": [
+    "200 treats each pair as 20 instead of 21.",
+    "",
+    "420 counts 20 pairs instead of 10.",
+    "190 adds 0 to 19 instead of 1 to 20."
+   ],
+   "time": 60
+  },
+  {
+   "id": "g3-math-conceptual-0024",
+   "skill": "math.add-sub",
+   "diff": 9,
+   "stem": "Four counting numbers in a row add up to 202. What is the smallest of the four numbers?",
+   "choices": [
+    "49",
+    "50",
+    "48",
+    "51"
+   ],
+   "answer": 0,
+   "rationale": "The four numbers are 49, 50, 51 and 52. Check: 49 + 50 + 51 + 52 = 202. Dividing 202 by 4 gives about 50, and the numbers sit around 50.5.",
+   "notes": [
+    "",
+    "50, 51, 52, 53 add to 206.",
+    "48, 49, 50, 51 add to 198.",
+    "51, 52, 53, 54 add to 210."
+   ],
+   "time": 70
+  },
+  {
+   "id": "g3-math-conceptual-0025",
+   "skill": "math.add-sub",
+   "diff": 10,
+   "stem": "Add all the whole numbers from 1 to 100. A smart way is to pair 1 + 100, 2 + 99 and so on. What is the total?",
+   "choices": [
+    "5,000",
+    "10,100",
+    "5,500",
+    "5,050"
+   ],
+   "answer": 3,
+   "rationale": "Each pair adds to 101, and there are 50 pairs. 50 × 101 = 5,050.",
+   "notes": [
+    "5,000 uses 50 pairs of 100.",
+    "10,100 uses 100 pairs, but each number is used in only one pair.",
+    "5,500 uses 50 pairs of 110.",
+    ""
+   ],
+   "time": 80
+  },
+  {
+   "id": "g3-math-conceptual-0026",
+   "skill": "math.multiply",
+   "diff": 1,
+   "stem": "There are 4 plates with 3 grapes on each plate. Which number sentence shows the total number of grapes?",
+   "choices": [
+    "4 + 3 = 7",
+    "3 × 3 = 9",
+    "4 + 4 + 4 + 4 = 16",
+    "3 + 3 + 3 + 3 = 12"
+   ],
+   "answer": 3,
+   "rationale": "Four equal groups of 3 can be added as 3 + 3 + 3 + 3, which is 12.",
+   "notes": [
+    "4 + 3 joins two numbers instead of four equal groups.",
+    "3 × 3 has only three groups.",
+    "4 + 4 + 4 + 4 is four groups of 4, not 3.",
+    ""
+   ],
+   "time": 25
+  },
+  {
+   "id": "g3-math-conceptual-0027",
+   "skill": "math.multiply",
+   "diff": 2,
+   "stem": "An array has 3 rows and 6 columns of dots. How many dots are there?",
+   "choices": [
+    "9",
+    "12",
+    "24",
+    "18"
+   ],
+   "answer": 3,
+   "rationale": "3 rows of 6 dots is 3 × 6 = 18.",
+   "notes": [
+    "9 is 3 + 6.",
+    "12 is 3 rows of 4 or 2 rows of 6.",
+    "24 is 4 rows of 6.",
+    ""
+   ],
+   "time": 25
+  },
+  {
+   "id": "g3-math-conceptual-0028",
+   "skill": "math.multiply",
+   "diff": 2,
+   "stem": "Which story matches 5 × 4?",
+   "choices": [
+    "5 apples shared by 4 children",
+    "5 apples and 4 more apples",
+    "5 apples, and 4 are eaten",
+    "5 bags with 4 apples in each bag"
+   ],
+   "answer": 3,
+   "rationale": "5 × 4 means 5 equal groups of 4. Five bags with 4 apples in each makes 5 equal groups of 4.",
+   "notes": [
+    "Sharing 5 among 4 is division.",
+    "5 and 4 more is addition.",
+    "Eating 4 of 5 is subtraction.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-math-conceptual-0029",
+   "skill": "math.multiply",
+   "diff": 3,
+   "stem": "Which is the same as 6 × 7?",
+   "choices": [
+    "7 × 6",
+    "6 + 7",
+    "7 − 6",
+    "6 × 6 + 7"
+   ],
+   "answer": 0,
+   "rationale": "Order does not change a product. 6 rows of 7 and 7 rows of 6 are the same array turned sideways.",
+   "notes": [
+    "",
+    "6 + 7 is 13, but 6 × 7 is 42.",
+    "7 − 6 is 1.",
+    "6 × 6 + 7 is 43, which is one too many."
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-math-conceptual-0030",
+   "skill": "math.multiply",
+   "diff": 4,
+   "stem": "You know 7 × 8 = 56. What is 7 × 9?",
+   "choices": [
+    "57",
+    "63",
+    "65",
+    "72"
+   ],
+   "answer": 1,
+   "rationale": "9 groups of 7 is one more group of 7 than 8 groups of 7. 56 + 7 = 63.",
+   "notes": [
+    "57 adds only 1, but a whole group of 7 must be added.",
+    "",
+    "65 adds 9 instead of 7.",
+    "72 is 8 × 9."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-math-conceptual-0031",
+   "skill": "math.multiply",
+   "diff": 5,
+   "stem": "Which is NOT equal to 4 × 6?",
+   "choices": [
+    "5 × 5",
+    "6 + 6 + 6 + 6",
+    "3 × 8",
+    "2 × 12"
+   ],
+   "answer": 0,
+   "rationale": "4 × 6 = 24. 6 + 6 + 6 + 6 = 24, 3 × 8 = 24 and 2 × 12 = 24. But 5 × 5 = 25.",
+   "notes": [
+    "",
+    "Adding four 6s is 24, so it is equal.",
+    "3 × 8 is 24, so it is equal.",
+    "2 × 12 is 24, so it is equal."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-math-conceptual-0032",
+   "skill": "math.multiply",
+   "diff": 5,
+   "stem": "You know 10 × 6 = 60. How can you use it to find 9 × 6?",
+   "choices": [
+    "Add one 6 to 60",
+    "Take away one 6 from 60",
+    "Take 9 away from 60",
+    "Divide 60 by 6"
+   ],
+   "answer": 1,
+   "rationale": "9 groups of 6 is one group fewer than 10 groups of 6. So 60 − 6 = 54.",
+   "notes": [
+    "Adding another 6 would make 11 groups.",
+    "",
+    "Taking away 9 is not taking away a group.",
+    "60 ÷ 6 gives 10, not the product."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-math-conceptual-0033",
+   "skill": "math.multiply",
+   "diff": 6,
+   "stem": "Ava says 3 × 40 = 12 because 3 × 4 = 12. What should the answer be?",
+   "choices": [
+    "43, because you put 3 and 40 together",
+    "1,200, because there are two zeros in the problem",
+    "120, because 3 × 4 tens is 12 tens",
+    "52, because 12 + 40 = 52"
+   ],
+   "answer": 2,
+   "rationale": "3 × 4 = 12, but the 4 is really 4 tens. So 3 × 40 is 12 tens, which is 120.",
+   "notes": [
+    "Writing the numbers together does not multiply them.",
+    "There is only one zero in 40, so the answer does not get two zeros.",
+    "",
+    "Adding 12 and 40 is not multiplying."
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-math-conceptual-0034",
+   "skill": "math.multiply",
+   "diff": 6,
+   "stem": "Which equation shows how to split 8 × 5 into two easier facts?",
+   "choices": [
+    "8 × 5 = (8 × 2) + 3",
+    "8 × 5 = (8 + 2) × 3",
+    "8 × 5 = (8 × 2) + (8 × 3)",
+    "8 × 5 = (8 × 2) × (8 × 3)"
+   ],
+   "answer": 2,
+   "rationale": "5 groups of 8 can be split into 2 groups and 3 groups of 8. 16 + 24 = 40.",
+   "notes": [
+    "(8 × 2) + 3 forgets to multiply 8 by 3.",
+    "(8 + 2) × 3 is 30.",
+    "",
+    "Multiplying the two parts gives 384, not 40."
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-math-conceptual-0035",
+   "skill": "math.multiply",
+   "diff": 6,
+   "stem": "Some number is multiplied by 5 and the product ends in the digit 5. Which of these could be the number?",
+   "choices": [
+    "4",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "rationale": "A product of 5 and an even number ends in 0. Products with an odd number end in 5. Only 7 is odd.",
+   "notes": [
+    "5 × 4 = 20, which ends in 0.",
+    "5 × 6 = 30, which ends in 0.",
+    "",
+    "5 × 8 = 40, which ends in 0."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-math-conceptual-0036",
+   "skill": "math.multiply",
+   "diff": 7,
+   "stem": "3 times a number is between 40 and 50. The number is odd. What is the number?",
+   "choices": [
+    "14",
+    "16",
+    "15",
+    "13"
+   ],
+   "answer": 2,
+   "rationale": "The numbers 3 × 14 = 42 and 3 × 16 = 48 are in range, but 14 and 16 are even. 3 × 15 = 45 works.",
+   "notes": [
+    "14 is even.",
+    "16 is even.",
+    "",
+    "3 × 13 = 39, which is not between 40 and 50."
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-math-conceptual-0037",
+   "skill": "math.multiply",
+   "diff": 8,
+   "stem": "You know 8 × 7 = 56. Which is the best way to find 16 × 7?",
+   "choices": [
+    "Add 8 to 56",
+    "Double 56",
+    "Add 7 to 56",
+    "Multiply 56 by 16"
+   ],
+   "answer": 1,
+   "rationale": "16 is double 8. So 16 groups of 7 is double 8 groups of 7. Double 56 is 112.",
+   "notes": [
+    "Adding 8 gives only 64.",
+    "",
+    "Adding 7 gives 63, which is just one more group.",
+    "56 × 16 is far too large."
+   ],
+   "time": 50
+  },
+  {
+   "id": "g3-math-conceptual-0038",
+   "skill": "math.multiply",
+   "diff": 8,
+   "stem": "Two different one-digit numbers have a product of 24 and a sum of 11. What are the numbers?",
+   "choices": [
+    "3 and 8",
+    "4 and 6",
+    "2 and 12",
+    "1 and 24"
+   ],
+   "answer": 0,
+   "rationale": "The pairs with product 24 are 1 × 24, 2 × 12, 3 × 8 and 4 × 6. Only 3 + 8 = 11, and both are one-digit.",
+   "notes": [
+    "",
+    "4 + 6 = 10, not 11.",
+    "12 is not a one-digit number.",
+    "24 is not a one-digit number."
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-math-conceptual-0039",
+   "skill": "math.multiply",
+   "diff": 9,
+   "stem": "What is the ones digit of 7 × 7 × 7?",
+   "choices": [
+    "9",
+    "3",
+    "7",
+    "1"
+   ],
+   "answer": 1,
+   "rationale": "7 × 7 = 49. Then 49 × 7 = 343. The ones digit is 3. You only need 9 × 7 = 63 to see the ones digit is 3.",
+   "notes": [
+    "9 is the ones digit of 7 × 7, not of 7 × 7 × 7.",
+    "",
+    "7 is the ones digit of the starting number only.",
+    "1 would need another factor of 7."
+   ],
+   "time": 60
+  },
+  {
+   "id": "g3-math-conceptual-0040",
+   "skill": "math.divide",
+   "diff": 1,
+   "stem": "12 cookies are shared equally among 3 children. How many cookies does each child get?",
+   "choices": [
+    "4",
+    "9",
+    "36",
+    "3"
+   ],
+   "answer": 0,
+   "rationale": "Sharing 12 into 3 equal groups gives 4 in each group, because 3 × 4 = 12.",
+   "notes": [
+    "",
+    "9 is 12 − 3.",
+    "36 multiplies instead of sharing.",
+    "3 is the number of children, not the cookies each gets."
+   ],
+   "time": 25
+  },
+  {
+   "id": "g3-math-conceptual-0041",
+   "skill": "math.divide",
+   "diff": 2,
+   "stem": "There are 20 pencils. Each box holds 5 pencils. Which number sentence tells how many boxes are filled?",
+   "choices": [
+    "20 × 5 = 100",
+    "5 ÷ 20 = 4",
+    "20 − 5 = 15",
+    "20 ÷ 5 = 4"
+   ],
+   "answer": 3,
+   "rationale": "Putting 20 pencils into groups of 5 is division: 20 ÷ 5 = 4 boxes.",
+   "notes": [
+    "Multiplying would give a bigger number than 20.",
+    "5 ÷ 20 does not make sense for filling boxes.",
+    "Subtracting 5 only takes away one box.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-math-conceptual-0042",
+   "skill": "math.divide",
+   "diff": 3,
+   "stem": "Which multiplication fact helps you solve 36 ÷ 4?",
+   "choices": [
+    "4 × 8 = 32",
+    "36 × 4 = 144",
+    "4 + 9 = 13",
+    "4 × 9 = 36"
+   ],
+   "answer": 3,
+   "rationale": "Division asks what number times 4 equals 36. Since 4 × 9 = 36, the answer is 9.",
+   "notes": [
+    "4 × 8 = 32 does not reach 36.",
+    "36 × 4 is not a fact in this family.",
+    "4 + 9 is an addition fact.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-math-conceptual-0043",
+   "skill": "math.divide",
+   "diff": 3,
+   "stem": "Which story matches 24 ÷ 6 = 4?",
+   "choices": [
+    "24 stickers are given to 6 friends, and each gets 6 more",
+    "There are 24 stickers and 6 are lost",
+    "6 friends each have 24 stickers",
+    "24 stickers are shared equally by 6 friends, and each friend gets 4"
+   ],
+   "answer": 3,
+   "rationale": "24 ÷ 6 = 4 means 24 shared into 6 equal groups of 4.",
+   "notes": [
+    "This does not describe an equal share.",
+    "Losing stickers is subtraction.",
+    "6 friends with 24 each is multiplication.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-math-conceptual-0044",
+   "skill": "math.divide",
+   "diff": 4,
+   "stem": "What is 0 ÷ 7?",
+   "choices": [
+    "7",
+    "1",
+    "It cannot be done",
+    "0"
+   ],
+   "answer": 3,
+   "rationale": "If you share 0 things among 7 groups, each group gets 0. Also 7 × 0 = 0.",
+   "notes": [
+    "7 is 7 ÷ 1.",
+    "1 is 7 ÷ 7.",
+    "Dividing 0 by a number is fine; dividing BY 0 is the problem.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-math-conceptual-0045",
+   "skill": "math.divide",
+   "diff": 4,
+   "stem": "If 56 ÷ 7 = 8, which other division fact is also true?",
+   "choices": [
+    "56 ÷ 8 = 7",
+    "56 ÷ 8 = 6",
+    "8 ÷ 56 = 7",
+    "56 ÷ 7 = 7"
+   ],
+   "answer": 0,
+   "rationale": "Division facts come in pairs from the same three numbers. 7 × 8 = 56, so 56 ÷ 8 = 7 as well.",
+   "notes": [
+    "",
+    "8 × 6 is 48, not 56.",
+    "A small number divided by a bigger one does not give 7.",
+    "56 ÷ 7 is 8, not 7."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-math-conceptual-0046",
+   "skill": "math.divide",
+   "diff": 5,
+   "stem": "A teacher has 30 crayons and makes groups of 4. Which tells how many full groups and how many crayons are left over?",
+   "choices": [
+    "7 groups with 4 left over",
+    "7 groups with 2 left over",
+    "8 groups with 2 left over",
+    "6 groups with 6 left over"
+   ],
+   "answer": 1,
+   "rationale": "4 × 7 = 28, and 30 − 28 = 2. The 2 left are fewer than 4, so they cannot make another group.",
+   "notes": [
+    "With 4 left over you could make one more group of 4.",
+    "",
+    "8 groups would need 32 crayons.",
+    "6 left over is more than 4, so another group can be made."
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-math-conceptual-0047",
+   "skill": "math.divide",
+   "diff": 5,
+   "stem": "Why can 17 cookies NOT be shared equally among 4 children with none left over?",
+   "choices": [
+    "17 is not in the 4 times table",
+    "17 is too big a number",
+    "17 is an odd number, and 4 is even",
+    "17 has two digits"
+   ],
+   "answer": 0,
+   "rationale": "Sharing with none left means 17 = 4 × some whole number. The 4 times table goes 4, 8, 12, 16, 20, so 17 is not in it.",
+   "notes": [
+    "",
+    "Big numbers can be shared; 16 or 20 work.",
+    "Oddness alone is not the reason; 15 is odd and can be shared among 3 or 5.",
+    "Many 2-digit numbers, like 20, are in the 4 times table."
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-math-conceptual-0048",
+   "skill": "math.divide",
+   "diff": 6,
+   "stem": "What is the greatest remainder you can have when you divide by 8?",
+   "choices": [
+    "8",
+    "7",
+    "1",
+    "9"
+   ],
+   "answer": 1,
+   "rationale": "A remainder must be smaller than the number you divide by. If it were 8, you could make one more group. So 7 is the greatest.",
+   "notes": [
+    "With 8 left, another group of 8 could be made.",
+    "",
+    "1 is possible but not the greatest.",
+    "9 is bigger than 8, so another group could be made."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-math-conceptual-0049",
+   "skill": "math.divide",
+   "diff": 7,
+   "stem": "Which number of cards can be shared equally among 2 children, or among 3 children, or among 4 children, with none left over?",
+   "choices": [
+    "8",
+    "9",
+    "12",
+    "10"
+   ],
+   "answer": 2,
+   "rationale": "The number must be in the 2, 3 and 4 times tables. 12 = 2 × 6 = 3 × 4 = 4 × 3.",
+   "notes": [
+    "8 cannot be shared equally among 3.",
+    "9 cannot be shared equally among 2 or 4.",
+    "",
+    "10 cannot be shared equally among 3 or 4."
+   ],
+   "time": 50
+  },
+  {
+   "id": "g3-math-conceptual-0050",
+   "skill": "math.divide",
+   "diff": 8,
+   "stem": "Cho divided a number by 6. The quotient was 7 and the remainder was 3. What was the number?",
+   "choices": [
+    "42",
+    "48",
+    "45",
+    "16"
+   ],
+   "answer": 2,
+   "rationale": "Multiply the quotient by the divisor, then add the remainder. 6 × 7 = 42, and 42 + 3 = 45.",
+   "notes": [
+    "42 forgets the remainder.",
+    "48 is 6 × 8.",
+    "",
+    "16 adds 6, 7 and 3."
+   ],
+   "time": 50
+  },
+  {
+   "id": "g3-math-conceptual-0051",
+   "skill": "math.divide",
+   "diff": 9,
+   "stem": "A teacher has between 30 and 40 pencils. When she shares them among 5 children, 3 are left over. When she shares them among 3 children, none are left. How many pencils does she have?",
+   "choices": [
+    "38",
+    "36",
+    "33",
+    "35"
+   ],
+   "answer": 2,
+   "rationale": "Numbers that leave 3 when divided by 5 are 33 and 38. Only 33 can be shared equally by 3.",
+   "notes": [
+    "38 leaves 3 with 5, but 38 ÷ 3 leaves 2.",
+    "36 leaves 1 when shared among 5.",
+    "",
+    "35 leaves 0 when shared among 5."
+   ],
+   "time": 70
+  },
+  {
+   "id": "g3-math-conceptual-0052",
+   "skill": "math.divide",
+   "diff": 10,
+   "stem": "A number between 10 and 30 leaves a remainder of 1 when divided by 3, and a remainder of 2 when divided by 5. What is the number?",
+   "choices": [
+    "17",
+    "12",
+    "22",
+    "27"
+   ],
+   "answer": 2,
+   "rationale": "Numbers that leave 2 with 5 are 12, 17, 22, 27. Check which leave 1 with 3: 22 = 3 × 7 + 1.",
+   "notes": [
+    "17 leaves 2 when divided by 3.",
+    "12 can be shared equally among 3.",
+    "",
+    "27 can be shared equally among 3."
+   ],
+   "time": 80
+  },
+  {
+   "id": "g3-math-conceptual-0053",
+   "skill": "math.factors",
+   "diff": 1,
+   "stem": "Which number is a multiple of 2?",
+   "choices": [
+    "7",
+    "14",
+    "9",
+    "15"
+   ],
+   "answer": 1,
+   "rationale": "Multiples of 2 are the numbers you say counting by 2s. 14 = 2 × 7.",
+   "notes": [
+    "7 is not in the 2 times table.",
+    "",
+    "9 is odd.",
+    "15 is odd."
+   ],
+   "time": 20
+  },
+  {
+   "id": "g3-math-conceptual-0054",
+   "skill": "math.factors",
+   "diff": 3,
+   "stem": "Which number is a factor of 12?",
+   "choices": [
+    "4",
+    "5",
+    "7",
+    "8"
+   ],
+   "answer": 0,
+   "rationale": "A factor divides evenly into 12. 12 ÷ 4 = 3 with nothing left over.",
+   "notes": [
+    "",
+    "12 ÷ 5 leaves a remainder.",
+    "12 ÷ 7 leaves a remainder.",
+    "12 ÷ 8 leaves a remainder of 4."
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-math-conceptual-0055",
+   "skill": "math.factors",
+   "diff": 4,
+   "stem": "Which list shows ALL the factors of 10?",
+   "choices": [
+    "2, 5, 10",
+    "1, 2, 5, 10",
+    "1, 5, 10",
+    "1, 2, 5, 10, 20"
+   ],
+   "answer": 1,
+   "rationale": "The pairs that multiply to 10 are 1 × 10 and 2 × 5. So the factors are 1, 2, 5 and 10.",
+   "notes": [
+    "This list leaves out 1.",
+    "",
+    "This list leaves out 2.",
+    "20 is a multiple of 10, not a factor."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-math-conceptual-0056",
+   "skill": "math.factors",
+   "diff": 5,
+   "stem": "Which number is a multiple of both 2 and 3?",
+   "choices": [
+    "18",
+    "9",
+    "10",
+    "14"
+   ],
+   "answer": 0,
+   "rationale": "A multiple of 2 and 3 must be in both tables. 18 = 2 × 9 = 3 × 6.",
+   "notes": [
+    "",
+    "9 is not a multiple of 2.",
+    "10 is not a multiple of 3.",
+    "14 is not a multiple of 3."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-math-conceptual-0057",
+   "skill": "math.factors",
+   "diff": 5,
+   "stem": "Which statement is true?",
+   "choices": [
+    "24 is not a multiple of 6 because 24 is bigger than 6",
+    "6 is a multiple of 24 because they both are even",
+    "24 is a factor of 6 because 24 is bigger",
+    "24 is a multiple of 6 because 6 × 4 = 24"
+   ],
+   "answer": 3,
+   "rationale": "A multiple of 6 is what you get by multiplying 6 by a whole number. 6 × 4 = 24, so 24 is a multiple of 6.",
+   "notes": [
+    "Multiples are bigger than the number you start with.",
+    "Being even does not make one number a multiple of the other.",
+    "A factor is never bigger than the number it divides, unless they are equal.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-math-conceptual-0058",
+   "skill": "math.factors",
+   "diff": 6,
+   "stem": "Which number is a factor of every even number?",
+   "choices": [
+    "4",
+    "6",
+    "10",
+    "2"
+   ],
+   "answer": 3,
+   "rationale": "An even number is one that can be split into groups of 2 with none left. So 2 is a factor of all of them.",
+   "notes": [
+    "4 is not a factor of 6.",
+    "6 is not a factor of 8.",
+    "10 is not a factor of 12.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-math-conceptual-0059",
+   "skill": "math.factors",
+   "diff": 6,
+   "stem": "What is the smallest number that is a multiple of both 3 and 4?",
+   "choices": [
+    "7",
+    "24",
+    "1",
+    "12"
+   ],
+   "answer": 3,
+   "rationale": "List multiples: 3, 6, 9, 12 and 4, 8, 12. The first number in both lists is 12.",
+   "notes": [
+    "7 is 3 + 4, which is not a multiple of either.",
+    "24 is a multiple of both, but not the smallest.",
+    "1 is a factor, not a multiple.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-math-conceptual-0060",
+   "skill": "math.factors",
+   "diff": 7,
+   "stem": "Which number has exactly two factors, 1 and itself?",
+   "choices": [
+    "9",
+    "15",
+    "1",
+    "11"
+   ],
+   "answer": 3,
+   "rationale": "11 can only be made as 1 × 11. 9 = 3 × 3, 15 = 3 × 5, and 1 has just one factor.",
+   "notes": [
+    "9 also has the factor 3.",
+    "15 also has the factors 3 and 5.",
+    "1 has only one factor, itself.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-math-conceptual-0061",
+   "skill": "math.factors",
+   "diff": 7,
+   "stem": "Which of these numbers has the most factors?",
+   "choices": [
+    "12",
+    "13",
+    "15",
+    "16"
+   ],
+   "answer": 0,
+   "rationale": "12 has 1, 2, 3, 4, 6, 12 (six factors). 16 has 5, 15 has 4, and 13 has 2.",
+   "notes": [
+    "",
+    "13 has only 1 and 13.",
+    "15 has 1, 3, 5, 15.",
+    "16 has 1, 2, 4, 8, 16, which is one fewer than 12."
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-math-conceptual-0062",
+   "skill": "math.factors",
+   "diff": 7,
+   "stem": "A teacher has 18 chairs. She makes equal rows. How many different numbers of rows can she make (1 row of 18 counts)?",
+   "choices": [
+    "3",
+    "6",
+    "9",
+    "18"
+   ],
+   "answer": 1,
+   "rationale": "The number of rows must be a factor of 18: 1, 2, 3, 6, 9, 18. That is 6 choices.",
+   "notes": [
+    "3 counts only some of the factors.",
+    "",
+    "9 is one possible number of rows, not the count of choices.",
+    "18 is one possible row count, not the number of choices."
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-math-conceptual-0063",
+   "skill": "math.factors",
+   "diff": 8,
+   "stem": "A number between 30 and 60 is a multiple of 7. One more than the number is a multiple of 5. What is the number?",
+   "choices": [
+    "49",
+    "42",
+    "35",
+    "56"
+   ],
+   "answer": 0,
+   "rationale": "Multiples of 7 in range: 35, 42, 49, 56. Adding 1 gives 36, 43, 50, 57. Only 50 is a multiple of 5, so the number is 49.",
+   "notes": [
+    "",
+    "42 + 1 = 43, not a multiple of 5.",
+    "35 is a multiple of 5 itself, but 36 is not.",
+    "56 + 1 = 57, not a multiple of 5."
+   ],
+   "time": 70
+  },
+  {
+   "id": "g3-math-conceptual-0064",
+   "skill": "math.factors",
+   "diff": 9,
+   "stem": "What is the smallest number that can be divided evenly by 1, 2, 3, 4, 5 and 6?",
+   "choices": [
+    "30",
+    "60",
+    "120",
+    "720"
+   ],
+   "answer": 1,
+   "rationale": "The number must be a multiple of 4, 5 and 3. 60 works: 60 ÷ 4 = 15, 60 ÷ 5 = 12, 60 ÷ 6 = 10.",
+   "notes": [
+    "30 cannot be divided evenly by 4.",
+    "",
+    "120 works, but it is not the smallest.",
+    "720 works, but it is much larger than needed."
+   ],
+   "time": 75
+  },
+  {
+   "id": "g3-math-conceptual-0065",
+   "skill": "math.factors",
+   "diff": 10,
+   "stem": "What is the smallest number that has exactly 6 factors?",
+   "choices": [
+    "16",
+    "18",
+    "12",
+    "20"
+   ],
+   "answer": 2,
+   "rationale": "12 has 1, 2, 3, 4, 6, 12. No smaller number has 6 factors. 18 and 20 also have 6, but they are bigger.",
+   "notes": [
+    "16 has only 5 factors.",
+    "18 has 6 factors but is not the smallest.",
+    "",
+    "20 has 6 factors but is not the smallest."
+   ],
+   "time": 85
+  },
+  {
+   "id": "g3-math-conceptual-0066",
+   "skill": "math.fraction-equiv",
+   "diff": 1,
+   "stem": "A pizza is cut into 4 equal slices. Maya eats 1 slice. What fraction of the pizza did she eat?",
+   "choices": [
+    "1/3",
+    "4/1",
+    "1/4",
+    "1/5"
+   ],
+   "answer": 2,
+   "rationale": "The whole is cut into 4 equal parts, and she ate 1 of them. That is 1/4.",
+   "notes": [
+    "1/3 would need 3 equal slices.",
+    "4/1 flips the numerator and denominator.",
+    "",
+    "1/5 would need 5 equal slices."
+   ],
+   "time": 25
+  },
+  {
+   "id": "g3-math-conceptual-0067",
+   "skill": "math.fraction-equiv",
+   "diff": 2,
+   "stem": "A rectangle is cut into 8 equal parts. How many parts must be shaded to show 1/2 of the rectangle?",
+   "choices": [
+    "2",
+    "8",
+    "4",
+    "1"
+   ],
+   "answer": 2,
+   "rationale": "Half of 8 equal parts is 4 parts. 4/8 = 1/2.",
+   "notes": [
+    "2 parts is 2/8, or 1/4.",
+    "8 parts is the whole rectangle.",
+    "",
+    "1 part is 1/8."
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-math-conceptual-0068",
+   "skill": "math.fraction-equiv",
+   "diff": 3,
+   "stem": "Which fraction is the greatest?",
+   "choices": [
+    "1/8",
+    "1/6",
+    "1/3",
+    "1/4"
+   ],
+   "answer": 2,
+   "rationale": "All have 1 on top, so compare the sizes of the pieces. The fewer pieces a whole is cut into, the bigger each piece. Thirds are the biggest here.",
+   "notes": [
+    "1/8 is the smallest piece.",
+    "1/6 is smaller than 1/3.",
+    "",
+    "1/4 is smaller than 1/3."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-math-conceptual-0069",
+   "skill": "math.fraction-equiv",
+   "diff": 3,
+   "stem": "Which fraction is equal to one whole?",
+   "choices": [
+    "1/6",
+    "6/6",
+    "6/1",
+    "5/6"
+   ],
+   "answer": 1,
+   "rationale": "When the numerator equals the denominator, all the equal parts are taken, which makes one whole.",
+   "notes": [
+    "1/6 is only one part.",
+    "",
+    "6/1 means 6 wholes.",
+    "5/6 is one part short of a whole."
+   ],
+   "time": 25
+  },
+  {
+   "id": "g3-math-conceptual-0070",
+   "skill": "math.fraction-equiv",
+   "diff": 4,
+   "stem": "A number line from 0 to 1 is cut into 4 equal parts. Where is the point 3/4?",
+   "choices": [
+    "At the 3rd tick mark after 0",
+    "At the 4th tick mark after 0",
+    "At the 1st tick mark after 0",
+    "Exactly halfway between 0 and 1"
+   ],
+   "answer": 0,
+   "rationale": "Each space is 1/4. Count 3 spaces from 0 to reach 3/4.",
+   "notes": [
+    "",
+    "The 4th mark is 4/4, the end at 1.",
+    "The 1st mark is 1/4.",
+    "Halfway is 2/4, which equals 1/2."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-math-conceptual-0071",
+   "skill": "math.fraction-equiv",
+   "diff": 4,
+   "stem": "Which fraction is equal to 1/2?",
+   "choices": [
+    "2/6",
+    "3/6",
+    "2/3",
+    "1/4"
+   ],
+   "answer": 1,
+   "rationale": "Half of 6 is 3, so 3 out of 6 parts is the same as 1/2.",
+   "notes": [
+    "2/6 is the same as 1/3.",
+    "",
+    "2/3 is more than 1/2.",
+    "1/4 is less than 1/2."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-math-conceptual-0072",
+   "skill": "math.fraction-equiv",
+   "diff": 4,
+   "stem": "Which fraction is between 1/2 and 1 on a number line?",
+   "choices": [
+    "3/4",
+    "1/4",
+    "1/3",
+    "2/6"
+   ],
+   "answer": 0,
+   "rationale": "3/4 is more than 2/4 (which is 1/2) and less than 4/4 (which is 1).",
+   "notes": [
+    "",
+    "1/4 is less than 1/2.",
+    "1/3 is less than 1/2.",
+    "2/6 is the same as 1/3, which is less than 1/2."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-math-conceptual-0073",
+   "skill": "math.fraction-equiv",
+   "diff": 5,
+   "stem": "Mia ate 2/4 of a sandwich. Leo ate 1/2 of an identical sandwich. Who ate more?",
+   "choices": [
+    "Mia ate more",
+    "Leo ate more",
+    "It is impossible to tell",
+    "They ate the same amount"
+   ],
+   "answer": 3,
+   "rationale": "2/4 and 1/2 name the same point on a number line. Two fourths is one half.",
+   "notes": [
+    "2 is bigger than 1, but the pieces are different sizes.",
+    "Halves are bigger pieces, but there is only 1 of them.",
+    "The sandwiches are identical and the fractions can be compared, so you can tell.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-math-conceptual-0074",
+   "skill": "math.fraction-equiv",
+   "diff": 5,
+   "stem": "Which statement is true about 3/4 and 3/8?",
+   "choices": [
+    "3/8 is greater because 8 is bigger than 4",
+    "They are equal because both have a 3 on top",
+    "3/8 is greater because it has more equal parts",
+    "3/4 is greater because fourths are bigger pieces than eighths"
+   ],
+   "answer": 3,
+   "rationale": "When the tops (numerators) are the same, the fraction with the smaller bottom number has the bigger pieces. So 3/4 is greater.",
+   "notes": [
+    "A bigger denominator means smaller pieces.",
+    "The same numerator only means the same number of pieces; the pieces differ in size.",
+    "More parts in the whole means each part is smaller.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-math-conceptual-0075",
+   "skill": "math.fraction-equiv",
+   "diff": 6,
+   "stem": "Which list is in order from least to greatest?",
+   "choices": [
+    "1/2, 1/3, 1/4, 1/8",
+    "1/3, 1/2, 1/4, 1/8",
+    "1/8, 1/3, 1/4, 1/2",
+    "1/8, 1/4, 1/3, 1/2"
+   ],
+   "answer": 3,
+   "rationale": "With the same numerator, a bigger denominator means a smaller fraction. So the order is eighths, fourths, thirds, halves.",
+   "notes": [
+    "This is greatest to least.",
+    "This list is mixed up.",
+    "1/3 and 1/4 are swapped; 1/4 is less than 1/3.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-math-conceptual-0076",
+   "skill": "math.fraction-equiv",
+   "diff": 7,
+   "stem": "A number line from 0 to 2 has each whole split into 4 equal parts. A dot is on the 6th tick mark after 0. Which fraction names the dot?",
+   "choices": [
+    "4/6",
+    "6/2",
+    "2/4",
+    "6/4"
+   ],
+   "answer": 3,
+   "rationale": "Each tick mark is 1/4 apart. Six marks from 0 is 6/4, which is 1 and 2/4.",
+   "notes": [
+    "4/6 turns the fraction upside down.",
+    "6/2 would need halves.",
+    "2/4 is the position of the dot inside its whole, not from 0.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "g3-math-conceptual-0077",
+   "skill": "math.fraction-equiv",
+   "diff": 8,
+   "stem": "Which fraction is closest to 1 whole?",
+   "choices": [
+    "7/8",
+    "3/4",
+    "5/6",
+    "2/3"
+   ],
+   "answer": 0,
+   "rationale": "Each is missing some amount to make a whole: 7/8 is missing 1/8, 5/6 is missing 1/6, 3/4 is missing 1/4, and 2/3 is missing 1/3. The smallest missing piece is 1/8.",
+   "notes": [
+    "",
+    "3/4 is missing 1/4.",
+    "5/6 is missing 1/6, which is more than 1/8.",
+    "2/3 is missing 1/3."
+   ],
+   "time": 60
+  },
+  {
+   "id": "g3-math-conceptual-0078",
+   "skill": "math.fraction-equiv",
+   "diff": 8,
+   "stem": "Ana's ribbon is 3/4 of a meter. Ben's ribbon is 5/8 of a meter. Which statement is true?",
+   "choices": [
+    "Ben's ribbon is longer, because 5 is more than 3",
+    "Ana's ribbon is longer, because 3/4 = 6/8 and 6/8 is more than 5/8",
+    "The ribbons are the same length",
+    "Ben's ribbon is longer, because 8 is greater than 4"
+   ],
+   "answer": 1,
+   "rationale": "Rename 3/4 as eighths: 3/4 = 6/8. Then compare 6/8 with 5/8; 6 eighths is more.",
+   "notes": [
+    "The numerators cannot be compared when the denominators differ.",
+    "",
+    "6/8 and 5/8 are not equal.",
+    "Eighths are smaller pieces than fourths, so a bigger bottom number does not mean a longer ribbon."
+   ],
+   "time": 60
+  },
+  {
+   "id": "g3-math-conceptual-0079",
+   "skill": "math.fraction-equiv",
+   "diff": 9,
+   "stem": "I am a fraction equal to 1/2. My denominator is 4 more than my numerator. Which fraction am I?",
+   "choices": [
+    "4/8",
+    "3/6",
+    "2/4",
+    "5/10"
+   ],
+   "answer": 0,
+   "rationale": "Fractions equal to 1/2 have a denominator that is double the numerator. For the denominator to be 4 more, the numerator must be 4. That gives 4/8.",
+   "notes": [
+    "",
+    "3/6 has a denominator 3 more than its numerator.",
+    "2/4 has a denominator 2 more than its numerator.",
+    "5/10 has a denominator 5 more than its numerator."
+   ],
+   "time": 70
+  },
+  {
+   "id": "g3-math-conceptual-0080",
+   "skill": "math.fraction-ops",
+   "diff": 1,
+   "stem": "What is 1/2 of 10?",
+   "choices": [
+    "2",
+    "5",
+    "10",
+    "20"
+   ],
+   "answer": 1,
+   "rationale": "Half of a number is that number split into 2 equal groups. 10 ÷ 2 = 5.",
+   "notes": [
+    "2 is 10 ÷ 5.",
+    "",
+    "10 is the whole amount.",
+    "20 is double 10."
+   ],
+   "time": 20
+  },
+  {
+   "id": "g3-math-conceptual-0081",
+   "skill": "math.fraction-ops",
+   "diff": 2,
+   "stem": "The fraction 3/4 is made of how many pieces that are each 1/4?",
+   "choices": [
+    "4",
+    "1",
+    "3",
+    "7"
+   ],
+   "answer": 2,
+   "rationale": "3/4 means 3 pieces of size 1/4.",
+   "notes": [
+    "4 pieces of 1/4 make a whole, 4/4.",
+    "1 is the numerator of the unit fraction.",
+    "",
+    "7 adds the two numbers in the fraction."
+   ],
+   "time": 25
+  },
+  {
+   "id": "g3-math-conceptual-0082",
+   "skill": "math.fraction-ops",
+   "diff": 3,
+   "stem": "There are 12 cookies. Eli eats 1/4 of them. How many cookies does Eli eat?",
+   "choices": [
+    "4",
+    "8",
+    "3",
+    "48"
+   ],
+   "answer": 2,
+   "rationale": "1/4 of 12 means split 12 into 4 equal groups. 12 ÷ 4 = 3.",
+   "notes": [
+    "4 is 12 ÷ 3, which is 1/3 of 12.",
+    "8 is the number left if 1/3 were eaten.",
+    "",
+    "48 multiplies instead of splitting."
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-math-conceptual-0083",
+   "skill": "math.fraction-ops",
+   "diff": 4,
+   "stem": "There are 12 apples. Sana uses 2/3 of them in a pie. How many apples does she use?",
+   "choices": [
+    "4",
+    "6",
+    "8",
+    "2"
+   ],
+   "answer": 2,
+   "rationale": "1/3 of 12 is 4. Two thirds is 2 × 4 = 8.",
+   "notes": [
+    "4 is only 1/3 of the apples.",
+    "6 is half of the apples.",
+    "",
+    "2 is the numerator, not the answer."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-math-conceptual-0084",
+   "skill": "math.fraction-ops",
+   "diff": 4,
+   "stem": "A pie has 8 equal slices. 3 slices are eaten. What fraction of the pie is left?",
+   "choices": [
+    "3/8",
+    "5/3",
+    "5/8",
+    "8/5"
+   ],
+   "answer": 2,
+   "rationale": "There are 8 − 3 = 5 slices left, out of 8 equal slices. That is 5/8.",
+   "notes": [
+    "3/8 is the fraction eaten.",
+    "5/3 puts the wrong number on the bottom.",
+    "",
+    "8/5 turns the fraction upside down."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-math-conceptual-0085",
+   "skill": "math.fraction-ops",
+   "diff": 5,
+   "stem": "Jo walks 1/4 mile and then walks another 1/4 mile. How far does Jo walk in all?",
+   "choices": [
+    "2/8 mile",
+    "2/4 mile",
+    "1/8 mile",
+    "1/4 mile"
+   ],
+   "answer": 1,
+   "rationale": "Two pieces of size one fourth make 2/4. The size of the pieces (fourths) stays the same when you count how many.",
+   "notes": [
+    "The denominator tells the size of the pieces; it does not add.",
+    "",
+    "1/8 changes the piece size.",
+    "1/4 is only the first walk."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-math-conceptual-0086",
+   "skill": "math.fraction-ops",
+   "diff": 5,
+   "stem": "One fifth of a number is 4. What is the number?",
+   "choices": [
+    "20",
+    "5",
+    "9",
+    "1/20"
+   ],
+   "answer": 0,
+   "rationale": "If 1/5 of a number is 4, then 5 equal parts of 4 make the whole. 5 × 4 = 20.",
+   "notes": [
+    "",
+    "5 is the number of parts, not the whole.",
+    "9 adds 5 and 4.",
+    "1/20 is not a whole number; it divides instead."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-math-conceptual-0087",
+   "skill": "math.fraction-ops",
+   "diff": 6,
+   "stem": "Tess has 12 beads. 1/3 are red and 1/2 are blue. The rest are green. How many beads are green?",
+   "choices": [
+    "4",
+    "2",
+    "6",
+    "3"
+   ],
+   "answer": 1,
+   "rationale": "Red: 12 ÷ 3 = 4. Blue: 12 ÷ 2 = 6. Together 10, so green is 12 − 10 = 2.",
+   "notes": [
+    "4 is the number of red beads.",
+    "",
+    "6 is the number of blue beads.",
+    "3 is 1/4 of 12, not the leftover."
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-math-conceptual-0088",
+   "skill": "math.fraction-ops",
+   "diff": 6,
+   "stem": "What is 3/8 + 2/8?",
+   "choices": [
+    "5/8",
+    "5/16",
+    "6/8",
+    "1/8"
+   ],
+   "answer": 0,
+   "rationale": "When the pieces are the same size (eighths), add the counts and keep the size. 3 + 2 = 5 eighths.",
+   "notes": [
+    "",
+    "Adding the bottoms changes the size of the pieces.",
+    "6/8 multiplies the numerators.",
+    "1/8 subtracts instead of adding."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-math-conceptual-0089",
+   "skill": "math.fraction-ops",
+   "diff": 7,
+   "stem": "A rope is cut into 8 equal pieces. 3 pieces make a swing and 2 pieces make a kite string. What fraction of the rope is NOT used?",
+   "choices": [
+    "5/8",
+    "2/8",
+    "1/8",
+    "3/8"
+   ],
+   "answer": 3,
+   "rationale": "3 + 2 = 5 pieces are used. 8 − 5 = 3 pieces are left, so 3/8.",
+   "notes": [
+    "5/8 is the fraction that is used.",
+    "2/8 is only the kite string.",
+    "1/8 is a single piece.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "g3-math-conceptual-0090",
+   "skill": "math.fraction-ops",
+   "diff": 9,
+   "stem": "Half of a number is the same as one third of 18. What is the number?",
+   "choices": [
+    "9",
+    "3",
+    "36",
+    "12"
+   ],
+   "answer": 3,
+   "rationale": "1/3 of 18 is 6. If half of the number is 6, the number is 12.",
+   "notes": [
+    "9 is half of 18.",
+    "3 is 1/6 of 18.",
+    "36 doubles 18.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "g3-math-conceptual-0091",
+   "skill": "math.fraction-ops",
+   "diff": 9,
+   "stem": "A box has 24 pens. One third are blue. Half of the pens that are NOT blue are red. How many red pens are there?",
+   "choices": [
+    "12",
+    "4",
+    "16",
+    "8"
+   ],
+   "answer": 3,
+   "rationale": "Blue: 24 ÷ 3 = 8. Not blue: 24 − 8 = 16. Half of 16 is 8.",
+   "notes": [
+    "12 is half of all the pens.",
+    "4 is half of the blue pens.",
+    "16 is the number that are not blue.",
+    ""
+   ],
+   "time": 70
+  },
+  {
+   "id": "g3-math-conceptual-0092",
+   "skill": "math.fraction-ops",
+   "diff": 10,
+   "stem": "One third of a number is 2 more than one fourth of the same number. What is the number?",
+   "choices": [
+    "12",
+    "8",
+    "6",
+    "24"
+   ],
+   "answer": 3,
+   "rationale": "Test 24: 1/3 of 24 is 8 and 1/4 of 24 is 6. 8 is 2 more than 6.",
+   "notes": [
+    "For 12: 4 and 3 differ by only 1.",
+    "For 8: one fourth is 2, but one third is not a whole number.",
+    "For 6: 2 and 1.5 do not differ by 2.",
+    ""
+   ],
+   "time": 85
+  },
+  {
+   "id": "g3-math-conceptual-0093",
+   "skill": "math.decimals",
+   "diff": 2,
+   "stem": "Which shows 5 dollars and 20 cents?",
+   "choices": [
+    "$5.20",
+    "$520",
+    "$5.02",
+    "$0.52"
+   ],
+   "answer": 0,
+   "rationale": "Dollars go before the decimal point and cents go after. 20 cents is written .20, so $5.20.",
+   "notes": [
+    "",
+    "$520 would be five hundred twenty dollars.",
+    "$5.02 is 5 dollars and 2 cents.",
+    "$0.52 is 52 cents."
+   ],
+   "time": 25
+  },
+  {
+   "id": "g3-math-conceptual-0094",
+   "skill": "math.decimals",
+   "diff": 2,
+   "stem": "How is 25 cents written with a dollar sign?",
+   "choices": [
+    "$25",
+    "$0.25",
+    "$2.50",
+    "$0.025"
+   ],
+   "answer": 1,
+   "rationale": "There are no whole dollars, so the number before the point is 0. Then the 25 cents go after the point.",
+   "notes": [
+    "$25 is twenty-five dollars.",
+    "",
+    "$2.50 is two dollars and fifty cents.",
+    "$0.025 has three places after the point; money only uses two."
+   ],
+   "time": 25
+  },
+  {
+   "id": "g3-math-conceptual-0095",
+   "skill": "math.decimals",
+   "diff": 3,
+   "stem": "Mia has 4 dimes and 3 pennies. How much money is that?",
+   "choices": [
+    "$0.43",
+    "$0.34",
+    "$4.03",
+    "$0.07"
+   ],
+   "answer": 0,
+   "rationale": "4 dimes is 40 cents and 3 pennies is 3 cents. 40 + 3 = 43 cents.",
+   "notes": [
+    "",
+    "$0.34 swaps the dimes and pennies.",
+    "$4.03 counts the dimes as dollars.",
+    "$0.07 adds 4 and 3 only."
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-math-conceptual-0096",
+   "skill": "math.decimals",
+   "diff": 3,
+   "stem": "How much money is 3 quarters?",
+   "choices": [
+    "$0.30",
+    "$0.75",
+    "$0.25",
+    "$3.00"
+   ],
+   "answer": 1,
+   "rationale": "One quarter is 25 cents. 25 + 25 + 25 = 75 cents.",
+   "notes": [
+    "$0.30 treats a quarter as 10 cents.",
+    "",
+    "$0.25 is one quarter.",
+    "$3.00 counts each quarter as a dollar."
+   ],
+   "time": 25
+  },
+  {
+   "id": "g3-math-conceptual-0097",
+   "skill": "math.decimals",
+   "diff": 4,
+   "stem": "A number line from 0 to 1 is cut into 10 equal parts. Where is 0.3?",
+   "choices": [
+    "At the 3rd tick mark before 1",
+    "Halfway between 0 and 1",
+    "At the 3rd tick mark after 0",
+    "At the 10th tick mark"
+   ],
+   "answer": 2,
+   "rationale": "Each tick mark is 0.1, or one tenth. 0.3 is 3 tenths, so count 3 marks from 0.",
+   "notes": [
+    "That is 0.7, 7 tenths.",
+    "Halfway is 0.5.",
+    "",
+    "The 10th tick mark is 1."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-math-conceptual-0098",
+   "skill": "math.decimals",
+   "diff": 4,
+   "stem": "Which amount of money is the greatest?",
+   "choices": [
+    "$4.05",
+    "$4.15",
+    "$4.50",
+    "$0.55"
+   ],
+   "answer": 2,
+   "rationale": "Compare dollars first: $4.50, $4.05 and $4.15 beat $0.55. Then compare cents: 50 is more than 15 and 5.",
+   "notes": [
+    "$4.05 is only 5 cents more than $4.",
+    "$4.15 has fewer cents than $4.50.",
+    "",
+    "$0.55 is less than one dollar."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-math-conceptual-0099",
+   "skill": "math.decimals",
+   "diff": 5,
+   "stem": "The decimal 0.5 means 5 of what?",
+   "choices": [
+    "5 ones",
+    "5 hundredths",
+    "5 tenths",
+    "5 tens"
+   ],
+   "answer": 2,
+   "rationale": "The first place after the decimal point is the tenths place. 0.5 is 5 tenths, or 5/10.",
+   "notes": [
+    "5 ones would be written as 5.",
+    "5 hundredths would be 0.05.",
+    "",
+    "5 tens would be 50."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-math-conceptual-0100",
+   "skill": "math.decimals",
+   "diff": 5,
+   "stem": "Which decimal is the same as the fraction 7/10?",
+   "choices": [
+    "7.10",
+    "0.07",
+    "0.7",
+    "7.0"
+   ],
+   "answer": 2,
+   "rationale": "Tenths are the first place after the decimal point. 7 tenths is 0.7.",
+   "notes": [
+    "7.10 has 7 whole ones.",
+    "0.07 is 7 hundredths.",
+    "",
+    "7.0 is 7 whole ones."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-math-conceptual-0101",
+   "skill": "math.decimals",
+   "diff": 6,
+   "stem": "Which statement about $3.07 and $3.70 is true?",
+   "choices": [
+    "$3.07 is greater, by 63 cents",
+    "$3.70 is greater, by 63 cents",
+    "$3.70 is greater, by 7 cents",
+    "They are equal because both use the digits 3, 0 and 7"
+   ],
+   "answer": 1,
+   "rationale": "Both have 3 dollars. $3.70 is 70 cents and $3.07 is 7 cents. 70 − 7 = 63 cents.",
+   "notes": [
+    "7 cents is less than 70 cents, so $3.07 is smaller.",
+    "",
+    "The difference is 70 − 7, not 7.",
+    "The same digits in different places make different amounts."
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-math-conceptual-0102",
+   "skill": "math.decimals",
+   "diff": 6,
+   "stem": "Which number is exactly halfway between 0.4 and 0.6 on a number line?",
+   "choices": [
+    "0.5",
+    "0.45",
+    "0.55",
+    "0.2"
+   ],
+   "answer": 0,
+   "rationale": "0.4 is 4 tenths and 0.6 is 6 tenths. The number in the middle is 5 tenths.",
+   "notes": [
+    "",
+    "0.45 is halfway between 0.4 and 0.5.",
+    "0.55 is halfway between 0.5 and 0.6.",
+    "0.2 is the gap between 0.4 and 0.6."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-math-conceptual-0103",
+   "skill": "math.decimals",
+   "diff": 6,
+   "stem": "A number line goes from 2 to 3 and is cut into 10 equal parts. A dot is on the 7th tick mark after 2. Which number names the dot?",
+   "choices": [
+    "2.07",
+    "2.7",
+    "0.7",
+    "3.7"
+   ],
+   "answer": 1,
+   "rationale": "Each part is 1 tenth. 7 tenths past 2 is 2.7.",
+   "notes": [
+    "2.07 would be 7 hundredths.",
+    "",
+    "0.7 forgets the 2 wholes.",
+    "3.7 starts counting from 3."
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-math-conceptual-0104",
+   "skill": "math.decimals",
+   "diff": 6,
+   "stem": "A rabbit starts at 0.4 on a number line marked in tenths. It hops 3 tenths forward, then 2 tenths back. Where does it land?",
+   "choices": [
+    "0.5",
+    "0.9",
+    "0.7",
+    "0.1"
+   ],
+   "answer": 0,
+   "rationale": "0.4 + 0.3 = 0.7, then 0.7 − 0.2 = 0.5.",
+   "notes": [
+    "",
+    "0.9 adds both hops instead of going back on the second one.",
+    "0.7 stops after the forward hop.",
+    "0.1 goes back first and then does not move forward correctly."
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-math-conceptual-0105",
+   "skill": "math.decimals",
+   "diff": 7,
+   "stem": "Ravi has 3 dollars and 2 dimes. He finds 4 nickels. How much money does he have now?",
+   "choices": [
+    "$3.24",
+    "$3.22",
+    "$3.44",
+    "$3.40"
+   ],
+   "answer": 3,
+   "rationale": "2 dimes is 20 cents and 4 nickels is 20 cents. So he has $3 + 40 cents = $3.40.",
+   "notes": [
+    "$3.24 counts the nickels as 4 cents.",
+    "$3.22 counts the nickels as 2 cents.",
+    "$3.44 counts the nickels as 24 cents.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-math-conceptual-0106",
+   "skill": "math.decimals",
+   "diff": 7,
+   "stem": "Which set of coins makes exactly $1.00?",
+   "choices": [
+    "2 quarters, 3 dimes and 1 nickel",
+    "4 dimes, 5 nickels and 1 quarter",
+    "3 quarters and 3 dimes",
+    "3 quarters, 2 dimes and 1 nickel"
+   ],
+   "answer": 3,
+   "rationale": "75 + 20 + 5 = 100 cents, which is $1.00.",
+   "notes": [
+    "50 + 30 + 5 = 85 cents.",
+    "40 + 25 + 25 = 90 cents.",
+    "75 + 30 = 105 cents.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "g3-math-conceptual-0107",
+   "skill": "math.decimals",
+   "diff": 8,
+   "stem": "Which set of 4 coins makes exactly 60 cents?",
+   "choices": [
+    "1 quarter and 3 dimes",
+    "2 quarters, 1 dime and 1 nickel",
+    "1 quarter, 2 dimes and 1 nickel",
+    "2 quarters and 2 nickels"
+   ],
+   "answer": 3,
+   "rationale": "2 quarters is 50 cents and 2 nickels is 10 cents. That is 60 cents with 4 coins.",
+   "notes": [
+    "1 quarter and 3 dimes is 55 cents, with 4 coins.",
+    "50 + 10 + 5 = 65 cents.",
+    "25 + 20 + 5 = 50 cents.",
+    ""
+   ],
+   "time": 70
+  },
+  {
+   "id": "g3-math-conceptual-0108",
+   "skill": "math.decimals",
+   "diff": 8,
+   "stem": "A frog starts at 0 on a number line marked in tenths. It jumps 0.3 each time. Which number will it land on?",
+   "choices": [
+    "1.0",
+    "1.1",
+    "0.8",
+    "1.2"
+   ],
+   "answer": 3,
+   "rationale": "The frog lands on 0.3, 0.6, 0.9, 1.2. It skips over 1.0 and 1.1.",
+   "notes": [
+    "Counting by 0.3 goes 0.9 then 1.2, so it never hits 1.0.",
+    "1.1 is not a multiple of 0.3.",
+    "0.8 is not a multiple of 0.3.",
+    ""
+   ],
+   "time": 65
+  },
+  {
+   "id": "g3-math-conceptual-0109",
+   "skill": "math.measurement",
+   "diff": 3,
+   "stem": "Which unit is best for measuring how much water a bathtub holds?",
+   "choices": [
+    "Liters",
+    "Milliliters",
+    "Grams",
+    "Centimeters"
+   ],
+   "answer": 0,
+   "rationale": "A bathtub holds a large amount of liquid, so use the bigger unit, liters. Grams measure mass and centimeters measure length.",
+   "notes": [
+    "",
+    "Milliliters are tiny; you would need thousands of them.",
+    "Grams measure mass, not how much a container holds.",
+    "Centimeters measure length."
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-math-conceptual-0110",
+   "skill": "math.measurement",
+   "diff": 3,
+   "stem": "On a clock, the minute hand moves from the 7 to the 10. How many minutes pass?",
+   "choices": [
+    "3",
+    "15",
+    "30",
+    "5"
+   ],
+   "answer": 1,
+   "rationale": "Each number on the clock face is 5 minutes. From 7 to 10 is 3 numbers, and 3 × 5 = 15.",
+   "notes": [
+    "3 counts the numbers instead of the minutes.",
+    "",
+    "30 counts 6 numbers.",
+    "5 is only one number jump."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-math-conceptual-0111",
+   "skill": "math.measurement",
+   "diff": 3,
+   "stem": "Which object has a mass of about 1 kilogram?",
+   "choices": [
+    "A liter bottle of water",
+    "A paper clip",
+    "A grape",
+    "An adult elephant"
+   ],
+   "answer": 0,
+   "rationale": "A liter of water has a mass of about 1 kilogram. A paper clip and a grape are only a few grams, and an elephant is thousands of kilograms.",
+   "notes": [
+    "",
+    "A paper clip is about 1 gram.",
+    "A grape is about 5 grams.",
+    "An elephant weighs thousands of kilograms."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-math-conceptual-0112",
+   "skill": "math.measurement",
+   "diff": 4,
+   "stem": "Math class begins at 9:10 and ends at 9:55. How long is the class?",
+   "choices": [
+    "55 minutes",
+    "45 minutes",
+    "65 minutes",
+    "15 minutes"
+   ],
+   "answer": 1,
+   "rationale": "From 9:10 to 9:55 is 55 − 10 = 45 minutes.",
+   "notes": [
+    "55 uses the end time's minutes only.",
+    "",
+    "65 adds the minutes instead of finding the gap.",
+    "15 is the gap from 9:10 to 9:25 only."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-math-conceptual-0113",
+   "skill": "math.measurement",
+   "diff": 4,
+   "stem": "Which amount is the greatest?",
+   "choices": [
+    "500 milliliters",
+    "750 milliliters",
+    "1 liter",
+    "900 milliliters"
+   ],
+   "answer": 2,
+   "rationale": "1 liter is 1,000 milliliters, which is more than 900, 750 or 500.",
+   "notes": [
+    "500 mL is only half a liter.",
+    "750 mL is less than a liter.",
+    "",
+    "900 mL is less than 1,000 mL."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-math-conceptual-0114",
+   "skill": "math.measurement",
+   "diff": 4,
+   "stem": "How many grams are in 2 kilograms?",
+   "choices": [
+    "20",
+    "200",
+    "2,000",
+    "2"
+   ],
+   "answer": 2,
+   "rationale": "1 kilogram is 1,000 grams, so 2 kilograms is 2,000 grams.",
+   "notes": [
+    "20 would be if 1 kg were 10 g.",
+    "200 would be if 1 kg were 100 g.",
+    "",
+    "2 is the number of kilograms."
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-math-conceptual-0115",
+   "skill": "math.measurement",
+   "diff": 5,
+   "stem": "Which is the heaviest?",
+   "choices": [
+    "2 kilograms",
+    "1,500 grams",
+    "2,500 grams",
+    "900 grams"
+   ],
+   "answer": 2,
+   "rationale": "Change everything to grams: 2 kg is 2,000 g. 2,500 is greater than 2,000, 1,500 and 900.",
+   "notes": [
+    "2 kg is 2,000 g, which is less than 2,500 g.",
+    "1,500 g is less than 2,500 g.",
+    "",
+    "900 g is less than a kilogram."
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-math-conceptual-0116",
+   "skill": "math.measurement",
+   "diff": 6,
+   "stem": "A movie starts at 2:40 p.m. and lasts 85 minutes. When does it end?",
+   "choices": [
+    "3:65 p.m.",
+    "4:25 p.m.",
+    "4:05 p.m.",
+    "3:55 p.m."
+   ],
+   "answer": 2,
+   "rationale": "85 minutes is 1 hour 25 minutes. 2:40 + 1 hour is 3:40, and 25 more minutes is 4:05.",
+   "notes": [
+    "3:65 is not a real clock time; 65 minutes is 1 hour 5 minutes.",
+    "4:25 adds an extra 20 minutes.",
+    "",
+    "3:55 adds only 75 minutes."
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-math-conceptual-0117",
+   "skill": "math.measurement",
+   "diff": 6,
+   "stem": "A 2 liter jug fills cups that each hold 250 milliliters. How many cups can be filled?",
+   "choices": [
+    "4",
+    "8",
+    "10",
+    "80"
+   ],
+   "answer": 1,
+   "rationale": "2 liters is 2,000 milliliters. Four cups hold 1 liter, so 2 liters fill 8 cups.",
+   "notes": [
+    "4 cups is only 1 liter.",
+    "",
+    "10 cups would need 2,500 mL.",
+    "80 is far too many."
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-math-conceptual-0118",
+   "skill": "math.measurement",
+   "diff": 6,
+   "stem": "What time is 25 minutes before 1:10?",
+   "choices": [
+    "12:45",
+    "12:35",
+    "1:35",
+    "12:55"
+   ],
+   "answer": 0,
+   "rationale": "Go back 10 minutes to 1:00, then 15 more minutes to 12:45.",
+   "notes": [
+    "",
+    "12:35 goes back 35 minutes.",
+    "1:35 goes forward instead of back.",
+    "12:55 goes back only 15 minutes."
+   ],
+   "time": 50
+  },
+  {
+   "id": "g3-math-conceptual-0119",
+   "skill": "math.measurement",
+   "diff": 7,
+   "stem": "Eli starts homework at 4:20 p.m. and finishes at 5:05 p.m. He took a 10-minute break. How long did he actually work?",
+   "choices": [
+    "45 minutes",
+    "35 minutes",
+    "55 minutes",
+    "25 minutes"
+   ],
+   "answer": 1,
+   "rationale": "From 4:20 to 5:05 is 45 minutes. Take away the 10-minute break: 45 − 10 = 35.",
+   "notes": [
+    "45 minutes forgets the break.",
+    "",
+    "55 minutes adds the break.",
+    "25 minutes takes away the break twice."
+   ],
+   "time": 60
+  },
+  {
+   "id": "g3-math-conceptual-0120",
+   "skill": "math.measurement",
+   "diff": 7,
+   "stem": "A train leaves at 10:50 a.m. and arrives at 1:20 p.m. How long is the trip?",
+   "choices": [
+    "2 hours 30 minutes",
+    "3 hours 30 minutes",
+    "2 hours 10 minutes",
+    "3 hours"
+   ],
+   "answer": 0,
+   "rationale": "10:50 to 11:00 is 10 minutes. 11:00 to 1:00 is 2 hours. Then 20 more minutes. Total: 2 hours 30 minutes.",
+   "notes": [
+    "",
+    "3 hours 30 minutes counts one hour too many.",
+    "2 hours 10 minutes leaves out the last 20 minutes.",
+    "3 hours treats the times as 10 to 1 with no minutes."
+   ],
+   "time": 65
+  },
+  {
+   "id": "g3-math-conceptual-0121",
+   "skill": "math.measurement",
+   "diff": 7,
+   "stem": "A recipe needs 1,250 mL of milk. Jo has a 1 L carton and a 500 mL carton. After making the recipe, how much milk is left?",
+   "choices": [
+    "750 mL",
+    "2,750 mL",
+    "150 mL",
+    "250 mL"
+   ],
+   "answer": 3,
+   "rationale": "1 L + 500 mL = 1,500 mL. 1,500 − 1,250 = 250 mL.",
+   "notes": [
+    "750 mL is 2,000 − 1,250; it counts 2 liters.",
+    "2,750 mL adds the recipe to the milk.",
+    "150 mL makes a regrouping error.",
+    ""
+   ],
+   "time": 65
+  },
+  {
+   "id": "g3-math-conceptual-0122",
+   "skill": "math.measurement",
+   "diff": 8,
+   "stem": "School starts at 8:25 a.m. and ends at 3:10 p.m. How long is the school day?",
+   "choices": [
+    "7 hours 15 minutes",
+    "5 hours 45 minutes",
+    "6 hours 15 minutes",
+    "6 hours 45 minutes"
+   ],
+   "answer": 3,
+   "rationale": "8:25 a.m. to 3:25 p.m. is 7 hours. The end is 15 minutes earlier, so 6 hours 45 minutes.",
+   "notes": [
+    "7 hours 15 minutes adds the 15 minutes instead of taking it away.",
+    "5 hours 45 minutes is an hour too short.",
+    "6 hours 15 minutes mixes up the minutes.",
+    ""
+   ],
+   "time": 70
+  },
+  {
+   "id": "g3-math-conceptual-0123",
+   "skill": "math.measurement",
+   "diff": 10,
+   "stem": "At 6:00 a.m. two buses leave the station together. One bus leaves every 8 minutes and the other every 12 minutes. When is the next time both leave at the same time?",
+   "choices": [
+    "6:20 a.m.",
+    "6:48 a.m.",
+    "6:12 a.m.",
+    "6:24 a.m."
+   ],
+   "answer": 3,
+   "rationale": "List times in minutes: 8, 16, 24 and 12, 24. The first match is 24 minutes after 6:00.",
+   "notes": [
+    "20 is not in the 8 times table.",
+    "48 is a match, but 24 comes first.",
+    "12 is not in the 8 times table.",
+    ""
+   ],
+   "time": 85
+  },
+  {
+   "id": "g3-math-conceptual-0124",
+   "skill": "math.geometry",
+   "diff": 1,
+   "stem": "How many equal sides does a square have?",
+   "choices": [
+    "2",
+    "3",
+    "6",
+    "4"
+   ],
+   "answer": 3,
+   "rationale": "A square has 4 sides, and all of them are the same length.",
+   "notes": [
+    "2 is the number of pairs of sides.",
+    "3 is the number of sides of a triangle.",
+    "6 is the number of sides of a hexagon.",
+    ""
+   ],
+   "time": 20
+  },
+  {
+   "id": "g3-math-conceptual-0125",
+   "skill": "math.geometry",
+   "diff": 2,
+   "stem": "Which shape is a quadrilateral?",
+   "choices": [
+    "A rectangle",
+    "A triangle",
+    "A pentagon",
+    "A circle"
+   ],
+   "answer": 0,
+   "rationale": "A quadrilateral has exactly 4 straight sides. A rectangle has 4 sides.",
+   "notes": [
+    "",
+    "A triangle has 3 sides.",
+    "A pentagon has 5 sides.",
+    "A circle has no straight sides."
+   ],
+   "time": 25
+  },
+  {
+   "id": "g3-math-conceptual-0126",
+   "skill": "math.geometry",
+   "diff": 3,
+   "stem": "A rectangle is covered with 4 rows of 6 square tiles. What is its area?",
+   "choices": [
+    "10 square units",
+    "24 square units",
+    "20 square units",
+    "12 square units"
+   ],
+   "answer": 1,
+   "rationale": "Area counts the squares that cover the shape. 4 rows of 6 is 4 × 6 = 24.",
+   "notes": [
+    "10 is 4 + 6.",
+    "",
+    "20 is 4 × 5.",
+    "12 is only 2 rows of 6."
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-math-conceptual-0127",
+   "skill": "math.geometry",
+   "diff": 4,
+   "stem": "A rectangle is 5 cm long and 3 cm wide. What is its perimeter?",
+   "choices": [
+    "16 cm",
+    "15 cm",
+    "8 cm",
+    "30 cm"
+   ],
+   "answer": 0,
+   "rationale": "Perimeter is the distance around. Add all four sides: 5 + 3 + 5 + 3 = 16.",
+   "notes": [
+    "",
+    "15 is the area (5 × 3), not the perimeter.",
+    "8 adds only one length and one width.",
+    "30 doubles the area."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-math-conceptual-0128",
+   "skill": "math.geometry",
+   "diff": 5,
+   "stem": "Which statement is true for ALL rectangles?",
+   "choices": [
+    "They have 4 equal sides",
+    "They have 4 right angles",
+    "They have exactly 2 right angles",
+    "They have 5 sides"
+   ],
+   "answer": 1,
+   "rationale": "Every rectangle has 4 sides and 4 square corners (right angles). Its sides need not all be equal.",
+   "notes": [
+    "Only squares have 4 equal sides.",
+    "",
+    "A rectangle has 4 right angles, not 2.",
+    "A rectangle has 4 sides."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-math-conceptual-0129",
+   "skill": "math.geometry",
+   "diff": 5,
+   "stem": "A rectangle has an area of 24 square centimeters and a width of 3 centimeters. How long is it?",
+   "choices": [
+    "21 cm",
+    "72 cm",
+    "8 cm",
+    "12 cm"
+   ],
+   "answer": 2,
+   "rationale": "Area = length × width. 24 ÷ 3 = 8, because 3 × 8 = 24.",
+   "notes": [
+    "21 is 24 − 3.",
+    "72 is 24 × 3.",
+    "",
+    "12 is 24 ÷ 2."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-math-conceptual-0130",
+   "skill": "math.geometry",
+   "diff": 6,
+   "stem": "A rectangle has a perimeter of 20 cm. One side is 6 cm long. How long is the side next to it?",
+   "choices": [
+    "14 cm",
+    "8 cm",
+    "4 cm",
+    "10 cm"
+   ],
+   "answer": 2,
+   "rationale": "Two sides of 6 make 12. 20 − 12 = 8 for the other two sides, so each is 4 cm.",
+   "notes": [
+    "14 is 20 − 6, which forgets there are 4 sides.",
+    "8 is the total for both of the other sides.",
+    "",
+    "10 is half the perimeter."
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-math-conceptual-0131",
+   "skill": "math.geometry",
+   "diff": 6,
+   "stem": "How many lines of symmetry does a rectangle (that is not a square) have?",
+   "choices": [
+    "4",
+    "1",
+    "2",
+    "0"
+   ],
+   "answer": 2,
+   "rationale": "You can fold a rectangle in half the long way or the short way and the halves match. A diagonal fold does not match.",
+   "notes": [
+    "4 lines is for a square.",
+    "There are two folds that work, not just one.",
+    "",
+    "A rectangle does have lines of symmetry."
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-math-conceptual-0132",
+   "skill": "math.geometry",
+   "diff": 6,
+   "stem": "An L-shape is made by joining a 5 by 3 rectangle and a 2 by 2 square. What is the total area of the L-shape?",
+   "choices": [
+    "15 square units",
+    "29 square units",
+    "19 square units",
+    "17 square units"
+   ],
+   "answer": 2,
+   "rationale": "Find each area and add. 5 × 3 = 15 and 2 × 2 = 4. 15 + 4 = 19.",
+   "notes": [
+    "15 forgets the square.",
+    "29 adds the sides instead of multiplying.",
+    "",
+    "17 uses 2 for the area of the square."
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-math-conceptual-0133",
+   "skill": "math.geometry",
+   "diff": 7,
+   "stem": "Rectangle A is 2 units by 6 units. Rectangle B is 3 units by 4 units. Which statement is true?",
+   "choices": [
+    "They have the same area and the same perimeter",
+    "They have the same area, but A has the greater perimeter",
+    "A has the greater area",
+    "B has the greater area and the greater perimeter"
+   ],
+   "answer": 1,
+   "rationale": "Both have area 12. The perimeter of A is 2 + 6 + 2 + 6 = 16, and of B is 3 + 4 + 3 + 4 = 14.",
+   "notes": [
+    "The perimeters are 16 and 14, which are different.",
+    "",
+    "Both areas are 12.",
+    "B has a smaller perimeter."
+   ],
+   "time": 60
+  },
+  {
+   "id": "g3-math-conceptual-0134",
+   "skill": "math.geometry",
+   "diff": 7,
+   "stem": "A square and an equilateral triangle (3 equal sides) both have a perimeter of 24 cm. How long is one side of the square, and how long is one side of the triangle?",
+   "choices": [
+    "Square 6 cm, triangle 8 cm",
+    "Square 8 cm, triangle 6 cm",
+    "Square 6 cm, triangle 6 cm",
+    "Square 4 cm, triangle 6 cm"
+   ],
+   "answer": 0,
+   "rationale": "The square has 4 equal sides, 24 ÷ 4 = 6. The triangle has 3 equal sides, 24 ÷ 3 = 8.",
+   "notes": [
+    "",
+    "This swaps the two shapes.",
+    "Both shapes cannot have the same side length with different numbers of sides.",
+    "4 and 6 do not divide 24 correctly for these shapes."
+   ],
+   "time": 60
+  },
+  {
+   "id": "g3-math-conceptual-0135",
+   "skill": "math.geometry",
+   "diff": 9,
+   "stem": "A rectangle has whole-number sides and an area of 36 square units. What is the greatest perimeter it can have?",
+   "choices": [
+    "40 units",
+    "74 units",
+    "24 units",
+    "36 units"
+   ],
+   "answer": 1,
+   "rationale": "Side pairs: 1 by 36 gives 74, 2 by 18 gives 40, 3 by 12 gives 30, 4 by 9 gives 26, 6 by 6 gives 24. The long, thin rectangle has the greatest perimeter.",
+   "notes": [
+    "40 is the perimeter of 2 by 18.",
+    "",
+    "24 is the least perimeter, the square.",
+    "36 is the area, not the perimeter."
+   ],
+   "time": 80
+  },
+  {
+   "id": "g3-math-conceptual-0136",
+   "skill": "math.geometry",
+   "diff": 10,
+   "stem": "A 4 by 4 grid is made of 16 small squares. How many squares of ALL sizes can you find in the grid (1 by 1, 2 by 2, 3 by 3 and 4 by 4)?",
+   "choices": [
+    "30",
+    "16",
+    "20",
+    "25"
+   ],
+   "answer": 0,
+   "rationale": "There are 16 small squares, 9 squares of size 2 by 2, 4 squares of size 3 by 3 and 1 big square. 16 + 9 + 4 + 1 = 30.",
+   "notes": [
+    "",
+    "16 counts only the small squares.",
+    "20 misses some of the middle-sized squares.",
+    "25 misses the 3 by 3 and 4 by 4 squares or counts 5 by 5."
+   ],
+   "time": 90
+  },
+  {
+   "id": "g3-math-conceptual-0137",
+   "skill": "math.patterns",
+   "diff": 1,
+   "stem": "What number comes next? 2, 4, 6, 8, ?",
+   "choices": [
+    "9",
+    "12",
+    "16",
+    "10"
+   ],
+   "answer": 3,
+   "rationale": "The pattern counts up by 2. 8 + 2 = 10.",
+   "notes": [
+    "9 adds 1.",
+    "12 adds 4.",
+    "16 doubles 8.",
+    ""
+   ],
+   "time": 20
+  },
+  {
+   "id": "g3-math-conceptual-0138",
+   "skill": "math.patterns",
+   "diff": 2,
+   "stem": "Which number is odd?",
+   "choices": [
+    "38",
+    "52",
+    "60",
+    "47"
+   ],
+   "answer": 3,
+   "rationale": "An odd number has 1, 3, 5, 7 or 9 in the ones place. 47 ends in 7.",
+   "notes": [
+    "38 ends in 8, which is even.",
+    "52 ends in 2, which is even.",
+    "60 ends in 0, which is even.",
+    ""
+   ],
+   "time": 20
+  },
+  {
+   "id": "g3-math-conceptual-0139",
+   "skill": "math.patterns",
+   "diff": 3,
+   "stem": "What is the rule for this pattern? 7, 12, 17, 22, 27",
+   "choices": [
+    "Add 7 each time",
+    "Multiply by 2 each time",
+    "Add 10 each time",
+    "Add 5 each time"
+   ],
+   "answer": 3,
+   "rationale": "The numbers go up by 5 each step: 12 − 7 = 5, 17 − 12 = 5.",
+   "notes": [
+    "The first number is 7, but the gap is 5.",
+    "The numbers do not double.",
+    "The gap between numbers is 5, not 10.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-math-conceptual-0140",
+   "skill": "math.patterns",
+   "diff": 4,
+   "stem": "What is the 8th number in this pattern? 4, 8, 12, 16, ...",
+   "choices": [
+    "28",
+    "36",
+    "24",
+    "32"
+   ],
+   "answer": 3,
+   "rationale": "This counts by 4s. The 8th number is 8 × 4 = 32.",
+   "notes": [
+    "28 is the 7th number.",
+    "36 is the 9th number.",
+    "24 is the 6th number.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-math-conceptual-0141",
+   "skill": "math.patterns",
+   "diff": 4,
+   "stem": "What happens when you add two odd numbers?",
+   "choices": [
+    "The sum is always even",
+    "The sum is always odd",
+    "The sum is sometimes odd",
+    "The sum ends in 5"
+   ],
+   "answer": 0,
+   "rationale": "Two odd numbers make pairs with one left over each; the two leftovers pair up. For example, 3 + 5 = 8 and 7 + 9 = 16.",
+   "notes": [
+    "",
+    "3 + 5 = 8 is even.",
+    "It is not sometimes odd; it is always even.",
+    "3 + 5 is 8; the sum does not end in 5."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-math-conceptual-0142",
+   "skill": "math.patterns",
+   "diff": 5,
+   "stem": "Which equation is true?",
+   "choices": [
+    "7 − 3 = 3 − 7",
+    "7 × 3 = 3 × 7",
+    "12 ÷ 3 = 3 ÷ 12",
+    "8 + 0 = 0"
+   ],
+   "answer": 1,
+   "rationale": "You can multiply in either order. Subtraction and division do not work that way.",
+   "notes": [
+    "7 − 3 = 4 but 3 − 7 is below zero.",
+    "",
+    "12 ÷ 3 = 4, but 3 ÷ 12 is a fraction.",
+    "8 + 0 = 8, not 0."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-math-conceptual-0143",
+   "skill": "math.patterns",
+   "diff": 6,
+   "stem": "Maya buys 3 packs of 4 pencils and then gets 5 more pencils as a gift. Which expression shows how many pencils she has?",
+   "choices": [
+    "(3 × 4) + 5",
+    "3 × (4 + 5)",
+    "3 + 4 + 5",
+    "(3 + 4) × 5"
+   ],
+   "answer": 0,
+   "rationale": "There are 3 groups of 4 pencils, which is 3 × 4. Then 5 more are added.",
+   "notes": [
+    "",
+    "3 × (4 + 5) would put 5 extra pencils in every pack.",
+    "3 + 4 + 5 adds instead of using groups.",
+    "(3 + 4) × 5 makes 5 groups of 7."
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-math-conceptual-0144",
+   "skill": "math.patterns",
+   "diff": 6,
+   "stem": "Ana buys 4 packs of 6 pens and then loses 3 pens. Which expression shows how many pens she has?",
+   "choices": [
+    "4 × (6 − 3)",
+    "(4 × 6) − 3",
+    "(4 + 6) − 3",
+    "4 × 6 × 3"
+   ],
+   "answer": 1,
+   "rationale": "4 packs of 6 pens is 4 × 6. Losing 3 means subtract 3 at the end.",
+   "notes": [
+    "4 × (6 − 3) takes 3 pens out of every pack.",
+    "",
+    "(4 + 6) − 3 adds instead of using groups.",
+    "4 × 6 × 3 multiplies by the pens lost."
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-math-conceptual-0145",
+   "skill": "math.patterns",
+   "diff": 6,
+   "stem": "Which number makes this true?  8 × ? = 4 × 10",
+   "choices": [
+    "10",
+    "4",
+    "5",
+    "2"
+   ],
+   "answer": 2,
+   "rationale": "4 × 10 = 40. 8 × 5 = 40. So the missing number is 5.",
+   "notes": [
+    "8 × 10 = 80.",
+    "8 × 4 = 32.",
+    "",
+    "8 × 2 = 16."
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-math-conceptual-0146",
+   "skill": "math.patterns",
+   "diff": 6,
+   "stem": "Starting at 2 and adding 3 each time makes the pattern 2, 5, 8, 11, ... Which number is in the pattern?",
+   "choices": [
+    "25",
+    "27",
+    "26",
+    "28"
+   ],
+   "answer": 2,
+   "rationale": "Every number in the pattern is 2 more than a multiple of 3. 26 = 24 + 2. The others leave remainders of 1, 0 and 1.",
+   "notes": [
+    "25 is 1 more than 24, not 2 more.",
+    "27 is a multiple of 3.",
+    "",
+    "28 is 1 more than 27."
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-math-conceptual-0147",
+   "skill": "math.patterns",
+   "diff": 7,
+   "stem": "A pattern repeats: circle, square, triangle, star, circle, square, triangle, star, and so on. What is the 30th shape?",
+   "choices": [
+    "Circle",
+    "Triangle",
+    "Square",
+    "Star"
+   ],
+   "answer": 2,
+   "rationale": "Every 4 shapes the pattern restarts. 28 is the end of 7 full cycles, so shape 29 is a circle and shape 30 is a square.",
+   "notes": [
+    "The circle is the 29th shape.",
+    "The triangle is the 31st shape.",
+    "",
+    "The star is the 28th shape."
+   ],
+   "time": 60
+  },
+  {
+   "id": "g3-math-conceptual-0148",
+   "skill": "math.patterns",
+   "diff": 8,
+   "stem": "A plant doubles in height each week: 2 cm, 4 cm, 8 cm, 16 cm and so on. How tall is it in week 6?",
+   "choices": [
+    "32 cm",
+    "12 cm",
+    "64 cm",
+    "36 cm"
+   ],
+   "answer": 2,
+   "rationale": "Keep doubling: 2, 4, 8, 16, 32, 64. Week 6 is 64 cm.",
+   "notes": [
+    "32 cm is week 5.",
+    "12 cm adds 2 each week.",
+    "",
+    "36 cm does not follow the doubling pattern."
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-math-conceptual-0149",
+   "skill": "math.patterns",
+   "diff": 9,
+   "stem": "Look at this pattern: 1 = 1, 1 + 3 = 4, 1 + 3 + 5 = 9, 1 + 3 + 5 + 7 = 16. What is 1 + 3 + 5 + 7 + 9 + 11?",
+   "choices": [
+    "30",
+    "36",
+    "25",
+    "66"
+   ],
+   "answer": 1,
+   "rationale": "The sums are 1 × 1, 2 × 2, 3 × 3, 4 × 4. Six odd numbers give 6 × 6 = 36. Check: 1 + 3 + 5 + 7 + 9 + 11 = 36.",
+   "notes": [
+    "30 does not match the pattern of squares: 1, 4, 9, 16, 25, 36.",
+    "",
+    "25 is the sum of five odd numbers.",
+    "66 is the sum of 1 to 11."
+   ],
+   "time": 70
+  },
+  {
+   "id": "g3-math-conceptual-0150",
+   "skill": "math.word-problems",
+   "diff": 2,
+   "stem": "Tia has 8 stickers. She gets 5 more, then gives 3 to a friend. How many stickers does Tia have now?",
+   "choices": [
+    "10",
+    "13",
+    "16",
+    "6"
+   ],
+   "answer": 0,
+   "rationale": "8 + 5 = 13, then 13 − 3 = 10.",
+   "notes": [
+    "",
+    "13 stops before giving 3 away.",
+    "16 adds the 3 instead of subtracting.",
+    "6 takes away the 5 and 3 from 8 wrongly."
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-math-conceptual-0151",
+   "skill": "math.word-problems",
+   "diff": 4,
+   "stem": "A book has 120 pages. Lena reads 25 pages each day for 3 days. How many pages are left?",
+   "choices": [
+    "95",
+    "45",
+    "75",
+    "5"
+   ],
+   "answer": 1,
+   "rationale": "Pages read: 25 × 3 = 75. Pages left: 120 − 75 = 45.",
+   "notes": [
+    "95 only subtracts one day of reading.",
+    "",
+    "75 is the number of pages already read.",
+    "5 is a mistake in subtracting."
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-math-conceptual-0152",
+   "skill": "math.word-problems",
+   "diff": 5,
+   "stem": "A notebook costs $3 and a pen costs $2. Sam buys 4 notebooks and 2 pens and pays with a $20 bill. How much change does he get?",
+   "choices": [
+    "$4",
+    "$16",
+    "$8",
+    "$6"
+   ],
+   "answer": 0,
+   "rationale": "Notebooks cost 4 × 3 = 12 dollars. Pens cost 2 × 2 = 4 dollars. Total 16. Change: 20 − 16 = 4.",
+   "notes": [
+    "",
+    "$16 is the total cost, not the change.",
+    "$8 forgets the pens.",
+    "$6 is a mistake in finding the total."
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-math-conceptual-0153",
+   "skill": "math.word-problems",
+   "diff": 5,
+   "stem": "Adult tickets cost $8 and child tickets cost $5. A family buys 2 adult tickets and 3 child tickets and pays $50. How much change do they get?",
+   "choices": [
+    "$31",
+    "$29",
+    "$21",
+    "$19"
+   ],
+   "answer": 3,
+   "rationale": "Adults: 2 × 8 = 16. Children: 3 × 5 = 15. Total 31. Change: 50 − 31 = 19.",
+   "notes": [
+    "$31 is the total price, not the change.",
+    "$29 uses 21 for the total.",
+    "$21 uses 29 for the total.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-math-conceptual-0154",
+   "skill": "math.word-problems",
+   "diff": 5,
+   "stem": "A rope is 24 meters long. It is cut into pieces that are 4 meters long. Each piece is sold for $3. How much money is the rope worth if all pieces are sold?",
+   "choices": [
+    "$6",
+    "$21",
+    "$72",
+    "$18"
+   ],
+   "answer": 3,
+   "rationale": "24 ÷ 4 = 6 pieces. 6 × 3 = 18 dollars.",
+   "notes": [
+    "6 is the number of pieces, not the dollars.",
+    "21 is 24 − 3.",
+    "72 is 24 × 3, which ignores the cutting.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "g3-math-conceptual-0155",
+   "skill": "math.word-problems",
+   "diff": 6,
+   "stem": "A class has 28 students. 4 are absent. The rest work in groups of 3. How many full groups can be made?",
+   "choices": [
+    "9",
+    "3",
+    "7",
+    "8"
+   ],
+   "answer": 3,
+   "rationale": "28 − 4 = 24 students are there. 24 ÷ 3 = 8 groups.",
+   "notes": [
+    "9 forgets the 4 who are absent.",
+    "3 is the group size.",
+    "7 is a mistake in dividing.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "g3-math-conceptual-0156",
+   "skill": "math.word-problems",
+   "diff": 6,
+   "stem": "A baker packs 36 muffins into boxes of 4. Each box sells for $6. How much money does she get if she sells all the boxes?",
+   "choices": [
+    "$9",
+    "$216",
+    "$40",
+    "$54"
+   ],
+   "answer": 3,
+   "rationale": "36 ÷ 4 = 9 boxes. 9 × 6 = 54 dollars.",
+   "notes": [
+    "9 is the number of boxes, not the dollars.",
+    "216 treats each muffin as $6.",
+    "40 adds 36 and 4.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-math-conceptual-0157",
+   "skill": "math.word-problems",
+   "diff": 6,
+   "stem": "A bus leaves a stop every 15 minutes. The first bus leaves at 8:00 and the last at 9:00. How many buses leave from 8:00 to 9:00, counting both the first and the last?",
+   "choices": [
+    "5",
+    "4",
+    "6",
+    "3"
+   ],
+   "answer": 0,
+   "rationale": "The buses leave at 8:00, 8:15, 8:30, 8:45 and 9:00. That is 5 buses.",
+   "notes": [
+    "",
+    "4 forgets to count one end.",
+    "6 counts one too many.",
+    "3 counts half-hours only."
+   ],
+   "time": 50
+  },
+  {
+   "id": "g3-math-conceptual-0158",
+   "skill": "math.word-problems",
+   "diff": 7,
+   "stem": "Marcus has $3 more than Lily. Together they have $17. How much money does Lily have?",
+   "choices": [
+    "$10",
+    "$7",
+    "$8",
+    "$14"
+   ],
+   "answer": 1,
+   "rationale": "If you take away Marcus's extra $3, they would have $14 and be equal. 14 ÷ 2 = 7 for Lily. Marcus has 10. 7 + 10 = 17.",
+   "notes": [
+    "$10 is Marcus's amount.",
+    "",
+    "$8 splits 17 almost in half.",
+    "$14 is what is left after taking away Marcus's extra $3, before splitting."
+   ],
+   "time": 65
+  },
+  {
+   "id": "g3-math-conceptual-0159",
+   "skill": "math.word-problems",
+   "diff": 7,
+   "stem": "A fence has a post every 2 meters along a straight side that is 20 meters long. There is a post at both ends. How many posts are there?",
+   "choices": [
+    "11",
+    "10",
+    "12",
+    "20"
+   ],
+   "answer": 0,
+   "rationale": "20 ÷ 2 = 10 spaces between posts. There is one more post than spaces, so 11 posts.",
+   "notes": [
+    "",
+    "10 counts the spaces, not the posts.",
+    "12 counts two extra posts.",
+    "20 is the length in meters."
+   ],
+   "time": 65
+  },
+  {
+   "id": "g3-math-conceptual-0160",
+   "skill": "math.word-problems",
+   "diff": 8,
+   "stem": "Sam is 4 years older than Ana. In 3 years, the sum of their ages will be 20. How old is Ana now?",
+   "choices": [
+    "7",
+    "5",
+    "8",
+    "3"
+   ],
+   "answer": 1,
+   "rationale": "Test Ana = 5: Sam is 9. In 3 years they are 8 and 12, and 8 + 12 = 20. This works.",
+   "notes": [
+    "If Ana is 7, Sam is 11 and in 3 years they are 10 and 14, which add to 24.",
+    "",
+    "If Ana is 8 the sum is 26.",
+    "If Ana is 3, the sum in 3 years is 16."
+   ],
+   "time": 75
+  },
+  {
+   "id": "g3-math-conceptual-0161",
+   "skill": "math.word-problems",
+   "diff": 9,
+   "stem": "Mia has twice as many marbles as Noah. Mia gives 6 marbles to Noah, and now they have the same number. How many marbles did Mia have at first?",
+   "choices": [
+    "12",
+    "18",
+    "24",
+    "30"
+   ],
+   "answer": 2,
+   "rationale": "After the gift they are equal, so Noah gained 6 and Mia lost 6, making a gap of 12 originally. That gap equals Noah's amount (Mia has double). So Noah had 12 and Mia 24.",
+   "notes": [
+    "12 is Noah's starting amount.",
+    "18 does not make them equal after 6 are given.",
+    "",
+    "30 does not make them equal after 6 are given."
+   ],
+   "time": 80
+  },
+  {
+   "id": "g3-math-conceptual-0162",
+   "skill": "math.word-problems",
+   "diff": 10,
+   "stem": "A snail is at the bottom of a 10-meter wall. Each day it climbs 3 meters, and each night it slides back 1 meter. On which day does it reach the top?",
+   "choices": [
+    "Day 4",
+    "Day 7",
+    "Day 5",
+    "Day 10"
+   ],
+   "answer": 2,
+   "rationale": "It gains 2 meters each full day and night. After 4 days it is at 8 meters. On day 5 it climbs 3 meters from 8 to 11, so it reaches the top that day, before sliding.",
+   "notes": [
+    "After day 4 it is at 9 meters in the evening, not yet at 10.",
+    "Day 7 counts the climb as only 1 meter a day.",
+    "",
+    "Day 10 ignores the climb of 3 meters."
+   ],
+   "time": 90
+  },
+  {
+   "id": "g3-math-conceptual-0163",
+   "skill": "math.data",
+   "diff": 2,
+   "stem": "A bar graph shows apples 6, bananas 4 and pears 2. How many more apples than pears are there?",
+   "choices": [
+    "2",
+    "6",
+    "4",
+    "8"
+   ],
+   "answer": 2,
+   "rationale": "Apples 6 minus pears 2 is 4.",
+   "notes": [
+    "2 is the number of pears.",
+    "6 is the number of apples.",
+    "",
+    "8 adds apples and pears."
+   ],
+   "time": 25
+  },
+  {
+   "id": "g3-math-conceptual-0164",
+   "skill": "math.data",
+   "diff": 3,
+   "stem": "In a picture graph, each book picture stands for 2 books. The row for Monday has 5 book pictures. How many books does that stand for?",
+   "choices": [
+    "5",
+    "7",
+    "10",
+    "25"
+   ],
+   "answer": 2,
+   "rationale": "Each picture is worth 2, so 5 pictures is 5 × 2 = 10.",
+   "notes": [
+    "5 counts the pictures, not the books.",
+    "7 adds the pictures and the key.",
+    "",
+    "25 multiplies by 5 instead of 2."
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-math-conceptual-0165",
+   "skill": "math.data",
+   "diff": 3,
+   "stem": "Ana is taller than Ben. Ben is taller than Cal. Which statement must be true?",
+   "choices": [
+    "Cal is taller than Ana",
+    "Ana is taller than Cal",
+    "Ben is the tallest",
+    "Ana and Cal are the same height"
+   ],
+   "answer": 1,
+   "rationale": "The order is Ana, then Ben, then Cal. Ana is taller than Ben, who is taller than Cal, so Ana is taller than Cal.",
+   "notes": [
+    "Cal is the shortest.",
+    "",
+    "Ana is taller than Ben, so Ben is not the tallest.",
+    "Ana is above Ben and Cal is below him."
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-math-conceptual-0166",
+   "skill": "math.data",
+   "diff": 4,
+   "stem": "A bar graph has gridlines at 0, 5, 10, 15, 20. The soccer bar reaches the 20 line. The basketball bar reaches the 15 line. How many more children chose soccer?",
+   "choices": [
+    "5",
+    "1",
+    "15",
+    "35"
+   ],
+   "answer": 0,
+   "rationale": "20 − 15 = 5 more children.",
+   "notes": [
+    "",
+    "1 counts the gridlines, not the children.",
+    "15 is the basketball number.",
+    "35 adds both bars."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-math-conceptual-0167",
+   "skill": "math.data",
+   "diff": 5,
+   "stem": "A table shows books read: Monday 3, Tuesday 5, Wednesday 2, Thursday 5. Which statement is true?",
+   "choices": [
+    "Monday had the most books",
+    "The most books were read on two different days",
+    "The total for the week was 14",
+    "Wednesday had more books than Monday"
+   ],
+   "answer": 1,
+   "rationale": "Tuesday and Thursday both have 5, the greatest number. The total is 3 + 5 + 2 + 5 = 15.",
+   "notes": [
+    "Monday had 3, which is not the most.",
+    "",
+    "The total is 15, not 14.",
+    "Wednesday had 2, which is less than Monday's 3."
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-math-conceptual-0168",
+   "skill": "math.data",
+   "diff": 5,
+   "stem": "In a picture graph each star stands for 4 points. The row for Team Blue has 3 stars and a half star. How many points is that?",
+   "choices": [
+    "14",
+    "7",
+    "12",
+    "16"
+   ],
+   "answer": 0,
+   "rationale": "3 stars is 12 points. A half star is half of 4, which is 2. 12 + 2 = 14.",
+   "notes": [
+    "",
+    "7 counts 3 and a half stars as 3.5 and doubles it.",
+    "12 forgets the half star.",
+    "16 counts the half star as a whole star."
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-math-conceptual-0169",
+   "skill": "math.data",
+   "diff": 5,
+   "stem": "Tom, Uma and Vic each have a different pet: a cat, a dog or a fish. Tom has no cat and no fish. Uma has no cat. Who has the cat?",
+   "choices": [
+    "Tom",
+    "Uma",
+    "Tom and Vic",
+    "Vic"
+   ],
+   "answer": 3,
+   "rationale": "Tom has the dog, since he has no cat and no fish. Uma has no cat and no dog, so she has the fish. That leaves Vic with the cat.",
+   "notes": [
+    "Tom has the dog.",
+    "Uma has the fish.",
+    "Each child has only one pet.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-math-conceptual-0170",
+   "skill": "math.data",
+   "diff": 6,
+   "stem": "A line plot shows pencil lengths in inches. The marks are: 1/2 inch has 2 Xs, 3/4 inch has 3 Xs, 1 inch has 1 X. How many pencils are longer than 1/2 inch?",
+   "choices": [
+    "6",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 3,
+   "rationale": "Pencils longer than 1/2 inch are the 3 at 3/4 inch and the 1 at 1 inch: 3 + 1 = 4.",
+   "notes": [
+    "6 counts all the pencils.",
+    "2 counts only the 1/2 inch pencils.",
+    "3 forgets the 1-inch pencil.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-math-conceptual-0171",
+   "skill": "math.data",
+   "diff": 6,
+   "stem": "On a bar graph each square of the scale is worth 2. Maya's bar goes up 7 squares and Noah's bar goes up 5 squares. How many do they have together?",
+   "choices": [
+    "12",
+    "14",
+    "48",
+    "24"
+   ],
+   "answer": 3,
+   "rationale": "Maya has 7 × 2 = 14 and Noah has 5 × 2 = 10. 14 + 10 = 24.",
+   "notes": [
+    "12 forgets the scale and adds 7 + 5.",
+    "14 is just Maya's amount.",
+    "48 doubles the total twice.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-math-conceptual-0172",
+   "skill": "math.data",
+   "diff": 7,
+   "stem": "A class sorts 8 circles. 3 of the circles are red. A different 5 shapes are squares. How many circles are NOT red?",
+   "choices": [
+    "3",
+    "2",
+    "8",
+    "5"
+   ],
+   "answer": 3,
+   "rationale": "There are 8 circles in all, and 3 of them are red. 8 − 3 = 5 are not red. The squares are not circles.",
+   "notes": [
+    "3 is the number that are red.",
+    "2 mixes up the numbers.",
+    "8 counts all the circles.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-math-conceptual-0173",
+   "skill": "math.data",
+   "diff": 7,
+   "stem": "Four runners finish a race. Lia beat Max. Max beat Noa. Pia beat Lia. Who finished third?",
+   "choices": [
+    "Max",
+    "Lia",
+    "Noa",
+    "Pia"
+   ],
+   "answer": 0,
+   "rationale": "The order is Pia, Lia, Max, Noa. Max is third.",
+   "notes": [
+    "",
+    "Lia is second.",
+    "Noa is last.",
+    "Pia is first."
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-math-conceptual-0174",
+   "skill": "math.data",
+   "diff": 8,
+   "stem": "Five children each shake hands with every other child exactly once. How many handshakes are there?",
+   "choices": [
+    "20",
+    "10",
+    "25",
+    "15"
+   ],
+   "answer": 1,
+   "rationale": "Each of 5 children shakes 4 hands, which is 20, but each handshake is counted twice. 20 ÷ 2 = 10.",
+   "notes": [
+    "20 counts each handshake twice.",
+    "",
+    "25 lets children shake their own hand.",
+    "15 is a counting mistake."
+   ],
+   "time": 70
+  },
+  {
+   "id": "g3-math-conceptual-0175",
+   "skill": "math.data",
+   "diff": 9,
+   "stem": "In a class of 20 children, 12 like soccer and 9 like art. 3 like neither. How many like both?",
+   "choices": [
+    "4",
+    "3",
+    "5",
+    "6"
+   ],
+   "answer": 0,
+   "rationale": "17 children like at least one. 12 + 9 = 21, which is 4 too many, so 4 like both.",
+   "notes": [
+    "",
+    "3 is the number who like neither.",
+    "5 does not add up to 17.",
+    "6 does not add up to 17."
+   ],
+   "time": 80
+  },
+  {
+   "id": "g3-math-conceptual-0176",
+   "skill": "math.data",
+   "diff": 10,
+   "stem": "Three boxes are labeled Apples, Oranges and Mixed. Every label is wrong. You take one fruit from the box labeled Mixed and it is an apple. What is really in the box labeled Oranges?",
+   "choices": [
+    "Only apples",
+    "Mixed fruit",
+    "Only oranges",
+    "It cannot be known"
+   ],
+   "answer": 1,
+   "rationale": "The box labeled Mixed is wrong, so it holds only apples. The box labeled Oranges is also wrong, so it is not oranges and not apples (those are taken). It must be mixed fruit.",
+   "notes": [
+    "The Mixed-labeled box holds the apples.",
+    "",
+    "Its label says Oranges, and every label is wrong.",
+    "The labels let you work it out."
+   ],
+   "time": 90
+  }
+ ]
+}

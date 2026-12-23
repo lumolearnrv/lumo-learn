@@ -41,8 +41,8 @@ export function RestoreFromCloud({ onBack }) {
   const { user, st } = useCloud();
   return (
     <>
-      <h2>Bring your family here</h2>
-      <p class="muted">Sign in with the account you used on your other device. Your children, progress and rewards will appear here.</p>
+      <h2>Join your family</h2>
+      <p class="muted">Sign in with your own parent account. If you already have a family saved to it, it opens here. If another parent invited you, sign in (or create an account) and then enter the family code they sent you.</p>
       {!user ? <SignInBox /> : (
         <>
           <p>Signed in as <b>{user.email}</b>. {st.error ? <span class="err">{st.error}</span> : st.nofamily ? 'No family is saved to this account yet.' : 'Looking for your family…'}</p>

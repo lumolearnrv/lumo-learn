@@ -69,6 +69,7 @@ export function addChild({ name, species, buddyName, guardianIds, pin = null, gr
 export const patchChild = (id, patch) => update((s) => ({ ...s, children: s.children.map((c) => (c.id === id ? { ...c, ...patch } : c)) }));
 export const setProgress = (id, progress) => update((s) => ({ ...s, children: s.children.map((c) => (c.id === id ? { ...c, progress } : c)) }));
 export const removeChild = (id) => update((s) => ({ ...s, children: s.children.filter((c) => c.id !== id), redemptions: s.redemptions.filter((r) => r.childId !== id), removedChildren: [...new Set([...(s.removedChildren || []), id])].slice(-50) }));
+export const setChildGrade = (id, grade) => patchChild(id, { grade: Number(grade) === 3 ? 3 : 4 });
 export const setGuardians = (childId, guardianIds) => patchChild(childId, { guardianIds });
 export const patchSettings = (patch) => update((s) => ({ ...s, settings: { ...s.settings, ...patch } }));
 export const saveRewards = (rewards) => update((s) => ({ ...s, rewards }));

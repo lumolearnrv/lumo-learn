@@ -4,7 +4,7 @@ import { useStore, useAuth, useRoute, go, setAuth, Logo, Coin, Btn } from './ui.
 import { Setup, Picker } from './screens-entry.jsx';
 import { Home, Play, BuddyRoom, Shop, ProgressView } from './screens-child.jsx';
 import { Parent } from './screens-parent.jsx';
-import { child as getChild, parent as getParent, flushSave } from '../shared/store.js';
+import { child as getChild, parent as getParent, flushSave, getState } from '../shared/store.js';
 import { loadBank } from '../shared/bank.js';
 import { initCloud } from '../shared/cloud.js';
 import { seedDemo } from './demo.js';
@@ -48,7 +48,7 @@ function ParentShell({ p }) {
 
 function App() {
   const s = useStore(); const auth = useAuth(); const route = useRoute();
-  useEffect(() => { loadBank().catch(() => {}); initCloud().catch(() => {}); const f = () => flushSave(); addEventListener('pagehide', f); addEventListener('visibilitychange', f); return () => { removeEventListener('pagehide', f); removeEventListener('visibilitychange', f); }; }, []);
+  useEffect(() => { [...new Set(getState().children.map((c) => c.grade || 4))].forEach((g) => loadBank(g).catch(() => {})); initCloud().catch(() => {}); const f = () => flushSave(); addEventListener('pagehide', f); addEventListener('visibilitychange', f); return () => { removeEventListener('pagehide', f); removeEventListener('visibilitychange', f); }; }, []);
   useEffect(() => { window.scrollTo(0, 0); }, [route]);
   if (!s.household) return <Setup />;
   if (!auth) return <Picker />;

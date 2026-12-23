@@ -1,0 +1,1895 @@
+{
+ "passages": {},
+ "items": [
+  {
+   "id": "g3-science-d-0001",
+   "skill": "science.ecosystems",
+   "diff": 1,
+   "stem": "Which living thing makes its own food using sunlight?",
+   "choices": [
+    "Rabbit",
+    "Grass",
+    "Owl",
+    "Frog"
+   ],
+   "answer": 1,
+   "rationale": "Plants such as grass are producers. They use sunlight, water, and air to make their own food. Animals must eat other living things.",
+   "notes": [
+    "A rabbit cannot make food; it eats plants.",
+    "",
+    "An owl cannot make food; it hunts other animals.",
+    "A frog cannot make food; it eats insects."
+   ],
+   "time": 20
+  },
+  {
+   "id": "g3-science-d-0002",
+   "skill": "science.ecosystems",
+   "diff": 1,
+   "stem": "A fish lives in a pond. What is the pond to the fish?",
+   "choices": [
+    "A tool",
+    "A season",
+    "A fossil",
+    "Its habitat"
+   ],
+   "answer": 3,
+   "rationale": "A habitat is the place where a living thing finds what it needs, like food, water, and shelter. The pond is the fish's habitat.",
+   "notes": [
+    "A pond is a place, not something a fish uses as a tool.",
+    "A season is a time of year, not a place.",
+    "A fossil is the remains of something that lived long ago.",
+    ""
+   ],
+   "time": 20
+  },
+  {
+   "id": "g3-science-d-0003",
+   "skill": "science.ecosystems",
+   "diff": 1,
+   "stem": "Which animal eats only plants?",
+   "choices": [
+    "A cow",
+    "A lion",
+    "A wolf",
+    "A hawk"
+   ],
+   "answer": 0,
+   "rationale": "A cow eats grass and other plants, so it is a plant-eater. Lions, wolves, and hawks eat other animals.",
+   "notes": [
+    "",
+    "Lions hunt and eat other animals.",
+    "Wolves hunt and eat other animals.",
+    "Hawks catch and eat small animals."
+   ],
+   "time": 20
+  },
+  {
+   "id": "g3-science-d-0004",
+   "skill": "science.ecosystems",
+   "diff": 2,
+   "stem": "Here is a food chain: grass → grasshopper → frog. What does the frog eat?",
+   "choices": [
+    "The grass",
+    "The sunlight",
+    "The grasshopper",
+    "The pond water"
+   ],
+   "answer": 2,
+   "rationale": "In a food chain, an arrow points to the animal that eats. The arrow points from the grasshopper to the frog, so the frog eats the grasshopper.",
+   "notes": [
+    "The grass is eaten by the grasshopper, not the frog.",
+    "Sunlight is used by plants to make food; animals do not eat it.",
+    "",
+    "Water is not part of this food chain."
+   ],
+   "time": 25
+  },
+  {
+   "id": "g3-science-d-0005",
+   "skill": "science.ecosystems",
+   "diff": 2,
+   "stem": "Which animal would most likely live in a hot, dry desert?",
+   "choices": [
+    "A seal",
+    "A penguin",
+    "A lizard",
+    "A moose"
+   ],
+   "answer": 2,
+   "rationale": "Lizards can live with very little water and like warm places. Seals, penguins, and moose live in colder or wetter places.",
+   "notes": [
+    "Seals live in cold ocean water and near ice.",
+    "Penguins live where it is cold.",
+    "",
+    "Moose live in cool forests with lakes."
+   ],
+   "time": 25
+  },
+  {
+   "id": "g3-science-d-0006",
+   "skill": "science.ecosystems",
+   "diff": 2,
+   "stem": "Which list shows things most plants need to grow?",
+   "choices": [
+    "Sunlight, water, and air",
+    "Darkness, sand, and salt",
+    "Plastic, snow, and wind",
+    "Sugar, rocks, and darkness"
+   ],
+   "answer": 0,
+   "rationale": "Most plants need sunlight, water, and air to make food and grow. Plants cannot make food in total darkness.",
+   "notes": [
+    "",
+    "Plants need light, not darkness, and salt can harm them.",
+    "Plants cannot use plastic as food, and snow alone is not enough.",
+    "Plants do not need sugar from outside, and darkness stops them making food."
+   ],
+   "time": 25
+  },
+  {
+   "id": "g3-science-d-0007",
+   "skill": "science.ecosystems",
+   "diff": 3,
+   "stem": "A bird builds a nest in a tree. What does the tree give the bird?",
+   "choices": [
+    "Water from its roots for the bird to drink",
+    "Sunlight for the bird to eat as food",
+    "A way to fly higher and faster",
+    "A safe place for its nest"
+   ],
+   "answer": 3,
+   "rationale": "Animals use their habitat for shelter. A tree gives the bird a place to hide its nest and raise chicks.",
+   "notes": [
+    "Birds cannot drink from tree roots.",
+    "Birds eat food, not sunlight.",
+    "The tree does not help the bird fly.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-science-d-0008",
+   "skill": "science.ecosystems",
+   "diff": 3,
+   "stem": "In a meadow, an owl catches a mouse. Which word best describes the owl?",
+   "choices": [
+    "Prey",
+    "Predator",
+    "Producer",
+    "Seed"
+   ],
+   "answer": 1,
+   "rationale": "A predator hunts and eats other animals. The owl hunts the mouse, so the owl is the predator and the mouse is the prey.",
+   "notes": [
+    "The mouse is the prey, because it is hunted.",
+    "",
+    "A producer makes its own food, like a plant.",
+    "A seed is part of a plant, not an animal."
+   ],
+   "time": 25
+  },
+  {
+   "id": "g3-science-d-0009",
+   "skill": "science.ecosystems",
+   "diff": 3,
+   "stem": "A food chain is: seaweed → small fish → seal. Which one is the producer?",
+   "choices": [
+    "Small fish",
+    "Seal",
+    "The ocean water",
+    "Seaweed"
+   ],
+   "answer": 3,
+   "rationale": "A producer makes its own food. Seaweed is a plant-like living thing that uses sunlight to make food. The fish and the seal must eat.",
+   "notes": [
+    "The small fish eats seaweed, so it is a consumer.",
+    "The seal eats fish, so it is a consumer.",
+    "Water is not a living thing and is not in the food chain.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-science-d-0010",
+   "skill": "science.ecosystems",
+   "diff": 4,
+   "stem": "Many small fish swim together in a large group called a school. How does this help them?",
+   "choices": [
+    "A predator has a hard time picking one fish",
+    "It lets them build a nest together in the sand",
+    "It keeps the water warm enough for the group",
+    "It helps them find sunlight near the top"
+   ],
+   "answer": 0,
+   "rationale": "Group behavior can protect animals. A predator has trouble picking one fish out of a big moving group, so more fish stay safe.",
+   "notes": [
+    "",
+    "Most fish do not build nests together in a school.",
+    "Fish do not warm the water by swimming in groups.",
+    "Fish do not need sunlight to eat, and a school does not find it."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-science-d-0011",
+   "skill": "science.ecosystems",
+   "diff": 4,
+   "stem": "A small pond dries up during a long, hot summer. What will most likely happen to the frogs living in it?",
+   "choices": [
+    "They will live the same way as before the pond dried",
+    "They will turn into fish and move to the ocean",
+    "They must find water elsewhere, and some may not survive",
+    "They will start living on dry rocks only for years"
+   ],
+   "answer": 2,
+   "rationale": "Living things need water. When a habitat changes and water is gone, animals must move to a new habitat or they may die.",
+   "notes": [
+    "Without water the frogs cannot live the same way as before.",
+    "Frogs do not turn into fish when water is lost.",
+    "",
+    "Frogs need to keep their skin wet, so dry rocks are not enough."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-science-d-0012",
+   "skill": "science.ecosystems",
+   "diff": 4,
+   "stem": "Read the table.\n\nAnimal | What it eats\nDeer | Leaves and grass\nHawk | Mice and snakes\nBear | Berries, fish, and insects\n\nWhich animal eats only plants?",
+   "choices": [
+    "Hawk",
+    "Bear",
+    "Deer",
+    "None of them eat plants"
+   ],
+   "answer": 2,
+   "rationale": "A plant-eater eats only plants. Deer eat leaves and grass only. The bear eats plants and animals, and the hawk eats only animals.",
+   "notes": [
+    "A hawk eats mice and snakes, which are animals.",
+    "A bear also eats fish and insects, so it eats animals too.",
+    "",
+    "Deer eat plants, so this cannot be right."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-science-d-0013",
+   "skill": "science.ecosystems",
+   "diff": 5,
+   "stem": "In the food chains below, an arrow means \"is eaten by\". Which food chain is in the correct order?",
+   "choices": [
+    "grass → rabbit → fox",
+    "fox → rabbit → grass",
+    "rabbit → grass → fox",
+    "grass → fox → rabbit"
+   ],
+   "answer": 0,
+   "rationale": "The arrow shows who eats whom. Grass is eaten by the rabbit, and the rabbit is eaten by the fox. The chain starts with the plant.",
+   "notes": [
+    "",
+    "This one has the arrows backward; the fox does not get eaten by the rabbit.",
+    "A rabbit eats grass, so the arrow should go from grass to rabbit.",
+    "A fox does not get eaten by the grass, and the rabbit would not eat the fox."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-science-d-0014",
+   "skill": "science.ecosystems",
+   "diff": 5,
+   "stem": "A fallen log in a forest slowly breaks down and turns into soil. Which living things help break it down?",
+   "choices": [
+    "Eagles and hawks",
+    "Grass and flowers",
+    "Frogs and snakes",
+    "Mushrooms and worms"
+   ],
+   "answer": 3,
+   "rationale": "Decomposers such as mushrooms and worms break down dead plants and animals. This returns nutrients to the soil for new plants.",
+   "notes": [
+    "Eagles and hawks hunt animals; they do not break down logs.",
+    "Grass and flowers need the soil, but do not break down dead wood.",
+    "Frogs and snakes eat live animals; they do not break down logs.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-science-d-0015",
+   "skill": "science.ecosystems",
+   "diff": 5,
+   "stem": "Beavers build a dam across a stream, and a pond forms behind it. Which animal is most likely to benefit from the new pond?",
+   "choices": [
+    "A desert lizard",
+    "A duck",
+    "A mountain goat",
+    "A prairie dog"
+   ],
+   "answer": 1,
+   "rationale": "When a habitat changes, some animals gain and some lose. A pond gives ducks water for swimming and food to eat.",
+   "notes": [
+    "A desert lizard lives in dry places and does not need a pond.",
+    "",
+    "A mountain goat lives on dry rocky slopes.",
+    "A prairie dog lives in dry grassland burrows, which a pond could flood."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-science-d-0016",
+   "skill": "science.ecosystems",
+   "diff": 6,
+   "stem": "A table shows what lived in a field.\n\nYear | Mice | Owls\n1 | 80 | 10\n2 | 40 | 10\n3 | 30 | 4\n\nWhich is the best explanation for fewer owls in Year 3?",
+   "choices": [
+    "The owls ate too much grass in the field",
+    "There were fewer mice for the owls",
+    "There were more mice than the year before",
+    "The owls began making their own food"
+   ],
+   "answer": 1,
+   "rationale": "Predators depend on prey. When the number of mice dropped from 80 to 30, there was less food, so fewer owls could survive.",
+   "notes": [
+    "Owls do not eat grass; they eat animals like mice.",
+    "",
+    "The table shows fewer mice, not more.",
+    "Owls cannot make their own food; only plants can."
+   ],
+   "time": 50
+  },
+  {
+   "id": "g3-science-d-0017",
+   "skill": "science.ecosystems",
+   "diff": 6,
+   "stem": "A cactus has thick stems that store water. Why is this useful in a desert?",
+   "choices": [
+    "Deserts get little rain, so stored water helps it live",
+    "Deserts have a lot of water that must be pushed away",
+    "The stems keep the cactus warm during winter snow",
+    "The thick stems help the cactus swim in water"
+   ],
+   "answer": 0,
+   "rationale": "A trait that helps a living thing survive in its habitat is an adaptation. Stored water lets the cactus survive long dry times.",
+   "notes": [
+    "",
+    "Deserts are dry, not full of water.",
+    "Most deserts do not have deep snow, and the water is for drinking, not warmth.",
+    "A cactus does not swim."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-science-d-0018",
+   "skill": "science.ecosystems",
+   "diff": 6,
+   "stem": "A forest fire burns many trees. What is most likely to happen to the birds that nested in those trees?",
+   "choices": [
+    "Nothing changes for them",
+    "They will build nests on the burned ground at once",
+    "They lose their shelter and must find new homes",
+    "They will become underwater animals"
+   ],
+   "answer": 2,
+   "rationale": "A big change to a habitat can remove shelter and food. Animals often must move to a new place to live.",
+   "notes": [
+    "Their nests were in the trees, so they are affected.",
+    "Bare burned ground gives no safe place for tree nests.",
+    "",
+    "Birds do not change into underwater animals."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-science-d-0019",
+   "skill": "science.ecosystems",
+   "diff": 7,
+   "stem": "A pond food web: algae → tadpoles → fish → heron, and algae → snails → fish. Suppose all the fish disappear. What is the most likely result?",
+   "choices": [
+    "The algae would starve, because they eat the fish",
+    "The tadpoles would have more predators hunting them",
+    "Herons would have less food, and snails might increase",
+    "The snails would eat all the herons"
+   ],
+   "answer": 2,
+   "rationale": "Fish are eaten by herons, so herons lose a food source. Fish also eat snails and tadpoles, so with fewer fish those animals could increase.",
+   "notes": [
+    "Algae are producers and make their own food; they do not eat fish.",
+    "With no fish, tadpoles would have fewer predators, not more.",
+    "",
+    "Snails do not eat herons; the arrows show herons eat fish."
+   ],
+   "time": 60
+  },
+  {
+   "id": "g3-science-d-0020",
+   "skill": "science.ecosystems",
+   "diff": 7,
+   "stem": "A new plant spreads fast in a meadow and covers the ground. It blocks light from the small plants that grew there before. What is most likely to happen to insects that eat the older plants?",
+   "choices": [
+    "They will have less food",
+    "They will have more food",
+    "They will not be affected",
+    "They will become producers"
+   ],
+   "answer": 0,
+   "rationale": "Insects depend on the plants they eat. If those plants get less light and die, the insects lose food and their numbers may fall.",
+   "notes": [
+    "",
+    "The older plants are shrinking, so there is less to eat.",
+    "Insects that eat those plants are affected when the plants decline.",
+    "Insects cannot make their own food, so they cannot become producers."
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-science-d-0021",
+   "skill": "science.ecosystems",
+   "diff": 7,
+   "stem": "Wolves hunt in a pack. Why does hunting in a group help wolves?",
+   "choices": [
+    "Wolves in a group do not need to eat as much food",
+    "Each wolf in a pack hunts in a different habitat",
+    "A pack can make the prey stop moving at once",
+    "They can catch larger animals than one wolf alone"
+   ],
+   "answer": 3,
+   "rationale": "Group behavior can help animals get food. A pack can chase and surround large prey, such as a deer, that one wolf could not catch.",
+   "notes": [
+    "All wolves need food whether they live alone or in a pack.",
+    "A pack hunts in the same area, not in different habitats.",
+    "A pack cannot make animals stop moving; it just works as a team.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-science-d-0022",
+   "skill": "science.ecosystems",
+   "diff": 8,
+   "stem": "In most habitats there are many more plants than plant-eaters, and more plant-eaters than meat-eaters. What is the best reason?",
+   "choices": [
+    "Plants grow faster when animals eat them a lot",
+    "Each animal needs a lot of food from the level below it",
+    "Meat-eaters cannot live near plants or plant-eaters",
+    "Plant-eaters fight each other for space and food"
+   ],
+   "answer": 1,
+   "rationale": "Animals use up most of the energy in the food they eat. So a lot of plants are needed to feed a few plant-eaters, and plant-eaters are needed to feed fewer meat-eaters.",
+   "notes": [
+    "Plants do not need animals to eat them in order to grow.",
+    "",
+    "Meat-eaters often live in the same places as plants.",
+    "Plant-eaters are not usually fighting each other to the death."
+   ],
+   "time": 60
+  },
+  {
+   "id": "g3-science-d-0023",
+   "skill": "science.ecosystems",
+   "diff": 8,
+   "stem": "Fertilizer washes into a lake and algae cover the water's surface. Soon the underwater plants begin to die. What best explains this?",
+   "choices": [
+    "The underwater plants ate all of the algae",
+    "The algae blocked the sunlight they needed",
+    "The algae made the water too cold for them",
+    "The fish ate all the underwater plants at once"
+   ],
+   "answer": 1,
+   "rationale": "Plants need sunlight to make food. A thick layer of algae on top blocks light, so the plants below cannot make food and die.",
+   "notes": [
+    "Plants do not eat algae; they make food from light.",
+    "",
+    "The change that matters here is light, not temperature.",
+    "The story does not say the fish ate the plants; the algae are the change."
+   ],
+   "time": 50
+  },
+  {
+   "id": "g3-science-d-0024",
+   "skill": "science.ecosystems",
+   "diff": 8,
+   "stem": "Hunters remove most of the wolves from a forest. Deer then increase in number. What will most likely happen to young trees and bushes?",
+   "choices": [
+    "More of them will grow because there are more animals",
+    "Nothing will happen to them",
+    "They will turn into deer",
+    "More of them will be eaten, and fewer will grow"
+   ],
+   "answer": 3,
+   "rationale": "Fewer predators means more deer survive. More deer eat more young plants, so fewer young plants may grow up.",
+   "notes": [
+    "More deer means more eating, which lowers plant growth.",
+    "Changes in one part of an ecosystem usually affect other parts.",
+    "Plants cannot change into animals.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "g3-science-d-0025",
+   "skill": "science.ecosystems",
+   "diff": 9,
+   "stem": "An oxpecker bird eats ticks that live on a rhino's skin. Which statement is best supported?",
+   "choices": [
+    "Only the bird gets any help",
+    "Only the rhino gets any help from the bird",
+    "Both animals get something helpful",
+    "Neither animal gets any help from the other"
+   ],
+   "answer": 2,
+   "rationale": "The bird gets food, and the rhino has pests removed. When two kinds of living things help each other, we say they depend on each other.",
+   "notes": [
+    "The rhino also gains, because the ticks are removed.",
+    "The bird also gains; it gets a meal.",
+    "",
+    "The bird is fed and the rhino has fewer ticks, so both are helped."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-science-d-0026",
+   "skill": "science.ecosystems",
+   "diff": 9,
+   "stem": "A table shows rabbits and foxes in a park.\n\nYear | Rabbits | Foxes\n1 | 100 | 10\n2 | 150 | 12\n3 | 90 | 20\n\nWhich is the best explanation for more foxes in Year 3?",
+   "choices": [
+    "The foxes ate grass in Year 2 and grew bigger",
+    "Rabbits turned into foxes between the two years",
+    "Many rabbits in Year 2 meant more food, so more foxes survived",
+    "The foxes found fewer rabbits to eat in Year 2"
+   ],
+   "answer": 2,
+   "rationale": "Many rabbits in Year 2 meant lots of food for foxes. More foxes could survive and raise young, so the fox number rose in Year 3.",
+   "notes": [
+    "Foxes eat animals, not grass.",
+    "Animals do not change into other kinds of animals.",
+    "",
+    "The table shows more rabbits in Year 2, not fewer."
+   ],
+   "time": 60
+  },
+  {
+   "id": "g3-science-d-0027",
+   "skill": "science.ecosystems",
+   "diff": 9,
+   "stem": "Which is the best example of a living thing changing its environment in a way that helps other living things?",
+   "choices": [
+    "Earthworms tunnel through soil so air and water reach roots",
+    "A fox eats a mouse that lives in the field",
+    "A rabbit sleeps in a burrow during the night",
+    "A deer eats leaves from a bush near the road"
+   ],
+   "answer": 0,
+   "rationale": "Earthworm tunnels loosen the soil. This helps air and water move down to roots, so plants grow better.",
+   "notes": [
+    "",
+    "Eating a mouse takes away an animal; it does not help others in the habitat.",
+    "A sleeping rabbit does not change the environment for others.",
+    "Eating leaves can harm the bush, not help it."
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-science-d-0028",
+   "skill": "science.ecosystems",
+   "diff": 10,
+   "stem": "A pond food web: algae → snails → bass, and algae → minnows → bass. A chemical kills most of the snails. Which result is most likely over time?",
+   "choices": [
+    "Algae would decrease because the snails are gone",
+    "Minnows would increase because bass can no longer eat them",
+    "The bass would all disappear right away from the pond",
+    "Algae would increase, and bass would eat more minnows"
+   ],
+   "answer": 3,
+   "rationale": "Snails eat algae, so with fewer snails more algae can grow. Bass lose one food source, so they eat more minnows.",
+   "notes": [
+    "Fewer snails means fewer animals eating algae, so algae go up.",
+    "Bass still eat minnows, so minnows are not safe from them.",
+    "Bass can eat minnows, so they would not all vanish at once.",
+    ""
+   ],
+   "time": 70
+  },
+  {
+   "id": "g3-science-d-0029",
+   "skill": "science.ecosystems",
+   "diff": 10,
+   "stem": "Two small islands are compared.\n\nIsland | Goats | Grass cover | Ground nests of one bird\nA | Yes | 20% | 3\nB | No | 85% | 40\n\nWhich conclusion is best supported by the table?",
+   "choices": [
+    "Goats eat the birds directly",
+    "Goats seem linked to less grass and fewer ground nests",
+    "Birds prefer islands that have goats on them",
+    "Grass cover is not related to how many nests there are"
+   ],
+   "answer": 1,
+   "rationale": "The table shows a pattern: Island A has goats, little grass, and few nests. This suggests that the goats reduce the grass the birds need, though the table alone does not prove it.",
+   "notes": [
+    "Nothing in the table says goats eat birds.",
+    "",
+    "Island B has no goats and has more nests.",
+    "The table shows both low grass and low nests on the same island, so they seem connected."
+   ],
+   "time": 60
+  },
+  {
+   "id": "g3-science-d-0030",
+   "skill": "science.ecosystems",
+   "diff": 10,
+   "stem": "Most food chains have only three to five links. What is the best reason there are not many more?",
+   "choices": [
+    "Animals will not eat animals that have eaten other animals",
+    "Energy gets used up at each step, leaving little for the next",
+    "Each new link needs a much bigger habitat to be built",
+    "Producers die each time a new link is added"
+   ],
+   "answer": 1,
+   "rationale": "Each animal uses most of the energy from its food to move and grow. Only a little is left for the next animal, so a long chain would run out of food.",
+   "notes": [
+    "Animals can and do eat animals that ate other animals.",
+    "",
+    "Habitats are not built link by link.",
+    "Adding an animal to a food chain does not kill the producers."
+   ],
+   "time": 60
+  },
+  {
+   "id": "g3-science-d-0031",
+   "skill": "science.matter",
+   "diff": 1,
+   "stem": "Which of these is a liquid?",
+   "choices": [
+    "A brick",
+    "A pencil",
+    "The air in a balloon",
+    "Milk"
+   ],
+   "answer": 3,
+   "rationale": "A liquid flows and takes the shape of its container. Milk is a liquid. A brick and pencil are solids, and air is a gas.",
+   "notes": [
+    "A brick is a solid that keeps its shape.",
+    "A pencil is a solid that keeps its shape.",
+    "Air in a balloon is a gas, not a liquid.",
+    ""
+   ],
+   "time": 20
+  },
+  {
+   "id": "g3-science-d-0032",
+   "skill": "science.matter",
+   "diff": 1,
+   "stem": "An ice cube is left on a plate in a warm room. What happens to it?",
+   "choices": [
+    "It melts into liquid water",
+    "It turns into a rock",
+    "It gets bigger and harder",
+    "It turns into a gas right away"
+   ],
+   "answer": 0,
+   "rationale": "Heat makes ice melt. When a solid gets warm enough, it changes into a liquid.",
+   "notes": [
+    "",
+    "Ice does not become a rock.",
+    "Warming does not make ice grow harder.",
+    "Ice first melts into a liquid; it does not turn straight into a gas in a room."
+   ],
+   "time": 20
+  },
+  {
+   "id": "g3-science-d-0033",
+   "skill": "science.matter",
+   "diff": 1,
+   "stem": "Which of these is a gas?",
+   "choices": [
+    "A puddle of rain water on the ground",
+    "A marble from a game bag",
+    "The helium in a balloon",
+    "A metal spoon from a kitchen"
+   ],
+   "answer": 2,
+   "rationale": "A gas spreads out to fill whatever holds it, like a balloon. Helium is a gas. A puddle is a liquid, and marbles and spoons are solids.",
+   "notes": [
+    "Rain water in a puddle is a liquid.",
+    "A marble is a solid.",
+    "",
+    "A spoon is a solid."
+   ],
+   "time": 20
+  },
+  {
+   "id": "g3-science-d-0034",
+   "skill": "science.matter",
+   "diff": 2,
+   "stem": "Which tool would you use to find the mass of an apple?",
+   "choices": [
+    "A balance scale",
+    "A ruler",
+    "A thermometer",
+    "A clock"
+   ],
+   "answer": 0,
+   "rationale": "Mass tells how much matter is in something. A balance or scale measures mass in grams or kilograms.",
+   "notes": [
+    "",
+    "A ruler measures length.",
+    "A thermometer measures temperature.",
+    "A clock measures time."
+   ],
+   "time": 20
+  },
+  {
+   "id": "g3-science-d-0035",
+   "skill": "science.matter",
+   "diff": 2,
+   "stem": "A magnet is held near four objects. Which one will it pick up?",
+   "choices": [
+    "A plastic spoon",
+    "A wooden block",
+    "A glass marble",
+    "A steel paper clip"
+   ],
+   "answer": 3,
+   "rationale": "Magnets attract some metals such as iron and steel. Plastic, wood, and glass are not attracted to magnets.",
+   "notes": [
+    "Plastic is not attracted to magnets.",
+    "Wood is not attracted to magnets.",
+    "Glass is not attracted to magnets.",
+    ""
+   ],
+   "time": 20
+  },
+  {
+   "id": "g3-science-d-0036",
+   "skill": "science.matter",
+   "diff": 2,
+   "stem": "A puddle on the playground is gone after a sunny afternoon. What happened to the water?",
+   "choices": [
+    "It froze into a thin layer of ice",
+    "It evaporated into the air",
+    "It turned into rocks in the ground",
+    "It soaked into the sun above"
+   ],
+   "answer": 1,
+   "rationale": "When water is warmed, it can change from a liquid to a gas called water vapor. This is called evaporation. The vapor mixes into the air.",
+   "notes": [
+    "Freezing needs cold, and the day was sunny and warm.",
+    "",
+    "Water does not change into rock.",
+    "The water does not go into the sun; it goes into the air."
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-science-d-0037",
+   "skill": "science.matter",
+   "diff": 3,
+   "stem": "Ella wants a material for a bracelet that bends easily. Which material is the best choice?",
+   "choices": [
+    "Glass",
+    "Rubber",
+    "A brick",
+    "A ceramic tile"
+   ],
+   "answer": 1,
+   "rationale": "A property is something you can observe about a material. Rubber is flexible, so it bends without breaking. Glass, brick, and tile are stiff and can break.",
+   "notes": [
+    "Glass is stiff and can crack.",
+    "",
+    "A brick is hard and does not bend.",
+    "A ceramic tile is hard and can snap."
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-science-d-0038",
+   "skill": "science.matter",
+   "diff": 3,
+   "stem": "Which statement about liquids is true?",
+   "choices": [
+    "A liquid always keeps its own shape",
+    "A liquid cannot be poured into a cup",
+    "A liquid has no mass at all",
+    "A liquid takes its container's shape"
+   ],
+   "answer": 3,
+   "rationale": "A liquid flows and fills the bottom of its container, so its shape changes with the container. It still has mass and can be poured.",
+   "notes": [
+    "Solids keep their own shape; liquids do not.",
+    "Pouring is one of the main things liquids can do.",
+    "All matter, including liquids, has mass.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-science-d-0039",
+   "skill": "science.matter",
+   "diff": 3,
+   "stem": "Sam stirs a spoonful of sugar into a glass of warm water. The sugar seems to disappear. What really happened?",
+   "choices": [
+    "The sugar dissolved in the water",
+    "The sugar turned into water",
+    "The sugar was destroyed completely",
+    "The sugar turned into ice"
+   ],
+   "answer": 0,
+   "rationale": "Dissolving means a solid mixes evenly into a liquid. The sugar is still there in tiny pieces, and the water tastes sweet.",
+   "notes": [
+    "",
+    "The sugar is still sugar; it did not become water.",
+    "Matter is not destroyed when it dissolves.",
+    "Warm water cannot make ice."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-science-d-0040",
+   "skill": "science.matter",
+   "diff": 4,
+   "stem": "A class tested objects in water.\n\nObject | Result\nCork | Floats\nMarble | Sinks\nLeaf | Floats\nKey | Sinks\nSponge | Floats\n\nWhich two objects both sink?",
+   "choices": [
+    "The cork and the marble",
+    "The leaf and the key",
+    "The marble and the key",
+    "The sponge and the key"
+   ],
+   "answer": 2,
+   "rationale": "Read the Result column. The marble and the key are the two that sink. The cork, leaf, and sponge float.",
+   "notes": [
+    "The cork floats.",
+    "The leaf floats.",
+    "",
+    "The sponge floats."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-science-d-0041",
+   "skill": "science.matter",
+   "diff": 4,
+   "stem": "Water freezes at 0°C. A puddle sits outside overnight when the temperature is -5°C. What will you most likely see in the morning?",
+   "choices": [
+    "A layer of ice",
+    "Steam rising from the puddle",
+    "A puddle of liquid water, just the same",
+    "A dry patch with no water at all"
+   ],
+   "answer": 0,
+   "rationale": "Water changes from a liquid to a solid when it gets colder than 0°C. At -5°C the puddle freezes into ice.",
+   "notes": [
+    "",
+    "Steam comes from hot water, not cold.",
+    "At -5°C the water is below its freezing point, so it will not stay liquid.",
+    "The water would freeze, not disappear."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-science-d-0042",
+   "skill": "science.matter",
+   "diff": 4,
+   "stem": "Mia pours juice into a measuring cup until it reaches the 250 mL line. What is she measuring?",
+   "choices": [
+    "Mass",
+    "Length",
+    "Temperature",
+    "Volume"
+   ],
+   "answer": 3,
+   "rationale": "Volume is how much space something takes up. Liquids are measured in milliliters (mL) or liters (L).",
+   "notes": [
+    "Mass would be measured on a scale in grams.",
+    "Length would be measured with a ruler.",
+    "Temperature would be measured with a thermometer.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-science-d-0043",
+   "skill": "science.matter",
+   "diff": 5,
+   "stem": "An empty cup has a mass of 50 g. When it is filled with water, the cup and water together have a mass of 250 g. What is the mass of the water alone?",
+   "choices": [
+    "300 g",
+    "200 g",
+    "250 g",
+    "50 g"
+   ],
+   "answer": 1,
+   "rationale": "Subtract the mass of the empty cup from the total: 250 g − 50 g = 200 g.",
+   "notes": [
+    "300 g adds the numbers instead of subtracting.",
+    "",
+    "250 g is the total, which includes the cup.",
+    "50 g is the mass of the empty cup only."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-science-d-0044",
+   "skill": "science.matter",
+   "diff": 5,
+   "stem": "A glass of cold lemonade sits on a warm day. Drops of water form on the outside of the glass. Where did the drops come from?",
+   "choices": [
+    "The lemonade leaked through the glass",
+    "Water vapor in the air turned to liquid on the glass",
+    "The glass made water by itself",
+    "The ice melted inside the glass and fell out of it"
+   ],
+   "answer": 1,
+   "rationale": "Warm air holds water vapor. When it touches a cold surface, it cools and turns back into liquid water. This is called condensation.",
+   "notes": [
+    "Glass is solid and does not let lemonade pass through.",
+    "",
+    "Glass cannot make water.",
+    "Even without ice, drops form because of the air outside."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-science-d-0045",
+   "skill": "science.matter",
+   "diff": 5,
+   "stem": "Which mixture could you separate by pouring it through a strainer?",
+   "choices": [
+    "Salt dissolved in water",
+    "Sugar dissolved in tea",
+    "Juice mixed with water",
+    "Cooked pasta and water"
+   ],
+   "answer": 3,
+   "rationale": "A strainer catches pieces that are large. Pasta stays on the strainer and water flows through. Dissolved things are too tiny and pass through.",
+   "notes": [
+    "Dissolved salt passes through the strainer with the water.",
+    "Dissolved sugar passes through with the tea.",
+    "Juice and water are mixed together evenly and pass through.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-science-d-0046",
+   "skill": "science.matter",
+   "diff": 6,
+   "stem": "A student stirs a spoonful of sugar into three cups of water. Each cup has the same amount of water but a different temperature.\n\nCup | Water | Time to dissolve\n1 | Cold | 60 seconds\n2 | Warm | 30 seconds\n3 | Hot | 12 seconds\n\nWhat is the best conclusion?",
+   "choices": [
+    "Sugar dissolved faster in hotter water",
+    "Sugar dissolved faster in colder water",
+    "Temperature made no difference",
+    "Sugar will not dissolve in cold water"
+   ],
+   "answer": 0,
+   "rationale": "The hotter the water, the less time the sugar needed. Time dropped from 60 to 30 to 12 seconds as the temperature went up.",
+   "notes": [
+    "",
+    "Cold water took the longest, not the shortest.",
+    "The times were very different, so temperature mattered.",
+    "Sugar did dissolve in cold water; it just took 60 seconds."
+   ],
+   "time": 50
+  },
+  {
+   "id": "g3-science-d-0047",
+   "skill": "science.matter",
+   "diff": 6,
+   "stem": "A student tests objects with a magnet.\n\nObject | Picked up?\nIron nail | Yes\nAluminum foil | No\nSteel screw | Yes\nPlastic cup | No\n\nWhich statement is supported by the table?",
+   "choices": [
+    "All metals are attracted to a magnet",
+    "Magnets can pick up plastic things",
+    "Not all metals are attracted to a magnet",
+    "Only nails are attracted to a magnet"
+   ],
+   "answer": 2,
+   "rationale": "Aluminum foil is a metal, but the magnet did not pick it up. So some metals are attracted and some are not.",
+   "notes": [
+    "The foil is metal and was not picked up.",
+    "The plastic cup was not picked up.",
+    "",
+    "The steel screw was picked up too, not just the nail."
+   ],
+   "time": 50
+  },
+  {
+   "id": "g3-science-d-0048",
+   "skill": "science.matter",
+   "diff": 6,
+   "stem": "Which change is an example of melting?",
+   "choices": [
+    "A wet towel drying in the sun",
+    "A puddle turning into ice overnight",
+    "Chocolate turning runny in a warm hand",
+    "Fog forming on a cold bathroom mirror"
+   ],
+   "answer": 2,
+   "rationale": "Melting is a solid changing into a liquid when heated. The chocolate bar is a solid that becomes a liquid in a warm hand.",
+   "notes": [
+    "A drying towel shows water evaporating.",
+    "A puddle turning to ice is freezing.",
+    "",
+    "Fog on a mirror is water vapor condensing."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-science-d-0049",
+   "skill": "science.matter",
+   "diff": 7,
+   "stem": "You can squeeze a sealed bag of air so it becomes smaller. You cannot squeeze a sealed bag full of water in the same way. Which explains this?",
+   "choices": [
+    "Water has no mass, so it cannot be squeezed",
+    "Air is a solid that can break apart",
+    "Air weighs more than water does",
+    "Gas has much empty space that can be squeezed"
+   ],
+   "answer": 3,
+   "rationale": "The tiny pieces of a gas are far apart, so they can be pushed closer together. The tiny pieces of a liquid are already close, so it is hard to squeeze it into less space.",
+   "notes": [
+    "Water does have mass.",
+    "Air is a gas, not a solid.",
+    "A bag of water has much more mass than the same bag of air.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-science-d-0050",
+   "skill": "science.matter",
+   "diff": 7,
+   "stem": "A cup of salt water is left on a sunny windowsill for several days. All the water is gone. What is left in the cup?",
+   "choices": [
+    "Sugar",
+    "Salt",
+    "More water",
+    "Nothing"
+   ],
+   "answer": 1,
+   "rationale": "The water evaporated into the air, but the salt did not. The salt stays behind as white crystals.",
+   "notes": [
+    "Sugar was never in the cup.",
+    "",
+    "The water left as vapor, so there is not more water.",
+    "Salt does not evaporate with the water, so it stays."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-science-d-0051",
+   "skill": "science.matter",
+   "diff": 7,
+   "stem": "Dev mixes 10 g of sugar into 100 g of water and stirs until the sugar dissolves. What is the mass of the sugar water?",
+   "choices": [
+    "100 g",
+    "110 g",
+    "90 g",
+    "10 g"
+   ],
+   "answer": 1,
+   "rationale": "Matter is not lost when something dissolves. The sugar's mass is still there, so add: 100 g + 10 g = 110 g.",
+   "notes": [
+    "100 g forgets to include the sugar.",
+    "",
+    "90 g would mean mass was lost; subtracting is the wrong step.",
+    "10 g counts only the sugar."
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-science-d-0052",
+   "skill": "science.matter",
+   "diff": 8,
+   "stem": "A graduated cylinder holds 40 mL of water. A student drops in a small rock, and the water level rises to 55 mL. What is the volume of the rock?",
+   "choices": [
+    "95 mL",
+    "55 mL",
+    "40 mL",
+    "15 mL"
+   ],
+   "answer": 3,
+   "rationale": "The rock pushes aside water equal to its own volume. Subtract the starting level from the new level: 55 mL − 40 mL = 15 mL.",
+   "notes": [
+    "95 mL adds the two readings together.",
+    "55 mL is the new water level, not the rock.",
+    "40 mL is the starting water level.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "g3-science-d-0053",
+   "skill": "science.matter",
+   "diff": 8,
+   "stem": "Which change makes a new kind of material that cannot easily be changed back?",
+   "choices": [
+    "A piece of paper burning into ash",
+    "Orange juice freezing into ice pops",
+    "Salt dissolving in water",
+    "A rope being cut into pieces"
+   ],
+   "answer": 0,
+   "rationale": "Burning changes paper into ash and smoke, which are different materials. You cannot turn ash back into paper. Freezing, dissolving, and cutting do not make new materials.",
+   "notes": [
+    "",
+    "Frozen juice can melt back into juice.",
+    "Salt can be recovered from salt water by evaporation.",
+    "Cutting changes only the size and shape of the rope."
+   ],
+   "time": 50
+  },
+  {
+   "id": "g3-science-d-0054",
+   "skill": "science.matter",
+   "diff": 8,
+   "stem": "Four bags are labeled with their mass. Which bag has the greatest mass?",
+   "choices": [
+    "Apples: 2 kg",
+    "Oranges: 1,500 g",
+    "Potatoes: 2,500 g",
+    "Pears: 1 kg 900 g"
+   ],
+   "answer": 2,
+   "rationale": "Change all masses to grams. 2 kg = 2,000 g; 1,500 g; 1 kg 900 g = 1,900 g; and 2,500 g. The largest number is 2,500 g.",
+   "notes": [
+    "2 kg is 2,000 g, which is less than 2,500 g.",
+    "1,500 g is smaller than 2,500 g.",
+    "",
+    "1 kg 900 g is 1,900 g, which is less than 2,500 g."
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-science-d-0055",
+   "skill": "science.matter",
+   "diff": 9,
+   "stem": "A glass is filled to the very top with water, and an ice cube floats in it. The ice cube is partly above the water. When the ice melts, what will most likely happen?",
+   "choices": [
+    "The water will spill over the top",
+    "The water level will drop far below the top",
+    "The water stays at the same level",
+    "The water will turn into a gas slowly"
+   ],
+   "answer": 2,
+   "rationale": "A floating ice cube pushes aside as much water as it has mass. When it melts, the water it becomes fits in the space the ice was taking up under the water, so the level stays about the same.",
+   "notes": [
+    "The melted ice fits into the space that the floating ice already took up.",
+    "The level does not drop; the melted ice stays in the glass.",
+    "",
+    "Melting makes liquid water; it does not make gas at room temperature."
+   ],
+   "time": 70
+  },
+  {
+   "id": "g3-science-d-0056",
+   "skill": "science.matter",
+   "diff": 9,
+   "stem": "Three dishes each hold 50 mL of water and sit for two days.\n\nDish | Place | Lid | Water left\nA | Shade | No | 30 mL\nB | Sun | No | 10 mL\nC | Sun | Yes | 48 mL\n\nWhich two dishes should be compared to find out whether a lid matters?",
+   "choices": [
+    "B and C",
+    "A and B",
+    "A and C",
+    "A, B, and C all together"
+   ],
+   "answer": 0,
+   "rationale": "To test one thing, change only that one thing. Dishes B and C are both in the sun, and only the lid is different.",
+   "notes": [
+    "",
+    "A and B differ in place (shade or sun), not the lid.",
+    "A and C differ in both place and lid, so you could not tell which caused the change.",
+    "Comparing all three changes too many things at once."
+   ],
+   "time": 60
+  },
+  {
+   "id": "g3-science-d-0057",
+   "skill": "science.matter",
+   "diff": 9,
+   "stem": "A jar holds a mix of iron filings, sand, and salt. Which plan separates all three?",
+   "choices": [
+    "Strain the dry mix, use a magnet, then let it evaporate",
+    "Magnet, then water and strain the sand, then evaporate",
+    "Add water, let it evaporate, then use a magnet",
+    "Use a magnet, let it evaporate, then strain it"
+   ],
+   "answer": 1,
+   "rationale": "The magnet takes out the iron. Water dissolves the salt, so the sand can be strained out. Letting the water evaporate leaves the salt.",
+   "notes": [
+    "Straining the dry mix cannot separate the tiny salt from the sand.",
+    "",
+    "Evaporating before removing the sand would leave sand and salt still mixed.",
+    "Evaporating a dry mix does nothing, since there is no water to remove."
+   ],
+   "time": 65
+  },
+  {
+   "id": "g3-science-d-0058",
+   "skill": "science.matter",
+   "diff": 10,
+   "stem": "Mei stirs one spoon of salt at a time into 100 mL of water. Spoons 1 to 6 dissolve. Spoon 7 does not, and settles at the bottom after much stirring. What does this show?",
+   "choices": [
+    "Salt cannot dissolve in water at all",
+    "Water can dissolve only so much salt",
+    "The seventh spoon was a different kind of salt",
+    "Stirring makes the salt disappear forever"
+   ],
+   "answer": 1,
+   "rationale": "Dissolving has a limit. After a certain amount, the water cannot take any more salt, and the extra stays as a solid at the bottom.",
+   "notes": [
+    "The first six spoons did dissolve.",
+    "",
+    "The test does not say the salt was different.",
+    "Salt did not vanish; it dissolved and can be recovered by evaporation."
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-science-d-0059",
+   "skill": "science.matter",
+   "diff": 10,
+   "stem": "A full, sealed plastic bottle of water is left in a freezer overnight. In the morning the bottle is bulging or cracked. What is the best explanation?",
+   "choices": [
+    "Ice has more mass than the water had",
+    "The cold air in the freezer squeezed the bottle",
+    "Ice is a gas that pushes outward",
+    "Water takes up more space as ice"
+   ],
+   "answer": 3,
+   "rationale": "Water expands as it freezes. The ice needs more room than the liquid, so it pushes on the bottle.",
+   "notes": [
+    "The mass stays the same when water freezes; only the space it takes up changes.",
+    "Cold air does not squeeze a bottle outward and crack it from inside.",
+    "Ice is a solid, not a gas.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "g3-science-d-0060",
+   "skill": "science.matter",
+   "diff": 10,
+   "stem": "A sealed bag holds an ice cube and has a mass of 120 g. The ice melts completely, and the bag stays sealed. What is the mass of the bag now?",
+   "choices": [
+    "120 g",
+    "Less than 120 g, because the ice became liquid",
+    "More than 120 g, because water is heavier than ice",
+    "0 g, because the ice is gone"
+   ],
+   "answer": 0,
+   "rationale": "Melting changes the state, not the amount of matter. Nothing left the sealed bag, so the mass stays 120 g.",
+   "notes": [
+    "",
+    "Changing from solid to liquid does not remove any matter.",
+    "Water is not added from anywhere, so mass does not increase.",
+    "The ice became water; it did not vanish."
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-science-d-0061",
+   "skill": "science.method",
+   "diff": 1,
+   "stem": "Which tool would you use to measure how long a pencil is?",
+   "choices": [
+    "A thermometer",
+    "A balance",
+    "A ruler",
+    "A clock"
+   ],
+   "answer": 2,
+   "rationale": "Length is measured with a ruler. Pick the tool that matches what you are measuring.",
+   "notes": [
+    "A thermometer measures temperature.",
+    "A balance measures mass.",
+    "",
+    "A clock measures time."
+   ],
+   "time": 20
+  },
+  {
+   "id": "g3-science-d-0062",
+   "skill": "science.method",
+   "diff": 1,
+   "stem": "Which tool would you use to find out how warm a cup of water is?",
+   "choices": [
+    "A ruler",
+    "A magnifying glass",
+    "A thermometer",
+    "A balance"
+   ],
+   "answer": 2,
+   "rationale": "A thermometer measures temperature, which tells how hot or cold something is.",
+   "notes": [
+    "A ruler measures length.",
+    "A magnifying glass makes small things look bigger.",
+    "",
+    "A balance measures mass."
+   ],
+   "time": 20
+  },
+  {
+   "id": "g3-science-d-0063",
+   "skill": "science.method",
+   "diff": 1,
+   "stem": "Which tool helps you see the tiny parts of a bug's leg?",
+   "choices": [
+    "A magnifying glass",
+    "A ruler",
+    "A thermometer",
+    "A measuring cup"
+   ],
+   "answer": 0,
+   "rationale": "A magnifying glass makes small things look bigger so you can observe details.",
+   "notes": [
+    "",
+    "A ruler measures length; it does not show details.",
+    "A thermometer measures temperature.",
+    "A measuring cup measures how much liquid there is."
+   ],
+   "time": 20
+  },
+  {
+   "id": "g3-science-d-0064",
+   "skill": "science.method",
+   "diff": 2,
+   "stem": "A class collected data about pets.\n\nPet | Number of students\nDog | 8\nCat | 6\nFish | 3\nBird | 2\n\nWhich pet do the most students have?",
+   "choices": [
+    "Cat",
+    "Fish",
+    "Bird",
+    "Dog"
+   ],
+   "answer": 3,
+   "rationale": "Find the biggest number in the table. 8 is greater than 6, 3, and 2, so dog has the most.",
+   "notes": [
+    "Cats have 6, which is fewer than 8.",
+    "Fish have 3, which is fewer.",
+    "Birds have 2, the smallest number.",
+    ""
+   ],
+   "time": 25
+  },
+  {
+   "id": "g3-science-d-0065",
+   "skill": "science.method",
+   "diff": 2,
+   "stem": "Which question can be answered by doing a test?",
+   "choices": [
+    "Which flower smells the nicest in the garden?",
+    "Do bean seeds sprout faster with water or without?",
+    "Which pet is the cutest one of all?",
+    "Is spring a better season than winter?"
+   ],
+   "answer": 1,
+   "rationale": "A testable question can be answered by measuring or observing. You can count days until sprouting. Words like nicest, cutest, and better are opinions.",
+   "notes": [
+    "Nicest is an opinion, so it cannot be measured.",
+    "",
+    "Cutest is an opinion.",
+    "Better is an opinion; people can like different seasons."
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-science-d-0066",
+   "skill": "science.method",
+   "diff": 2,
+   "stem": "Why do scientists write their results in a table?",
+   "choices": [
+    "To make the whole test cost less",
+    "To change the answer after the test",
+    "To skip the test and save time",
+    "To keep the data neat and easy to read"
+   ],
+   "answer": 3,
+   "rationale": "A table puts the measurements in rows and columns. This helps you see patterns and check your data.",
+   "notes": [
+    "A table does not change what the test costs.",
+    "Results should be written as they happened, not changed.",
+    "A table records results from a test; it does not replace the test.",
+    ""
+   ],
+   "time": 25
+  },
+  {
+   "id": "g3-science-d-0067",
+   "skill": "science.method",
+   "diff": 3,
+   "stem": "A bean plant is measured as it grows.\n\nDay | Height (cm)\n1 | 2\n3 | 5\n5 | 9\n\nHow much taller was the plant on day 5 than on day 1?",
+   "choices": [
+    "7 cm",
+    "9 cm",
+    "4 cm",
+    "5 cm"
+   ],
+   "answer": 0,
+   "rationale": "Subtract the day 1 height from the day 5 height: 9 − 2 = 7 cm.",
+   "notes": [
+    "",
+    "9 cm is just the height on day 5.",
+    "4 cm is the growth from day 3 to day 5, not from day 1.",
+    "5 cm is the height on day 3."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-science-d-0068",
+   "skill": "science.method",
+   "diff": 3,
+   "stem": "Sam measures his desk three times and gets 60 cm, 61 cm, and 60 cm. Why is it a good idea to measure more than once?",
+   "choices": [
+    "To make the desk a little longer",
+    "To use up more time in class",
+    "To check the measurement is reliable",
+    "So the answer is always exactly 60 cm"
+   ],
+   "answer": 2,
+   "rationale": "Measuring several times helps catch mistakes. If the numbers are close, you can trust the result.",
+   "notes": [
+    "Measuring does not change the desk.",
+    "Measuring is done for accuracy, not to waste time.",
+    "",
+    "The goal is to get an honest measure, not a chosen number."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-science-d-0069",
+   "skill": "science.method",
+   "diff": 3,
+   "stem": "A student has made a prediction about an experiment. Which step should come next?",
+   "choices": [
+    "Tell everyone the conclusion",
+    "Throw away the question",
+    "Do the test and record what happens",
+    "Change the prediction to match what they want"
+   ],
+   "answer": 2,
+   "rationale": "After predicting, you carry out the test and record the results. Only then can you draw a conclusion.",
+   "notes": [
+    "A conclusion comes after the test, not before.",
+    "The question is what guides the test, so it is needed.",
+    "",
+    "A prediction is a guess; you should test it, not change it to fit."
+   ],
+   "time": 30
+  },
+  {
+   "id": "g3-science-d-0070",
+   "skill": "science.method",
+   "diff": 4,
+   "stem": "Students voted for their favorite season.\n\nSeason | Votes\nSpring | 5\nSummer | 9\nFall | 6\nWinter | 4\n\nHow many more students chose summer than winter?",
+   "choices": [
+    "5",
+    "4",
+    "13",
+    "3"
+   ],
+   "answer": 0,
+   "rationale": "Subtract the smaller number of votes from the larger: 9 − 4 = 5.",
+   "notes": [
+    "",
+    "4 is just the number of winter votes.",
+    "13 adds the two numbers instead of comparing.",
+    "3 comes from an incorrect subtraction."
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-science-d-0071",
+   "skill": "science.method",
+   "diff": 4,
+   "stem": "Ben wants to find out which of three balls bounces highest. What should he measure?",
+   "choices": [
+    "The color of each ball in the box",
+    "How loud each ball is when it falls",
+    "How many balls he has on the shelf",
+    "How high each ball bounces"
+   ],
+   "answer": 3,
+   "rationale": "Measure the thing that answers your question. Bounce height can be measured with a ruler or meter stick.",
+   "notes": [
+    "Color does not tell how high a ball bounces.",
+    "Loudness is not what the question asks.",
+    "The number of balls does not show bounce height.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "g3-science-d-0072",
+   "skill": "science.method",
+   "diff": 4,
+   "stem": "Lia is testing paper airplanes. One plane is made of thick paper and one of thin paper. Which thing should stay the same in both tests?",
+   "choices": [
+    "The thickness of the paper",
+    "The size and shape",
+    "The plane she thinks will win",
+    "How far each plane flies"
+   ],
+   "answer": 1,
+   "rationale": "In a fair test, only one thing changes, which is the paper thickness here. Everything else, such as the size and shape of the plane, stays the same.",
+   "notes": [
+    "Thickness is the thing being tested, so it must be different.",
+    "",
+    "What she hopes for should not guide the test.",
+    "Distance flown is the result she measures; it is not held the same."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-science-d-0073",
+   "skill": "science.method",
+   "diff": 5,
+   "stem": "Which setup is a fair test of whether fertilizer helps a plant grow taller?",
+   "choices": [
+    "One tall plant gets fertilizer and one small plant does not get any",
+    "One plant is in sun with fertilizer and one is in shade without it",
+    "Two different kinds of plants, and one gets double water and fertilizer",
+    "Two matching plants, same soil, water, and light, but only one gets fertilizer"
+   ],
+   "answer": 3,
+   "rationale": "A fair test changes only one thing. Here the only difference is the fertilizer, so any difference in growth is likely due to it.",
+   "notes": [
+    "The plants already start at different sizes, so the test is not fair.",
+    "Both fertilizer and light are different, so you could not tell which helped.",
+    "Kind of plant, water, and fertilizer all differ.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-science-d-0074",
+   "skill": "science.method",
+   "diff": 5,
+   "stem": "A student rolls a toy car down a ramp at different heights.\n\nRamp height (cm) | Distance the car rolled (cm)\n10 | 40\n20 | 75\n30 | 110\n\nWhat can the student conclude?",
+   "choices": [
+    "Higher ramps made the car roll farther",
+    "The higher the ramp, the shorter the distance",
+    "Ramp height did not change the distance",
+    "The car rolled farthest from the lowest ramp"
+   ],
+   "answer": 0,
+   "rationale": "As the ramp height went up (10, 20, 30), the distance also went up (40, 75, 110). That is the pattern in the data.",
+   "notes": [
+    "",
+    "The distances got bigger, not smaller.",
+    "The distances changed each time the height changed.",
+    "The lowest ramp gave the shortest distance, 40 cm."
+   ],
+   "time": 50
+  },
+  {
+   "id": "g3-science-d-0075",
+   "skill": "science.method",
+   "diff": 5,
+   "stem": "Kai tests how the amount of salt affects how fast an ice cube melts. What is the one thing he changes on purpose?",
+   "choices": [
+    "The size of the ice cubes",
+    "The temperature of the room",
+    "The amount of salt",
+    "The time it takes the ice to melt"
+   ],
+   "answer": 2,
+   "rationale": "The variable you change on purpose is the amount of salt. The ice size and room temperature stay the same, and melting time is what he measures.",
+   "notes": [
+    "Ice cubes should be the same size so the test is fair.",
+    "Room temperature should stay the same.",
+    "",
+    "Melting time is the result he measures, not what he changes."
+   ],
+   "time": 40
+  },
+  {
+   "id": "g3-science-d-0076",
+   "skill": "science.method",
+   "diff": 6,
+   "stem": "A student grows bean plants in three kinds of soil for two weeks.\n\nSoil | Plant height after 2 weeks\nSandy | 3 cm\nClay | 6 cm\nLoam | 9 cm\n\nWhich statement is supported by the data?",
+   "choices": [
+    "Plants cannot grow in sandy soil",
+    "Clay soil is the best soil for all plants",
+    "Beans grew tallest in loam in this test",
+    "Loam is the cheapest soil to buy"
+   ],
+   "answer": 2,
+   "rationale": "The data show heights for three soils. Loam has the biggest number, 9 cm, so it gave the tallest plants in this test.",
+   "notes": [
+    "The plants in sand grew 3 cm, so they did grow.",
+    "Clay had the middle result, and the test used only beans.",
+    "",
+    "The table says nothing about cost."
+   ],
+   "time": 50
+  },
+  {
+   "id": "g3-science-d-0077",
+   "skill": "science.method",
+   "diff": 6,
+   "stem": "Ravi tests which cup keeps water warm longest.\n\nCup | Water in cup | Start temperature\nFoam | 200 mL | 50°C\nMetal | 100 mL | 50°C\n\nWhat should Ravi change to make the test fair?",
+   "choices": [
+    "Use 200 mL of water in both cups",
+    "Use hotter water in the foam cup",
+    "Use the foam cup only",
+    "Add ice to the metal cup"
+   ],
+   "answer": 0,
+   "rationale": "In a fair test, only the cup type should be different. Both cups need the same amount of water and the same starting temperature.",
+   "notes": [
+    "",
+    "Different starting temperatures would add another difference.",
+    "Using one cup cannot compare two cups.",
+    "Adding ice would change the temperature unfairly."
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-science-d-0078",
+   "skill": "science.method",
+   "diff": 6,
+   "stem": "A bar graph shows how many books Ana read each day.\n\nMon: 6 books\nTue: 10 books\nWed: 3 books\nThu: 8 books\n\nWhich two days together add up to 14 books?",
+   "choices": [
+    "Monday and Tuesday",
+    "Tuesday and Wednesday",
+    "Wednesday and Thursday",
+    "Monday and Thursday"
+   ],
+   "answer": 3,
+   "rationale": "Try the pairs. 6 + 8 = 14, so Monday and Thursday work.",
+   "notes": [
+    "6 + 10 = 16, not 14.",
+    "10 + 3 = 13, not 14.",
+    "3 + 8 = 11, not 14.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-science-d-0079",
+   "skill": "science.method",
+   "diff": 7,
+   "stem": "A student grew bean plants in cups.\n\nCup | Water | Light | Growth in 1 week\n1 | 50 mL | Sun | 4 cm\n2 | 100 mL | Sun | 7 cm\n3 | 100 mL | Shade | 2 cm\n\nWhich two cups should be compared to find out how light affects growth?",
+   "choices": [
+    "Cups 1 and 2",
+    "Cups 2 and 3",
+    "Cups 1 and 3",
+    "Cups 1, 2, and 3"
+   ],
+   "answer": 1,
+   "rationale": "Cups 2 and 3 get the same amount of water, and only the light is different. So any difference in growth is likely caused by light.",
+   "notes": [
+    "Cups 1 and 2 differ in water, not light.",
+    "",
+    "Cups 1 and 3 differ in both water and light.",
+    "Using all three mixes up two different changes."
+   ],
+   "time": 60
+  },
+  {
+   "id": "g3-science-d-0080",
+   "skill": "science.method",
+   "diff": 7,
+   "stem": "A student rolls a ball down a ramp one time. It rolls a long way, and she says that heavy balls always roll the farthest. Why is her conclusion weak?",
+   "choices": [
+    "She rolled a ball down a ramp",
+    "She tested only once",
+    "She wrote the date on her paper",
+    "She measured in centimeters"
+   ],
+   "answer": 1,
+   "rationale": "One trial may be a lucky result. Scientists repeat tests and compare light and heavy balls before drawing a conclusion.",
+   "notes": [
+    "Using a ball is fine for a rolling test.",
+    "",
+    "Writing the date does not harm a test.",
+    "Centimeters are a good unit for this test."
+   ],
+   "time": 50
+  },
+  {
+   "id": "g3-science-d-0081",
+   "skill": "science.method",
+   "diff": 7,
+   "stem": "Which sentence is an observation, not an inference?",
+   "choices": [
+    "The leaf is yellow with brown spots",
+    "The leaf is yellow because the plant is sick",
+    "The plant is probably thirsty",
+    "The leaf will fall off tomorrow"
+   ],
+   "answer": 0,
+   "rationale": "An observation is what you can see, hear, touch, smell, or measure. The other choices guess at causes or the future.",
+   "notes": [
+    "",
+    "The word because gives a reason that was not observed.",
+    "Probably thirsty is a guess about the cause.",
+    "What will happen tomorrow is a prediction."
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-science-d-0082",
+   "skill": "science.method",
+   "diff": 8,
+   "stem": "Seeds were tested at four temperatures. Ten seeds were used at each temperature.\n\nTemperature | Seeds that sprouted\n5°C | 1\n15°C | 6\n25°C | 9\n35°C | 7\n\nWhich statement is best supported by the data?",
+   "choices": [
+    "Warmer temperatures are always better for seeds",
+    "Seeds cannot sprout in the cold",
+    "25°C had the most sprouts of the four temperatures",
+    "Seeds sprout best at exactly 25°C of all possible temperatures"
+   ],
+   "answer": 2,
+   "rationale": "The data show 25°C gave the highest number, 9. But 35°C had fewer sprouts, so warmer is not always better, and we only tested four temperatures.",
+   "notes": [
+    "35°C was warmer but fewer seeds sprouted.",
+    "At 5°C one seed sprouted, so it is not true that none can.",
+    "",
+    "Other temperatures, like 22°C or 28°C, were not tested."
+   ],
+   "time": 70
+  },
+  {
+   "id": "g3-science-d-0083",
+   "skill": "science.method",
+   "diff": 8,
+   "stem": "Joy puts one plant on a sunny windowsill and another in a dark closet. The windowsill plant grows taller. What must be true for her to say that light caused the difference?",
+   "choices": [
+    "The plants had different amounts of water",
+    "The plants were different kinds",
+    "Same seed, soil, and water in both",
+    "The closet plant was watered more often"
+   ],
+   "answer": 2,
+   "rationale": "For a fair test, everything but light must be the same. Then light is the most likely cause of the different growth.",
+   "notes": [
+    "Different water amounts would be another difference.",
+    "Different kinds of plants could grow at different rates.",
+    "",
+    "More water for one plant is another difference."
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-science-d-0084",
+   "skill": "science.method",
+   "diff": 8,
+   "stem": "A scientist measures a plant's height each day.\n\nDay | Height (cm)\n1 | 20\n2 | 23\n3 | 26\n\nIf the pattern continues, what is the best prediction for day 4?",
+   "choices": [
+    "29 cm",
+    "32 cm",
+    "26 cm",
+    "3 cm"
+   ],
+   "answer": 0,
+   "rationale": "The plant grows 3 cm each day, so add 3 to 26 to get 29 cm.",
+   "notes": [
+    "",
+    "32 cm adds 6 instead of 3.",
+    "26 cm is day 3, with no growth added.",
+    "3 cm is the amount it grows each day, not the height."
+   ],
+   "time": 45
+  },
+  {
+   "id": "g3-science-d-0085",
+   "skill": "science.method",
+   "diff": 9,
+   "stem": "A kitchen scale reads 20 g when nothing is on it. Mei puts an apple on it, and it reads 170 g. What is the mass of the apple?",
+   "choices": [
+    "170 g",
+    "190 g",
+    "20 g",
+    "150 g"
+   ],
+   "answer": 3,
+   "rationale": "The scale starts at 20 g, so subtract that error: 170 g − 20 g = 150 g. A scientist makes sure the scale reads 0 before measuring.",
+   "notes": [
+    "170 g includes the scale's extra 20 g.",
+    "190 g adds the error instead of subtracting it.",
+    "20 g is the error, not the apple.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-science-d-0086",
+   "skill": "science.method",
+   "diff": 9,
+   "stem": "Dan grows plants in two ways. Plant A is in loam soil and gets lots of water. Plant B is in sandy soil and gets a little water. Plant A grows taller. Why can he NOT tell what caused the difference?",
+   "choices": [
+    "He used plants to test growth",
+    "He changed two things at once",
+    "The plants were measured in centimeters",
+    "He used loam soil for one plant"
+   ],
+   "answer": 1,
+   "rationale": "A fair test changes only one thing. Because both the soil and the water were different, either one might be the cause.",
+   "notes": [
+    "Using plants is fine for a growth test.",
+    "",
+    "Centimeters are a good unit.",
+    "Soil is fine to use, but it was changed along with the water."
+   ],
+   "time": 50
+  },
+  {
+   "id": "g3-science-d-0087",
+   "skill": "science.method",
+   "diff": 9,
+   "stem": "Which plan best tests whether the color of a surface changes how fast ice melts?",
+   "choices": [
+    "A large cube on black paper and a small cube on white paper in the sun",
+    "Same-size ice cubes on black and white paper in the same sunny spot, timed until they melt",
+    "A cube on black paper in the sun and one on white paper in the shade",
+    "Cubes on black paper, then weigh how heavy the white paper is"
+   ],
+   "answer": 1,
+   "rationale": "The test must change only color. The cubes are the same size, they sit in the same sun, and the melting time is measured.",
+   "notes": [
+    "The cubes are different sizes, so size would change melt time too.",
+    "",
+    "The sun and the shade differ, so light is also changed.",
+    "Weighing the paper does not measure melting."
+   ],
+   "time": 65
+  },
+  {
+   "id": "g3-science-d-0088",
+   "skill": "science.method",
+   "diff": 10,
+   "stem": "A student times how long a toy car takes to cross a table. Five trials give: 10 s, 11 s, 10 s, 25 s, 11 s. What is the best thing to do about the 25 s trial?",
+   "choices": [
+    "Throw out all of the data",
+    "Use 25 s as the final answer",
+    "Change the other times to 25 s",
+    "Check or repeat that trial"
+   ],
+   "answer": 3,
+   "rationale": "Four trials are close together and one is very different. It may be a timing mistake, so test again before deciding. Never change data to fit what you want.",
+   "notes": [
+    "Most trials agree, so the rest of the data is still useful.",
+    "One far-off number should not be the answer.",
+    "Data should never be changed.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "g3-science-d-0089",
+   "skill": "science.method",
+   "diff": 10,
+   "stem": "Zara says, \"Fertilizer A is better than Fertilizer B.\" Her evidence: one plant with A grew 12 cm and one plant with B grew 9 cm. What would make her evidence stronger?",
+   "choices": [
+    "Test the same plant again with the same fertilizer",
+    "Use more plants, but only with Fertilizer A",
+    "Test several plants with each fertilizer",
+    "Say the claim more loudly"
+   ],
+   "answer": 2,
+   "rationale": "One plant for each fertilizer could differ for other reasons. Using several plants for each, and keeping everything else equal, gives stronger evidence.",
+   "notes": [
+    "Retesting one plant still gives only one plant for each fertilizer.",
+    "Plants with only A give nothing to compare with B.",
+    "",
+    "Evidence comes from data, not from how loudly a claim is said."
+   ],
+   "time": 60
+  },
+  {
+   "id": "g3-science-d-0090",
+   "skill": "science.method",
+   "diff": 10,
+   "stem": "A bar graph has gridlines at 0, 10, 20, 30, and 40 cm. Plant A's bar ends halfway between the 20 line and the 30 line. Plant B is 15 cm shorter than Plant A. Plant C is twice as tall as Plant B. How tall is Plant C?",
+   "choices": [
+    "10 cm",
+    "25 cm",
+    "20 cm",
+    "50 cm"
+   ],
+   "answer": 2,
+   "rationale": "Halfway between 20 and 30 is 25 cm for Plant A. Plant B is 25 − 15 = 10 cm. Plant C is twice that: 10 × 2 = 20 cm.",
+   "notes": [
+    "10 cm is Plant B's height, not Plant C's.",
+    "25 cm is Plant A's height.",
+    "",
+    "50 cm doubles Plant A rather than Plant B."
+   ],
+   "time": 75
+  }
+ ]
+}

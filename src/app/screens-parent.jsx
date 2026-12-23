@@ -13,7 +13,7 @@ import { makePin, checkPin } from '../shared/crypto.js';
 import { WORKER_URL } from '../shared/cloud.js';
 import { CloudPanel } from './cloud-ui.jsx';
 import { APP_VERSION, CHANGELOG } from '../shared/changelog.js';
-import { loadBank } from '../shared/bank.js';
+import { findItems } from '../shared/bank.js';
 
 const heat = (r, n) => { if (!n) return 'var(--line)'; const t = Math.max(0, Math.min(1, (r - 1) / 9)); const hue = 10 + t * 120; return `hsl(${hue} 70% ${88 - t * 28}%)`; };
 const pctOf = (a, b) => (b ? Math.round((a / b) * 100) : null);
@@ -34,7 +34,7 @@ function ChildOverview({ c }) {
     <div class="stack">
       <Card class="p-head">
         <Buddy buddy={p.buddy} size={96} />
-        <div><h2>{c.name}</h2><p class="muted">Level {levelFromXp(p.xp)} · {p.xp} XP · 🔥 {st.count}-day streak (best {p.streak?.best || 0}) · 🪙 {p.coins}</p>
+        <div><h2>{c.name} <small class="pill">Grade {c.grade || 4}</small></h2><p class="muted">Level {levelFromXp(p.xp)} · {p.xp} XP · 🔥 {st.count}-day streak (best {p.streak?.best || 0}) · 🪙 {p.coins}</p>
           <p class="muted">{last ? `Last practice: ${fmtDate(last)}` : 'No practice yet'} · {activeDays} of the last 14 days active · {p.stats.answered} questions answered ({pctOf(p.stats.correct, p.stats.answered) ?? '–'}% correct)</p></div>
       </Card>
       <div class="grid2">
@@ -47,7 +47,7 @@ function ChildOverview({ c }) {
           <Card key={d} style={{ '--dim': DIMENSIONS[d].color }} class="dim-card">
             <b>{DIMENSIONS[d].icon} {DIMENSIONS[d].label}</b>
             <div class="big">{dims[d].score.toFixed(1)}</div>
-            <small>{dims[d].attempts ? gradeLabel(dims[d].score) : 'Not started'}</small>
+            <small>{dims[d].attempts ? gradeLabel(dims[d].score, c.grade) : 'Not started'}</small>
             <small class="muted">{dims[d].attempts} answered · {acc(d) ?? '–'}% correct</small>
           </Card>
         ))}
@@ -71,7 +71,7 @@ function ChildOverview({ c }) {
             </div>
           ))}
         </div>
-        <p class="muted small">Ratings estimate current skill on the same 1–10 scale as question difficulty (about 4–6 ≈ grade 4 level, 7+ ≈ grade 5 or above). They are practice indicators, <b>not</b> predictions of ALP or any official test score.</p>
+        <p class="muted small">Ratings estimate current skill on the same 1–10 scale as question difficulty (about 4–6 ≈ {c.grade || 4}th-grade level, 7+ ≈ the next grade or above; the scale is relative to the grade you set for {c.name}). They are practice indicators, <b>not</b> predictions of ALP or any official test score.</p>
       </Card>
     </div>
   );
@@ -139,9 +139,15 @@ const DEFAULTS = new Set(['screen-15', 'screen-30', 'bed-15', 'bed-30', 'read-15
 
 function Family({ pid }) {
   const s = store.getState();
-  const [nc, setNc] = useState({ name: '', species: 'fenn' }); const [np, setNp] = useState({ name: '', pin: '' }); const [confirm2, setConfirm2] = useState(null);
+  const [nc, setNc] = useState({ name: '', species: 'fenn', grade: 4 }); const [np, setNp] = useState({ name: '', pin: '' }); const [confirm2, setConfirm2] = useState(null);
   const [pinFor, setPinFor] = useState(null);
   async function setChildPin(c, pin) { store.patchChild(c.id, { pin: pin ? await makePin(pin) : null }); setPinFor(null); }
+  function changeGrade(c, g) {
+    if (Number(g) === (c.grade || 4)) return;
+    const label = Number(g) === 3 ? '3rd' : '4th';
+    if (c.progress.stats.answered > 0 && !confirm(`Switch ${c.name} to ${label} grade? From the next practice ${c.name} gets ${label}-grade questions. XP, coins, the buddy and streaks are kept. Skill ratings are relative to grade, so they adjust within a few sessions.`)) return;
+    store.setChildGrade(c.id, g);
+  }
   function toggleGuard(c, parentId) { const g = c.guardianIds.includes(parentId) ? c.guardianIds.filter((x) => x !== parentId) : [...c.guardianIds, parentId]; if (!g.length) return alert('A child needs at least one parent.'); store.setGuardians(c.id, g); }
   return (
     <div class="stack">
@@ -154,7 +160,7 @@ function Family({ pid }) {
             <div class="fam-row" key={c.id}>
               <span class="fam-name"><Buddy buddy={c.progress.buddy} size={44} /> <b>{c.name}</b> <small class="muted">Lv {levelFromXp(c.progress.xp)}</small></span>
               {s.parents.map((p) => <span key={p.id}><input type="checkbox" aria-label={`${p.name} manages ${c.name}`} checked={c.guardianIds.includes(p.id)} onChange={() => toggleGuard(c, p.id)} /></span>)}
-              <span class="row"><Btn size="sm" kind="ghost" onClick={() => setPinFor(c)}>{c.pin ? 'Change PIN' : 'Add PIN'}</Btn>{c.pin && <Btn size="sm" kind="ghost" onClick={() => setChildPin(c, null)}>Remove PIN</Btn>}<Btn size="sm" kind="ghost" onClick={() => setConfirm2({ type: 'reset', c })}>Reset</Btn><Btn size="sm" kind="ghost" onClick={() => setConfirm2({ type: 'remove', c })}>Remove</Btn></span>
+              <span class="row"><label class="grade-pick">Grade<select aria-label={`Grade for ${c.name}`} value={c.grade || 4} onChange={(e) => changeGrade(c, e.target.value)}><option value="3">3rd</option><option value="4">4th</option></select></label><Btn size="sm" kind="ghost" onClick={() => setPinFor(c)}>{c.pin ? 'Change PIN' : 'Add PIN'}</Btn>{c.pin && <Btn size="sm" kind="ghost" onClick={() => setChildPin(c, null)}>Remove PIN</Btn>}<Btn size="sm" kind="ghost" onClick={() => setConfirm2({ type: 'reset', c })}>Reset</Btn><Btn size="sm" kind="ghost" onClick={() => setConfirm2({ type: 'remove', c })}>Remove</Btn></span>
             </div>
           ))}
         </div>
@@ -163,7 +169,8 @@ function Family({ pid }) {
         <Card><h3>Add a child</h3>
           <label>First name<input value={nc.name} onInput={(e) => setNc({ ...nc, name: e.target.value })} /></label>
           <label>Buddy<select value={nc.species} onChange={(e) => setNc({ ...nc, species: e.target.value })}>{SPECIES_IDS.map((id) => <option value={id} key={id}>{SPECIES[id].name}</option>)}</select></label>
-          <Btn disabled={!nc.name.trim()} onClick={() => { store.addChild({ name: nc.name.trim(), species: nc.species, guardianIds: [pid] }); setNc({ name: '', species: 'fenn' }); }}>Add child</Btn></Card>
+          <label>Grade<select value={nc.grade} onChange={(e) => setNc({ ...nc, grade: Number(e.target.value) })}><option value={3}>3rd grade</option><option value={4}>4th grade</option></select></label>
+          <Btn disabled={!nc.name.trim()} onClick={() => { store.addChild({ name: nc.name.trim(), species: nc.species, grade: nc.grade, guardianIds: [pid] }); setNc({ name: '', species: 'fenn', grade: 4 }); }}>Add child</Btn></Card>
         <Card><h3>Add a parent</h3>
           <label>Name<input value={np.name} onInput={(e) => setNp({ ...np, name: e.target.value })} /></label>
           <label>4-digit PIN<input inputMode="numeric" maxLength={4} value={np.pin} onInput={(e) => setNp({ ...np, pin: e.target.value.replace(/\D/g, '') })} /></label>
@@ -180,7 +187,7 @@ function Family({ pid }) {
 function SettingsPane() {
   const s = store.getState(); const set = s.settings; const [msg, setMsg] = useState('');
   const [flagItems, setFlagItems] = useState([]);
-  useEffect(() => { if (s.flagged?.length) loadBank().then((idx) => setFlagItems(s.flagged.map((f) => ({ ...f, item: idx.byId[f.id] })).filter((x) => x.item))); }, [s.flagged?.length]);
+  useEffect(() => { if (s.flagged?.length) findItems(s.flagged.map((f) => f.id)).then((found) => setFlagItems(s.flagged.map((f) => ({ ...f, item: found.find((x) => x.id === f.id)?.item })).filter((x) => x.item))); }, [s.flagged?.length]);
   async function doImport(e) { const f = e.target.files?.[0]; if (!f) return; try { store.importJson(await f.text()); setMsg('Backup restored.'); } catch (x) { setMsg(x.message); } }
   function doExport() { const blob = new Blob([store.exportJson()], { type: 'application/json' }); const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `lumo-backup-${dayKey()}.json`; a.click(); }
   return (

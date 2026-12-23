@@ -6,8 +6,10 @@ import path from 'node:path';
 
 const bankDir = path.resolve(__dirname, '../../public/bank');
 beforeAll(() => {
+  globalThis.__fetched = [];
   globalThis.fetch = async (url) => {
-    const m = String(url).match(/bank\/(\w+)\.json/);
+    globalThis.__fetched.push(String(url));
+    const m = String(url).match(/bank\/([\w-]+)\.json/);
     if (!m) return { ok: false, status: 404 };
     const body = fs.readFileSync(path.join(bankDir, `${m[1]}.json`), 'utf8');
     return { ok: true, status: 200, json: async () => JSON.parse(body) };
@@ -93,5 +95,22 @@ describe('UI smoke: a child plays a whole quest', () => {
     const xp1 = store.child(store.getState(), cid).progress.xp;
     if (root.querySelector('.feedback.good')) expect(xp1).toBeGreaterThan(xp0 + 1);
     else expect(xp1).toBe(xp0);
+  }, 30000);
+  it('a grade 3 child is served the grade 3 bank, and the parent can change the grade', async () => {
+    const { setClock } = await import('../shared/time.js');
+    let fake = Date.now() + 9 * 86400000; setClock(() => new Date(fake));
+    const store = await import('../shared/store.js');
+    const { Play } = await import('../app/screens-child.jsx');
+    const pid = store.createHousehold({ name: 'T3', parentName: 'Pat', parentPin: null });
+    const cid = store.addChild({ name: 'Third', species: 'blob', buddyName: null, guardianIds: [pid], grade: 3 });
+    expect(store.child(store.getState(), cid).grade).toBe(3);
+    globalThis.__fetched.length = 0;
+    const root = document.createElement('div'); document.body.appendChild(root);
+    render(h(Play, { c: store.child(store.getState(), cid), dim: 'math' }), root);
+    await until(() => root.querySelector('.choice'));
+    expect(globalThis.__fetched.some((u) => /bank\/g3-math\.json/.test(u))).toBe(true);
+    expect(globalThis.__fetched.some((u) => /bank\/math\.json/.test(u))).toBe(false);
+    store.setChildGrade(cid, 4); expect(store.child(store.getState(), cid).grade).toBe(4);
+    store.setChildGrade(cid, 7); expect(store.child(store.getState(), cid).grade).toBe(4); // anything but 3 is 4
   }, 30000);
 });

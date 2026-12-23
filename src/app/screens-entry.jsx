@@ -26,7 +26,7 @@ function BuddyChooser({ value, onChange }) {
 
 export function Setup() {
   const [step, setStep] = useState(0);
-  const [f, setF] = useState({ household: '', parent: '', pin: '', pin2: '', child: '', species: 'fenn', buddy: '' });
+  const [f, setF] = useState({ household: '', parent: '', pin: '', pin2: '', child: '', grade: 4, species: 'fenn', buddy: '' });
   const [err, setErr] = useState('');
   const [pinStage, setPinStage] = useState(false);
   const set = (k) => (e) => setF({ ...f, [k]: e.target.value });
@@ -34,7 +34,7 @@ export function Setup() {
   async function finish() {
     const pin = await makePin(f.pin);
     const pid = createHousehold({ name: f.household || `${f.parent}'s family`, parentName: f.parent.trim(), parentPin: pin });
-    addChild({ name: f.child.trim(), species: f.species, buddyName: f.buddy.trim() || null, guardianIds: [pid] });
+    addChild({ name: f.child.trim(), grade: f.grade, species: f.species, buddyName: f.buddy.trim() || null, guardianIds: [pid] });
     setAuth(null); go('/');
   }
   async function restore(e) {
@@ -54,7 +54,7 @@ export function Setup() {
             <label>Your name (parent)<input value={f.parent} onInput={set('parent')} placeholder="Your first name" autoComplete="given-name" /></label>
             <div class="row"><Btn onClick={() => { if (!f.parent.trim()) return setErr('Please enter your name.'); setErr(''); setStep(1); }}>Continue</Btn>
               <label class="btn btn-ghost file-btn">Restore a backup<input type="file" accept="application/json" onChange={restore} hidden /></label></div>
-            {cloudEnabled && <p class="center"><button type="button" class="linklike" onClick={() => setStep('cloud')}>Already use Lumo on another device? Sign in</button></p>}
+            {cloudEnabled && <p class="center"><button type="button" class="linklike" onClick={() => setStep('cloud')}>Joining a family that already exists? Sign in or enter a family code</button><br /><span class="muted small">For a second parent, or a new device. Use this instead of the form above.</span></p>}
             {err && <p class="err">{err}</p>}
           </>
         )}
@@ -69,6 +69,8 @@ export function Setup() {
           <>
             <h2>Who’s learning?</h2>
             <label>Learner’s first name<input value={f.child} onInput={set('child')} placeholder="First name" /></label>
+            <label>Grade<select value={f.grade} onChange={(e) => setF({ ...f, grade: Number(e.target.value) })}><option value={3}>3rd grade</option><option value={4}>4th grade</option></select></label>
+            <p class="muted small">You can change this any time in the parent area, and add more children later.</p>
             <h3>Pick a buddy</h3>
             <BuddyChooser value={f.species} onChange={(s) => setF({ ...f, species: s })} />
             <label>Name your buddy (optional)<input value={f.buddy} onInput={set('buddy')} placeholder={SPECIES[f.species].name} maxLength={16} /></label>

@@ -10,7 +10,7 @@ export function seedDemo() {
   const q = new URLSearchParams(location.search).get('demo');
   if (!q || getState().household) return;
   const today = dayKey();
-  const mk = (name, species, xp, accuracy, hue) => {
+  const mk = (name, species, xp, accuracy, hue, grade = 4) => {
     const p = freshProgress(species);
     p.xp = xp; p.coins = 160; p.buddy.stage = levelFromXp(xp) >= 12 ? 3 : levelFromXp(xp) >= 5 ? 2 : 1;
     if (p.buddy.stage === 3) p.buddy.form = 'reasoning';
@@ -25,12 +25,12 @@ export function seedDemo() {
     p.badges = ['first-session', 'ten-sessions', 'streak-3', 'q-100', 'level-5', 'evolved'];
     p.stats = { sessions: 14, answered: 168, correct: Math.round(168 * accuracy), fixed: 6, perfect: 1, challenge: 11, rapid: 2 };
     p.history = Array.from({ length: 14 }, (_, i) => ({ date: addDays(today, -13 + i), answered: i % 3 === 2 ? 0 : 10 + (i % 5) * 2, correct: 7 + (i % 4), byDim: {}, xp: 100, coins: 30 })).filter((h) => h.answered);
-    return { id: 'c_' + name.toLowerCase(), name, grade: 4, pin: null, guardianIds: ['p_demo'], progress: p };
+    return { id: 'c_' + name.toLowerCase(), name, grade, pin: null, guardianIds: ['p_demo'], progress: p };
   };
   setState({
     ...emptyState(), household: { id: 'h_demo', name: 'Demo family', createdAt: Date.now() }, demo: true,
     parents: [{ id: 'p_demo', name: 'Alex', pin: null, color: '#6d28d9' }],
-    children: [mk('Sam', 'drake', 3400, 0.78, 145), mk('Mia', 'hoot', 900, 0.7, 265)],
+    children: [mk('Sam', 'drake', 3400, 0.78, 145), mk('Mia', 'hoot', 900, 0.7, 265, 3)],
     redemptions: [{ id: 'rd_demo1', rewardId: 'screen-30', childId: 'c_sam', title: '30 min extra screen time', icon: '📺', kind: 'screen', minutes: 30, cost: 150, day: today, ts: Date.now(), status: 'pending' }],
   }, { silent: true });
   setAuth(q === 'parent' ? { role: 'parent', id: 'p_demo' } : { role: 'child', id: 'c_sam' });

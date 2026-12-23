@@ -1,6 +1,22 @@
 // Source of truth for the app version (package.json "version" must match CHANGELOG[0].version).
 export const CHANGELOG = [
   {
+    version: '0.4.0',
+    date: '2026-12-23',
+    changes: [
+      'Grade 3 is here: a full set of about 3,600 third-grade questions in math, reading, science and reasoning, each with explanations.',
+      'Each child has a grade. Set it when you add a child, and change it any time in Parent > Family.',
+      'Parent view shows the grade and describes ratings relative to it.',
+    ],
+  },
+  {
+    version: '0.3.1',
+    date: '2026-12-23',
+    changes: [
+      'First-run screen: the sign-in link now says it is also for a second parent joining with a family code, not only for a device you already use.',
+    ],
+  },
+  {
     version: '0.3.0',
     date: '2026-12-23',
     changes: [

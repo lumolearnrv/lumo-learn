@@ -1,0 +1,3077 @@
+{
+ "passages": {},
+ "items": [
+  {
+   "id": "g3-reasoning-a-0001",
+   "skill": "reasoning.v-analogy",
+   "diff": 1,
+   "stem": "Hot is to cold as big is to ?\nHot : cold :: big : ?",
+   "choices": [
+    "large",
+    "tall",
+    "small",
+    "huge"
+   ],
+   "answer": 2,
+   "rationale": "Hot and cold are opposites. The opposite of big is small.",
+   "notes": [
+    "Large means the same as big, so it is a synonym, not an opposite.",
+    "Tall tells about height, but it is not the opposite of big.",
+    "",
+    "Huge means very big, so it is not an opposite."
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0002",
+   "skill": "reasoning.v-analogy",
+   "diff": 1,
+   "stem": "Fish is to swim as bird is to ?\nFish : swim :: bird : ?",
+   "choices": [
+    "fly",
+    "nest",
+    "feathers",
+    "egg"
+   ],
+   "answer": 0,
+   "rationale": "A fish swims to move, and a bird flies to move. The pair is an animal and how it moves.",
+   "notes": [
+    "",
+    "A nest is where a bird lives, not how it moves.",
+    "Feathers are a body part, not an action.",
+    "An egg is something a bird lays, not an action."
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0003",
+   "skill": "reasoning.v-analogy",
+   "diff": 1,
+   "stem": "Shoe is to foot as hat is to ?\nShoe : foot :: hat : ?",
+   "choices": [
+    "coat",
+    "hand",
+    "cap",
+    "head"
+   ],
+   "answer": 3,
+   "rationale": "A shoe is worn on a foot. A hat is worn on a head. The pair is clothing and the body part it goes on.",
+   "notes": [
+    "A coat is clothing, not a body part.",
+    "A hand wears gloves, not hats.",
+    "A cap is almost the same as a hat, not a body part.",
+    ""
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0004",
+   "skill": "reasoning.v-analogy",
+   "diff": 1,
+   "stem": "Day is to night as sun is to ?\nDay : night :: sun : ?",
+   "choices": [
+    "sky",
+    "moon",
+    "rain",
+    "cloud"
+   ],
+   "answer": 1,
+   "rationale": "Day and night are opposites, and the sun and moon are the sky objects we see in each. So sun goes with moon.",
+   "notes": [
+    "The sky holds both the sun and the moon, so it is not the partner of the sun.",
+    "",
+    "Rain is weather, not an object that goes with night.",
+    "A cloud is not the night partner of the sun."
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0005",
+   "skill": "reasoning.v-analogy",
+   "diff": 1,
+   "stem": "Cow is to milk as hen is to ?\nCow : milk :: hen : ?",
+   "choices": [
+    "farm",
+    "feather",
+    "corn",
+    "egg"
+   ],
+   "answer": 3,
+   "rationale": "A cow gives us milk, and a hen gives us eggs. The pair is an animal and the food it gives.",
+   "notes": [
+    "A farm is a place, not something a hen gives us.",
+    "A feather is a body part, not food.",
+    "Corn is food that a hen eats, not what it gives.",
+    ""
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0006",
+   "skill": "reasoning.v-analogy",
+   "diff": 2,
+   "stem": "Teacher is to school as doctor is to ?\nTeacher : school :: doctor : ?",
+   "choices": [
+    "patient",
+    "hospital",
+    "medicine",
+    "nurse"
+   ],
+   "answer": 1,
+   "rationale": "A teacher works at a school, and a doctor works at a hospital. The pair is a worker and the place where he or she works.",
+   "notes": [
+    "A patient is a person a doctor helps, not a place.",
+    "",
+    "Medicine is a thing a doctor uses, not a place.",
+    "A nurse is a different worker, not a place."
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0007",
+   "skill": "reasoning.v-analogy",
+   "diff": 2,
+   "stem": "Page is to book as petal is to ?\nPage : book :: petal : ?",
+   "choices": [
+    "flower",
+    "leaf",
+    "bee",
+    "seed"
+   ],
+   "answer": 0,
+   "rationale": "A page is a part of a book, and a petal is a part of a flower. The pair is a part and the whole it belongs to.",
+   "notes": [
+    "",
+    "A leaf is another part of a plant, not the whole thing.",
+    "A bee visits a flower but is not the whole that a petal belongs to.",
+    "A seed is a part, not the whole."
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0008",
+   "skill": "reasoning.v-analogy",
+   "diff": 2,
+   "stem": "Pencil is to write as scissors is to ?\nPencil : write :: scissors : ?",
+   "choices": [
+    "paper",
+    "sharp",
+    "cut",
+    "draw"
+   ],
+   "answer": 2,
+   "rationale": "A pencil is used to write, and scissors are used to cut. The pair is a tool and what it does.",
+   "notes": [
+    "Paper is something you cut, not what scissors do.",
+    "Sharp describes scissors, but it is not an action.",
+    "",
+    "Draw is a pencil job, not a scissors job."
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0009",
+   "skill": "reasoning.v-analogy",
+   "diff": 2,
+   "stem": "Kitten is to cat as puppy is to ?\nKitten : cat :: puppy : ?",
+   "choices": [
+    "bark",
+    "dog",
+    "pet",
+    "bone"
+   ],
+   "answer": 1,
+   "rationale": "A kitten is a young cat, and a puppy is a young dog. The pair is a baby animal and its grown-up kind.",
+   "notes": [
+    "Bark is a sound, not a grown-up kind of animal.",
+    "",
+    "Pet is too general, since a kitten is a pet too.",
+    "A bone is something a dog chews, not what a puppy grows into."
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0010",
+   "skill": "reasoning.v-analogy",
+   "diff": 2,
+   "stem": "Ice is to cold as fire is to ?\nIce : cold :: fire : ?",
+   "choices": [
+    "smoke",
+    "wood",
+    "match",
+    "hot"
+   ],
+   "answer": 3,
+   "rationale": "Ice is cold, and fire is hot. The pair is a thing and how it feels.",
+   "notes": [
+    "Smoke comes from fire, but it does not tell how fire feels.",
+    "Wood burns in a fire, but it is not a way fire feels.",
+    "A match starts a fire, but it does not tell how fire feels.",
+    ""
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0011",
+   "skill": "reasoning.v-analogy",
+   "diff": 3,
+   "stem": "Sad is to cry as happy is to ?\nSad : cry :: happy : ?",
+   "choices": [
+    "frown",
+    "sleep",
+    "smile",
+    "song"
+   ],
+   "answer": 2,
+   "rationale": "A sad person may cry, and a happy person may smile. The pair is a feeling and how it shows on the face.",
+   "notes": [
+    "A frown shows sadness, not happiness.",
+    "Sleep is not a sign of happiness.",
+    "",
+    "A song is not something your face does."
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0012",
+   "skill": "reasoning.v-analogy",
+   "diff": 3,
+   "stem": "Library is to books as zoo is to ?\nLibrary : books :: zoo : ?",
+   "choices": [
+    "animals",
+    "cages",
+    "keepers",
+    "tickets"
+   ],
+   "answer": 0,
+   "rationale": "A library is a place that holds books, and a zoo is a place that holds animals. The pair is a place and what it keeps.",
+   "notes": [
+    "",
+    "Cages are parts of a zoo, not what the zoo is full of.",
+    "Keepers work at a zoo, but animals are what the zoo is for.",
+    "Tickets are bought at a zoo, but they are not what it holds."
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0013",
+   "skill": "reasoning.v-analogy",
+   "diff": 3,
+   "stem": "Baker is to bread as chef is to ?\nBaker : bread :: chef : ?",
+   "choices": [
+    "meal",
+    "kitchen",
+    "pan",
+    "hungry"
+   ],
+   "answer": 0,
+   "rationale": "A baker makes bread, and a chef makes meals. The pair is a worker and what he or she makes.",
+   "notes": [
+    "",
+    "A kitchen is the place a chef works, not what a chef makes.",
+    "A pan is a tool, not the thing made.",
+    "Hungry is a feeling, not something a chef makes."
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0014",
+   "skill": "reasoning.v-analogy",
+   "diff": 3,
+   "stem": "Snow is to white as grass is to ?\nSnow : white :: grass : ?",
+   "choices": [
+    "tall",
+    "soft",
+    "green",
+    "lawn"
+   ],
+   "answer": 2,
+   "rationale": "Snow is white, and grass is green. The pair is a thing and its usual color.",
+   "notes": [
+    "Grass can be tall, but that is not a color.",
+    "Grass can feel soft, but that is not a color.",
+    "",
+    "Lawn is another word for grass, not a color."
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0015",
+   "skill": "reasoning.v-analogy",
+   "diff": 3,
+   "stem": "Brush is to teeth as comb is to ?\nBrush : teeth :: comb : ?",
+   "choices": [
+    "tangles",
+    "hair",
+    "bathroom",
+    "barber"
+   ],
+   "answer": 1,
+   "rationale": "You brush your teeth, and you comb your hair. The pair is a tool and the body part it is used on.",
+   "notes": [
+    "Tangles are what a comb removes, not the thing it is used on.",
+    "",
+    "A bathroom is a place, not a body part.",
+    "A barber is a person who uses combs, not a body part."
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0016",
+   "skill": "reasoning.v-analogy",
+   "diff": 4,
+   "stem": "Puppy is to dog as lamb is to ?\nPuppy : dog :: lamb : ?",
+   "choices": [
+    "wool",
+    "goat",
+    "wolf",
+    "sheep"
+   ],
+   "answer": 3,
+   "rationale": "A puppy grows into a dog, and a lamb grows into a sheep. The pair is a baby animal and its adult.",
+   "notes": [
+    "Wool comes from a sheep, but it is not what a lamb grows into.",
+    "A goat is a different animal from a sheep.",
+    "A wolf is a different animal from a sheep.",
+    ""
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0017",
+   "skill": "reasoning.v-analogy",
+   "diff": 4,
+   "stem": "Whisper is to shout as walk is to ?\nWhisper : shout :: walk : ?",
+   "choices": [
+    "step",
+    "stroll",
+    "run",
+    "road"
+   ],
+   "answer": 2,
+   "rationale": "A whisper is very quiet and a shout is very loud. Walking is slower and running is faster. Both pairs go from less to more.",
+   "notes": [
+    "A step is one part of walking, not a stronger kind of it.",
+    "A stroll is a slow walk, so it is not stronger.",
+    "",
+    "A road is a place, not an action."
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0018",
+   "skill": "reasoning.v-analogy",
+   "diff": 4,
+   "stem": "Match is to flame as switch is to ?\nMatch : flame :: switch : ?",
+   "choices": [
+    "light",
+    "wall",
+    "wire",
+    "dark"
+   ],
+   "answer": 0,
+   "rationale": "Striking a match makes a flame, and flipping a switch makes a light. The pair is an action tool and what it causes.",
+   "notes": [
+    "",
+    "A wall holds a switch, but it is not what the switch makes.",
+    "A wire carries power, but it is not what the switch makes.",
+    "Dark is what a switch takes away, so it is the opposite effect."
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0019",
+   "skill": "reasoning.v-analogy",
+   "diff": 4,
+   "stem": "Thermometer is to temperature as ruler is to ?\nThermometer : temperature :: ruler : ?",
+   "choices": [
+    "paper",
+    "wood",
+    "desk",
+    "length"
+   ],
+   "answer": 3,
+   "rationale": "A thermometer measures temperature, and a ruler measures length. The pair is a measuring tool and what it measures.",
+   "notes": [
+    "Paper is something you can measure, not what a ruler measures.",
+    "Wood is what some rulers are made of, not what they measure.",
+    "A desk is something you might measure, not the thing measured.",
+    ""
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0020",
+   "skill": "reasoning.v-analogy",
+   "diff": 4,
+   "stem": "Bat is to baseball as racket is to ?\nBat : baseball :: racket : ?",
+   "choices": [
+    "ball",
+    "tennis",
+    "court",
+    "net"
+   ],
+   "answer": 1,
+   "rationale": "A bat is used to play baseball, and a racket is used to play tennis. The pair is equipment and its sport.",
+   "notes": [
+    "A ball is also used in tennis, but it is not the sport itself.",
+    "",
+    "A court is where tennis is played, not the sport.",
+    "A net is a part of the tennis game, not the sport."
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0021",
+   "skill": "reasoning.v-analogy",
+   "diff": 5,
+   "stem": "Captain is to ship as pilot is to ?\nCaptain : ship :: pilot : ?",
+   "choices": [
+    "sky",
+    "wings",
+    "passenger",
+    "airplane"
+   ],
+   "answer": 3,
+   "rationale": "A captain steers a ship, and a pilot steers an airplane. The pair is a driver and the vehicle he or she drives.",
+   "notes": [
+    "The sky is where a pilot flies, not what is flown.",
+    "Wings are only one part of the airplane.",
+    "A passenger rides in the plane but does not fly it.",
+    ""
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0022",
+   "skill": "reasoning.v-analogy",
+   "diff": 5,
+   "stem": "Thirsty is to drink as tired is to ?\nThirsty : drink :: tired : ?",
+   "choices": [
+    "bed",
+    "sleep",
+    "yawn",
+    "awake"
+   ],
+   "answer": 1,
+   "rationale": "When you are thirsty you drink, and when you are tired you sleep. The pair is a need and the action that meets it.",
+   "notes": [
+    "A bed is a place, not an action.",
+    "",
+    "A yawn shows tiredness but does not meet the need.",
+    "Awake is the opposite of what a tired person needs."
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0023",
+   "skill": "reasoning.v-analogy",
+   "diff": 5,
+   "stem": "Author is to book as artist is to ?\nAuthor : book :: artist : ?",
+   "choices": [
+    "painting",
+    "museum",
+    "paint",
+    "easel"
+   ],
+   "answer": 0,
+   "rationale": "An author creates a book, and an artist creates a painting. The pair is a creator and what he or she creates.",
+   "notes": [
+    "",
+    "A museum is where paintings are shown, not what an artist makes.",
+    "Paint is a material, not the finished work.",
+    "An easel is a tool that holds a painting."
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0024",
+   "skill": "reasoning.v-analogy",
+   "diff": 5,
+   "stem": "Tadpole is to frog as caterpillar is to ?\nTadpole : frog :: caterpillar : ?",
+   "choices": [
+    "leaf",
+    "worm",
+    "butterfly",
+    "cocoon"
+   ],
+   "answer": 2,
+   "rationale": "A tadpole grows into a frog, and a caterpillar grows into a butterfly. The pair is a young animal and the adult it becomes.",
+   "notes": [
+    "A leaf is food for a caterpillar, not what it becomes.",
+    "A worm looks similar to a caterpillar but is not what it becomes.",
+    "",
+    "A cocoon is a step on the way, not the adult."
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0025",
+   "skill": "reasoning.v-analogy",
+   "diff": 5,
+   "stem": "Tiny is to huge as whisper is to ?\nTiny : huge :: whisper : ?",
+   "choices": [
+    "noise",
+    "shout",
+    "quiet",
+    "talk"
+   ],
+   "answer": 1,
+   "rationale": "Tiny and huge are opposites in size. A whisper and a shout are opposites in loudness.",
+   "notes": [
+    "Noise is not the opposite of a whisper.",
+    "",
+    "Quiet means almost the same as whisper.",
+    "Talk is in the middle, not the opposite."
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0026",
+   "skill": "reasoning.v-analogy",
+   "diff": 6,
+   "stem": "Compass is to direction as clock is to ?\nCompass : direction :: clock : ?",
+   "choices": [
+    "hands",
+    "wall",
+    "hour",
+    "time"
+   ],
+   "answer": 3,
+   "rationale": "A compass shows direction, and a clock shows time. The pair is an instrument and what it tells us.",
+   "notes": [
+    "Hands are a part of a clock, not what it shows.",
+    "A wall is where a clock might hang.",
+    "An hour is only one piece of time.",
+    ""
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0027",
+   "skill": "reasoning.v-analogy",
+   "diff": 6,
+   "stem": "Polar bear is to Arctic as camel is to ?\nPolar bear : Arctic :: camel : ?",
+   "choices": [
+    "zoo",
+    "fur",
+    "desert",
+    "hump"
+   ],
+   "answer": 2,
+   "rationale": "A polar bear lives in the Arctic, and a camel lives in the desert. The pair is an animal and its habitat.",
+   "notes": [
+    "A zoo is not a natural habitat.",
+    "Fur is a body covering, not a habitat.",
+    "",
+    "A hump is a body part, not a habitat."
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0028",
+   "skill": "reasoning.v-analogy",
+   "diff": 6,
+   "stem": "Letter is to word as word is to ?\nLetter : word :: word : ?",
+   "choices": [
+    "sentence",
+    "page",
+    "story",
+    "alphabet"
+   ],
+   "answer": 0,
+   "rationale": "Letters make up a word, and words make up a sentence. Each is a small piece that builds the next bigger one.",
+   "notes": [
+    "",
+    "A page is much bigger than a sentence, skipping a step.",
+    "A story is much bigger, skipping a step.",
+    "The alphabet is the whole set of letters, not what words build."
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0029",
+   "skill": "reasoning.v-analogy",
+   "diff": 6,
+   "stem": "Careful is to careless as polite is to ?\nCareful : careless :: polite : ?",
+   "choices": [
+    "rude",
+    "kind",
+    "quiet",
+    "helpful"
+   ],
+   "answer": 0,
+   "rationale": "Careful and careless are opposites. The opposite of polite is rude.",
+   "notes": [
+    "",
+    "Kind is close in meaning to polite, not the opposite.",
+    "Quiet is not the opposite of polite.",
+    "Helpful is close in meaning to polite, not the opposite."
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0030",
+   "skill": "reasoning.v-analogy",
+   "diff": 6,
+   "stem": "Hungry is to starving as cool is to ?\nHungry : starving :: cool : ?",
+   "choices": [
+    "warm",
+    "sunny",
+    "freezing",
+    "ice"
+   ],
+   "answer": 2,
+   "rationale": "Starving is much stronger than hungry. In the same way, freezing is much stronger than cool.",
+   "notes": [
+    "Warm goes the other direction, toward hot.",
+    "Sunny is about weather, not a stronger kind of cool.",
+    "",
+    "Ice is a thing, not a feeling of temperature."
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0031",
+   "skill": "reasoning.v-analogy",
+   "diff": 7,
+   "stem": "Hawk is to mouse as lion is to ?\nHawk : mouse :: lion : ?",
+   "choices": [
+    "eagle",
+    "zebra",
+    "mane",
+    "grass"
+   ],
+   "answer": 1,
+   "rationale": "A hawk hunts mice, and a lion hunts zebras. The pair is a hunter and the animal it hunts.",
+   "notes": [
+    "An eagle is another hunter, not its prey.",
+    "",
+    "A mane is a body part.",
+    "Grass is eaten by zebras, not hunted by lions."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0032",
+   "skill": "reasoning.v-analogy",
+   "diff": 7,
+   "stem": "Drizzle is to downpour as breeze is to ?\nDrizzle : downpour :: breeze : ?",
+   "choices": [
+    "wind",
+    "cloud",
+    "cool",
+    "gale"
+   ],
+   "answer": 3,
+   "rationale": "A drizzle is light rain and a downpour is heavy rain. A breeze is light wind and a gale is strong wind.",
+   "notes": [
+    "Wind is the same kind of thing as a breeze, not a stronger kind.",
+    "A cloud is not a kind of wind.",
+    "Cool describes a breeze but is not a stronger wind.",
+    ""
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0033",
+   "skill": "reasoning.v-analogy",
+   "diff": 7,
+   "stem": "Pebble is to boulder as puddle is to ?\nPebble : boulder :: puddle : ?",
+   "choices": [
+    "rain",
+    "water",
+    "lake",
+    "splash"
+   ],
+   "answer": 2,
+   "rationale": "A pebble is a tiny rock and a boulder is a huge rock. A puddle is a tiny pool and a lake is a huge pool.",
+   "notes": [
+    "Rain can make a puddle but is not a bigger puddle.",
+    "Water is what both are made of, not a bigger body of it.",
+    "",
+    "A splash is an action, not a larger puddle."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0034",
+   "skill": "reasoning.v-analogy",
+   "diff": 7,
+   "stem": "Forest is to trees as herd is to ?\nForest : trees :: herd : ?",
+   "choices": [
+    "cows",
+    "barn",
+    "grass",
+    "milk"
+   ],
+   "answer": 0,
+   "rationale": "A forest is a group of trees, and a herd is a group of cows. The pair is a group and what it is made of.",
+   "notes": [
+    "",
+    "A barn is a building, not what a herd is made of.",
+    "Grass is eaten by cows, not what a herd is made of.",
+    "Milk comes from cows but is not what a herd is made of."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0035",
+   "skill": "reasoning.v-analogy",
+   "diff": 7,
+   "stem": "Sculptor is to statue as carpenter is to ?\nSculptor : statue :: carpenter : ?",
+   "choices": [
+    "hammer",
+    "wood",
+    "saw",
+    "furniture"
+   ],
+   "answer": 3,
+   "rationale": "A sculptor makes statues, and a carpenter makes furniture. The pair is a worker and what he or she builds.",
+   "notes": [
+    "A hammer is a tool, not the finished thing.",
+    "Wood is a material, not the finished thing.",
+    "A saw is a tool, not the finished thing.",
+    ""
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0036",
+   "skill": "reasoning.v-analogy",
+   "diff": 8,
+   "stem": "Generous is to selfish as brave is to ?\nGenerous : selfish :: brave : ?",
+   "choices": [
+    "bold",
+    "cowardly",
+    "strong",
+    "fearless"
+   ],
+   "answer": 1,
+   "rationale": "Generous and selfish are opposites. The opposite of brave is cowardly.",
+   "notes": [
+    "Bold means about the same as brave.",
+    "",
+    "Strong is a different idea from being brave.",
+    "Fearless means about the same as brave."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0037",
+   "skill": "reasoning.v-analogy",
+   "diff": 8,
+   "stem": "Begin is to commence as finish is to ?\nBegin : commence :: finish : ?",
+   "choices": [
+    "continue",
+    "middle",
+    "start",
+    "conclude"
+   ],
+   "answer": 3,
+   "rationale": "Begin and commence mean the same thing. Finish and conclude mean the same thing.",
+   "notes": [
+    "Continue means to keep going, not to end.",
+    "Middle is a place in a story, not another word for finish.",
+    "Start is the opposite of finish.",
+    ""
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0038",
+   "skill": "reasoning.v-analogy",
+   "diff": 8,
+   "stem": "Telescope is to distant as microscope is to ?\nTelescope : distant :: microscope : ?",
+   "choices": [
+    "lens",
+    "tiny",
+    "glass",
+    "scientist"
+   ],
+   "answer": 1,
+   "rationale": "A telescope is used to see distant things, and a microscope is used to see tiny things.",
+   "notes": [
+    "A lens is a part inside both instruments.",
+    "",
+    "Glass is a material used in both.",
+    "A scientist is a user, not the kind of thing seen."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0039",
+   "skill": "reasoning.v-analogy",
+   "diff": 8,
+   "stem": "Reptile is to lizard as mammal is to ?\nReptile : lizard :: mammal : ?",
+   "choices": [
+    "whale",
+    "snake",
+    "frog",
+    "shark"
+   ],
+   "answer": 0,
+   "rationale": "A lizard is a kind of reptile, and a whale is a kind of mammal. The pair is a group and one example in it.",
+   "notes": [
+    "",
+    "A snake is a reptile, not a mammal.",
+    "A frog is an amphibian, not a mammal.",
+    "A shark is a fish, not a mammal."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0040",
+   "skill": "reasoning.v-analogy",
+   "diff": 8,
+   "stem": "Fuel is to car as food is to ?\nFuel : car :: food : ?",
+   "choices": [
+    "farm",
+    "hunger",
+    "body",
+    "plate"
+   ],
+   "answer": 2,
+   "rationale": "Fuel gives a car energy to run, and food gives a body energy to run. The pair is what gives energy and what it gives energy to.",
+   "notes": [
+    "A farm grows food but does not use it for energy.",
+    "Hunger is a feeling, not what food powers.",
+    "",
+    "A plate holds food but does not use its energy."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0041",
+   "skill": "reasoning.v-analogy",
+   "diff": 9,
+   "stem": "Scarce is to abundant as meager is to ?\nScarce : abundant :: meager : ?",
+   "choices": [
+    "rare",
+    "plentiful",
+    "limited",
+    "tiny"
+   ],
+   "answer": 1,
+   "rationale": "Scarce and abundant are opposites. Meager and plentiful are opposites too.",
+   "notes": [
+    "Rare means about the same as scarce, so it does not work as an opposite.",
+    "",
+    "Limited is close in meaning to meager, not opposite.",
+    "Tiny is about size, not an opposite of meager."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0042",
+   "skill": "reasoning.v-analogy",
+   "diff": 9,
+   "stem": "Humble is to boastful as cautious is to ?\nHumble : boastful :: cautious : ?",
+   "choices": [
+    "modest",
+    "quiet",
+    "shy",
+    "reckless"
+   ],
+   "answer": 3,
+   "rationale": "Humble and boastful are opposites. Cautious and reckless are opposites too.",
+   "notes": [
+    "Modest means about the same as humble.",
+    "Quiet is a different idea from humble.",
+    "Shy is not the opposite of cautious.",
+    ""
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0043",
+   "skill": "reasoning.v-analogy",
+   "diff": 9,
+   "stem": "Ancestor is to descendant as grandparent is to ?\nAncestor : descendant :: grandparent : ?",
+   "choices": [
+    "parent",
+    "cousin",
+    "grandchild",
+    "aunt"
+   ],
+   "answer": 2,
+   "rationale": "An ancestor comes earlier in a family and a descendant comes later. A grandparent comes earlier and a grandchild comes later.",
+   "notes": [
+    "A parent is also earlier, but it is not the later partner.",
+    "A cousin is in the same generation.",
+    "",
+    "An aunt is in an earlier generation, so it is not the later partner."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0044",
+   "skill": "reasoning.v-analogy",
+   "diff": 9,
+   "stem": "Stanza is to poem as act is to ?\nStanza : poem :: act : ?",
+   "choices": [
+    "play",
+    "scene",
+    "actor",
+    "stage"
+   ],
+   "answer": 0,
+   "rationale": "A stanza is one part of a poem, and an act is one part of a play. The pair is a part and the whole.",
+   "notes": [
+    "",
+    "A scene is a smaller part inside an act, not the whole.",
+    "An actor takes part in a play but is not what an act belongs to.",
+    "A stage is where a play happens, not the whole work."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0045",
+   "skill": "reasoning.v-analogy",
+   "diff": 10,
+   "stem": "Archipelago is to islands as constellation is to ?\nArchipelago : islands :: constellation : ?",
+   "choices": [
+    "stars",
+    "planets",
+    "sky",
+    "galaxy"
+   ],
+   "answer": 0,
+   "rationale": "An archipelago is a group of islands, and a constellation is a group of stars.",
+   "notes": [
+    "",
+    "Planets are not in constellations.",
+    "The sky holds a constellation but is not what it is made of.",
+    "A galaxy is much larger and holds many constellations."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0046",
+   "skill": "reasoning.v-analogy",
+   "diff": 10,
+   "stem": "Silence is to sound as darkness is to ?\nSilence : sound :: darkness : ?",
+   "choices": [
+    "night",
+    "shadow",
+    "light",
+    "lamp"
+   ],
+   "answer": 2,
+   "rationale": "Silence is having no sound, and darkness is having no light. The pair is a lack and the thing that is missing.",
+   "notes": [
+    "Night is a time, not the thing that darkness lacks.",
+    "A shadow is a dark patch, not what is missing.",
+    "",
+    "A lamp makes light but is not light itself."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0047",
+   "skill": "reasoning.v-analogy",
+   "diff": 10,
+   "stem": "Glance is to stare as skim is to ?\nGlance : stare :: skim : ?",
+   "choices": [
+    "look",
+    "study",
+    "blink",
+    "peek"
+   ],
+   "answer": 1,
+   "rationale": "A glance is a short quick look and a stare is a long one. To skim is to read quickly and to study is to read for a long time.",
+   "notes": [
+    "Look is about the same as skim in this pair, not the stronger partner.",
+    "",
+    "Blink is a different action.",
+    "Peek is a short look, so it is on the quick side."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0048",
+   "skill": "reasoning.v-analogy",
+   "diff": 10,
+   "stem": "Genuine is to fake as original is to ?\nGenuine : fake :: original : ?",
+   "choices": [
+    "first",
+    "new",
+    "real",
+    "copy"
+   ],
+   "answer": 3,
+   "rationale": "Genuine is the opposite of fake. Original is the opposite of copy.",
+   "notes": [
+    "First is close in meaning to original.",
+    "New is not the opposite of original.",
+    "Real means the same as original here, not the opposite.",
+    ""
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0049",
+   "skill": "reasoning.v-analogy",
+   "diff": 10,
+   "stem": "Sonnet is to poem as sedan is to ?\nSonnet : poem :: sedan : ?",
+   "choices": [
+    "truck",
+    "wheel",
+    "car",
+    "road"
+   ],
+   "answer": 2,
+   "rationale": "A sonnet is a kind of poem, and a sedan is a kind of car. The pair is an example and its group.",
+   "notes": [
+    "A truck is another kind of vehicle, not the group.",
+    "A wheel is a part of a car, not the group.",
+    "",
+    "A road is where cars go."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0050",
+   "skill": "reasoning.v-classify",
+   "diff": 1,
+   "stem": "Which word does not belong with the others?\napple, banana, grape, carrot",
+   "choices": [
+    "carrot",
+    "apple",
+    "banana",
+    "grape"
+   ],
+   "answer": 0,
+   "rationale": "Apple, banana and grape are fruits that grow on plants and trees. A carrot is a vegetable, so it does not belong.",
+   "notes": [
+    "",
+    "Apple is a fruit, like the others.",
+    "Banana is a fruit, like the others.",
+    "Grape is a fruit, like the others."
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0051",
+   "skill": "reasoning.v-classify",
+   "diff": 1,
+   "stem": "Which word does not belong with the others?\ndog, cat, horse, chair",
+   "choices": [
+    "dog",
+    "cat",
+    "horse",
+    "chair"
+   ],
+   "answer": 3,
+   "rationale": "Dog, cat and horse are animals. A chair is furniture and is not alive.",
+   "notes": [
+    "A dog is an animal.",
+    "A cat is an animal.",
+    "A horse is an animal.",
+    ""
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0052",
+   "skill": "reasoning.v-classify",
+   "diff": 2,
+   "stem": "Which word does not belong with the others?\nred, blue, green, square",
+   "choices": [
+    "red",
+    "square",
+    "blue",
+    "green"
+   ],
+   "answer": 1,
+   "rationale": "Red, blue and green are colors. A square is a shape.",
+   "notes": [
+    "Red is a color.",
+    "",
+    "Blue is a color.",
+    "Green is a color."
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0053",
+   "skill": "reasoning.v-classify",
+   "diff": 2,
+   "stem": "Which word does not belong with the others?\nwinter, summer, spring, Monday",
+   "choices": [
+    "winter",
+    "summer",
+    "spring",
+    "Monday"
+   ],
+   "answer": 3,
+   "rationale": "Winter, summer and spring are seasons. Monday is a day of the week.",
+   "notes": [
+    "Winter is a season.",
+    "Summer is a season.",
+    "Spring is a season.",
+    ""
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0054",
+   "skill": "reasoning.v-classify",
+   "diff": 2,
+   "stem": "Which word does not belong with the others?\nshirt, pants, socks, bed",
+   "choices": [
+    "shirt",
+    "bed",
+    "pants",
+    "socks"
+   ],
+   "answer": 1,
+   "rationale": "Shirt, pants and socks are clothes you wear. A bed is furniture for sleeping.",
+   "notes": [
+    "A shirt is clothing.",
+    "",
+    "Pants are clothing.",
+    "Socks are clothing."
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0055",
+   "skill": "reasoning.v-classify",
+   "diff": 3,
+   "stem": "Which word does not belong with the others?\nspoon, fork, knife, plate",
+   "choices": [
+    "plate",
+    "spoon",
+    "fork",
+    "knife"
+   ],
+   "answer": 0,
+   "rationale": "Spoon, fork and knife are tools we use to eat with. A plate holds food but is not used to eat with.",
+   "notes": [
+    "",
+    "A spoon is an eating tool.",
+    "A fork is an eating tool.",
+    "A knife is an eating tool."
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0056",
+   "skill": "reasoning.v-classify",
+   "diff": 3,
+   "stem": "Which word does not belong with the others?\nrose, tulip, daisy, oak",
+   "choices": [
+    "rose",
+    "tulip",
+    "oak",
+    "daisy"
+   ],
+   "answer": 2,
+   "rationale": "Rose, tulip and daisy are flowers. An oak is a tree.",
+   "notes": [
+    "A rose is a flower.",
+    "A tulip is a flower.",
+    "",
+    "A daisy is a flower."
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0057",
+   "skill": "reasoning.v-classify",
+   "diff": 3,
+   "stem": "Which word does not belong with the others?\nocean, river, lake, desert",
+   "choices": [
+    "ocean",
+    "desert",
+    "river",
+    "lake"
+   ],
+   "answer": 1,
+   "rationale": "Ocean, river and lake are bodies of water. A desert is dry land.",
+   "notes": [
+    "An ocean is water.",
+    "",
+    "A river is water.",
+    "A lake is water."
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0058",
+   "skill": "reasoning.v-classify",
+   "diff": 4,
+   "stem": "Which word does not belong with the others?\nhammer, saw, screwdriver, nail",
+   "choices": [
+    "hammer",
+    "saw",
+    "screwdriver",
+    "nail"
+   ],
+   "answer": 3,
+   "rationale": "Hammer, saw and screwdriver are tools you hold and use. A nail is a small piece of metal that gets hammered in.",
+   "notes": [
+    "A hammer is a tool.",
+    "A saw is a tool.",
+    "A screwdriver is a tool.",
+    ""
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0059",
+   "skill": "reasoning.v-classify",
+   "diff": 4,
+   "stem": "Which word does not belong with the others?\nkitten, puppy, calf, hen",
+   "choices": [
+    "kitten",
+    "puppy",
+    "hen",
+    "calf"
+   ],
+   "answer": 2,
+   "rationale": "Kitten, puppy and calf are baby animals. A hen is a full-grown chicken.",
+   "notes": [
+    "A kitten is a baby cat.",
+    "A puppy is a baby dog.",
+    "",
+    "A calf is a baby cow."
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0060",
+   "skill": "reasoning.v-classify",
+   "diff": 4,
+   "stem": "Which word does not belong with the others?\ndoctor, nurse, dentist, patient",
+   "choices": [
+    "patient",
+    "doctor",
+    "nurse",
+    "dentist"
+   ],
+   "answer": 0,
+   "rationale": "Doctor, nurse and dentist are people who give care. A patient is the person who receives care.",
+   "notes": [
+    "",
+    "A doctor gives care.",
+    "A nurse gives care.",
+    "A dentist gives care."
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0061",
+   "skill": "reasoning.v-classify",
+   "diff": 5,
+   "stem": "Which word does not belong with the others?\ntriangle, rectangle, pentagon, circle",
+   "choices": [
+    "circle",
+    "triangle",
+    "rectangle",
+    "pentagon"
+   ],
+   "answer": 0,
+   "rationale": "Triangle, rectangle and pentagon all have straight sides and corners. A circle is round with no straight sides.",
+   "notes": [
+    "",
+    "A triangle has straight sides.",
+    "A rectangle has straight sides.",
+    "A pentagon has straight sides."
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0062",
+   "skill": "reasoning.v-classify",
+   "diff": 5,
+   "stem": "Which word does not belong with the others?\njuice, milk, soup, cheese",
+   "choices": [
+    "juice",
+    "milk",
+    "cheese",
+    "soup"
+   ],
+   "answer": 2,
+   "rationale": "Juice, milk and soup are liquids you can pour. Cheese is a solid.",
+   "notes": [
+    "Juice is a liquid.",
+    "Milk is a liquid.",
+    "",
+    "Soup is a liquid you can pour."
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0063",
+   "skill": "reasoning.v-classify",
+   "diff": 6,
+   "stem": "Which word does not belong with the others?\ncircle, square, triangle, cube",
+   "choices": [
+    "circle",
+    "cube",
+    "square",
+    "triangle"
+   ],
+   "answer": 1,
+   "rationale": "Circle, square and triangle are flat shapes. A cube is a solid shape that takes up space.",
+   "notes": [
+    "A circle is a flat shape.",
+    "",
+    "A square is a flat shape.",
+    "A triangle is a flat shape."
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0064",
+   "skill": "reasoning.v-classify",
+   "diff": 6,
+   "stem": "Which word does not belong with the others?\nwhale, dolphin, seal, shark",
+   "choices": [
+    "whale",
+    "dolphin",
+    "seal",
+    "shark"
+   ],
+   "answer": 3,
+   "rationale": "Whale, dolphin and seal are mammals that breathe air and feed their young milk. A shark is a fish.",
+   "notes": [
+    "A whale is a mammal.",
+    "A dolphin is a mammal.",
+    "A seal is a mammal.",
+    ""
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0065",
+   "skill": "reasoning.v-classify",
+   "diff": 6,
+   "stem": "Which word does not belong with the others?\noak, maple, pine, fern",
+   "choices": [
+    "oak",
+    "maple",
+    "fern",
+    "pine"
+   ],
+   "answer": 2,
+   "rationale": "Oak, maple and pine are trees with woody trunks. A fern is a soft plant with no trunk.",
+   "notes": [
+    "An oak is a tree.",
+    "A maple is a tree.",
+    "",
+    "A pine is a tree."
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0066",
+   "skill": "reasoning.v-classify",
+   "diff": 7,
+   "stem": "Which word does not belong with the others?\nsleet, snow, hail, fog",
+   "choices": [
+    "fog",
+    "sleet",
+    "snow",
+    "hail"
+   ],
+   "answer": 0,
+   "rationale": "Sleet, snow and hail are frozen water that falls from clouds. Fog is tiny drops hanging near the ground and does not fall as ice.",
+   "notes": [
+    "",
+    "Sleet is frozen precipitation.",
+    "Snow is frozen precipitation.",
+    "Hail is frozen precipitation."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0067",
+   "skill": "reasoning.v-classify",
+   "diff": 7,
+   "stem": "Which word does not belong with the others?\nriver, stream, creek, pond",
+   "choices": [
+    "river",
+    "stream",
+    "creek",
+    "pond"
+   ],
+   "answer": 3,
+   "rationale": "River, stream and creek are moving water. A pond is still water.",
+   "notes": [
+    "A river flows.",
+    "A stream flows.",
+    "A creek flows.",
+    ""
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0068",
+   "skill": "reasoning.v-classify",
+   "diff": 7,
+   "stem": "Which word does not belong with the others?\nMercury, Venus, Mars, Sun",
+   "choices": [
+    "Mercury",
+    "Sun",
+    "Venus",
+    "Mars"
+   ],
+   "answer": 1,
+   "rationale": "Mercury, Venus and Mars are planets that circle the Sun. The Sun is a star.",
+   "notes": [
+    "Mercury is a planet.",
+    "",
+    "Venus is a planet.",
+    "Mars is a planet."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0069",
+   "skill": "reasoning.v-classify",
+   "diff": 8,
+   "stem": "Which word does not belong with the others?\nhurricane, tornado, blizzard, earthquake",
+   "choices": [
+    "hurricane",
+    "tornado",
+    "blizzard",
+    "earthquake"
+   ],
+   "answer": 3,
+   "rationale": "Hurricane, tornado and blizzard are kinds of weather. An earthquake is the ground shaking and has nothing to do with weather.",
+   "notes": [
+    "A hurricane is weather.",
+    "A tornado is weather.",
+    "A blizzard is weather.",
+    ""
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0070",
+   "skill": "reasoning.v-classify",
+   "diff": 8,
+   "stem": "Which word does not belong with the others?\neager, thrilled, delighted, gloomy",
+   "choices": [
+    "eager",
+    "gloomy",
+    "thrilled",
+    "delighted"
+   ],
+   "answer": 1,
+   "rationale": "Eager, thrilled and delighted are happy, excited feelings. Gloomy is a sad feeling.",
+   "notes": [
+    "Eager is a positive feeling.",
+    "",
+    "Thrilled is a positive feeling.",
+    "Delighted is a positive feeling."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0071",
+   "skill": "reasoning.v-classify",
+   "diff": 9,
+   "stem": "Which word does not belong with the others?\nthesaurus, dictionary, atlas, novel",
+   "choices": [
+    "novel",
+    "thesaurus",
+    "dictionary",
+    "atlas"
+   ],
+   "answer": 0,
+   "rationale": "Thesaurus, dictionary and atlas are reference books used to look up facts. A novel is a story you read for fun.",
+   "notes": [
+    "",
+    "A thesaurus is a reference book.",
+    "A dictionary is a reference book.",
+    "An atlas is a reference book."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0072",
+   "skill": "reasoning.v-classify",
+   "diff": 9,
+   "stem": "Which word does not belong with the others?\nobserve, notice, spot, ignore",
+   "choices": [
+    "observe",
+    "notice",
+    "ignore",
+    "spot"
+   ],
+   "answer": 2,
+   "rationale": "Observe, notice and spot all mean to see something. Ignore means to pay no attention.",
+   "notes": [
+    "Observe means to watch closely.",
+    "Notice means to become aware of something.",
+    "",
+    "Spot means to see something."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0073",
+   "skill": "reasoning.v-classify",
+   "diff": 10,
+   "stem": "Which word does not belong with the others?\nbay, gulf, cove, cape",
+   "choices": [
+    "bay",
+    "cape",
+    "gulf",
+    "cove"
+   ],
+   "answer": 1,
+   "rationale": "Bay, gulf and cove are parts of the sea that reach into the land. A cape is land that sticks out into the sea.",
+   "notes": [
+    "A bay is water.",
+    "",
+    "A gulf is water.",
+    "A cove is water."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0074",
+   "skill": "reasoning.v-classify",
+   "diff": 10,
+   "stem": "Which word does not belong with the others?\nthrifty, frugal, economical, lavish",
+   "choices": [
+    "thrifty",
+    "frugal",
+    "economical",
+    "lavish"
+   ],
+   "answer": 3,
+   "rationale": "Thrifty, frugal and economical all mean careful with money. Lavish means spending a lot.",
+   "notes": [
+    "Thrifty means careful with money.",
+    "Frugal means careful with money.",
+    "Economical means careful with money.",
+    ""
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0075",
+   "skill": "reasoning.v-classify",
+   "diff": 1,
+   "stem": "Which word belongs with these three words?\nred, blue, green",
+   "choices": [
+    "square",
+    "cat",
+    "yellow",
+    "spoon"
+   ],
+   "answer": 2,
+   "rationale": "Red, blue and green are colors, and yellow is a color too.",
+   "notes": [
+    "Square is a shape, not a color.",
+    "Cat is an animal, not a color.",
+    "",
+    "Spoon is an object, not a color."
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0076",
+   "skill": "reasoning.v-classify",
+   "diff": 1,
+   "stem": "Which word belongs with these three words?\ncat, dog, cow",
+   "choices": [
+    "horse",
+    "chair",
+    "apple",
+    "spoon"
+   ],
+   "answer": 0,
+   "rationale": "Cat, dog and cow are animals, and a horse is an animal too.",
+   "notes": [
+    "",
+    "A chair is furniture, not an animal.",
+    "An apple is food, not an animal.",
+    "A spoon is a tool, not an animal."
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0077",
+   "skill": "reasoning.v-classify",
+   "diff": 2,
+   "stem": "Which word belongs with these three words?\nMonday, Tuesday, Friday",
+   "choices": [
+    "Sunday",
+    "weekend",
+    "morning",
+    "January"
+   ],
+   "answer": 0,
+   "rationale": "Monday, Tuesday and Friday are days of the week, and Sunday is a day too.",
+   "notes": [
+    "",
+    "Weekend is two days together, not a single day.",
+    "Morning is a part of a day.",
+    "January is a month."
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0078",
+   "skill": "reasoning.v-classify",
+   "diff": 3,
+   "stem": "Which word belongs with these three words?\ntriangle, circle, square",
+   "choices": [
+    "ball",
+    "box",
+    "rectangle",
+    "cube"
+   ],
+   "answer": 2,
+   "rationale": "Triangle, circle and square are flat shapes. A rectangle is a flat shape too.",
+   "notes": [
+    "A ball is a solid, not a flat shape.",
+    "A box is a solid.",
+    "",
+    "A cube is a solid."
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0079",
+   "skill": "reasoning.v-classify",
+   "diff": 3,
+   "stem": "Which word belongs with these three words?\nviolin, flute, trumpet",
+   "choices": [
+    "song",
+    "drum",
+    "band",
+    "singer"
+   ],
+   "answer": 1,
+   "rationale": "Violin, flute and trumpet are musical instruments, and so is a drum.",
+   "notes": [
+    "A song is music you play, not an instrument.",
+    "",
+    "A band is a group of players.",
+    "A singer is a person, not an instrument."
+   ],
+   "time": 15,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0080",
+   "skill": "reasoning.v-classify",
+   "diff": 4,
+   "stem": "Which word belongs with these three words?\npencil, marker, crayon",
+   "choices": [
+    "paper",
+    "eraser",
+    "desk",
+    "pen"
+   ],
+   "answer": 3,
+   "rationale": "Pencil, marker and crayon are all used to write or draw. A pen does the same.",
+   "notes": [
+    "Paper is what you write on.",
+    "An eraser removes marks rather than making them.",
+    "A desk is furniture.",
+    ""
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0081",
+   "skill": "reasoning.v-classify",
+   "diff": 5,
+   "stem": "Which word belongs with these three words?\nlizard, snake, turtle",
+   "choices": [
+    "frog",
+    "goldfish",
+    "alligator",
+    "rabbit"
+   ],
+   "answer": 2,
+   "rationale": "Lizard, snake and turtle are reptiles with scaly or hard skin. An alligator is a reptile too.",
+   "notes": [
+    "A frog is an amphibian with smooth, wet skin.",
+    "A goldfish is a fish.",
+    "",
+    "A rabbit is a mammal with fur."
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0082",
+   "skill": "reasoning.v-classify",
+   "diff": 5,
+   "stem": "Which word belongs with these three words?\nnorth, south, east",
+   "choices": [
+    "west",
+    "left",
+    "below",
+    "center"
+   ],
+   "answer": 0,
+   "rationale": "North, south and east are the compass directions, and west is the fourth.",
+   "notes": [
+    "",
+    "Left is a direction, but it is not on a compass.",
+    "Below is a position, not a compass direction.",
+    "Center is a place in the middle."
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0083",
+   "skill": "reasoning.v-classify",
+   "diff": 6,
+   "stem": "Which word belongs with these three words?\ncube, sphere, cone",
+   "choices": [
+    "circle",
+    "square",
+    "triangle",
+    "cylinder"
+   ],
+   "answer": 3,
+   "rationale": "Cube, sphere and cone are solid shapes. A cylinder is a solid shape too.",
+   "notes": [
+    "A circle is a flat shape.",
+    "A square is a flat shape.",
+    "A triangle is a flat shape.",
+    ""
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0084",
+   "skill": "reasoning.v-classify",
+   "diff": 6,
+   "stem": "Which word belongs with these three words?\ninch, foot, yard",
+   "choices": [
+    "pound",
+    "mile",
+    "gallon",
+    "minute"
+   ],
+   "answer": 1,
+   "rationale": "Inch, foot and yard are units for measuring length, and a mile is too.",
+   "notes": [
+    "A pound measures weight.",
+    "",
+    "A gallon measures liquid.",
+    "A minute measures time."
+   ],
+   "time": 22,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0085",
+   "skill": "reasoning.v-classify",
+   "diff": 7,
+   "stem": "Which word belongs with these three words?\nbark, trunk, branch",
+   "choices": [
+    "forest",
+    "nest",
+    "shade",
+    "root"
+   ],
+   "answer": 3,
+   "rationale": "Bark, trunk and branch are parts of a tree. A root is a part of a tree too.",
+   "notes": [
+    "A forest is many trees, not a part of one.",
+    "A nest may sit in a tree but is not part of it.",
+    "Shade is made by a tree but is not part of it.",
+    ""
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0086",
+   "skill": "reasoning.v-classify",
+   "diff": 7,
+   "stem": "Which word belongs with these three words?\nmountain, valley, plateau",
+   "choices": [
+    "country",
+    "canyon",
+    "weather",
+    "flood"
+   ],
+   "answer": 1,
+   "rationale": "Mountain, valley and plateau are kinds of landforms. A canyon is a landform too.",
+   "notes": [
+    "A country is a place with borders.",
+    "",
+    "Weather is the state of the air.",
+    "A flood is an event, not a landform."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0087",
+   "skill": "reasoning.v-classify",
+   "diff": 8,
+   "stem": "Which word belongs with these three words?\nsonnet, limerick, haiku",
+   "choices": [
+    "ballad",
+    "novel",
+    "essay",
+    "biography"
+   ],
+   "answer": 0,
+   "rationale": "Sonnet, limerick and haiku are kinds of poems, and a ballad is a poem too.",
+   "notes": [
+    "",
+    "A novel is a long story in prose.",
+    "An essay is prose writing.",
+    "A biography is a true story in prose."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0088",
+   "skill": "reasoning.v-classify",
+   "diff": 8,
+   "stem": "Which word belongs with these three words?\nshrink, diminish, dwindle",
+   "choices": [
+    "expand",
+    "swell",
+    "decrease",
+    "increase"
+   ],
+   "answer": 2,
+   "rationale": "Shrink, diminish and dwindle all mean to get smaller. Decrease also means to get smaller.",
+   "notes": [
+    "Expand means to get bigger.",
+    "Swell means to get bigger.",
+    "",
+    "Increase means to get bigger."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0089",
+   "skill": "reasoning.v-classify",
+   "diff": 9,
+   "stem": "Which word belongs with these three words?\nally, friend, partner",
+   "choices": [
+    "rival",
+    "companion",
+    "stranger",
+    "enemy"
+   ],
+   "answer": 1,
+   "rationale": "Ally, friend and partner are people on your side. A companion is someone who is with you.",
+   "notes": [
+    "A rival is against you.",
+    "",
+    "A stranger is someone you do not know.",
+    "An enemy is against you."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0090",
+   "skill": "reasoning.v-classify",
+   "diff": 10,
+   "stem": "Which word belongs with these three words?\nevaporation, condensation, precipitation",
+   "choices": [
+    "erosion",
+    "drought",
+    "flood",
+    "collection"
+   ],
+   "answer": 3,
+   "rationale": "Evaporation, condensation, precipitation and collection are the steps of the water cycle.",
+   "notes": [
+    "Erosion is wearing away of land.",
+    "Drought is a long time with no rain.",
+    "A flood is an overflow of water.",
+    ""
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0091",
+   "skill": "reasoning.v-classify",
+   "diff": 10,
+   "stem": "Which word belongs with these three words?\ntolerant, patient, forgiving",
+   "choices": [
+    "strict",
+    "hasty",
+    "lenient",
+    "stubborn"
+   ],
+   "answer": 2,
+   "rationale": "Tolerant, patient and forgiving describe a gentle, easygoing attitude. Lenient means the same kind of gentle attitude.",
+   "notes": [
+    "Strict is the opposite of easygoing.",
+    "Hasty means rushing, which is not gentle.",
+    "",
+    "Stubborn means unwilling to change."
+   ],
+   "time": 30,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0092",
+   "skill": "reasoning.v-sentence",
+   "diff": 1,
+   "stem": "Choose the word that best completes the sentence.\nWe put on our coats because it was ____ outside.",
+   "choices": [
+    "cold",
+    "hot",
+    "dry",
+    "loud"
+   ],
+   "answer": 0,
+   "rationale": "Coats keep us warm, so the weather must be cold. Ask what makes sense with \"because\".",
+   "notes": [
+    "",
+    "Nobody wears a coat to stay cool.",
+    "Dry does not explain why we need coats.",
+    "Loud is about sound, not weather."
+   ],
+   "time": 15,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0093",
+   "skill": "reasoning.v-sentence",
+   "diff": 1,
+   "stem": "Choose the word that best completes the sentence.\nThe baby was sleepy, so she took a ____.",
+   "choices": [
+    "nap",
+    "race",
+    "song",
+    "jump"
+   ],
+   "answer": 0,
+   "rationale": "A sleepy baby needs rest, so she takes a nap.",
+   "notes": [
+    "",
+    "A race is too active for a sleepy baby.",
+    "A song does not fit with being sleepy.",
+    "Jumping is the opposite of resting."
+   ],
+   "time": 15,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0094",
+   "skill": "reasoning.v-sentence",
+   "diff": 1,
+   "stem": "Choose the word that best completes the sentence.\nA fish lives in the ____.",
+   "choices": [
+    "tree",
+    "sky",
+    "water",
+    "grass"
+   ],
+   "answer": 2,
+   "rationale": "Fish need water to live and breathe.",
+   "notes": [
+    "Fish cannot live in a tree.",
+    "Fish cannot live in the sky.",
+    "",
+    "Fish cannot live in grass."
+   ],
+   "time": 15,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0095",
+   "skill": "reasoning.v-sentence",
+   "diff": 1,
+   "stem": "Choose the word that best completes the sentence.\nIt is raining, so take your ____.",
+   "choices": [
+    "sandals",
+    "umbrella",
+    "shovel",
+    "kite"
+   ],
+   "answer": 1,
+   "rationale": "An umbrella keeps you dry in the rain.",
+   "notes": [
+    "Sandals would get soaked.",
+    "",
+    "A shovel does not help with rain.",
+    "A kite needs wind and dry weather."
+   ],
+   "time": 15,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0096",
+   "skill": "reasoning.v-sentence",
+   "diff": 2,
+   "stem": "Choose the word that best completes the sentence.\nMia was ____ when she dropped her ice cream, so she began to cry.",
+   "choices": [
+    "proud",
+    "sleepy",
+    "excited",
+    "sad"
+   ],
+   "answer": 3,
+   "rationale": "People cry when they are upset, so sad fits the clue \"began to cry\".",
+   "notes": [
+    "Proud people do not cry about dropped ice cream.",
+    "Sleepy does not match crying over ice cream.",
+    "Excited does not fit with crying.",
+    ""
+   ],
+   "time": 15,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0097",
+   "skill": "reasoning.v-sentence",
+   "diff": 2,
+   "stem": "Choose the word that best completes the sentence.\nThe kitten was so ____ that it fit in my hand.",
+   "choices": [
+    "loud",
+    "heavy",
+    "small",
+    "hungry"
+   ],
+   "answer": 2,
+   "rationale": "If something fits in your hand, it must be small.",
+   "notes": [
+    "Loud does not explain fitting in a hand.",
+    "A heavy kitten would not fit so easily.",
+    "",
+    "Hungry does not tell about size."
+   ],
+   "time": 15,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0098",
+   "skill": "reasoning.v-sentence",
+   "diff": 2,
+   "stem": "Choose the word that best completes the sentence.\nWe turned on the lamp because the room was ____.",
+   "choices": [
+    "dark",
+    "warm",
+    "empty",
+    "messy"
+   ],
+   "answer": 0,
+   "rationale": "You turn on a lamp when you need light, so the room was dark.",
+   "notes": [
+    "",
+    "Warm does not call for a lamp.",
+    "An empty room can still be bright.",
+    "A messy room does not need a lamp."
+   ],
+   "time": 15,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0099",
+   "skill": "reasoning.v-sentence",
+   "diff": 2,
+   "stem": "Choose the word that best completes the sentence.\nThe ice cream ____ in the hot sun.",
+   "choices": [
+    "froze",
+    "grew",
+    "popped",
+    "melted"
+   ],
+   "answer": 3,
+   "rationale": "Heat turns ice cream soft and runny, so it melted.",
+   "notes": [
+    "Cold makes things freeze, not heat.",
+    "Ice cream does not grow.",
+    "Ice cream does not pop in the sun.",
+    ""
+   ],
+   "time": 15,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0100",
+   "skill": "reasoning.v-sentence",
+   "diff": 3,
+   "stem": "Choose the word that best completes the sentence.\nThe snow was deep, ____ we stayed inside.",
+   "choices": [
+    "but",
+    "so",
+    "or",
+    "than"
+   ],
+   "answer": 1,
+   "rationale": "The deep snow is the reason for staying inside, so the joining word is \"so\".",
+   "notes": [
+    "\"But\" shows a contrast, and there is none here.",
+    "",
+    "\"Or\" offers a choice, which does not fit.",
+    "\"Than\" is used to compare things."
+   ],
+   "time": 15,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0101",
+   "skill": "reasoning.v-sentence",
+   "diff": 3,
+   "stem": "Choose the word that best completes the sentence.\nI wanted to play outside, ____ it was raining.",
+   "choices": [
+    "so",
+    "or",
+    "then",
+    "but"
+   ],
+   "answer": 3,
+   "rationale": "Wanting to play and the rain work against each other, so \"but\" fits.",
+   "notes": [
+    "\"So\" would mean the rain is the result of wanting to play.",
+    "\"Or\" gives a choice, which makes no sense.",
+    "\"Then\" is about time order.",
+    ""
+   ],
+   "time": 15,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0102",
+   "skill": "reasoning.v-sentence",
+   "diff": 3,
+   "stem": "Choose the word that best completes the sentence.\nThe soil was dry, so the plant needed ____.",
+   "choices": [
+    "paint",
+    "water",
+    "noise",
+    "paper"
+   ],
+   "answer": 1,
+   "rationale": "Dry soil means the plant needs water.",
+   "notes": [
+    "Paint does not help a plant.",
+    "",
+    "Noise does not help a plant.",
+    "Paper does not help a plant."
+   ],
+   "time": 15,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0103",
+   "skill": "reasoning.v-sentence",
+   "diff": 3,
+   "stem": "Choose the word that best completes the sentence.\nSam practiced every day, so he got ____ at soccer.",
+   "choices": [
+    "better",
+    "worse",
+    "taller",
+    "older"
+   ],
+   "answer": 0,
+   "rationale": "Practice helps people improve, so he got better.",
+   "notes": [
+    "",
+    "Practice makes you improve, not get worse.",
+    "Taller is about height, not skill.",
+    "Older does not come from practice."
+   ],
+   "time": 15,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0104",
+   "skill": "reasoning.v-sentence",
+   "diff": 3,
+   "stem": "Choose the word that best completes the sentence.\nThe thunder was so ____ that the dog hid under the bed.",
+   "choices": [
+    "soft",
+    "pretty",
+    "loud",
+    "slow"
+   ],
+   "answer": 2,
+   "rationale": "A scared dog hides from a very loud noise.",
+   "notes": [
+    "Soft thunder would not scare a dog.",
+    "Pretty does not explain hiding.",
+    "",
+    "Slow does not explain hiding."
+   ],
+   "time": 15,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0105",
+   "skill": "reasoning.v-sentence",
+   "diff": 4,
+   "stem": "Choose the word that best completes the sentence.\nBecause the road was icy, the driver went very ____.",
+   "choices": [
+    "quickly",
+    "slowly",
+    "loudly",
+    "happily"
+   ],
+   "answer": 1,
+   "rationale": "Icy roads are slippery, so a careful driver goes slowly.",
+   "notes": [
+    "Going quickly on ice is dangerous.",
+    "",
+    "Loudly is about sound.",
+    "Happily is a feeling and does not fit the icy road."
+   ],
+   "time": 22,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0106",
+   "skill": "reasoning.v-sentence",
+   "diff": 4,
+   "stem": "Choose the word that best completes the sentence.\nI will go to the park ____ it stops raining.",
+   "choices": [
+    "because",
+    "unless",
+    "although",
+    "after"
+   ],
+   "answer": 3,
+   "rationale": "The park trip happens later in time than the rain stopping, so \"after\" fits.",
+   "notes": [
+    "\"Because\" gives a reason, but the rain stopping is not the reason.",
+    "\"Unless\" would flip the meaning.",
+    "\"Although\" shows a contrast, which does not fit.",
+    ""
+   ],
+   "time": 22,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0107",
+   "skill": "reasoning.v-sentence",
+   "diff": 4,
+   "stem": "Choose the word that best completes the sentence.\nThe soup was too hot, so Ana waited for it to ____.",
+   "choices": [
+    "boil",
+    "spill",
+    "cool",
+    "freeze"
+   ],
+   "answer": 2,
+   "rationale": "If soup is too hot, you wait for it to cool.",
+   "notes": [
+    "Boiling would make it hotter.",
+    "Spilling is not something you wait for.",
+    "",
+    "Soup would not freeze at the table."
+   ],
+   "time": 22,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0108",
+   "skill": "reasoning.v-sentence",
+   "diff": 4,
+   "stem": "Choose the word that best completes the sentence.\nThe desert gets very little rain, so plants there need to save ____.",
+   "choices": [
+    "water",
+    "sand",
+    "light",
+    "paper"
+   ],
+   "answer": 0,
+   "rationale": "Little rain means little water, so desert plants must save water.",
+   "notes": [
+    "",
+    "Sand is everywhere in a desert, so there is no need to save it.",
+    "Deserts are usually sunny, so light is not scarce.",
+    "Paper has nothing to do with plants."
+   ],
+   "time": 22,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0109",
+   "skill": "reasoning.v-sentence",
+   "diff": 4,
+   "stem": "Choose the word that best completes the sentence.\nThe detective ____ the footprints carefully to find clues.",
+   "choices": [
+    "examined",
+    "ignored",
+    "erased",
+    "borrowed"
+   ],
+   "answer": 0,
+   "rationale": "To find clues, a detective looks closely, which is to examine.",
+   "notes": [
+    "",
+    "Ignoring footprints would not find clues.",
+    "Erasing them would destroy clues.",
+    "You cannot borrow footprints."
+   ],
+   "time": 22,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0110",
+   "skill": "reasoning.v-sentence",
+   "diff": 5,
+   "stem": "Choose the word that best completes the sentence.\nAlthough it was sunny, the air was ____.",
+   "choices": [
+    "scorching",
+    "humid",
+    "chilly",
+    "dusty"
+   ],
+   "answer": 2,
+   "rationale": "\"Although\" signals a surprise. Sunny days are usually warm, so the surprise is chilly air.",
+   "notes": [
+    "Scorching matches sunny, so there would be no contrast.",
+    "Humid is about wet air and gives no contrast.",
+    "",
+    "Dusty is not about temperature, so there is no contrast."
+   ],
+   "time": 22,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0111",
+   "skill": "reasoning.v-sentence",
+   "diff": 5,
+   "stem": "Choose the word that best completes the sentence.\nLena does not like spicy food, so she asks for ____ sauce.",
+   "choices": [
+    "hot",
+    "mild",
+    "extra",
+    "red"
+   ],
+   "answer": 1,
+   "rationale": "Someone who dislikes spice picks mild sauce.",
+   "notes": [
+    "Hot sauce is the spicy kind she dislikes.",
+    "",
+    "Extra does not say what kind of sauce.",
+    "Red tells the color, not the spice."
+   ],
+   "time": 22,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0112",
+   "skill": "reasoning.v-sentence",
+   "diff": 5,
+   "stem": "Choose the word that best completes the sentence.\nYou cannot ride the bike ____ you wear a helmet.",
+   "choices": [
+    "because",
+    "although",
+    "while",
+    "unless"
+   ],
+   "answer": 3,
+   "rationale": "\"Unless\" means only if you do. The sentence says a helmet is required.",
+   "notes": [
+    "\"Because\" gives a reason that does not make sense here.",
+    "\"Although\" shows contrast, which does not fit.",
+    "\"While\" is about two things at the same time.",
+    ""
+   ],
+   "time": 22,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0113",
+   "skill": "reasoning.v-sentence",
+   "diff": 5,
+   "stem": "Choose the word that best completes the sentence.\nThe frog's color helps it hide, so it is hard for birds to ____ it.",
+   "choices": [
+    "hear",
+    "hold",
+    "spot",
+    "feed"
+   ],
+   "answer": 2,
+   "rationale": "Hiding makes an animal hard to see, so birds have trouble spotting it.",
+   "notes": [
+    "Color has nothing to do with hearing.",
+    "Birds do not hold frogs.",
+    "",
+    "Feed does not fit after \"hard for birds to\"."
+   ],
+   "time": 22,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0114",
+   "skill": "reasoning.v-sentence",
+   "diff": 6,
+   "stem": "Choose the word that best completes the sentence.\nEven though Omar was tired, he ____ finished his homework.",
+   "choices": [
+    "still",
+    "never",
+    "hardly",
+    "rarely"
+   ],
+   "answer": 0,
+   "rationale": "\"Even though\" shows a contrast, so he finished anyway. \"Still\" means anyway.",
+   "notes": [
+    "",
+    "\"Never finished\" would not say he finished.",
+    "\"Hardly finished\" does not mean he completed it.",
+    "\"Rarely finished\" does not mean he completed it."
+   ],
+   "time": 22,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0115",
+   "skill": "reasoning.v-sentence",
+   "diff": 6,
+   "stem": "Choose the word that best completes the sentence.\nThe twins look alike, but their personalities are very ____.",
+   "choices": [
+    "similar",
+    "same",
+    "equal",
+    "different"
+   ],
+   "answer": 3,
+   "rationale": "\"But\" signals a contrast with looking alike, so the personalities are different.",
+   "notes": [
+    "Similar repeats the first idea instead of contrasting.",
+    "Same repeats the first idea instead of contrasting.",
+    "Equal repeats the first idea instead of contrasting.",
+    ""
+   ],
+   "time": 22,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0116",
+   "skill": "reasoning.v-sentence",
+   "diff": 6,
+   "stem": "Choose the word that best completes the sentence.\nBirds fly south in fall ____ food becomes hard to find in winter.",
+   "choices": [
+    "although",
+    "because",
+    "unless",
+    "but"
+   ],
+   "answer": 1,
+   "rationale": "The hard-to-find food is the reason the birds leave, so \"because\" fits.",
+   "notes": [
+    "\"Although\" would not give a reason.",
+    "",
+    "\"Unless\" would flip the meaning.",
+    "\"But\" shows a contrast, which is not here."
+   ],
+   "time": 22,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0117",
+   "skill": "reasoning.v-sentence",
+   "diff": 6,
+   "stem": "Choose the word that best completes the sentence.\nThe teacher was ____ with the class because they had worked so hard.",
+   "choices": [
+    "angry",
+    "confused",
+    "bored",
+    "pleased"
+   ],
+   "answer": 3,
+   "rationale": "Hard work makes a teacher happy, so pleased fits.",
+   "notes": [
+    "Hard work would not make her angry.",
+    "Confused does not fit with the reason given.",
+    "Bored does not match hard work.",
+    ""
+   ],
+   "time": 22,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0118",
+   "skill": "reasoning.v-sentence",
+   "diff": 6,
+   "stem": "Choose the word that best completes the sentence.\nThe old bridge was too ____ to hold heavy trucks.",
+   "choices": [
+    "wide",
+    "weak",
+    "long",
+    "new"
+   ],
+   "answer": 1,
+   "rationale": "If something cannot hold heavy trucks, it is not strong enough, so it is weak.",
+   "notes": [
+    "A wide bridge could hold trucks.",
+    "",
+    "Length does not decide how much weight it holds.",
+    "An old bridge is not new."
+   ],
+   "time": 22,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0119",
+   "skill": "reasoning.v-sentence",
+   "diff": 7,
+   "stem": "Choose the word that best completes the sentence.\nThe speaker's voice was so ____ that people in the back row could not hear her.",
+   "choices": [
+    "faint",
+    "booming",
+    "clear",
+    "cheerful"
+   ],
+   "answer": 0,
+   "rationale": "People far away cannot hear a very quiet voice, so it was faint.",
+   "notes": [
+    "",
+    "A booming voice would be heard in the back.",
+    "A clear voice would be heard.",
+    "A cheerful voice can still be heard."
+   ],
+   "time": 30,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0120",
+   "skill": "reasoning.v-sentence",
+   "diff": 7,
+   "stem": "Choose the word that best completes the sentence.\nUnless the farmers get rain soon, the crops will ____.",
+   "choices": [
+    "flourish",
+    "ripen",
+    "wither",
+    "sprout"
+   ],
+   "answer": 2,
+   "rationale": "\"Unless\" tells us what happens without rain. Crops without water dry up and wither.",
+   "notes": [
+    "Crops flourish with rain, not without it.",
+    "Ripening needs water too.",
+    "",
+    "Sprouting needs water too."
+   ],
+   "time": 30,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0121",
+   "skill": "reasoning.v-sentence",
+   "diff": 7,
+   "stem": "Choose the word that best completes the sentence.\nMara was ____ about the trip, so she packed three days early.",
+   "choices": [
+    "reluctant",
+    "eager",
+    "bored",
+    "careless"
+   ],
+   "answer": 1,
+   "rationale": "Packing early shows she could not wait to go, which means eager.",
+   "notes": [
+    "Reluctant people do not pack early.",
+    "",
+    "Bored people would not hurry to pack.",
+    "Careless people would not plan ahead."
+   ],
+   "time": 30,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0122",
+   "skill": "reasoning.v-sentence",
+   "diff": 7,
+   "stem": "Choose the word that best completes the sentence.\nAlthough the puzzle looked simple, it turned out to be quite ____.",
+   "choices": [
+    "easy",
+    "short",
+    "colorful",
+    "difficult"
+   ],
+   "answer": 3,
+   "rationale": "\"Although\" signals a surprise, so the puzzle only looked simple but was hard.",
+   "notes": [
+    "Easy repeats \"simple\" instead of contrasting.",
+    "Short does not contrast with simple.",
+    "Colorful does not contrast with simple.",
+    ""
+   ],
+   "time": 30,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0123",
+   "skill": "reasoning.v-sentence",
+   "diff": 8,
+   "stem": "Choose the word that best completes the sentence.\nThe scientist was ____ in her experiments, recording every measurement carefully.",
+   "choices": [
+    "hasty",
+    "forgetful",
+    "meticulous",
+    "playful"
+   ],
+   "answer": 2,
+   "rationale": "Recording every measurement carefully shows great attention to detail, which is meticulous.",
+   "notes": [
+    "Hasty means rushing, the opposite of careful.",
+    "Forgetful would mean missing measurements.",
+    "",
+    "Playful does not fit careful recording."
+   ],
+   "time": 30,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0124",
+   "skill": "reasoning.v-sentence",
+   "diff": 8,
+   "stem": "Choose the word that best completes the sentence.\nThe hike was so ____ that the hikers rested every hour.",
+   "choices": [
+    "exhausting",
+    "refreshing",
+    "brief",
+    "effortless"
+   ],
+   "answer": 0,
+   "rationale": "If they had to rest so often, the hike must have worn them out.",
+   "notes": [
+    "",
+    "A refreshing hike would not need so many rests.",
+    "A brief hike would not need many rests.",
+    "An effortless hike would not need rests."
+   ],
+   "time": 30,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0125",
+   "skill": "reasoning.v-sentence",
+   "diff": 9,
+   "stem": "Choose the word that best completes the sentence.\nHer answer was ____, giving only one word and no explanation.",
+   "choices": [
+    "curt",
+    "detailed",
+    "thorough",
+    "lengthy"
+   ],
+   "answer": 0,
+   "rationale": "One word and no explanation is short and abrupt, which is curt.",
+   "notes": [
+    "",
+    "Detailed would mean many details.",
+    "Thorough would mean complete.",
+    "Lengthy would mean long."
+   ],
+   "time": 30,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0126",
+   "skill": "reasoning.v-sentence",
+   "diff": 9,
+   "stem": "Choose the word that best completes the sentence.\nThe author's descriptions were so ____ that readers could picture every tree.",
+   "choices": [
+    "vague",
+    "dull",
+    "vivid",
+    "hurried"
+   ],
+   "answer": 2,
+   "rationale": "Readers can picture things when the writing is clear and full of detail, which is vivid.",
+   "notes": [
+    "Vague writing would be unclear.",
+    "Dull writing would not help readers picture things.",
+    "",
+    "Hurried writing would skip details."
+   ],
+   "time": 30,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0127",
+   "skill": "reasoning.v-sentence",
+   "diff": 10,
+   "stem": "Choose the word that best completes the sentence.\nDespite the ____ of the storm, the lighthouse stood firm.",
+   "choices": [
+    "calm",
+    "fury",
+    "beauty",
+    "distance"
+   ],
+   "answer": 1,
+   "rationale": "\"Despite\" signals a contrast with standing firm. A strong storm is a fury.",
+   "notes": [
+    "A calm would not threaten the lighthouse.",
+    "",
+    "Beauty would not challenge a lighthouse.",
+    "Distance would not test it."
+   ],
+   "time": 30,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "g3-reasoning-a-0128",
+   "skill": "reasoning.v-sentence",
+   "diff": 10,
+   "stem": "Choose the word that best completes the sentence.\nThe mayor's speech was ____, offering praise to everyone and criticism to no one.",
+   "choices": [
+    "hostile",
+    "honest",
+    "confusing",
+    "flattering"
+   ],
+   "answer": 3,
+   "rationale": "Praising everyone without any criticism is flattering.",
+   "notes": [
+    "Hostile would mean angry.",
+    "Honest would include some criticism.",
+    "Confusing is about clarity, not praise.",
+    ""
+   ],
+   "time": 30,
+   "tags": [
+    "sentence-completion"
+   ]
+  }
+ ]
+}

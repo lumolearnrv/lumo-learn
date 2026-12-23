@@ -1,0 +1,1961 @@
+{
+  "passages": {},
+  "items": [
+    {
+      "id": "g3-science-c-0001",
+      "skill": "science.earth-process",
+      "diff": 1,
+      "stem": "What is a fossil?",
+      "choices": [
+        "A rock that is shaped like a bone or a shell",
+        "A plant that grows in a hot, dry desert",
+        "A tool that was made by people long ago",
+        "Remains or marks of life from long ago, kept in rock"
+      ],
+      "answer": 3,
+      "rationale": "A fossil is evidence of a plant or animal that lived long ago. It is often found in rock. Remember: fossil = old life preserved.",
+      "notes": [
+        "A rock can look like a bone and still not be a fossil. A fossil must come from something that was alive.",
+        "A living plant is not a fossil. Fossils are from long ago.",
+        "Old tools are artifacts, not fossils. Fossils come from plants and animals.",
+        ""
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0002",
+      "skill": "science.earth-process",
+      "diff": 1,
+      "stem": "What is soil mostly made of?",
+      "choices": [
+        "Only sand and small stones from a beach",
+        "Tiny rock bits mixed with rotted plants and animals",
+        "Melted ice and rain that soaked in",
+        "Only whole leaves and twigs from trees"
+      ],
+      "answer": 1,
+      "rationale": "Soil forms when rock breaks into tiny pieces and mixes with rotted plant and animal parts. That mix is what plants grow in.",
+      "notes": [
+        "Sand is one kind of tiny rock bit, but soil also has dead plant and animal material.",
+        "",
+        "Water can be in soil, but soil is not made of melted ice.",
+        "Leaves that rot are part of soil, but soil also has rock pieces."
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0003",
+      "skill": "science.earth-process",
+      "diff": 1,
+      "stem": "Which landform is very tall and rocky and rises high above the land around it?",
+      "choices": [
+        "A mountain",
+        "A valley",
+        "A plain",
+        "An island"
+      ],
+      "answer": 0,
+      "rationale": "A mountain is a tall landform that rises high above the land around it.",
+      "notes": [
+        "",
+        "A valley is low land between hills or mountains, the opposite of tall.",
+        "A plain is wide, flat land.",
+        "An island is land with water all around it. It is not always tall."
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0004",
+      "skill": "science.earth-process",
+      "diff": 2,
+      "stem": "Dev finds a stone with the shape of a fern leaf pressed into it. What is it most likely?",
+      "choices": [
+        "A crystal",
+        "A seed",
+        "A fossil",
+        "A lava rock"
+      ],
+      "answer": 2,
+      "rationale": "A leaf print in rock is a fossil. It shows what a plant looked like long ago.",
+      "notes": [
+        "Crystals have flat shiny sides. They do not show the shape of a leaf.",
+        "A seed is part of a living plant. This is a stone.",
+        "",
+        "Lava rock forms from hot melted rock, not from a leaf."
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0005",
+      "skill": "science.earth-process",
+      "diff": 2,
+      "stem": "Which is one way wind can change the land?",
+      "choices": [
+        "It can blow sand into hills called dunes",
+        "It can melt the rock into lava",
+        "It can make a mountain grow in one day",
+        "It can turn sand into gems"
+      ],
+      "answer": 0,
+      "rationale": "Wind picks up loose sand and drops it in a new place. Over time the sand piles up into dunes.",
+      "notes": [
+        "",
+        "Lava comes from inside Earth, not from wind.",
+        "Wind cannot make a mountain. Mountains form very slowly.",
+        "Wind moves sand. It does not turn it into gems."
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0006",
+      "skill": "science.earth-process",
+      "diff": 2,
+      "stem": "Which tool would best help you see the tiny grains in a rock?",
+      "choices": [
+        "A thermometer",
+        "A hand lens",
+        "A measuring cup",
+        "A clock"
+      ],
+      "answer": 1,
+      "rationale": "A hand lens (magnifying glass) makes small things look bigger so you can see grains.",
+      "notes": [
+        "A thermometer measures temperature, not tiny details.",
+        "",
+        "A measuring cup measures how much liquid there is.",
+        "A clock tells time. It cannot help you see small grains."
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0007",
+      "skill": "science.earth-process",
+      "diff": 3,
+      "stem": "Maria sorts rocks into groups. Which could she use to sort them?",
+      "choices": [
+        "The name of the person who found it",
+        "Which day of the week it was found",
+        "How rough or smooth each rock feels",
+        "Which shelf it sits on"
+      ],
+      "answer": 2,
+      "rationale": "Properties are things you can observe, like color, shape, and how a rock feels. Scientists sort by properties.",
+      "notes": [
+        "Who found a rock does not describe the rock itself.",
+        "The day is not a property of the rock.",
+        "",
+        "Where a rock is kept is not something about the rock."
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0008",
+      "skill": "science.earth-process",
+      "diff": 3,
+      "stem": "A fossil of a fish is found high on a mountain, far from any ocean. What does this suggest?",
+      "choices": [
+        "Fish used to live in dry mountain trees",
+        "The mountain is a volcano",
+        "The fossil is not real",
+        "The place was once covered by water"
+      ],
+      "answer": 3,
+      "rationale": "Fish live in water. Finding a fish fossil there suggests water once covered the land.",
+      "notes": [
+        "Fish need water to live, so they could not live in trees.",
+        "A fish fossil does not tell us a mountain is a volcano.",
+        "A real fossil can be found far from water if the land has changed over time.",
+        ""
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0009",
+      "skill": "science.earth-process",
+      "diff": 3,
+      "stem": "Rain runs down a hill and carries soil away. What is this called?",
+      "choices": [
+        "Evaporation",
+        "Pollination",
+        "Hibernation",
+        "Erosion"
+      ],
+      "answer": 3,
+      "rationale": "Erosion is when water, wind, or ice moves bits of rock and soil from one place to another.",
+      "notes": [
+        "Evaporation is when water turns into a gas. It does not move soil.",
+        "Pollination is how pollen moves between flowers.",
+        "Hibernation is when an animal sleeps through winter.",
+        ""
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0010",
+      "skill": "science.earth-process",
+      "diff": 4,
+      "stem": "Students tested three soil samples. They poured 1 cup of water on each and timed how long it took to drain.\n\nSample / Type / Time to drain\nA / Sand / 10 seconds\nB / Clay / 90 seconds\nC / Loam / 40 seconds\n\nWhich sample holds water the longest?",
+      "choices": [
+        "Sample A",
+        "Sample B",
+        "Sample C",
+        "All hold it the same"
+      ],
+      "answer": 1,
+      "rationale": "The longer the water takes to drain, the longer the soil holds it. B took 90 seconds, the longest.",
+      "notes": [
+        "Sand drained in only 10 seconds, so it holds water the shortest time.",
+        "",
+        "C drained in 40 seconds, which is less than B.",
+        "The times are different, so the samples hold water for different lengths of time."
+      ],
+      "time": 50,
+      "tags": [
+        "data-table"
+      ]
+    },
+    {
+      "id": "g3-science-c-0011",
+      "skill": "science.earth-process",
+      "diff": 4,
+      "stem": "A crack in a sidewalk fills with water. In winter the water freezes and the crack gets wider. Why?",
+      "choices": [
+        "Ice is heavier, so it presses the sidewalk down",
+        "Cold turns sidewalk into soft clay",
+        "Ice takes up more room than water and pushes the crack open",
+        "The water eats the sidewalk as food"
+      ],
+      "answer": 2,
+      "rationale": "Water gets bigger as it freezes. The ice pushes on the sides of the crack and makes it wider.",
+      "notes": [
+        "The crack gets wider because ice pushes outward, not because of weight.",
+        "Cold does not make concrete soft.",
+        "",
+        "Water is not alive and does not eat."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0012",
+      "skill": "science.earth-process",
+      "diff": 4,
+      "stem": "What can fossils tell scientists?",
+      "choices": [
+        "What kinds of living things lived long ago",
+        "What the weather will be tomorrow",
+        "How many people live in a town now",
+        "What color a rock will be next year"
+      ],
+      "answer": 0,
+      "rationale": "Fossils are clues about past life, such as what plants and animals looked like.",
+      "notes": [
+        "",
+        "Fossils show the past. Weather forecasts use current weather data.",
+        "Fossils do not tell about people living today.",
+        "A rock does not change color on a schedule, and fossils are about past life."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0013",
+      "skill": "science.earth-process",
+      "diff": 5,
+      "stem": "A fast river carries sand and mud to the ocean. Where the river slows down, what happens to the sand and mud?",
+      "choices": [
+        "They turn into solid rock right away",
+        "They settle out and build new land",
+        "They float back up the river to the hills",
+        "They are destroyed and gone forever"
+      ],
+      "answer": 1,
+      "rationale": "When moving water slows, it cannot carry as much, so sand and mud settle out and pile up.",
+      "notes": [
+        "Turning into rock takes a very long time.",
+        "",
+        "Rivers flow downhill, so the sand does not go back upstream.",
+        "Sand and mud are not destroyed. They are moved and dropped somewhere else."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0014",
+      "skill": "science.earth-process",
+      "diff": 5,
+      "stem": "Two hills got the same heavy rain. Each pile of washed away soil was collected.\n\nHill / Ground cover / Soil washed away\nA / Thick grass / 1 cup\nB / Bare dirt / 6 cups\n\nWhat does the data show?",
+      "choices": [
+        "Plant roots help hold soil in place",
+        "Grass makes more rain fall",
+        "Bare hills get more rain than grassy hills",
+        "Soil under grass is lighter"
+      ],
+      "answer": 0,
+      "rationale": "Hill A had plants and lost much less soil. Roots hold soil so the rain cannot carry it away as easily.",
+      "notes": [
+        "",
+        "Both hills got the same rain.",
+        "The rain was the same, so rain amount is not the cause.",
+        "The table says nothing about the weight of the soil."
+      ],
+      "time": 50,
+      "tags": [
+        "data-table"
+      ]
+    },
+    {
+      "id": "g3-science-c-0015",
+      "skill": "science.earth-process",
+      "diff": 5,
+      "stem": "Which is most likely to become a fossil?",
+      "choices": [
+        "A leaf blowing across a school yard",
+        "An apple hanging on a tree",
+        "A clam shell buried fast in sea mud",
+        "A feather left on a sidewalk"
+      ],
+      "answer": 2,
+      "rationale": "Fossils form when a hard part of an animal is buried fast and slowly turns to stone. Fast burial protects it.",
+      "notes": [
+        "The leaf will rot or blow away, not get buried fast.",
+        "The apple will fall and rot.",
+        "",
+        "Lying on top of the ground, it will break down or blow away."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0016",
+      "skill": "science.earth-process",
+      "diff": 6,
+      "stem": "A glacier (a slow, thick river of ice) moved across a mountain area long ago and then melted. What might you find there now?",
+      "choices": [
+        "A brand new volcano with hot lava",
+        "A large field of sand dunes",
+        "A coral reef full of fish",
+        "Rock scratches and a carved valley"
+      ],
+      "answer": 3,
+      "rationale": "Moving ice drags rocks along and scrapes and carves the land, leaving scratches and valleys.",
+      "notes": [
+        "Glaciers do not make volcanoes. Volcanoes come from inside Earth.",
+        "Dunes are built by wind, not by ice.",
+        "Coral reefs grow in warm seas, not where ice carved land.",
+        ""
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0017",
+      "skill": "science.earth-process",
+      "diff": 6,
+      "stem": "Which change to Earth's surface happens quickly?",
+      "choices": [
+        "A river slowly carving a canyon",
+        "A mountain wearing down",
+        "A landslide after very heavy rain",
+        "Wind rounding a rock"
+      ],
+      "answer": 2,
+      "rationale": "A landslide can move a hillside in minutes. The others take many years.",
+      "notes": [
+        "Carving a canyon takes thousands of years or more.",
+        "Mountains wear down over millions of years.",
+        "",
+        "Wind smooths a rock very slowly."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0018",
+      "skill": "science.earth-process",
+      "diff": 6,
+      "stem": "Students shook 120 g of each rock in a jar with water 100 times and weighed what was left.\n\nRock / Mass after shaking\nSandstone / 105 g\nGranite / 118 g\nLimestone / 112 g\n\nWhich rock lost the most mass?",
+      "choices": [
+        "Granite",
+        "Sandstone",
+        "Limestone",
+        "They all lost the same amount"
+      ],
+      "answer": 1,
+      "rationale": "Sandstone lost 120 - 105 = 15 g. Granite lost 2 g and limestone lost 8 g.",
+      "notes": [
+        "Granite lost only 120 - 118 = 2 g, the least.",
+        "",
+        "Limestone lost 120 - 112 = 8 g, which is less than sandstone lost.",
+        "The masses after shaking are different, so the losses are different."
+      ],
+      "time": 50,
+      "tags": [
+        "data-table"
+      ]
+    },
+    {
+      "id": "g3-science-c-0019",
+      "skill": "science.earth-process",
+      "diff": 7,
+      "stem": "Layers of rock were never disturbed. Fossils found:\n\nLayer 1 (top): leaf\nLayer 2 (middle): fish\nLayer 3 (bottom): shell\n\nWhich fossil is the oldest?",
+      "choices": [
+        "The shell",
+        "The fish",
+        "The leaf",
+        "You cannot tell"
+      ],
+      "answer": 0,
+      "rationale": "In undisturbed layers, the bottom layer formed first, so the shell in layer 3 is the oldest.",
+      "notes": [
+        "",
+        "The fish is in the middle, so it is younger than the shell.",
+        "The leaf is in the top layer, which formed last, so it is the youngest.",
+        "In undisturbed layers you can tell: lower layers are older."
+      ],
+      "time": 35,
+      "tags": [
+        "data-table"
+      ]
+    },
+    {
+      "id": "g3-science-c-0020",
+      "skill": "science.earth-process",
+      "diff": 7,
+      "stem": "Scientists find fossils of ferns and palm leaves in a place that is now a cold, dry desert. What can they infer?",
+      "choices": [
+        "The desert has always been the same",
+        "Ferns grow best in deserts",
+        "Wind carried the plants from a rainforest yesterday",
+        "Long ago the place was warmer and wetter"
+      ],
+      "answer": 3,
+      "rationale": "Ferns and palms need warmth and water. Their fossils suggest the climate there has changed.",
+      "notes": [
+        "Ferns and palms could not have lived in a cold, dry place, so it was not always the same.",
+        "Ferns need moist places, not dry deserts.",
+        "Fossils take a very long time to form, so they cannot be from yesterday.",
+        ""
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0021",
+      "skill": "science.earth-process",
+      "diff": 7,
+      "stem": "Students pour water down a tilted tray of sand to test whether a steeper slope moves more sand. What should they keep the same?",
+      "choices": [
+        "The slope of the tray",
+        "The amount of sand that moves",
+        "The amount of water and the kind of sand",
+        "The number of students watching"
+      ],
+      "answer": 2,
+      "rationale": "In a fair test, change only one thing (the slope). Everything else, like water and sand, stays the same.",
+      "notes": [
+        "The slope is the one thing they are changing.",
+        "That is what they measure, so it can change.",
+        "",
+        "Who watches would not change the sand, so it does not matter for a fair test."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0022",
+      "skill": "science.earth-process",
+      "diff": 8,
+      "stem": "Rocks at the top of a mountain are sharp and jagged. Rocks in a river far downstream are smooth and round. What is the best explanation?",
+      "choices": [
+        "River rocks were smooth and round from the start",
+        "Moving water rubbed the river rocks for a long time",
+        "Mountain rocks are older, so they are sharper",
+        "The sun's heat polishes the river rocks"
+      ],
+      "answer": 1,
+      "rationale": "Rocks tumbling and scraping in a river wear down their sharp edges until they are round and smooth.",
+      "notes": [
+        "Many river rocks started out as sharp pieces broken off mountains.",
+        "",
+        "Age alone does not make a rock sharp. Wearing by water smooths it.",
+        "Sunlight does not smooth rocks."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0023",
+      "skill": "science.earth-process",
+      "diff": 8,
+      "stem": "Fossils were found at three sites.\n\nSite / Fossils found\nP / Coral and sea snails\nQ / Fern leaves and tree trunks\nR / Insects trapped in tree sap\n\nWhich site was most likely once a warm, shallow sea?",
+      "choices": [
+        "Site Q",
+        "Site R",
+        "All three equally",
+        "Site P"
+      ],
+      "answer": 3,
+      "rationale": "Coral and sea snails live in the ocean, so P was likely under the sea.",
+      "notes": [
+        "Ferns and trees grow on land.",
+        "Insects in tree sap show a forest on land.",
+        "The fossils at Q and R point to land, not sea.",
+        ""
+      ],
+      "time": 50,
+      "tags": [
+        "data-table"
+      ]
+    },
+    {
+      "id": "g3-science-c-0024",
+      "skill": "science.earth-process",
+      "diff": 8,
+      "stem": "A farmer plants corn in rows running straight down a slope. After heavy rain, deep gullies form. Which change would best reduce erosion?",
+      "choices": [
+        "Plant the rows across the slope instead of down it",
+        "Remove all the plants",
+        "Make the rows even straighter down the hill",
+        "Wait for more rain to wash the soil flat"
+      ],
+      "answer": 0,
+      "rationale": "Rows across the slope slow the water and trap soil. Rows straight down act like channels for fast water.",
+      "notes": [
+        "",
+        "Roots hold soil, so removing plants would increase erosion.",
+        "Straight downhill rows give water a fast path.",
+        "More rain would cause more erosion."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0025",
+      "skill": "science.earth-process",
+      "diff": 9,
+      "stem": "A scientist finds a hollow shape in a rock that matches a shell exactly, but there is no shell inside. What is it?",
+      "choices": [
+        "A cast fossil, because it is filled in with minerals",
+        "A mold fossil, made when a shell dissolved and left its shape",
+        "A living shell hiding in the rock",
+        "A tiny crystal cave in the rock"
+      ],
+      "answer": 1,
+      "rationale": "A mold is an empty space left behind after the shell is gone. It shows the outside shape.",
+      "notes": [
+        "A cast forms when minerals fill a mold. This one is empty.",
+        "",
+        "There is no shell inside, so it is not a living shell.",
+        "The space matches a shell exactly, so it was made by a shell."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0026",
+      "skill": "science.earth-process",
+      "diff": 9,
+      "stem": "A river can carry bigger pieces when it moves faster.\n\nWater speed / Biggest pieces carried\nSlow / Tiny clay bits\nMedium / Sand\nFast / Pebbles\n\nAfter a big storm, a river speeds up a lot. What will it most likely carry?",
+      "choices": [
+        "Pebbles, sand, and clay",
+        "Only clay",
+        "Only sand and no larger pieces",
+        "Nothing, because fast rivers drop everything"
+      ],
+      "answer": 0,
+      "rationale": "A fast river can carry all the sizes in the table, from the largest down to the smallest.",
+      "notes": [
+        "",
+        "That is only for slow water. Fast water carries clay too, but also bigger pieces.",
+        "Fast water can move more than sand. It can carry pebbles.",
+        "The table shows faster water carries larger pieces, not nothing."
+      ],
+      "time": 50,
+      "tags": [
+        "data-table"
+      ]
+    },
+    {
+      "id": "g3-science-c-0027",
+      "skill": "science.earth-process",
+      "diff": 9,
+      "stem": "Which is the best evidence that a river carved a canyon?",
+      "choices": [
+        "The canyon is very deep and very wide",
+        "The canyon is in a warm, sunny place",
+        "A river runs along the bottom of the canyon",
+        "Many hikers visit the canyon each year"
+      ],
+      "answer": 2,
+      "rationale": "A river at the bottom plus exposed layers shows the water cut down through the rock over time.",
+      "notes": [
+        "Depth alone does not tell what formed it.",
+        "Temperature does not show how a canyon formed.",
+        "",
+        "Visitors tell nothing about how it formed."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0028",
+      "skill": "science.earth-process",
+      "diff": 10,
+      "stem": "A river cuts its canyon deeper by 2 mm every year. About how many years would it take to cut 3 meters deeper? (1 meter = 1,000 mm.)",
+      "choices": [
+        "150 years",
+        "3,000 years",
+        "6,000 years",
+        "1,500 years"
+      ],
+      "answer": 3,
+      "rationale": "3 meters is 3,000 mm. 3,000 ÷ 2 = 1,500 years.",
+      "notes": [
+        "That divides 300 by 2. Remember 3 meters is 3,000 mm.",
+        "That forgets to divide by 2 mm per year.",
+        "That multiplies by 2 instead of dividing.",
+        ""
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0029",
+      "skill": "science.earth-process",
+      "diff": 10,
+      "stem": "Four undisturbed rock layers hold fossils.\n\nLayer 1 (top): snail only\nLayer 2: snail and fish\nLayer 3: fish only\nLayer 4 (bottom): no fossils\n\nWhich statement is best supported?",
+      "choices": [
+        "Snails are older than fish",
+        "Nothing was alive when layer 4 formed",
+        "Fish lived after snails, because fish are not in the top layer",
+        "Snails and fish lived at the same time"
+      ],
+      "answer": 3,
+      "rationale": "Both fossils appear together in layer 2, so they lived at the same time.",
+      "notes": [
+        "Fish appear in lower, older layers than snails here, so this is not supported.",
+        "No fossils does not prove no life. Fossils form only sometimes.",
+        "The top layer holds only snails, but fish also appear below it in older layers, so fish did not come later.",
+        ""
+      ],
+      "time": 50,
+      "tags": [
+        "data-table"
+      ]
+    },
+    {
+      "id": "g3-science-c-0030",
+      "skill": "science.earth-process",
+      "diff": 10,
+      "stem": "Which is an example of weathering that is NOT erosion?",
+      "choices": [
+        "Water freezes in a crack and splits a rock",
+        "Rain carries loose soil down a hill",
+        "Wind blows loose sand to a new place",
+        "A river drops its mud at the ocean"
+      ],
+      "answer": 0,
+      "rationale": "Weathering breaks rock into pieces. Erosion is when the pieces are moved. A rock splitting in place is only weathering.",
+      "notes": [
+        "",
+        "Carrying soil away is erosion.",
+        "Moving sand is erosion.",
+        "Moving and dropping sediment is part of erosion."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0031",
+      "skill": "science.weather",
+      "diff": 1,
+      "stem": "Which season is usually the coldest?",
+      "choices": [
+        "Summer",
+        "Spring",
+        "Winter",
+        "Fall"
+      ],
+      "answer": 2,
+      "rationale": "Winter has the shortest days and the lowest temperatures in most places.",
+      "notes": [
+        "Summer is usually the warmest season.",
+        "Spring is mild, warming up after winter.",
+        "",
+        "Fall cools off, but winter is colder."
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0032",
+      "skill": "science.weather",
+      "diff": 1,
+      "stem": "Which tool measures temperature?",
+      "choices": [
+        "A rain gauge",
+        "A thermometer",
+        "A wind vane",
+        "A ruler"
+      ],
+      "answer": 1,
+      "rationale": "A thermometer shows how hot or cold something is.",
+      "notes": [
+        "A rain gauge measures how much rain fell.",
+        "",
+        "A wind vane shows wind direction.",
+        "A ruler measures length."
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0033",
+      "skill": "science.weather",
+      "diff": 1,
+      "stem": "What is weather?",
+      "choices": [
+        "What the air outside is like at one time and place",
+        "The usual pattern of a place over many years",
+        "The four seasons that come each year",
+        "The same all over Earth on any day"
+      ],
+      "answer": 0,
+      "rationale": "Weather is the condition of the air outside right now or today, like sunny, rainy, or windy.",
+      "notes": [
+        "",
+        "That describes climate, not weather.",
+        "The seasons are a yearly pattern, not the weather itself.",
+        "Weather changes from place to place."
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0034",
+      "skill": "science.weather",
+      "diff": 2,
+      "stem": "Which tool measures how much rain fell?",
+      "choices": [
+        "A thermometer",
+        "A calendar",
+        "A rain gauge",
+        "A scale"
+      ],
+      "answer": 2,
+      "rationale": "A rain gauge collects rain so you can measure how much fell.",
+      "notes": [
+        "A thermometer measures temperature.",
+        "A calendar shows dates.",
+        "",
+        "A scale measures mass or weight."
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0035",
+      "skill": "science.weather",
+      "diff": 2,
+      "stem": "What does a wind vane show?",
+      "choices": [
+        "How much rain has fallen today",
+        "How hot or cold the air is today",
+        "How fast the wind is blowing",
+        "The direction the wind is blowing from"
+      ],
+      "answer": 3,
+      "rationale": "A wind vane points into the wind, so it shows the wind direction.",
+      "notes": [
+        "A rain gauge measures rain.",
+        "A thermometer measures temperature.",
+        "Strength is measured with a different tool, an anemometer.",
+        ""
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0036",
+      "skill": "science.weather",
+      "diff": 2,
+      "stem": "You hear thunder while playing outside. What is the safest thing to do?",
+      "choices": [
+        "Stand under a tall tree",
+        "Go inside a building",
+        "Swim in a pool",
+        "Keep playing in an open field"
+      ],
+      "answer": 1,
+      "rationale": "Thunder means lightning is near. A building keeps you safe.",
+      "notes": [
+        "Tall trees attract lightning.",
+        "",
+        "Water is not safe during lightning.",
+        "Open fields are dangerous because you may be the tallest thing."
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0037",
+      "skill": "science.weather",
+      "diff": 3,
+      "stem": "A class recorded the high temperature each day.\n\nDay / Weather / Temperature\nMon / Sunny / 70°F\nTue / Cloudy / 65°F\nWed / Rainy / 60°F\nThu / Sunny / 72°F\n\nWhich day was the warmest?",
+      "choices": [
+        "Monday",
+        "Tuesday",
+        "Thursday",
+        "Wednesday"
+      ],
+      "answer": 2,
+      "rationale": "72°F is the highest number in the table.",
+      "notes": [
+        "Monday was 70°F, which is less than 72°F.",
+        "Tuesday was 65°F.",
+        "",
+        "Wednesday was 60°F, the coolest day."
+      ],
+      "time": 50,
+      "tags": [
+        "data-table"
+      ]
+    },
+    {
+      "id": "g3-science-c-0038",
+      "skill": "science.weather",
+      "diff": 3,
+      "stem": "Which sentence tells about climate?",
+      "choices": [
+        "Summers here are usually hot and dry",
+        "It rained hard this morning at school",
+        "Today is windy and cloudy outside",
+        "Tomorrow will be about 60°F and sunny"
+      ],
+      "answer": 0,
+      "rationale": "Climate is the usual weather over many years. The word usually is a clue.",
+      "notes": [
+        "",
+        "This is one moment of weather.",
+        "Today's wind is weather.",
+        "A forecast for one day is weather."
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0039",
+      "skill": "science.weather",
+      "diff": 3,
+      "stem": "A big snowstorm is coming. Which is a good way to prepare?",
+      "choices": [
+        "Go for a long walk when the storm starts",
+        "Keep warm clothes, food, and a flashlight at home",
+        "Turn off the heat to save energy and money",
+        "Plan a picnic outside in the snow"
+      ],
+      "answer": 1,
+      "rationale": "Storms can cause cold and power cuts. Having supplies at home keeps a family safe.",
+      "notes": [
+        "Walking in a storm is risky.",
+        "",
+        "You need heat in cold weather.",
+        "A picnic during a snowstorm is unsafe."
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0040",
+      "skill": "science.weather",
+      "diff": 4,
+      "stem": "A town recorded its monthly rainfall.\n\nMonth / Rain\nJanuary / 3 inches\nFebruary / 2 inches\nMarch / 4 inches\nApril / 5 inches\n\nHow much more rain fell in April than in February?",
+      "choices": [
+        "2 inches",
+        "7 inches",
+        "5 inches",
+        "3 inches"
+      ],
+      "answer": 3,
+      "rationale": "To find how much more, subtract the smaller amount from the larger: 5 - 2 = 3 inches.",
+      "notes": [
+        "2 inches is February's total, not the difference.",
+        "7 is 5 + 2. The question asks how much more, so subtract.",
+        "5 inches is April's total, not the difference.",
+        ""
+      ],
+      "time": 50,
+      "tags": [
+        "data-table"
+      ]
+    },
+    {
+      "id": "g3-science-c-0041",
+      "skill": "science.weather",
+      "diff": 4,
+      "stem": "A desert gets very little rain and has hot days. Which best describes its climate?",
+      "choices": [
+        "Cool and wet all year",
+        "Hot and dry most of the year",
+        "Cold with lots of snow",
+        "Rainy one week and snowy the next"
+      ],
+      "answer": 1,
+      "rationale": "Climate is the usual weather over many years. A desert is usually hot and dry.",
+      "notes": [
+        "A desert is not wet.",
+        "",
+        "That describes a polar climate.",
+        "A pattern of weather that changes every week is not a stable climate."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0042",
+      "skill": "science.weather",
+      "diff": 4,
+      "stem": "A town hears a hurricane warning. What does a warning mean?",
+      "choices": [
+        "The hurricane has already ended and passed",
+        "It will only drizzle a little bit this week",
+        "Dangerous weather is coming soon, so get ready or leave",
+        "The weather will be nice and sunny for days"
+      ],
+      "answer": 2,
+      "rationale": "A warning means the danger is close. People should follow safety directions right away.",
+      "notes": [
+        "A warning is before the danger, not after.",
+        "Hurricanes bring very strong winds and heavy rain.",
+        "",
+        "A warning is about dangerous weather."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0043",
+      "skill": "science.weather",
+      "diff": 5,
+      "stem": "The high temperature was measured each day.\n\nDay / High temperature\nMon / 12°C\nTue / 15°C\nWed / 18°C\nThu / 21°C\n\nIf the pattern keeps going, what will Friday's high be?",
+      "choices": [
+        "24°C",
+        "22°C",
+        "25°C",
+        "27°C"
+      ],
+      "answer": 0,
+      "rationale": "The temperature goes up 3°C each day, so Friday is 21 + 3 = 24°C.",
+      "notes": [
+        "",
+        "That adds only 1.",
+        "That adds 4, but the pattern adds 3.",
+        "That adds 6, which is two days of change."
+      ],
+      "time": 50,
+      "tags": [
+        "data-table"
+      ]
+    },
+    {
+      "id": "g3-science-c-0044",
+      "skill": "science.weather",
+      "diff": 5,
+      "stem": "Two cities' average temperatures.\n\nCity / January / July\nAville / 20°F / 80°F\nBville / 65°F / 85°F\n\nWhich city has milder (less cold) winters?",
+      "choices": [
+        "Aville",
+        "Both are the same",
+        "You cannot tell from the table",
+        "Bville"
+      ],
+      "answer": 3,
+      "rationale": "In January Bville averages 65°F, much warmer than Aville's 20°F.",
+      "notes": [
+        "Aville is much colder in January.",
+        "January temperatures differ a lot.",
+        "January temperatures are in the table.",
+        ""
+      ],
+      "time": 35,
+      "tags": [
+        "data-table"
+      ]
+    },
+    {
+      "id": "g3-science-c-0045",
+      "skill": "science.weather",
+      "diff": 5,
+      "stem": "A town often floods in heavy rain. Which helps protect homes from flooding?",
+      "choices": [
+        "Building homes on higher ground",
+        "Building homes in the lowest spot by the river",
+        "Taking away the street drains",
+        "Making all the ground into pavement"
+      ],
+      "answer": 0,
+      "rationale": "Water flows downhill and collects in low places. Higher ground stays drier.",
+      "notes": [
+        "",
+        "Low spots next to rivers flood first.",
+        "Drains carry rain water away.",
+        "Pavement lets water run off instead of soaking in, which can make flooding worse."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0046",
+      "skill": "science.weather",
+      "diff": 6,
+      "stem": "Which observation shows a weather pattern?",
+      "choices": [
+        "It snowed one time in the year 1990",
+        "It rained hard last Tuesday night",
+        "A sea breeze blows in every summer afternoon",
+        "A tornado hit a nearby town one time"
+      ],
+      "answer": 2,
+      "rationale": "A pattern repeats over time. A breeze every summer afternoon is a repeating pattern.",
+      "notes": [
+        "One event is not a pattern.",
+        "One rainy day is not a pattern.",
+        "",
+        "A single storm does not show a repeating pattern."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0047",
+      "skill": "science.weather",
+      "diff": 6,
+      "stem": "First snowfall dates in a town for four years: November 20, November 18, November 22, November 19. What is the best prediction for this year's first snow?",
+      "choices": [
+        "Early September",
+        "Mid January",
+        "It will never snow",
+        "Late in November"
+      ],
+      "answer": 3,
+      "rationale": "The data are all close together, so the next year will probably be close too.",
+      "notes": [
+        "No year in the data is near September.",
+        "No year was that late.",
+        "The town has snowed every year in the data.",
+        ""
+      ],
+      "time": 50
+    },
+    {
+      "id": "g3-science-c-0048",
+      "skill": "science.weather",
+      "diff": 6,
+      "stem": "A garden needs 5 cm of water each week. This week's rain:\n\nMon: 2 cm\nTue: 0 cm\nWed: 1 cm\nThu: 0 cm\n\nHow much more water does the garden still need?",
+      "choices": [
+        "3 cm",
+        "2 cm",
+        "1 cm",
+        "5 cm"
+      ],
+      "answer": 1,
+      "rationale": "Rain so far is 2 + 0 + 1 + 0 = 3 cm. 5 - 3 = 2 cm more.",
+      "notes": [
+        "3 cm is how much rain fell, not how much is still needed.",
+        "",
+        "That does not match 5 - 3.",
+        "The garden already got 3 cm, so it does not need all 5."
+      ],
+      "time": 35,
+      "tags": [
+        "data-table"
+      ]
+    },
+    {
+      "id": "g3-science-c-0049",
+      "skill": "science.weather",
+      "diff": 7,
+      "stem": "Mia sees lightning and counts 3 seconds before she hears thunder. A few minutes later she counts 10 seconds. What does this likely mean?",
+      "choices": [
+        "The storm is moving farther away",
+        "The storm is moving closer",
+        "The storm has stopped",
+        "The thunder got weaker for no reason"
+      ],
+      "answer": 0,
+      "rationale": "Light reaches you almost at once, but sound is slower. A longer gap means the lightning is farther away.",
+      "notes": [
+        "",
+        "A shorter gap would mean closer.",
+        "A storm that stopped would not make new lightning.",
+        "The delay depends on distance, not on thunder getting weaker."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0050",
+      "skill": "science.weather",
+      "diff": 7,
+      "stem": "Yearly snowfall:\n\nTown / Snow per year\nNorth Ridge / 90 inches\nSouth Bay / 0 inches\n\nWhich statement is best supported by the data?",
+      "choices": [
+        "North Ridge will have snow tomorrow",
+        "South Bay has never been cold",
+        "North Ridge has a colder, snowier climate",
+        "The two towns have the same climate"
+      ],
+      "answer": 2,
+      "rationale": "Yearly totals show a long-term pattern, which is climate. North Ridge gets much more snow.",
+      "notes": [
+        "A yearly total cannot tell tomorrow's weather.",
+        "The table does not say it has never been cold.",
+        "",
+        "90 inches and 0 inches are very different."
+      ],
+      "time": 35,
+      "tags": [
+        "data-table"
+      ]
+    },
+    {
+      "id": "g3-science-c-0051",
+      "skill": "science.weather",
+      "diff": 7,
+      "stem": "A tornado watch is announced. What does a watch mean?",
+      "choices": [
+        "A tornado has already been seen nearby",
+        "Conditions are right for a tornado to form",
+        "The tornado is over",
+        "A tornado can never form"
+      ],
+      "answer": 1,
+      "rationale": "A watch means be ready. A warning means a tornado is happening or about to happen.",
+      "notes": [
+        "That would be a warning.",
+        "",
+        "A watch is before a tornado, not after.",
+        "A watch means the opposite: it might."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0052",
+      "skill": "science.weather",
+      "diff": 8,
+      "stem": "Three towns' temperatures:\n\nTown / July high / January low\nPort / 90°F / 70°F\nQuill / 75°F / 25°F\nRoss / 85°F / 45°F\n\nWhich town has the biggest difference between summer and winter temperatures?",
+      "choices": [
+        "Port",
+        "Ross",
+        "Port, because it has the hottest July",
+        "Quill"
+      ],
+      "answer": 3,
+      "rationale": "Quill: 75 - 25 = 50 degrees. Port: 20. Ross: 40.",
+      "notes": [
+        "Port: 90 - 70 = 20, the smallest difference.",
+        "Ross: 85 - 45 = 40, which is less than 50.",
+        "The question is about the difference, not the highest temperature.",
+        ""
+      ],
+      "time": 50,
+      "tags": [
+        "data-table"
+      ]
+    },
+    {
+      "id": "g3-science-c-0053",
+      "skill": "science.weather",
+      "diff": 8,
+      "stem": "Students want to test which roof color keeps a model house cooler in the sun. Which is a fair test?",
+      "choices": [
+        "One box large and one small, with different roof colors",
+        "One box in the sun and the other box in the shade",
+        "Use different lamps and different times for each box",
+        "Same boxes, same lamp, same time; only roof color differs"
+      ],
+      "answer": 3,
+      "rationale": "A fair test changes only one thing, the roof color. Everything else stays the same.",
+      "notes": [
+        "Different sizes would change the results, so it is not fair.",
+        "Sun versus shade is a second difference.",
+        "Many changes make it impossible to know the cause.",
+        ""
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0054",
+      "skill": "science.weather",
+      "diff": 8,
+      "stem": "Hurricanes counted by month over many years:\n\nMonth / Hurricanes\nJun / 1\nJul / 2\nAug / 8\nSep / 12\nOct / 6\nNov / 1\n\nWhich two months in a row had the most hurricanes combined?",
+      "choices": [
+        "September and October",
+        "July and August",
+        "August and September",
+        "June and July"
+      ],
+      "answer": 2,
+      "rationale": "Aug + Sep = 8 + 12 = 20. Sep + Oct = 18, and the other pairs are smaller.",
+      "notes": [
+        "Sep + Oct = 12 + 6 = 18, which is less than 20.",
+        "Jul + Aug = 2 + 8 = 10.",
+        "",
+        "Jun + Jul = 1 + 2 = 3, the smallest."
+      ],
+      "time": 50,
+      "tags": [
+        "data-table"
+      ]
+    },
+    {
+      "id": "g3-science-c-0055",
+      "skill": "science.weather",
+      "diff": 9,
+      "stem": "A thermometer in direct sun reads 95°F. A thermometer in the shade on the same day reads 85°F. Why do weather stations put thermometers in the shade?",
+      "choices": [
+        "Shade makes the air around it much hotter",
+        "The Sun heats the thermometer itself, not just the air",
+        "Thermometers only work properly in the dark",
+        "The Sun makes the numbers harder to read"
+      ],
+      "answer": 1,
+      "rationale": "To measure air temperature, the thermometer must not be heated directly by the Sun.",
+      "notes": [
+        "Shade does not heat the air.",
+        "",
+        "Thermometers work in light or dark.",
+        "The problem is accuracy, not reading difficulty."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0056",
+      "skill": "science.weather",
+      "diff": 9,
+      "stem": "Ana put one rain gauge in an open field and one under a big tree. After a storm, the field gauge had 4 cm and the tree gauge had 2 cm. What is the best explanation?",
+      "choices": [
+        "Leaves blocked some rain from reaching the gauge",
+        "It rained twice as hard in the open field",
+        "The tree made the water in the gauge evaporate",
+        "The tree gauge was broken or had a leak"
+      ],
+      "answer": 0,
+      "rationale": "Rain that hits leaves does not all reach the ground, so the covered gauge collects less.",
+      "notes": [
+        "",
+        "The storm was the same over both, since they were close together.",
+        "Evaporation would not explain a drop that large during a storm.",
+        "Nothing says it was broken. The setup explains the difference."
+      ],
+      "time": 50
+    },
+    {
+      "id": "g3-science-c-0057",
+      "skill": "science.weather",
+      "diff": 9,
+      "stem": "Two towns are at the same distance from the equator. One is on the coast and has mild winters. The other is far inland and has cold winters. What best explains this?",
+      "choices": [
+        "The coast is a bit closer to the Sun than inland",
+        "The ocean makes rain on every winter day, which warms the air",
+        "Ocean water changes temperature slowly, so coastal air stays milder",
+        "Inland towns have no clouds to hold in heat"
+      ],
+      "answer": 2,
+      "rationale": "Large bodies of water hold heat longer, which keeps coastal winters milder.",
+      "notes": [
+        "Both towns are about the same distance from the Sun.",
+        "Rain does not explain warmer temperatures.",
+        "",
+        "Clouds occur inland too."
+      ],
+      "time": 50
+    },
+    {
+      "id": "g3-science-c-0058",
+      "skill": "science.weather",
+      "diff": 10,
+      "stem": "Four cities' average temperatures.\n\nCity / January / July\nAton / 25°F / 70°F\nBeeville / 60°F / 95°F\nCorva / 45°F / 75°F\nDelmar / 10°F / 65°F\n\nWhich city has the biggest difference between January and July?",
+      "choices": [
+        "Aton",
+        "Delmar",
+        "Beeville",
+        "Corva"
+      ],
+      "answer": 1,
+      "rationale": "Delmar: 65 - 10 = 55. Aton: 45. Beeville: 35. Corva: 30.",
+      "notes": [
+        "Aton's difference is 45, less than 55.",
+        "",
+        "Beeville is hottest but its difference is only 35.",
+        "Corva's difference is only 30."
+      ],
+      "time": 50,
+      "tags": [
+        "data-table"
+      ]
+    },
+    {
+      "id": "g3-science-c-0059",
+      "skill": "science.weather",
+      "diff": 10,
+      "stem": "Sam says, \"It snowed in April this year, so our town's climate is snowy in spring.\" What is wrong with Sam's idea?",
+      "choices": [
+        "One snowy day is weather; climate takes years of records",
+        "Snow can never fall in April in any town",
+        "Climate is only about summer and winter days",
+        "Climate changes every day just like weather"
+      ],
+      "answer": 0,
+      "rationale": "Climate is the usual weather over many years. A single snowy April is just weather.",
+      "notes": [
+        "",
+        "It can snow in April, but one time does not make a pattern.",
+        "Climate covers all seasons.",
+        "Weather changes daily. Climate is the long-term pattern."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0060",
+      "skill": "science.weather",
+      "diff": 10,
+      "stem": "A town got 5 cm of rain in week 1. In week 2 it got twice as much as in week 1. In week 3 it got 2 cm less than in week 2. How much rain fell in all three weeks?",
+      "choices": [
+        "25 cm",
+        "18 cm",
+        "15 cm",
+        "23 cm"
+      ],
+      "answer": 3,
+      "rationale": "Week 2 = 10 cm. Week 3 = 10 - 2 = 8 cm. Total 5 + 10 + 8 = 23 cm.",
+      "notes": [
+        "That treats week 3 as 10, missing the 2 cm less.",
+        "That adds weeks 1 and 3 plus 5, leaving out week 2's full amount.",
+        "That leaves out week 3.",
+        ""
+      ],
+      "time": 50
+    },
+    {
+      "id": "g3-science-c-0061",
+      "skill": "science.space",
+      "diff": 1,
+      "stem": "What gives Earth light and heat in the daytime?",
+      "choices": [
+        "The Moon",
+        "The Sun",
+        "A planet",
+        "The clouds"
+      ],
+      "answer": 1,
+      "rationale": "The Sun is a star that gives off light and heat.",
+      "notes": [
+        "The Moon only reflects sunlight and does not warm Earth.",
+        "",
+        "Planets do not make their own light.",
+        "Clouds do not make light or heat."
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0062",
+      "skill": "science.space",
+      "diff": 1,
+      "stem": "When is it daytime where you live?",
+      "choices": [
+        "When your part of Earth faces the Sun",
+        "When your part of Earth faces away from the Sun",
+        "When the Moon is full",
+        "When Earth stops spinning"
+      ],
+      "answer": 0,
+      "rationale": "Daytime happens on the side of Earth that is turned toward the Sun.",
+      "notes": [
+        "",
+        "That is night.",
+        "The Moon phase does not decide day or night.",
+        "Earth never stops spinning."
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0063",
+      "skill": "science.space",
+      "diff": 1,
+      "stem": "Which star is closest to Earth?",
+      "choices": [
+        "The Moon",
+        "Mars",
+        "The Sun",
+        "The North Star"
+      ],
+      "answer": 2,
+      "rationale": "The Sun is a star, and it is much closer to us than any other star.",
+      "notes": [
+        "The Moon is not a star. It is Earth's natural satellite.",
+        "Mars is a planet, not a star.",
+        "",
+        "The North Star is far away. The Sun is the closest star."
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0064",
+      "skill": "science.space",
+      "diff": 2,
+      "stem": "About how long does it take Earth to spin around once?",
+      "choices": [
+        "One hour",
+        "One week",
+        "One year",
+        "One day"
+      ],
+      "answer": 3,
+      "rationale": "One full spin of Earth takes about 24 hours, which is one day.",
+      "notes": [
+        "An hour is much shorter than a spin.",
+        "A week is seven spins.",
+        "A year is about 365 spins.",
+        ""
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0065",
+      "skill": "science.space",
+      "diff": 2,
+      "stem": "Why does the Sun look small in the sky?",
+      "choices": [
+        "It is tiny",
+        "Clouds shrink it",
+        "The Moon covers most of it",
+        "It is very far away"
+      ],
+      "answer": 3,
+      "rationale": "Faraway things look small. The Sun is huge but about 93 million miles away.",
+      "notes": [
+        "The Sun is much bigger than Earth.",
+        "Clouds do not change the Sun's size.",
+        "The Moon does not cover the Sun in normal daytime.",
+        ""
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0066",
+      "skill": "science.space",
+      "diff": 2,
+      "stem": "When an object blocks light, what forms behind it?",
+      "choices": [
+        "A rainbow",
+        "A shadow",
+        "An echo",
+        "A reflection"
+      ],
+      "answer": 1,
+      "rationale": "A shadow is a dark area where light is blocked.",
+      "notes": [
+        "Rainbows come from light bending in water drops.",
+        "",
+        "Echoes are made by sound, not light.",
+        "A reflection is light bouncing back, not blocked."
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0067",
+      "skill": "science.space",
+      "diff": 3,
+      "stem": "Which planet is closest to the Sun?",
+      "choices": [
+        "Mercury",
+        "Earth",
+        "Mars",
+        "Venus"
+      ],
+      "answer": 0,
+      "rationale": "Mercury is first in order from the Sun.",
+      "notes": [
+        "",
+        "Earth is third from the Sun.",
+        "Mars is fourth from the Sun.",
+        "Venus is second, so it is close but not the closest."
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0068",
+      "skill": "science.space",
+      "diff": 3,
+      "stem": "What causes day and night on Earth?",
+      "choices": [
+        "The Moon moving in front of the Sun",
+        "Earth moving closer to and farther from the Sun each day",
+        "Earth spinning",
+        "The Sun turning off at night"
+      ],
+      "answer": 2,
+      "rationale": "As Earth spins, your part turns toward the Sun (day) and then away (night).",
+      "notes": [
+        "The Moon does not block the Sun every day.",
+        "Earth's distance does not change by day.",
+        "",
+        "The Sun keeps shining all the time."
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0069",
+      "skill": "science.space",
+      "diff": 3,
+      "stem": "Which sentence about the Moon is true?",
+      "choices": [
+        "It makes its own light like the Sun",
+        "It is a small, cool star",
+        "It is covered in deep oceans of water",
+        "It only reflects light from the Sun"
+      ],
+      "answer": 3,
+      "rationale": "The Moon looks bright because sunlight bounces off it.",
+      "notes": [
+        "Only stars make their own light.",
+        "The Moon is a rocky body that orbits Earth.",
+        "The Moon has no liquid oceans.",
+        ""
+      ],
+      "time": 20
+    },
+    {
+      "id": "g3-science-c-0070",
+      "skill": "science.space",
+      "diff": 4,
+      "stem": "Which planet is between Venus and Mars?",
+      "choices": [
+        "Earth",
+        "Mercury",
+        "Jupiter",
+        "Saturn"
+      ],
+      "answer": 0,
+      "rationale": "The order from the Sun is Mercury, Venus, Earth, Mars.",
+      "notes": [
+        "",
+        "Mercury is closest to the Sun, before Venus.",
+        "Jupiter comes after Mars.",
+        "Saturn is farther out."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0071",
+      "skill": "science.space",
+      "diff": 4,
+      "stem": "Kai measured a stick's shadow.\n\nTime / Shadow length\n9 AM / 12 cm\n12 noon / 4 cm\n3 PM / 10 cm\n\nWhen was the Sun highest in the sky?",
+      "choices": [
+        "At 9 AM",
+        "At 3 PM",
+        "At noon",
+        "The data cannot tell"
+      ],
+      "answer": 2,
+      "rationale": "The shortest shadow happens when the Sun is highest.",
+      "notes": [
+        "9 AM had a long shadow, so the Sun was low.",
+        "The 3 PM shadow was longer than noon's.",
+        "",
+        "A short shadow shows a high Sun, so the data can tell."
+      ],
+      "time": 35,
+      "tags": [
+        "data-table"
+      ]
+    },
+    {
+      "id": "g3-science-c-0072",
+      "skill": "science.space",
+      "diff": 4,
+      "stem": "About how long is it from one full Moon to the next?",
+      "choices": [
+        "About one day",
+        "About one month",
+        "About one week",
+        "About one year"
+      ],
+      "answer": 1,
+      "rationale": "The Moon's phases repeat in a cycle of about 29 days.",
+      "notes": [
+        "One day is much too short.",
+        "",
+        "A week takes the Moon only about a quarter of the way.",
+        "A year holds about 12 full Moons."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0073",
+      "skill": "science.space",
+      "diff": 5,
+      "stem": "Jo's shadow points east. In which direction is the Sun?",
+      "choices": [
+        "East",
+        "North",
+        "West",
+        "Directly overhead"
+      ],
+      "answer": 2,
+      "rationale": "A shadow points away from the Sun, so the Sun is on the opposite side, west.",
+      "notes": [
+        "The shadow points away from the Sun, not toward it.",
+        "East and west are opposite, so north does not fit.",
+        "",
+        "If the Sun were overhead, there would be almost no shadow."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0074",
+      "skill": "science.space",
+      "diff": 5,
+      "stem": "What causes the seasons on Earth?",
+      "choices": [
+        "Earth is tilted as it moves around the Sun",
+        "Earth gets much closer to the Sun in summer",
+        "The Moon changes its shape",
+        "Clouds move north and south"
+      ],
+      "answer": 0,
+      "rationale": "The tilt changes how directly sunlight hits each part of Earth during the year.",
+      "notes": [
+        "",
+        "Earth is not much closer in summer.",
+        "Moon phases do not cause seasons.",
+        "Clouds do not cause yearly seasons."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0075",
+      "skill": "science.space",
+      "diff": 5,
+      "stem": "Ben measured a shadow every hour from 9 AM to 3 PM on a sunny day. What will he most likely see?",
+      "choices": [
+        "It gets longer all day",
+        "It gets shorter all day",
+        "It stays the same length",
+        "It gets shorter until noon, then longer"
+      ],
+      "answer": 3,
+      "rationale": "The Sun climbs until noon, then goes down, so shadows shorten and then lengthen.",
+      "notes": [
+        "It would only do that in the afternoon.",
+        "It would only do that in the morning.",
+        "The Sun moves across the sky, so the shadow changes.",
+        ""
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0076",
+      "skill": "science.space",
+      "diff": 6,
+      "stem": "Daylight in Connecticut:\n\nDate / Hours of daylight\nDec 21 / 9\nMar 21 / 12\nJun 21 / 15\nSep 21 / 12\n\nWhich date has the most daylight?",
+      "choices": [
+        "December 21",
+        "June 21",
+        "March 21",
+        "September 21"
+      ],
+      "answer": 1,
+      "rationale": "15 hours is the greatest number.",
+      "notes": [
+        "9 hours is the least daylight.",
+        "",
+        "12 hours is less than 15.",
+        "12 hours is less than 15."
+      ],
+      "time": 35,
+      "tags": [
+        "data-table"
+      ]
+    },
+    {
+      "id": "g3-science-c-0077",
+      "skill": "science.space",
+      "diff": 6,
+      "stem": "Time to go around the Sun once:\n\nPlanet / Year length\nMercury / 88 days\nVenus / 225 days\nEarth / 365 days\nMars / 687 days\n\n(The planets are listed in order from the Sun.) What pattern does the table show?",
+      "choices": [
+        "Planets closer to the Sun take longer",
+        "All planets take the same time to go around",
+        "Farther planets take longer to go around",
+        "Earth has the shortest year of all four"
+      ],
+      "answer": 2,
+      "rationale": "The numbers grow as the planets get farther from the Sun.",
+      "notes": [
+        "The table shows the opposite.",
+        "The times are different.",
+        "",
+        "Mercury has the shortest year."
+      ],
+      "time": 50,
+      "tags": [
+        "data-table"
+      ]
+    },
+    {
+      "id": "g3-science-c-0078",
+      "skill": "science.space",
+      "diff": 6,
+      "stem": "When the Moon moves between Earth and the Sun and blocks sunlight, what is it called?",
+      "choices": [
+        "A solar eclipse",
+        "A lunar eclipse",
+        "A full Moon",
+        "A shooting star"
+      ],
+      "answer": 0,
+      "rationale": "In a solar eclipse the Moon blocks the Sun from some places on Earth.",
+      "notes": [
+        "",
+        "In a lunar eclipse Earth's shadow falls on the Moon.",
+        "A full Moon is the whole face lit up, not a blocked Sun.",
+        "Shooting stars are bits of space rock burning up."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0079",
+      "skill": "science.space",
+      "diff": 7,
+      "stem": "In Connecticut in summer, which is true?",
+      "choices": [
+        "Earth is at its closest point to the Sun",
+        "This part of Earth is tilted toward the Sun",
+        "The Moon is closer to Earth",
+        "Earth has stopped spinning"
+      ],
+      "answer": 1,
+      "rationale": "Tilt toward the Sun means more direct light and longer days, so it is warmer.",
+      "notes": [
+        "Earth is actually farthest from the Sun around July.",
+        "",
+        "The Moon's distance does not cause summer.",
+        "Earth keeps spinning."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0080",
+      "skill": "science.space",
+      "diff": 7,
+      "stem": "Which group lists the four planets closest to the Sun?",
+      "choices": [
+        "Venus, Earth, Mars, Jupiter",
+        "Earth, Mars, Jupiter, Saturn",
+        "Mercury, Earth, Venus, Mars",
+        "Mercury, Venus, Earth, Mars"
+      ],
+      "answer": 3,
+      "rationale": "These are the four rocky planets nearest the Sun, in order.",
+      "notes": [
+        "This leaves out Mercury, the closest planet.",
+        "This leaves out Mercury and Venus.",
+        "These are the right planets but the wrong order for a close-to-far list.",
+        ""
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0081",
+      "skill": "science.space",
+      "diff": 7,
+      "stem": "The Moon's phases repeat every 29 days.\n\nDay 1: new Moon (dark)\nDay 15: full Moon\nDay 30: new Moon again (a new cycle starts)\n\nWhat will the Moon look like on day 44?",
+      "choices": [
+        "A new Moon",
+        "A thin crescent",
+        "A full Moon",
+        "A half Moon"
+      ],
+      "answer": 2,
+      "rationale": "Day 30 starts a new cycle, like day 1. Day 44 is the 15th day of that cycle, like day 15, so it is a full Moon.",
+      "notes": [
+        "That is day 30 itself.",
+        "A crescent is near the start of a cycle, around day 4.",
+        "",
+        "Half Moons are about day 8 and day 22."
+      ],
+      "time": 50,
+      "tags": [
+        "data-table"
+      ]
+    },
+    {
+      "id": "g3-science-c-0082",
+      "skill": "science.space",
+      "diff": 8,
+      "stem": "Every day the Moon seems to rise in the east and set in the west. What mostly causes this?",
+      "choices": [
+        "The Moon goes around Earth once every day",
+        "The Moon goes around the Sun every day",
+        "The Moon falls down at night",
+        "Earth is spinning"
+      ],
+      "answer": 3,
+      "rationale": "As Earth turns, the sky seems to move across us.",
+      "notes": [
+        "The Moon takes about a month to go around Earth.",
+        "The Moon does not go around the Sun each day.",
+        "The Moon does not fall. It orbits Earth.",
+        ""
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0083",
+      "skill": "science.space",
+      "diff": 8,
+      "stem": "It is winter in Connecticut. Which is true for Australia, which is in the Southern Hemisphere?",
+      "choices": [
+        "It is summer there",
+        "It is also winter",
+        "It is night all year",
+        "It has no seasons"
+      ],
+      "answer": 0,
+      "rationale": "The hemispheres are tilted toward the Sun at opposite times, so seasons are opposite.",
+      "notes": [
+        "",
+        "The seasons are opposite.",
+        "Australia has day and night like everywhere.",
+        "Australia has seasons."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0084",
+      "skill": "science.space",
+      "diff": 8,
+      "stem": "Eva uses a lamp and a ball to model the Sun and Earth. Which is a limit of this model?",
+      "choices": [
+        "A lamp gives off light just like the Sun",
+        "The lamp is smaller and closer than the Sun is",
+        "A ball can be turned the way Earth turns",
+        "The room has walls and a ceiling"
+      ],
+      "answer": 1,
+      "rationale": "Models help, but they are not exactly like the real thing. Sizes and distances are far off.",
+      "notes": [
+        "The Sun gives off light too, so that is a good match.",
+        "",
+        "Earth turns too, so that is a good match.",
+        "Walls do not stand for anything in the model, so they are not a limit of the model itself."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0085",
+      "skill": "science.space",
+      "diff": 9,
+      "stem": "Four cities, same date, different daylight.\n\nCity / December daylight / June daylight\nA / 8 hours / 16 hours\nB / 12 hours / 12 hours\nC / 10 hours / 14 hours\nD / 6 hours / 18 hours\n\nWhich city is farthest from the equator?",
+      "choices": [
+        "City A",
+        "City D",
+        "City B",
+        "City C"
+      ],
+      "answer": 1,
+      "rationale": "The farther from the equator, the bigger the change in day length. D changes by 12 hours, the most.",
+      "notes": [
+        "A changes by 8 hours, which is less than D.",
+        "",
+        "B has equal days all year, so it is on the equator.",
+        "C changes by only 4 hours."
+      ],
+      "time": 50,
+      "tags": [
+        "data-table"
+      ]
+    },
+    {
+      "id": "g3-science-c-0086",
+      "skill": "science.space",
+      "diff": 9,
+      "stem": "Why is it colder in Connecticut in December?",
+      "choices": [
+        "Earth is at its farthest point from the Sun",
+        "The Moon blocks the Sun for the whole month",
+        "The northern half of Earth is tilted away from the Sun",
+        "Earth spins more slowly in the winter months"
+      ],
+      "answer": 2,
+      "rationale": "Tilt away from the Sun means less direct light and fewer hours of daylight.",
+      "notes": [
+        "Earth is actually closest to the Sun in early January.",
+        "The Moon does not block the Sun for months.",
+        "",
+        "Earth spins at the same speed all year."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0087",
+      "skill": "science.space",
+      "diff": 9,
+      "stem": "If Earth did not spin but still moved around the Sun once a year, what would happen to a place on Earth?",
+      "choices": [
+        "It would have a day and a night every hour",
+        "It would have daylight forever on that side",
+        "It would never have a night or a season",
+        "It would have daylight for half a year and night for half"
+      ],
+      "answer": 3,
+      "rationale": "Without spinning, one side would face the Sun until Earth moved halfway around.",
+      "notes": [
+        "Day and night come from spinning.",
+        "Earth moving around the Sun would turn each side away eventually.",
+        "Seasons would still happen, and so would night.",
+        ""
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0088",
+      "skill": "science.space",
+      "diff": 10,
+      "stem": "At sunset you see a full Moon rising. Which describes where the three bodies are, roughly?",
+      "choices": [
+        "Earth is in the middle, between the Sun and the Moon",
+        "The Moon is in the middle, between Earth and the Sun",
+        "The Sun is in the middle, between Earth and the Moon",
+        "The Moon is at a right angle to the Sun"
+      ],
+      "answer": 0,
+      "rationale": "A full Moon shows its whole sunlit face to us, so the Sun and Moon are on opposite sides of Earth.",
+      "notes": [
+        "",
+        "That arrangement gives a new Moon, when we see its dark side.",
+        "The Sun is not between the two in a full Moon.",
+        "That makes a half Moon."
+      ],
+      "time": 35
+    },
+    {
+      "id": "g3-science-c-0089",
+      "skill": "science.space",
+      "diff": 10,
+      "stem": "A 30 cm stick's shadow was measured.\n\nTime / Shadow\n9 AM / 60 cm\n12 noon / 15 cm\n3 PM / 45 cm\n\nHow much longer was the longest shadow than the shortest?",
+      "choices": [
+        "15 cm",
+        "30 cm",
+        "45 cm",
+        "60 cm"
+      ],
+      "answer": 2,
+      "rationale": "Longest 60 cm minus shortest 15 cm is 45 cm.",
+      "notes": [
+        "15 cm is the shortest shadow.",
+        "30 cm is the stick's height.",
+        "",
+        "60 cm is the longest shadow, not the difference."
+      ],
+      "time": 50,
+      "tags": [
+        "data-table"
+      ]
+    },
+    {
+      "id": "g3-science-c-0090",
+      "skill": "science.space",
+      "diff": 10,
+      "stem": "Mercury goes around the Sun once every 88 Earth days. How many trips does it make in 264 Earth days?",
+      "choices": [
+        "2",
+        "4",
+        "5",
+        "3"
+      ],
+      "answer": 3,
+      "rationale": "264 ÷ 88 = 3 because 88 × 3 = 264.",
+      "notes": [
+        "88 × 2 is only 176.",
+        "88 × 4 is 352, which is more than 264.",
+        "88 × 5 is 440.",
+        ""
+      ],
+      "time": 35
+    }
+  ]
+}

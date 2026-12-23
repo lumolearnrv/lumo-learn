@@ -95,7 +95,7 @@ export function Play({ c, dim }) {
 
   useEffect(() => {
     let alive = true;
-    loadBank().then((idx) => {
+    loadBank(c.grade).then((idx) => {
       if (!alive) return; setIndex(idx);
       const cur = getChild(getState(), c.id);
       const size = dims ? Math.min(10, settings.sessionSize || 12) : (settings.sessionSize || 12);

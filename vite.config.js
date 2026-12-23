@@ -35,7 +35,7 @@ export default defineConfig({
             // question bank: cache-first so practice works offline; revalidate in the background
             urlPattern: ({ url }) => url.pathname.includes('/bank/') && url.pathname.endsWith('.json'),
             handler: 'StaleWhileRevalidate',
-            options: { cacheName: 'lumo-bank', expiration: { maxEntries: 12 } },
+            options: { cacheName: 'lumo-bank', expiration: { maxEntries: 24 } },
           },
         ],
         navigateFallback: 'index.html',

@@ -1,0 +1,2165 @@
+{
+ "passages": {},
+ "items": [
+  {
+   "id": "g3-science-b-0001",
+   "skill": "science.structure",
+   "diff": 1,
+   "stem": "Which body part does a fish use to breathe underwater?",
+   "choices": [
+    "Gills",
+    "Lungs",
+    "Fins",
+    "Scales"
+   ],
+   "answer": 0,
+   "rationale": "Fish take oxygen out of the water with their gills. Match the body part to its job.",
+   "notes": [
+    "",
+    "Lungs are for breathing air, and most fish do not have them.",
+    "Fins help a fish move and steer, not breathe.",
+    "Scales cover and protect the body, not breathe."
+   ],
+   "time": 25,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0002",
+   "skill": "science.structure",
+   "diff": 1,
+   "stem": "Which part of a plant takes in water from the soil?",
+   "choices": [
+    "The leaves",
+    "The roots",
+    "The flower",
+    "The petals"
+   ],
+   "answer": 1,
+   "rationale": "Roots grow in the soil and soak up water. They also hold the plant in place.",
+   "notes": [
+    "Leaves are mostly for making food using sunlight.",
+    "",
+    "The flower helps the plant make seeds.",
+    "Petals are part of the flower and are not in the soil."
+   ],
+   "time": 25,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0003",
+   "skill": "science.structure",
+   "diff": 1,
+   "stem": "Which body part do you use to hear a bell ring?",
+   "choices": [
+    "Eyes",
+    "Nose",
+    "Ears",
+    "Tongue"
+   ],
+   "answer": 2,
+   "rationale": "Your ears catch sound. Each sense uses its own body part.",
+   "notes": [
+    "Eyes are for seeing.",
+    "The nose is for smelling.",
+    "",
+    "The tongue is for tasting."
+   ],
+   "time": 25,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0004",
+   "skill": "science.structure",
+   "diff": 1,
+   "stem": "A robin has wings. What do wings help a robin do?",
+   "choices": [
+    "Dig tunnels",
+    "Hold its breath underwater",
+    "Climb walls",
+    "Fly"
+   ],
+   "answer": 3,
+   "rationale": "Wings and feathers let a robin fly through the air to find food and escape danger.",
+   "notes": [
+    "Robins do not dig with wings; moles dig.",
+    "Robins do not swim underwater.",
+    "Robins do not use wings to climb walls.",
+    ""
+   ],
+   "time": 25,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0005",
+   "skill": "science.structure",
+   "diff": 1,
+   "stem": "Which body part helps a giraffe reach leaves high in the trees?",
+   "choices": [
+    "Its short tail",
+    "Its long neck",
+    "Its brown spots",
+    "Its small hooves"
+   ],
+   "answer": 1,
+   "rationale": "A giraffe stretches its long neck up to reach food that shorter animals cannot reach.",
+   "notes": [
+    "The tail swats flies and does not help it reach leaves.",
+    "",
+    "Spots help with hiding and do not help it reach.",
+    "Hooves are for walking and running."
+   ],
+   "time": 25,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0006",
+   "skill": "science.structure",
+   "diff": 2,
+   "stem": "What is the main job of a plant stem?",
+   "choices": [
+    "To make the seeds that start new plants",
+    "To give the plant its sweet smell and color",
+    "To hold the plant up and move water",
+    "To catch bugs for the plant to eat"
+   ],
+   "answer": 2,
+   "rationale": "The stem is like a straw and a pole. It holds the plant up and moves water from the roots to the leaves.",
+   "notes": [
+    "Seeds are made by the flower.",
+    "Smell comes from the flower, not the stem.",
+    "",
+    "Most plants do not catch bugs, and the stem does not do it."
+   ],
+   "time": 25,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0007",
+   "skill": "science.structure",
+   "diff": 2,
+   "stem": "A duck has webbed feet. How do webbed feet help a duck?",
+   "choices": [
+    "They keep its feet warm in cold snow",
+    "They help it dig for worms in mud",
+    "They help it grab fish with sharp claws",
+    "They push water so it can swim"
+   ],
+   "answer": 3,
+   "rationale": "The skin between the toes makes each foot wide like a paddle. A wide paddle pushes more water.",
+   "notes": [
+    "Webbed feet are not mainly for warmth.",
+    "Ducks do not dig with webbed feet.",
+    "Ducks do not have grabbing claws like an eagle.",
+    ""
+   ],
+   "time": 25,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0008",
+   "skill": "science.structure",
+   "diff": 2,
+   "stem": "You bite into a lemon and your mouth puckers. Which sense told you the lemon was sour?",
+   "choices": [
+    "Taste",
+    "Hearing",
+    "Sight",
+    "Smell only"
+   ],
+   "answer": 0,
+   "rationale": "Your tongue has taste buds that sense sweet, sour, salty and bitter.",
+   "notes": [
+    "",
+    "Hearing is about sounds.",
+    "Sight tells color and shape, not sourness.",
+    "Smell can notice a scent, but sour is a taste."
+   ],
+   "time": 25,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0009",
+   "skill": "science.structure",
+   "diff": 2,
+   "stem": "A sheep grows thick wool in the cold months. What does the wool do?",
+   "choices": [
+    "It helps the sheep see in the dark",
+    "It helps the sheep fly",
+    "It keeps the sheep warm",
+    "It helps the sheep find water"
+   ],
+   "answer": 2,
+   "rationale": "Wool traps warm air next to the body. That keeps heat in.",
+   "notes": [
+    "Wool has nothing to do with seeing.",
+    "Sheep cannot fly.",
+    "",
+    "Wool does not help find water."
+   ],
+   "time": 25,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0010",
+   "skill": "science.structure",
+   "diff": 2,
+   "stem": "A cactus has a thick, fat stem. What is the stem used for?",
+   "choices": [
+    "Making loud sounds",
+    "Keeping insects away from flowers",
+    "Holding up heavy fruit only",
+    "Storing water for dry times"
+   ],
+   "answer": 3,
+   "rationale": "Deserts get little rain. A cactus soaks up water and keeps it in its stem to use later.",
+   "notes": [
+    "Plants do not make sounds with stems.",
+    "Spines, not the thick stem, help keep animals away.",
+    "Storing water is the key job in a desert.",
+    ""
+   ],
+   "time": 25,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0011",
+   "skill": "science.structure",
+   "diff": 3,
+   "stem": "A woodpecker has a strong, pointed beak. How does the beak help it?",
+   "choices": [
+    "It drills into bark for insects",
+    "It can sip nectar from flowers",
+    "It can filter tiny food from water",
+    "It can crack open large hard nuts"
+   ],
+   "answer": 0,
+   "rationale": "The beak is shaped like a chisel. A woodpecker taps into wood to reach the insects hiding inside.",
+   "notes": [
+    "",
+    "A hummingbird sips nectar with a long thin beak.",
+    "A flamingo strains food from water.",
+    "A strong cone beak helps with seeds and nuts, not drilling holes."
+   ],
+   "time": 25,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0012",
+   "skill": "science.structure",
+   "diff": 3,
+   "stem": "Which of these is a behavior that helps an animal survive?",
+   "choices": [
+    "A deer having thick brown fur",
+    "A goose flying south in fall",
+    "A cat having sharp curved claws",
+    "A fish having a coat of scales"
+   ],
+   "answer": 1,
+   "rationale": "A behavior is something an animal does. Fur, claws and scales are body parts, not actions.",
+   "notes": [
+    "Fur is a body part, not an action.",
+    "",
+    "Claws are a body part.",
+    "Scales are a body part."
+   ],
+   "time": 25,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0013",
+   "skill": "science.structure",
+   "diff": 3,
+   "stem": "A rabbit has long ears that can turn. How do these ears help the rabbit?",
+   "choices": [
+    "It can swim across wide ponds quickly",
+    "It can dig a burrow much faster",
+    "It can taste the food it finds",
+    "It hears danger from far away"
+   ],
+   "answer": 3,
+   "rationale": "Big ears collect more sound, and turning them lets the rabbit tell where a sound comes from.",
+   "notes": [
+    "Ears do not help with swimming.",
+    "Rabbits dig with their front feet.",
+    "Ears are for hearing, not tasting.",
+    ""
+   ],
+   "time": 25,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0014",
+   "skill": "science.structure",
+   "diff": 3,
+   "stem": "Many flowers have bright petals. What is one way bright petals help the plant?",
+   "choices": [
+    "They attract bees and insects",
+    "They soak up water for the plant",
+    "They hold the plant in the soil",
+    "They make the roots grow longer"
+   ],
+   "answer": 0,
+   "rationale": "Insects visit bright flowers and carry pollen. This helps the plant make seeds.",
+   "notes": [
+    "",
+    "Roots soak up water, not petals.",
+    "Roots hold the plant in the soil.",
+    "Petals do not change root length."
+   ],
+   "time": 25,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0015",
+   "skill": "science.structure",
+   "diff": 3,
+   "stem": "A frog has a long, sticky tongue. What is the tongue most useful for?",
+   "choices": [
+    "Hearing quiet sounds",
+    "Catching insects",
+    "Swimming very fast",
+    "Breathing fresh air"
+   ],
+   "answer": 1,
+   "rationale": "A frog flicks out its sticky tongue to snatch flies and other insects.",
+   "notes": [
+    "Frogs hear with ear-like eardrums on the sides of the head.",
+    "",
+    "Frogs swim with strong back legs.",
+    "Frogs breathe with lungs and skin, not the tongue."
+   ],
+   "time": 25,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0016",
+   "skill": "science.structure",
+   "diff": 4,
+   "stem": "Read the table.\n\nAnimal | Teeth\nFox | sharp and pointed\nCow | flat and wide\n\nWhich animal is better built for chewing grass?",
+   "choices": [
+    "The fox, because pointed teeth grind plants",
+    "The fox, because it is quicker",
+    "The cow, because flat teeth grind plants",
+    "The cow, because it has four legs"
+   ],
+   "answer": 2,
+   "rationale": "Flat, wide teeth work like millstones to grind plants. Pointed teeth tear meat.",
+   "notes": [
+    "Pointed teeth are for tearing meat, not grinding grass.",
+    "Speed does not tell you how an animal chews.",
+    "",
+    "Both animals have four legs, so that does not help decide."
+   ],
+   "time": 35,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0017",
+   "skill": "science.structure",
+   "diff": 4,
+   "stem": "A camel has wide, flat feet. The desert ground is soft sand. How do the wide feet help?",
+   "choices": [
+    "They help the camel find water holes",
+    "They stop it sinking into sand",
+    "They keep the camel cool in the sun",
+    "They store food for the camel"
+   ],
+   "answer": 1,
+   "rationale": "A wide foot spreads the weight over more sand, like wearing snowshoes on snow.",
+   "notes": [
+    "Feet do not find water.",
+    "",
+    "Camels stay cool mostly in other ways.",
+    "A camel's hump, not its feet, stores fat."
+   ],
+   "time": 35,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0018",
+   "skill": "science.structure",
+   "diff": 4,
+   "stem": "A rose stem has sharp thorns. How might thorns help the rose plant?",
+   "choices": [
+    "They help it soak up more sunlight each day",
+    "They carry water to the flower",
+    "They keep some animals from eating it",
+    "They make the roots stronger"
+   ],
+   "answer": 2,
+   "rationale": "Sharp thorns make a plant painful to bite. That protects the stem, leaves and flowers.",
+   "notes": [
+    "Leaves collect sunlight.",
+    "The stem tubes carry water, not the thorns.",
+    "",
+    "Thorns are above ground and do not help roots."
+   ],
+   "time": 35,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0019",
+   "skill": "science.structure",
+   "diff": 4,
+   "stem": "Which sentence tells about a body part's FUNCTION (its job)?",
+   "choices": [
+    "A cat has sharp, curved claws.",
+    "A cat's claws are white.",
+    "A cat has five claws on each front paw.",
+    "A cat's claws help it climb trees."
+   ],
+   "answer": 3,
+   "rationale": "Function means what a part does or helps with. Look for words like \"helps\" or \"used to\".",
+   "notes": [
+    "This tells what the claws look like (structure).",
+    "This tells a color, which is a feature.",
+    "This is a count, which is a feature.",
+    ""
+   ],
+   "time": 35,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0020",
+   "skill": "science.structure",
+   "diff": 4,
+   "stem": "A bear sleeps for much of the winter when food is hard to find. How does this behavior help the bear?",
+   "choices": [
+    "It saves energy when there is little food",
+    "It makes the bear grow longer claws",
+    "It helps the bear find more berries",
+    "It keeps the bear from ever getting hungry again"
+   ],
+   "answer": 0,
+   "rationale": "Sleeping deeply uses little energy. The bear lives off the fat it stored earlier.",
+   "notes": [
+    "",
+    "Claws do not grow from sleeping.",
+    "Berries do not grow in winter and the bear is asleep.",
+    "The bear wakes up hungry in spring."
+   ],
+   "time": 35,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0021",
+   "skill": "science.structure",
+   "diff": 5,
+   "stem": "An owl has very large eyes that face forward. It hunts at night. How do its big eyes help?",
+   "choices": [
+    "They let it hear better at night",
+    "They keep its head warm",
+    "They let it see in dim light",
+    "They help it swim"
+   ],
+   "answer": 2,
+   "rationale": "Large eyes gather more of the faint light at night, so the owl can spot small animals.",
+   "notes": [
+    "Ears, not eyes, are for hearing.",
+    "Eyes do not keep the head warm.",
+    "",
+    "Owls do not swim."
+   ],
+   "time": 35,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0022",
+   "skill": "science.structure",
+   "diff": 5,
+   "stem": "Which pair correctly matches a plant part with its job?",
+   "choices": [
+    "Roots: use sunlight to help make food",
+    "Flower: take in water from the soil",
+    "Stem: make the seeds",
+    "Leaves: use sunlight to make food"
+   ],
+   "answer": 3,
+   "rationale": "Leaves catch sunlight. The plant uses it to make food from air and water.",
+   "notes": [
+    "Roots take in water; they are underground and get no sunlight.",
+    "Water is taken in by the roots, not by the flower.",
+    "Seeds form in the flower, not the stem.",
+    ""
+   ],
+   "time": 35,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0023",
+   "skill": "science.structure",
+   "diff": 5,
+   "stem": "A seal has a thick layer of fat under its skin. How does this help it live in icy water?",
+   "choices": [
+    "The fat keeps body heat in",
+    "The fat helps it dive deeper",
+    "The fat makes it taste bad to others",
+    "The fat lets it breathe underwater"
+   ],
+   "answer": 0,
+   "rationale": "Fat is like a warm blanket inside the body. It holds heat so the seal does not freeze.",
+   "notes": [
+    "",
+    "Diving ability comes from other body features.",
+    "Predators still eat seals.",
+    "Seals must come up to breathe air."
+   ],
+   "time": 35,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0024",
+   "skill": "science.structure",
+   "diff": 5,
+   "stem": "Wolves often hunt in a group called a pack. Why is this a helpful behavior?",
+   "choices": [
+    "Wolves in a pack never need to eat",
+    "Together they can catch bigger prey",
+    "A pack makes each wolf run faster",
+    "A pack keeps new pups from being born"
+   ],
+   "answer": 1,
+   "rationale": "Working together lets wolves take on bigger prey. Group behavior can help animals survive.",
+   "notes": [
+    "Every wolf still needs food.",
+    "",
+    "A group does not change how fast each wolf can run.",
+    "Packs do not stop pups from being born."
+   ],
+   "time": 35,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0025",
+   "skill": "science.structure",
+   "diff": 5,
+   "stem": "Read the table.\n\nBird | Beak\nFinch | short, thick, cone-shaped\nHeron | long, thin, pointed\nHawk | hooked and sharp\n\nWhich bird is best built to crack open hard seeds?",
+   "choices": [
+    "The heron",
+    "The hawk",
+    "All three are equally good",
+    "The finch"
+   ],
+   "answer": 3,
+   "rationale": "A short, thick beak is strong and works like a nutcracker. Beak shape fits the food.",
+   "notes": [
+    "A long thin beak is made for catching fish or frogs in water.",
+    "A hooked beak tears meat.",
+    "Beaks differ, so some fit the job better than others.",
+    ""
+   ],
+   "time": 35,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0026",
+   "skill": "science.structure",
+   "diff": 6,
+   "stem": "A cactus has spines instead of wide, flat leaves. How does this help the cactus live in a desert?",
+   "choices": [
+    "Spines lose less water than leaves",
+    "Spines make more food from sunlight",
+    "Spines drink water from the air",
+    "Spines help seeds float away"
+   ],
+   "answer": 0,
+   "rationale": "Wide leaves lose lots of water into the dry air. Thin spines lose very little.",
+   "notes": [
+    "",
+    "Wide leaves would catch more sunlight; the cactus stem makes food instead.",
+    "Cactus roots take in water, not spines.",
+    "Spines do not move seeds by floating."
+   ],
+   "time": 35,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0027",
+   "skill": "science.structure",
+   "diff": 6,
+   "stem": "A stick insect looks just like a twig. How does this body shape help it survive?",
+   "choices": [
+    "It helps the insect find food faster",
+    "Predators can hardly see it",
+    "It makes the insect stronger",
+    "It keeps the insect warm"
+   ],
+   "answer": 1,
+   "rationale": "Looking like part of the surroundings is called camouflage. A hidden animal is less likely to be eaten.",
+   "notes": [
+    "Looks do not help it find food faster.",
+    "",
+    "Looking like a twig does not add strength.",
+    "Looks do not give warmth."
+   ],
+   "time": 35,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0028",
+   "skill": "science.structure",
+   "diff": 6,
+   "stem": "An arctic fox has small, rounded ears. A desert fox has very large ears. Which statement best explains the arctic fox's small ears?",
+   "choices": [
+    "Small ears help it hear better",
+    "Small ears help it find water",
+    "Small ears lose less body heat",
+    "Small ears help it dig through snow"
+   ],
+   "answer": 2,
+   "rationale": "Large ears give off lots of body heat. In the cold, small ears help the fox stay warm.",
+   "notes": [
+    "Large ears usually hear better.",
+    "Ears do not find water.",
+    "",
+    "Foxes dig with their paws."
+   ],
+   "time": 35,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0029",
+   "skill": "science.structure",
+   "diff": 6,
+   "stem": "Which is a behavior (not a body part) that helps an animal survive?",
+   "choices": [
+    "A beaver slaps its tail to warn others",
+    "A beaver has webbed back feet for swimming",
+    "A beaver has thick waterproof brown fur",
+    "A beaver has long orange front teeth"
+   ],
+   "answer": 0,
+   "rationale": "A behavior is an action an animal takes. Slapping the water is an action that warns other beavers.",
+   "notes": [
+    "",
+    "Webbed feet are a body part.",
+    "Fur is a body part.",
+    "Teeth are a body part."
+   ],
+   "time": 35,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0030",
+   "skill": "science.structure",
+   "diff": 7,
+   "stem": "Fish A has a long, narrow, pointed body and a strong tail. Fish B has a short, round, flat body. Which is more likely to swim fast in open water, and why?",
+   "choices": [
+    "Fish B, because a flat body pushes against more water",
+    "Fish A, because its smooth shape slips through water",
+    "Fish B, because round things roll faster",
+    "Fish A, because long fish are always older"
+   ],
+   "answer": 1,
+   "rationale": "A streamlined (long, smooth) body slips through water with little drag.",
+   "notes": [
+    "A flat body would push against water and slow down.",
+    "",
+    "Rolling is not how fish swim.",
+    "Age does not decide speed."
+   ],
+   "time": 50,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0031",
+   "skill": "science.structure",
+   "diff": 7,
+   "stem": "A plant lives on the dim floor of a forest. Its leaves are very wide and thin. How might that help?",
+   "choices": [
+    "Wide leaves keep the plant from needing water",
+    "Wide leaves make the plant hard to see",
+    "Wide leaves catch more of the dim light",
+    "Wide leaves block out the wind from the roots"
+   ],
+   "answer": 2,
+   "rationale": "A bigger leaf surface can catch more light. That helps when there is not much sun.",
+   "notes": [
+    "Plants always need water.",
+    "Hiding is not the main job of wide leaves.",
+    "",
+    "Wind protection is not the main job."
+   ],
+   "time": 50,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0032",
+   "skill": "science.structure",
+   "diff": 7,
+   "stem": "A mole lives underground. It has tiny eyes and big front paws with strong claws. Which idea best explains these body parts?",
+   "choices": [
+    "Eyes are tiny because moles are young, and paws are for swimming",
+    "Moles do not use their paws",
+    "Moles use their eyes mostly to find food underground",
+    "Eyes matter less in the dark, and big paws dig well"
+   ],
+   "answer": 3,
+   "rationale": "Structures often fit the place an animal lives. In the dark, seeing matters less, and digging matters a lot.",
+   "notes": [
+    "Moles stay small-eyed all their lives.",
+    "Moles use their paws to dig.",
+    "Light does not reach deep tunnels.",
+    ""
+   ],
+   "time": 50,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0033",
+   "skill": "science.structure",
+   "diff": 7,
+   "stem": "A scientist finds a bird with long legs, a long neck and a long, thin beak. Where is this bird most likely to live?",
+   "choices": [
+    "In a snowy mountain top nest",
+    "In a thick forest, hiding in leaves",
+    "Near shallow water, where it wades",
+    "On open desert sand with no water"
+   ],
+   "answer": 2,
+   "rationale": "Long legs let a bird wade without getting its body wet. A long beak reaches food in the water.",
+   "notes": [
+    "Snowy places favor warm, short-legged birds.",
+    "Thick forests favor shorter bodies for moving between branches.",
+    "",
+    "Wading legs would not help on dry sand."
+   ],
+   "time": 50,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0034",
+   "skill": "science.structure",
+   "diff": 8,
+   "stem": "Plant A lives in a desert and has very long roots that spread deep. Plant B lives in a rainy swamp and has short, shallow roots. Which statement best explains the difference?",
+   "choices": [
+    "Plant A needs more sunlight than Plant B because deserts are so bright",
+    "Plant B has stronger leaves than Plant A, so it needs fewer roots",
+    "Plant A needs roots to find food from animals",
+    "Plant A's long roots reach deep water; Plant B has water nearby"
+   ],
+   "answer": 3,
+   "rationale": "Roots take in water. Where water is deep, long roots help. Where water is everywhere, short roots are enough.",
+   "notes": [
+    "Roots do not collect sunlight.",
+    "Leaf strength does not explain roots.",
+    "Plants do not get food from animals through roots.",
+    ""
+   ],
+   "time": 50,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0035",
+   "skill": "science.structure",
+   "diff": 8,
+   "stem": "A cat's whiskers are very sensitive to touch. How can whiskers help a cat at night in a narrow space?",
+   "choices": [
+    "They help it feel nearby objects",
+    "They help it see in color",
+    "They make a soft light",
+    "They tell it what food tastes like"
+   ],
+   "answer": 0,
+   "rationale": "Whiskers feel air movement and touch. The cat can sense edges even in the dark.",
+   "notes": [
+    "",
+    "Eyes, not whiskers, see color.",
+    "Whiskers do not make light.",
+    "Taste buds are in the mouth."
+   ],
+   "time": 50,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0036",
+   "skill": "science.structure",
+   "diff": 8,
+   "stem": "Penguins cannot fly, but they have strong, stiff flippers. Which statement best explains why flippers are useful for penguins?",
+   "choices": [
+    "They help penguins glide down from tall cliffs",
+    "They work like paddles to swim fast",
+    "They help penguins dig deep tunnels in the ice",
+    "They make penguins taller than other birds"
+   ],
+   "answer": 1,
+   "rationale": "A structure can be useful for a different job than you expect. Penguin flippers work for swimming.",
+   "notes": [
+    "Penguins do not glide from cliffs.",
+    "",
+    "Penguins do not dig tunnels with flippers.",
+    "Flippers do not make a bird taller."
+   ],
+   "time": 50,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0037",
+   "skill": "science.structure",
+   "diff": 8,
+   "stem": "Which pair does NOT match an animal part with its correct job?",
+   "choices": [
+    "An eagle's talons: grip its prey tightly",
+    "A fish's gills: take oxygen out of the water",
+    "A skunk's spray: protects it from predators nearby",
+    "A whale's blubber: helps it breathe underwater"
+   ],
+   "answer": 3,
+   "rationale": "Blubber is a thick fat layer that keeps a whale warm. Whales breathe air through a blowhole.",
+   "notes": [
+    "This one is correctly matched.",
+    "This one is correctly matched.",
+    "This one is correctly matched.",
+    ""
+   ],
+   "time": 50,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0038",
+   "skill": "science.structure",
+   "diff": 9,
+   "stem": "Three animals live in the Arctic. Animal P has thick fur and small ears. Animal Q has thin fur and large ears. Animal R has thick fur and large ears. Which is probably best suited to the cold?",
+   "choices": [
+    "Animal P",
+    "Animal Q",
+    "Animal R",
+    "Animal Q and R equally"
+   ],
+   "answer": 0,
+   "rationale": "Thick fur holds in heat and small ears lose less heat. P has both cold-weather features.",
+   "notes": [
+    "",
+    "Thin fur and large ears both let heat escape.",
+    "R has thick fur but large ears let out heat.",
+    "Q and R each have a feature that lets heat escape, and neither has both cold-weather features."
+   ],
+   "time": 50,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0039",
+   "skill": "science.structure",
+   "diff": 9,
+   "stem": "A dandelion seed has light, fluffy fibers. A burdock seed is covered in tiny hooks. Which statement describes how each structure helps its plant?",
+   "choices": [
+    "Fluff keeps the seed warm; hooks keep the seed underground",
+    "Fluff lets wind carry the seed; hooks let the seed cling to animal fur",
+    "Fluff attracts bees; hooks attract birds",
+    "Fluff helps the seed sink in water; hooks hold the seed to the stem"
+   ],
+   "answer": 1,
+   "rationale": "Both structures help move seeds away from the parent plant, in different ways.",
+   "notes": [
+    "Neither structure keeps seeds underground.",
+    "",
+    "Seeds are moved, not pollinated, by these features.",
+    "The structures help seeds travel, not stay attached to the plant."
+   ],
+   "time": 50,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0040",
+   "skill": "science.structure",
+   "diff": 9,
+   "stem": "Sam thinks oily feathers help a duck stay dry. Which test is fairest?",
+   "choices": [
+    "Drop water on one oily feather and one big wet leaf from a tree",
+    "Put an oily feather in water and a dry feather in a bag",
+    "Drop equal water on two feathers, one oiled and one not",
+    "Drop more water on the oily feather than the plain one"
+   ],
+   "answer": 2,
+   "rationale": "A fair test changes only one thing (oil). Everything else stays the same.",
+   "notes": [
+    "A leaf is a different material, so two things change.",
+    "The second feather is not tested with water at all.",
+    "",
+    "Different amounts of water would be a second change."
+   ],
+   "time": 50,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0041",
+   "skill": "science.structure",
+   "diff": 9,
+   "stem": "On a windy, cold mountaintop, a plant grows low to the ground in a tight, rounded clump. How could this shape help it?",
+   "choices": [
+    "It stays out of the wind and stays warmer",
+    "It reaches more sunlight above other plants",
+    "It makes it easier for animals to find the plant",
+    "It lets the roots get more air"
+   ],
+   "answer": 0,
+   "rationale": "Low, tight growth blocks wind and keeps heat close, which helps in harsh weather.",
+   "notes": [
+    "",
+    "Staying low means less, not more, height.",
+    "Being found by animals would not help survival.",
+    "Roots are in the soil and do not need a clump shape."
+   ],
+   "time": 50,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0042",
+   "skill": "science.structure",
+   "diff": 10,
+   "stem": "Animal X has eyes on the sides of its head. Animal Y has eyes at the front of its head. Which is more likely to be hunted by other animals, and why?",
+   "choices": [
+    "Animal Y, because front eyes see only to the sides",
+    "Animal X, because side eyes see almost all around",
+    "Animal X, because side eyes see only forward",
+    "Animal Y, because front eyes cannot see far"
+   ],
+   "answer": 1,
+   "rationale": "Side-facing eyes give a wide view, which helps prey spot danger. Hunters often have front eyes to judge distance.",
+   "notes": [
+    "Front eyes see forward, not to the sides.",
+    "",
+    "Side eyes see a wide area, not just forward.",
+    "Front eyes can see far; their view is narrower."
+   ],
+   "time": 50,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0043",
+   "skill": "science.structure",
+   "diff": 10,
+   "stem": "Island A has only large nuts with hard shells. Island B has only small insects hiding in thin cracks. Which describes the beaks most likely best for each island?",
+   "choices": [
+    "A: thin, pointed beak. B: thick, strong beak",
+    "A: thin, pointed beak. B: thin, pointed beak",
+    "A: thick, strong beak. B: thin, pointed beak",
+    "A: thick, strong beak. B: thick, strong beak"
+   ],
+   "answer": 2,
+   "rationale": "Beak shape fits the food. Hard shells need a strong crusher. Thin cracks need a thin probe.",
+   "notes": [
+    "This pair is swapped.",
+    "A thin beak could not crack large hard nuts.",
+    "",
+    "A thick beak would not fit into thin cracks."
+   ],
+   "time": 50,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0044",
+   "skill": "science.structure",
+   "diff": 10,
+   "stem": "On hot sand, a lizard lifts two feet off the ground at a time and stands on tiptoes. Which best explains this behavior?",
+   "choices": [
+    "It is hunting by listening through its tiny feet",
+    "It is trying to look bigger to find a mate",
+    "It is storing water in its toes",
+    "It keeps less of its body touching the very hot ground"
+   ],
+   "answer": 3,
+   "rationale": "Touching hot sand for less time helps keep the lizard cooler. Behaviors can help with temperature.",
+   "notes": [
+    "Hunting would not need this pattern.",
+    "Looking bigger would not need lifting feet.",
+    "Lizards do not store water in toes.",
+    ""
+   ],
+   "time": 50,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0045",
+   "skill": "science.structure",
+   "diff": 10,
+   "stem": "Which observation best supports the idea that the shape of a body part fits its job?",
+   "choices": [
+    "All birds have two legs, wings and feathers",
+    "Beak shapes match the foods birds eat",
+    "Some birds are much larger than other birds",
+    "Most birds lay their eggs in nests in spring"
+   ],
+   "answer": 1,
+   "rationale": "When many shapes line up with many jobs, it suggests shape and job are linked.",
+   "notes": [
+    "Two legs is a similarity and does not show shape matches job.",
+    "",
+    "Size differences do not show parts fit jobs.",
+    "Laying eggs is a life cycle fact, not shape and job."
+   ],
+   "time": 50,
+   "tags": [
+    "structure"
+   ]
+  },
+  {
+   "id": "g3-science-b-0046",
+   "skill": "science.life-cycles",
+   "diff": 1,
+   "stem": "A tadpole grows up to become what animal?",
+   "choices": [
+    "A fish",
+    "A snake",
+    "A frog",
+    "A bird"
+   ],
+   "answer": 2,
+   "rationale": "Frogs begin life as tadpoles that live in water. They change into frogs as they grow.",
+   "notes": [
+    "Fish stay fish their whole lives.",
+    "Snakes hatch looking like small snakes.",
+    "",
+    "Birds hatch from eggs and look like birds."
+   ],
+   "time": 25,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0047",
+   "skill": "science.life-cycles",
+   "diff": 1,
+   "stem": "Which stage comes FIRST in a plant's life cycle?",
+   "choices": [
+    "Fruit",
+    "Flower",
+    "Tall plant",
+    "Seed"
+   ],
+   "answer": 3,
+   "rationale": "A plant starts as a seed. The seed sprouts and grows.",
+   "notes": [
+    "Fruit comes after flowers.",
+    "Flowers come after growing.",
+    "A tall plant grows from a seed.",
+    ""
+   ],
+   "time": 25,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0048",
+   "skill": "science.life-cycles",
+   "diff": 1,
+   "stem": "Which animal hatches from an egg?",
+   "choices": [
+    "A chicken",
+    "A dog",
+    "A cow",
+    "A horse"
+   ],
+   "answer": 0,
+   "rationale": "Birds hatch from eggs. Dogs, cows and horses are born alive.",
+   "notes": [
+    "",
+    "Puppies are born alive.",
+    "Calves are born alive.",
+    "Foals are born alive."
+   ],
+   "time": 25,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0049",
+   "skill": "science.life-cycles",
+   "diff": 1,
+   "stem": "A butterfly caterpillar will change into a",
+   "choices": [
+    "Bee",
+    "Frog",
+    "Worm",
+    "Butterfly"
+   ],
+   "answer": 3,
+   "rationale": "A caterpillar is the young stage of a butterfly.",
+   "notes": [
+    "Bees have their own life cycle.",
+    "Frogs begin as tadpoles.",
+    "Worms do not become anything else.",
+    ""
+   ],
+   "time": 25,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0050",
+   "skill": "science.life-cycles",
+   "diff": 2,
+   "stem": "A chick hatches from an egg. What will the chick grow up to be?",
+   "choices": [
+    "A hen or rooster",
+    "A duck",
+    "A turkey",
+    "A goose"
+   ],
+   "answer": 0,
+   "rationale": "Young animals grow into adults of the same kind.",
+   "notes": [
+    "",
+    "Ducklings are ducks.",
+    "Poults are turkeys.",
+    "Goslings are geese."
+   ],
+   "time": 25,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0051",
+   "skill": "science.life-cycles",
+   "diff": 2,
+   "stem": "Which is a trait you get from your parents?",
+   "choices": [
+    "Knowing how to ride a bike",
+    "Eye color",
+    "Being able to read",
+    "Playing the piano"
+   ],
+   "answer": 1,
+   "rationale": "Traits like eye color are inherited. Skills like riding a bike are learned.",
+   "notes": [
+    "You must learn to ride a bike.",
+    "",
+    "Reading is taught.",
+    "Piano takes practice."
+   ],
+   "time": 25,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0052",
+   "skill": "science.life-cycles",
+   "diff": 2,
+   "stem": "A tomato flower changes into a fruit. What is inside the tomato?",
+   "choices": [
+    "Roots",
+    "Tiny tomatoes",
+    "Seeds",
+    "Leaves"
+   ],
+   "answer": 2,
+   "rationale": "The fruit holds seeds, and seeds can grow into new plants.",
+   "notes": [
+    "Roots grow after a seed sprouts.",
+    "Seeds, not tiny tomatoes, are inside.",
+    "",
+    "Leaves grow on the plant outside the fruit."
+   ],
+   "time": 25,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0053",
+   "skill": "science.life-cycles",
+   "diff": 2,
+   "stem": "Which is the baby stage of a frog that lives in water and breathes with gills?",
+   "choices": [
+    "Tadpole",
+    "Caterpillar",
+    "Chick",
+    "Pupa"
+   ],
+   "answer": 0,
+   "rationale": "A tadpole has a tail and gills. It later grows legs and lungs.",
+   "notes": [
+    "",
+    "A caterpillar is a butterfly's young stage.",
+    "A chick is a baby bird.",
+    "A pupa is a stage of some insects."
+   ],
+   "time": 25,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0054",
+   "skill": "science.life-cycles",
+   "diff": 3,
+   "stem": "A cat has kittens. What will the kittens most likely look like?",
+   "choices": [
+    "Small dogs with curly tails",
+    "Cats like their parents",
+    "Baby birds with feathers",
+    "Rabbits with long ears"
+   ],
+   "answer": 1,
+   "rationale": "Living things have young that are the same kind as their parents.",
+   "notes": [
+    "Cats do not have dogs.",
+    "",
+    "Cats do not have birds.",
+    "Cats do not have rabbits."
+   ],
+   "time": 25,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0055",
+   "skill": "science.life-cycles",
+   "diff": 3,
+   "stem": "Which is a LEARNED behavior?",
+   "choices": [
+    "A spider spins a web",
+    "A baby sea turtle heads for the ocean",
+    "A dog sits when its owner says \"sit\"",
+    "A bee drinks nectar"
+   ],
+   "answer": 2,
+   "rationale": "Learned behaviors come from practice or being taught. Instincts like web-spinning are born in the animal.",
+   "notes": [
+    "Spiders do not need lessons for webs.",
+    "Baby turtles know to go to the sea.",
+    "",
+    "Bees know how to feed without being taught."
+   ],
+   "time": 25,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0056",
+   "skill": "science.life-cycles",
+   "diff": 3,
+   "stem": "In which stage of its life does a butterfly rest inside a chrysalis?",
+   "choices": [
+    "Egg",
+    "Caterpillar",
+    "Adult",
+    "Pupa"
+   ],
+   "answer": 3,
+   "rationale": "The pupa stage is when the caterpillar body changes into the butterfly body.",
+   "notes": [
+    "The egg stage is the very first stage.",
+    "The caterpillar stage is when it eats and grows.",
+    "The adult is the finished butterfly.",
+    ""
+   ],
+   "time": 25,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0057",
+   "skill": "science.life-cycles",
+   "diff": 3,
+   "stem": "Which shows the order of a plant's life cycle?",
+   "choices": [
+    "Flower, seed, adult plant, then sprout",
+    "Seed, sprout, adult plant, new seeds",
+    "Adult plant, sprout, flower, then seed",
+    "Sprout, flower, seed, then adult plant"
+   ],
+   "answer": 1,
+   "rationale": "A plant grows from a seed to a sprout, then an adult plant with flowers that make new seeds.",
+   "notes": [
+    "Flowers cannot come before the plant grows.",
+    "",
+    "The adult plant cannot come before the sprout.",
+    "The sprout grows from a seed, so the seed comes first."
+   ],
+   "time": 25,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0058",
+   "skill": "science.life-cycles",
+   "diff": 4,
+   "stem": "Which list shows a frog's life cycle in the correct order?",
+   "choices": [
+    "Tadpole, egg, adult frog, young frog",
+    "Egg, adult frog, tadpole, young frog",
+    "Egg, tadpole, froglet, adult frog",
+    "Adult frog, egg, young frog, tadpole"
+   ],
+   "answer": 2,
+   "rationale": "A frog begins as an egg. Next it is a tadpole, then a froglet that grows legs, then an adult.",
+   "notes": [
+    "An egg comes before a tadpole.",
+    "An adult cannot come before a tadpole.",
+    "",
+    "An adult lays the egg to start the next cycle."
+   ],
+   "time": 35,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0059",
+   "skill": "science.life-cycles",
+   "diff": 4,
+   "stem": "Which of these is an inherited trait of a cat?",
+   "choices": [
+    "Knowing its own name",
+    "Coming when it is called",
+    "Using a litter box each day",
+    "The color of its fur"
+   ],
+   "answer": 3,
+   "rationale": "Fur color comes from the parents. The other things have to be learned.",
+   "notes": [
+    "A cat learns its name.",
+    "A cat learns to come when called.",
+    "A cat is taught litter box use.",
+    ""
+   ],
+   "time": 35,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0060",
+   "skill": "science.life-cycles",
+   "diff": 4,
+   "stem": "In a garden, pea plants from the same kind of seed have either purple or white flowers. What does this show?",
+   "choices": [
+    "Plants of one kind can differ",
+    "All peas look exactly the same",
+    "Flower color is learned by the plants",
+    "Only purple plants are real pea plants"
+   ],
+   "answer": 0,
+   "rationale": "Variation means members of the same kind are not exactly alike.",
+   "notes": [
+    "",
+    "The garden shows they are not exactly alike.",
+    "Plants do not learn.",
+    "Both colors are real pea plants."
+   ],
+   "time": 35,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0061",
+   "skill": "science.life-cycles",
+   "diff": 4,
+   "stem": "Which animal changes its body shape a lot as it grows up?",
+   "choices": [
+    "A dog",
+    "A cow",
+    "A frog",
+    "A rabbit"
+   ],
+   "answer": 2,
+   "rationale": "Metamorphosis is a big change in body form. Frogs change from tadpoles to adults.",
+   "notes": [
+    "A puppy looks like a small dog.",
+    "A calf looks like a small cow.",
+    "",
+    "A baby rabbit looks like a small rabbit."
+   ],
+   "time": 35,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0062",
+   "skill": "science.life-cycles",
+   "diff": 5,
+   "stem": "A chick's weight is measured each week.\n\nWeek | Weight\n1 | 40 g\n2 | 90 g\n3 | 160 g\n\nBetween which two weeks did the chick gain the most weight?",
+   "choices": [
+    "Week 1 to week 2",
+    "The gain was the same each time",
+    "The chick did not gain weight",
+    "Week 2 to week 3"
+   ],
+   "answer": 3,
+   "rationale": "Week 1 to 2: 50 g. Week 2 to 3: 70 g. 70 is greater than 50.",
+   "notes": [
+    "That gain was only 50 g.",
+    "50 g and 70 g are not equal.",
+    "The weights increased each week.",
+    ""
+   ],
+   "time": 35,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0063",
+   "skill": "science.life-cycles",
+   "diff": 5,
+   "stem": "A young sea otter watches its mother crack open shellfish with a rock. Later the young otter does the same thing. This behavior is",
+   "choices": [
+    "Learned",
+    "Inherited as a body trait",
+    "A kind of metamorphosis",
+    "A plant behavior"
+   ],
+   "answer": 0,
+   "rationale": "The otter picked up the behavior by watching, so it was learned.",
+   "notes": [
+    "",
+    "Learned behaviors are not body traits that get passed on.",
+    "Metamorphosis is a body change, not a behavior.",
+    "Otters are animals, not plants."
+   ],
+   "time": 35,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0064",
+   "skill": "science.life-cycles",
+   "diff": 5,
+   "stem": "Two sister kittens have the same parents. One has orange fur and one has gray fur. Which statement best explains this?",
+   "choices": [
+    "The gray kitten learned to be gray",
+    "They inherited different mixes of traits",
+    "The orange kitten ate more food",
+    "Weather made one kitten change color"
+   ],
+   "answer": 1,
+   "rationale": "Offspring can get different mixes of traits from the same parents.",
+   "notes": [
+    "Fur color is not learned.",
+    "",
+    "Food does not change fur color like this.",
+    "Weather does not make kittens orange or gray."
+   ],
+   "time": 35,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0065",
+   "skill": "science.life-cycles",
+   "diff": 5,
+   "stem": "During which stage does a butterfly eat leaves and grow the most?",
+   "choices": [
+    "The caterpillar (larva)",
+    "The egg stage inside the shell",
+    "The pupa stage in the chrysalis",
+    "The adult butterfly stage"
+   ],
+   "answer": 0,
+   "rationale": "The caterpillar eats lots of leaves. Its body gets much bigger.",
+   "notes": [
+    "",
+    "The egg is the stage before eating.",
+    "A pupa does not eat.",
+    "An adult drinks nectar and does not grow bigger."
+   ],
+   "time": 35,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0066",
+   "skill": "science.life-cycles",
+   "diff": 6,
+   "stem": "How is a frog's life cycle like a butterfly's life cycle?",
+   "choices": [
+    "Both begin as live young",
+    "Both change body form a lot as they grow",
+    "Both lay eggs only on land",
+    "Both stay in the same form for their whole lives"
+   ],
+   "answer": 1,
+   "rationale": "Both have a young stage that looks very different from the adult. That is metamorphosis.",
+   "notes": [
+    "Both begin as eggs.",
+    "",
+    "Frogs lay eggs in water.",
+    "Both change form."
+   ],
+   "time": 35,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0067",
+   "skill": "science.life-cycles",
+   "diff": 6,
+   "stem": "In a flowering plant, what does pollination help the flower make?",
+   "choices": [
+    "Roots",
+    "Thorns",
+    "Seeds",
+    "Soil"
+   ],
+   "answer": 2,
+   "rationale": "Pollen moves to another flower, which lets it make seeds.",
+   "notes": [
+    "Roots grow from the seed.",
+    "Thorns are not made by pollination.",
+    "",
+    "Soil is not made by a plant's flower."
+   ],
+   "time": 35,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0068",
+   "skill": "science.life-cycles",
+   "diff": 6,
+   "stem": "Two plants grow from the same kind of seed. One grows on a sunny windowsill. The other grows in a dark closet and is pale, thin and weak. What does this show?",
+   "choices": [
+    "Plants in closets are a different kind",
+    "Pale color is always inherited",
+    "Plants never change because of the environment",
+    "The environment can change how a plant grows"
+   ],
+   "answer": 3,
+   "rationale": "The two plants share the same seed type, so the difference came from their surroundings.",
+   "notes": [
+    "They are the same kind.",
+    "Here it came from the environment.",
+    "This example shows that plants do change.",
+    ""
+   ],
+   "time": 35,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0069",
+   "skill": "science.life-cycles",
+   "diff": 6,
+   "stem": "Which of these is NOT an inherited trait?",
+   "choices": [
+    "Freckles, if parents have them",
+    "A scar from falling down",
+    "Curly hair, like a parent's",
+    "Eye color, like a parent's"
+   ],
+   "answer": 1,
+   "rationale": "Scars come from things that happen in life and are not passed to children.",
+   "notes": [
+    "Freckles can be inherited.",
+    "",
+    "Hair type can be inherited.",
+    "Eye color is inherited."
+   ],
+   "time": 35,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0070",
+   "skill": "science.life-cycles",
+   "diff": 6,
+   "stem": "A sunflower is measured each week.\n\nWeek | Height\n1 | 5 cm\n2 | 12 cm\n3 | 25 cm\n4 | 41 cm\n\nHow many centimeters taller was the sunflower at week 4 than at week 1?",
+   "choices": [
+    "16 cm",
+    "46 cm",
+    "36 cm",
+    "41 cm"
+   ],
+   "answer": 2,
+   "rationale": "Subtract: 41 − 5 = 36.",
+   "notes": [
+    "16 cm is the growth from week 3 to week 4 only.",
+    "46 is what you get by adding 41 + 5.",
+    "",
+    "41 cm is the height at week 4, not the difference."
+   ],
+   "time": 35,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0071",
+   "skill": "science.life-cycles",
+   "diff": 7,
+   "stem": "Which animal goes through all four stages of complete metamorphosis: egg, larva, pupa, adult?",
+   "choices": [
+    "Grasshopper",
+    "Human",
+    "Goldfish",
+    "Ladybug"
+   ],
+   "answer": 3,
+   "rationale": "Ladybugs hatch as larvae that look very different. Then they form a pupa and become adults.",
+   "notes": [
+    "A grasshopper has no pupa stage.",
+    "Humans do not go through metamorphosis.",
+    "Fish grow from eggs but do not form a pupa.",
+    ""
+   ],
+   "time": 50,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0072",
+   "skill": "science.life-cycles",
+   "diff": 7,
+   "stem": "How is a grasshopper's life cycle different from a butterfly's?",
+   "choices": [
+    "A young grasshopper looks like a small adult and has no pupa stage",
+    "A grasshopper never lays eggs",
+    "A butterfly begins as a seed",
+    "A grasshopper has more stages than a butterfly"
+   ],
+   "answer": 0,
+   "rationale": "A grasshopper nymph looks like a small adult without wings. A butterfly has a pupa.",
+   "notes": [
+    "",
+    "Grasshoppers do lay eggs.",
+    "Butterflies do not begin as seeds.",
+    "A butterfly has four stages and a grasshopper has three."
+   ],
+   "time": 50,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0073",
+   "skill": "science.life-cycles",
+   "diff": 7,
+   "stem": "A bean plant has inherited information to grow tall. It is kept without enough water and stays short. What does this show?",
+   "choices": [
+    "Only the environment affects how plants grow",
+    "Only inherited traits affect how plants grow",
+    "Both inheritance and environment matter",
+    "Water has no effect on how a plant grows"
+   ],
+   "answer": 2,
+   "rationale": "The plant's inherited traits set what is possible, and its surroundings affect how well it grows.",
+   "notes": [
+    "Inherited traits also matter.",
+    "The environment also matters.",
+    "",
+    "The plant was affected."
+   ],
+   "time": 50,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0074",
+   "skill": "science.life-cycles",
+   "diff": 7,
+   "stem": "Which behavior is an instinct (something an animal is born able to do)?",
+   "choices": [
+    "A dog rolling over for a treat",
+    "A parrot saying \"hello\"",
+    "A horse jumping over a fence in training",
+    "A new sea turtle crawling to the ocean"
+   ],
+   "answer": 3,
+   "rationale": "Baby sea turtles do not learn from their parents. They are born knowing to go toward the sea.",
+   "notes": [
+    "A trained trick is learned.",
+    "A parrot learns words.",
+    "Training is learning.",
+    ""
+   ],
+   "time": 50,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0075",
+   "skill": "science.life-cycles",
+   "diff": 7,
+   "stem": "In a field, some beetles are green and some are brown. Birds eat the beetles they can see easily. The grass is green. Which beetles are more likely to survive?",
+   "choices": [
+    "Green beetles",
+    "Brown beetles",
+    "Both types equally",
+    "Neither type"
+   ],
+   "answer": 0,
+   "rationale": "Green beetles match the grass, so they are harder for birds to see.",
+   "notes": [
+    "",
+    "Brown stands out on green grass.",
+    "Color matters in this field.",
+    "Some beetles will survive."
+   ],
+   "time": 50,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0076",
+   "skill": "science.life-cycles",
+   "diff": 8,
+   "stem": "A cat loses part of its ear in a fight. Later its kittens are born with normal ears. What does this show?",
+   "choices": [
+    "Kittens are always born without the parent's traits",
+    "Parents' injuries are not passed to young",
+    "Ears cannot be inherited",
+    "The kittens learned to grow normal ears"
+   ],
+   "answer": 1,
+   "rationale": "Traits passed to young come from the parents' inherited information, not from injuries.",
+   "notes": [
+    "Kittens do inherit traits.",
+    "",
+    "Ear shape can be inherited.",
+    "Learning has nothing to do with body growth."
+   ],
+   "time": 50,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0077",
+   "skill": "science.life-cycles",
+   "diff": 8,
+   "stem": "Two brown mice have a litter of six. Five pups are brown and one is white. Which conclusion does the data best support?",
+   "choices": [
+    "The white pup ate different food",
+    "All pups in a litter must look the same",
+    "The white pup learned to be white",
+    "Siblings can have different traits"
+   ],
+   "answer": 3,
+   "rationale": "Variation shows up even among siblings.",
+   "notes": [
+    "Nothing in the data mentions food.",
+    "The data shows they are not all the same.",
+    "Fur color is not learned.",
+    ""
+   ],
+   "time": 50,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0078",
+   "skill": "science.life-cycles",
+   "diff": 8,
+   "stem": "Why is it helpful when seeds are carried away from the parent plant?",
+   "choices": [
+    "They get their own light, water and space",
+    "The seeds are safe from every animal",
+    "The seeds do not need water to grow",
+    "Parent plants need the seeds to stay close"
+   ],
+   "answer": 0,
+   "rationale": "Plants crowded together share limited light, water and space.",
+   "notes": [
+    "",
+    "Seeds far away can still be eaten by animals.",
+    "Seeds need water to sprout.",
+    "Parent plants do not stop because of seeds."
+   ],
+   "time": 50,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0079",
+   "skill": "science.life-cycles",
+   "diff": 8,
+   "stem": "A tadpole breathes with gills. An adult frog breathes with lungs. Which best explains why an adult frog can live on land?",
+   "choices": [
+    "It forgot how to swim",
+    "Its body changed and grew lungs and legs",
+    "It practiced breathing air until it learned how",
+    "It was born with lungs and no gills"
+   ],
+   "answer": 1,
+   "rationale": "Metamorphosis changes a tadpole's body for life on land.",
+   "notes": [
+    "Frogs still swim well.",
+    "",
+    "Body parts form as it grows; they are not learned.",
+    "A tadpole does have gills."
+   ],
+   "time": 50,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0080",
+   "skill": "science.life-cycles",
+   "diff": 8,
+   "stem": "Twin brothers have the same eye color and the same curly hair. One can play the guitar and the other cannot. Which statement is correct?",
+   "choices": [
+    "Playing the guitar is an inherited trait from parents",
+    "Eye color is learned by watching other people",
+    "Eye color and hair are inherited; guitar is learned",
+    "Curly hair is learned by copying family members"
+   ],
+   "answer": 2,
+   "rationale": "Body traits are inherited. Skills like guitar playing are learned with practice.",
+   "notes": [
+    "Skills are learned.",
+    "Eye color is inherited.",
+    "",
+    "Hair type is inherited."
+   ],
+   "time": 50,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0081",
+   "skill": "science.life-cycles",
+   "diff": 9,
+   "stem": "Insect A has these stages: egg, nymph, adult. Insect B has these stages: egg, larva, pupa, adult. Which statement is correct?",
+   "choices": [
+    "Insect A has complete metamorphosis, and Insect B has no pupa",
+    "B has a pupa, and A's young looks like a small adult",
+    "Both insects have complete metamorphosis and a pupa stage",
+    "Neither insect changes much as it grows up"
+   ],
+   "answer": 1,
+   "rationale": "Four stages with a pupa means complete metamorphosis. A nymph resembles a small adult.",
+   "notes": [
+    "A has no pupa, so it is not complete.",
+    "",
+    "Only B has the pupa stage.",
+    "Both change as they grow."
+   ],
+   "time": 50,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0082",
+   "skill": "science.life-cycles",
+   "diff": 9,
+   "stem": "Put these events in the order they happen to make a new bean plant.\nA. A seed sprouts.\nB. A bee carries pollen between flowers.\nC. The flower makes seeds.\nD. The seeds fall to the ground.",
+   "choices": [
+    "A, B, C, D",
+    "C, B, A, D",
+    "B, C, D, A",
+    "B, A, D, C"
+   ],
+   "answer": 2,
+   "rationale": "Pollination happens first. Then seeds form and drop, and one sprouts later.",
+   "notes": [
+    "A sprout cannot come before seeds form.",
+    "Seeds cannot form before pollination.",
+    "",
+    "A seed cannot sprout before it falls."
+   ],
+   "time": 50,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0083",
+   "skill": "science.life-cycles",
+   "diff": 9,
+   "stem": "Lena raises mealworm beetles. One group is kept warm and one is kept cool. The warm group finishes each stage faster. Which is the best conclusion?",
+   "choices": [
+    "The warm beetles are a different kind of beetle",
+    "Cool beetles never grow up into adults",
+    "Beetles do not really have life cycles",
+    "Temperature can change how fast they grow"
+   ],
+   "answer": 3,
+   "rationale": "Because the beetles are the same kind, the difference points to temperature.",
+   "notes": [
+    "Both groups are the same kind.",
+    "The cool group only grew slower.",
+    "Beetles do have life cycles.",
+    ""
+   ],
+   "time": 50,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0084",
+   "skill": "science.life-cycles",
+   "diff": 9,
+   "stem": "Some rabbits in a field have thick fur and some have thin fur. A very cold winter comes. Which statement is most likely?",
+   "choices": [
+    "More thick-fur rabbits survive and pass on thick fur",
+    "Thin-fur rabbits will become thick-fur rabbits by trying hard",
+    "Rabbits from both groups survive equally",
+    "Thick-fur rabbits will be unable to have young"
+   ],
+   "answer": 0,
+   "rationale": "Traits that help in the environment tend to become more common when they are passed on.",
+   "notes": [
+    "",
+    "Trying hard cannot change an inherited trait.",
+    "Cold favors thick fur.",
+    "Thick fur does not stop reproduction."
+   ],
+   "time": 50,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0085",
+   "skill": "science.life-cycles",
+   "diff": 9,
+   "stem": "Which trait is shaped by both inherited information and the environment?",
+   "choices": [
+    "The number of fingers a person is born with",
+    "A person's name",
+    "How tall a person grows",
+    "A person's birthday"
+   ],
+   "answer": 2,
+   "rationale": "Height is partly inherited and partly shaped by food and health.",
+   "notes": [
+    "Finger number is mostly inherited.",
+    "Names are given by others.",
+    "",
+    "A birthday is a date."
+   ],
+   "time": 50,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0086",
+   "skill": "science.life-cycles",
+   "diff": 10,
+   "stem": "Nina finds a small insect that looks like a tiny adult without wings. Over weeks it sheds its skin several times and grows wings. It never forms a pupa. What kind of life cycle is this?",
+   "choices": [
+    "Complete metamorphosis (egg, larva, pupa, adult)",
+    "No change at all",
+    "A plant life cycle",
+    "Incomplete metamorphosis (egg, nymph, adult)"
+   ],
+   "answer": 3,
+   "rationale": "No pupa and a young form resembling the adult means incomplete metamorphosis.",
+   "notes": [
+    "Complete metamorphosis has a pupa.",
+    "The insect changes as it grows.",
+    "It is an insect, not a plant.",
+    ""
+   ],
+   "time": 50,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0087",
+   "skill": "science.life-cycles",
+   "diff": 10,
+   "stem": "Frog tadpoles from the same parents are raised in two ponds. Pond 1 is warm with lots of food. Pond 2 is cold with little food. Pond 2 tadpoles are smaller. What is the best conclusion?",
+   "choices": [
+    "Part of the size gap is due to the environment",
+    "The difference must be inherited from the parents",
+    "Pond 2 tadpoles are a different kind of frog",
+    "The tadpoles learned to stay small in the cold pond"
+   ],
+   "answer": 0,
+   "rationale": "The tadpoles share parents, so the surroundings are the clearest cause.",
+   "notes": [
+    "",
+    "Same parents means the difference is not mainly from heredity.",
+    "They are the same kind.",
+    "Size is not learned."
+   ],
+   "time": 50,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0088",
+   "skill": "science.life-cycles",
+   "diff": 10,
+   "stem": "On an island, a drought leaves mostly large, hard seeds. Finches with deeper, stronger beaks can crack them. Which prediction is best for the next generation of finches?",
+   "choices": [
+    "More chicks will have thin beaks",
+    "More chicks will have deeper beaks",
+    "Beaks will grow deeper from daily practice",
+    "All chicks will have the same beaks as before"
+   ],
+   "answer": 1,
+   "rationale": "Birds with helpful traits survive and have more young, so the trait becomes more common.",
+   "notes": [
+    "Thin-beak birds would struggle.",
+    "",
+    "Practice cannot change an inherited beak.",
+    "Survival changes who has chicks."
+   ],
+   "time": 50,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0089",
+   "skill": "science.life-cycles",
+   "diff": 10,
+   "stem": "A sea turtle lays about 100 eggs, but most baby turtles do not survive. A penguin lays one or two eggs, and a much larger share of its chicks survive. Which idea best explains the difference?",
+   "choices": [
+    "Penguins live a lot longer than sea turtles do",
+    "Sea turtles eat much more food than penguins do",
+    "Penguin eggs are much bigger than turtle eggs",
+    "Penguins guard their chicks; turtles do not"
+   ],
+   "answer": 3,
+   "rationale": "Animals that give no care lay many eggs so some survive. Animals that care for young often have fewer.",
+   "notes": [
+    "Lifespan does not explain this.",
+    "Food amount does not explain egg count.",
+    "Egg size does not explain survival.",
+    ""
+   ],
+   "time": 50,
+   "tags": [
+    "life-cycles"
+   ]
+  },
+  {
+   "id": "g3-science-b-0090",
+   "skill": "science.life-cycles",
+   "diff": 10,
+   "stem": "A marigold sprouts, flowers, makes seeds and dies in one season. An oak tree lives for many years and makes acorns every year. Which statement is true?",
+   "choices": [
+    "Both make seeds but live different lengths",
+    "Only the oak makes seeds that can grow into plants",
+    "Only the marigold has a full life cycle each year",
+    "Neither plant begins its life as a seed"
+   ],
+   "answer": 0,
+   "rationale": "Both are flowering plants that reproduce by seeds. Their lifespans are very different.",
+   "notes": [
+    "",
+    "Both make seeds.",
+    "Both have life cycles.",
+    "Both begin as seeds."
+   ],
+   "time": 50,
+   "tags": [
+    "life-cycles"
+   ]
+  }
+ ]
+}

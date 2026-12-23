@@ -4,7 +4,7 @@
 //  - drops anything listed in src/data/rejected.json (ids flagged by the blind-solve audit)
 import fs from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { makeR, produce } from './generators/util.mjs';
 import { MATH_GENERATORS } from './generators/math.mjs';
 import { QUANT_GENERATORS } from './generators/quant.mjs';
@@ -20,7 +20,9 @@ fs.mkdirSync(outDir, { recursive: true });
 const rejectedFile = path.join(root, 'src/data/rejected.json');
 const rejected = new Set(fs.existsSync(rejectedFile) ? JSON.parse(fs.readFileSync(rejectedFile, 'utf8')) : []);
 
-const byDim = Object.fromEntries(DIM_IDS.map((d) => [d, { passages: {}, items: [] }]));
+// one bank per grade: grade 4 (existing) and grade 3 (files/ids prefixed g3-)
+const GRADES = [4, 3];
+const byGrade = Object.fromEntries(GRADES.map((g) => [g, Object.fromEntries(DIM_IDS.map((d) => [d, { passages: {}, items: [] }]))]));
 const seenIds = new Set();
 let problems = 0;
 
@@ -37,6 +39,8 @@ if (fs.existsSync(authoredDir)) {
       if (bad) continue;
       seenIds.add(it.id);
       const dim = SKILLS[it.skill].dim;
+      const gr = f.startsWith('g3-') ? 3 : 4;
+      const byDim = byGrade[gr];
       const out = { ...it, src: 'a' };
       if (it.passage && data.passages?.[it.passage]) {
         const pid = `${f.replace('.json', '')}:${it.passage}`;
@@ -56,37 +60,60 @@ function validateItemQuick(it) {
 }
 
 // 2) generated
-const allGens = { ...MATH_GENERATORS, ...QUANT_GENERATORS, ...NONVERBAL_GENERATORS };
-let seed = 20261221;
-for (const [skill, cfg] of Object.entries(allGens)) {
-  seed += 7919;
-  const R = makeR(seed);
-  const items = produce(cfg.gen, { R, skill, count: cfg.count, range: cfg.range });
-  const short = skill.split('.')[1];
-  items.forEach((it, i) => {
-    it.id = `g-${short}-${String(i + 1).padStart(4, '0')}`;
-    it.src = 'g';
-    if (seenIds.has(it.id) || rejected.has(it.id)) return;
-    seenIds.add(it.id);
-    byDim[SKILLS[skill].dim].items.push(it);
-  });
+const g3files = ['grade3-math-a.mjs', 'grade3-math-b.mjs'];
+let GRADE3_MATH = {};
+for (const f of g3files) {
+  const fp = path.join(root, 'scripts/generators', f);
+  if (!fs.existsSync(fp)) continue;
+  const mod = await import(pathToFileURL(fp).href);
+  Object.assign(GRADE3_MATH, mod.GRADE3_MATH_A || {}, mod.GRADE3_MATH_B || {});
 }
+// Grade 4 generators, as before. Grade 3: purpose-built math generators, plus the quant/nonverbal reasoning
+// generators run at their easier levels and shifted up 2 steps (content that is "grade 4 level 1-6" is
+// roughly "grade 3 level 3-8").
+const G3_SHIFT = 2;
+const runSet = (grade, gens, seed0, opts = {}) => {
+  let seed = seed0;
+  for (const [skill, cfg] of Object.entries(gens)) {
+    seed += 7919;
+    const R = makeR(seed);
+    const range = opts.cap ? [cfg.range[0], Math.min(cfg.range[1], opts.cap)] : cfg.range;
+    const count = Math.round(cfg.count * (opts.scale || 1));
+    const items = produce(cfg.gen, { R, skill, count, range });
+    const short = skill.split('.')[1];
+    items.forEach((it, i) => {
+      if (it.rationale.length < 20) it.rationale = 'Work it out step by step: ' + it.rationale;
+      if (opts.shift) it.diff = Math.min(10, it.diff + opts.shift);
+      it.id = `${grade === 3 ? 'g3g' : 'g'}-${short}-${String(i + 1).padStart(4, '0')}`;
+      it.src = 'g';
+      if (seenIds.has(it.id) || rejected.has(it.id)) return;
+      seenIds.add(it.id);
+      byGrade[grade][SKILLS[skill].dim].items.push(it);
+    });
+  }
+};
+runSet(4, { ...MATH_GENERATORS, ...QUANT_GENERATORS, ...NONVERBAL_GENERATORS }, 20261221);
+runSet(3, GRADE3_MATH, 20261301);
+runSet(3, { ...QUANT_GENERATORS, ...NONVERBAL_GENERATORS }, 20261401, { cap: 8, shift: G3_SHIFT, scale: 0.6 });
 
 // 3) write
-const manifest = { generatedAt: new Date().toISOString().slice(0, 10), total: 0, dims: {}, skills: {} };
-for (const dim of DIM_IDS) {
-  const d = byDim[dim];
-  // compact: drop empty tags
-  d.items.forEach((it) => { if (!it.tags?.length) delete it.tags; });
-  fs.writeFileSync(path.join(outDir, `${dim}.json`), JSON.stringify(d));
-  manifest.dims[dim] = d.items.length; manifest.total += d.items.length;
-  for (const it of d.items) {
-    const s = (manifest.skills[it.skill] ||= { n: 0, diff: Array(11).fill(0) });
-    s.n++; s.diff[it.diff]++;
+for (const gr of GRADES) {
+  const byDim = byGrade[gr];
+  const prefix = gr === 3 ? 'g3-' : '';
+  const manifest = { grade: gr, generatedAt: new Date().toISOString().slice(0, 10), total: 0, dims: {}, skills: {} };
+  for (const dim of DIM_IDS) {
+    const d = byDim[dim];
+    d.items.forEach((it) => { if (!it.tags?.length) delete it.tags; it.gr = undefined; delete it.gr; });
+    fs.writeFileSync(path.join(outDir, `${prefix}${dim}.json`), JSON.stringify(d));
+    manifest.dims[dim] = d.items.length; manifest.total += d.items.length;
+    for (const it of d.items) {
+      const s = (manifest.skills[it.skill] ||= { n: 0, diff: Array(11).fill(0) });
+      s.n++; s.diff[it.diff]++;
+    }
   }
+  fs.writeFileSync(path.join(outDir, gr === 3 ? 'manifest-g3.json' : 'manifest.json'), JSON.stringify(manifest));
+  console.log(`bank built (grade ${gr}):`, JSON.stringify(manifest.dims), 'total', manifest.total);
+  const thin = Object.keys(SKILLS).filter((id) => (manifest.skills[id]?.n || 0) < 30).map((id) => `${id}(${manifest.skills[id]?.n || 0})`);
+  if (thin.length) console.warn(`grade ${gr}: skills with <30 items:`, thin.join(', '));
 }
-fs.writeFileSync(path.join(outDir, 'manifest.json'), JSON.stringify(manifest));
-console.log('bank built:', JSON.stringify(manifest.dims), 'total', manifest.total);
-const thin = Object.entries(SKILLS).filter(([id]) => (manifest.skills[id]?.n || 0) < 30).map(([id]) => `${id}(${manifest.skills[id]?.n || 0})`);
-if (thin.length) console.warn('skills with <30 items:', thin.join(', '));
 if (problems) console.warn(`${problems} validation errors in authored files (items were skipped where invalid)`);
