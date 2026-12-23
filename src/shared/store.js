@@ -11,7 +11,7 @@ export const STATE_VERSION = 1;
 export const emptyState = () => ({
   v: STATE_VERSION, household: null, parents: [], children: [], rewards: DEFAULT_REWARDS.map((r) => ({ ...r })), redemptions: [],
   settings: { sessionSize: 12, aiTutor: false, sound: true, reducedMotion: false },
-  flagged: [], updatedAt: 0,
+  flagged: [], removedChildren: [], updatedAt: 0,
 });
 
 function load() {
@@ -33,7 +33,7 @@ export const subscribe = (fn) => { subs.add(fn); return () => subs.delete(fn); }
 
 function persist() {
   clearTimeout(saveTimer);
-  saveTimer = setTimeout(() => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { console.warn('save failed', e); } }, 150);
+  saveTimer = setTimeout(() => { if (typeof localStorage === 'undefined') return; try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { console.warn('save failed', e); } }, 150);
 }
 export function setState(next, { silent = false } = {}) {
   state = { ...next, updatedAt: Date.now() };
@@ -68,7 +68,7 @@ export function addChild({ name, species, buddyName, guardianIds, pin = null, gr
 }
 export const patchChild = (id, patch) => update((s) => ({ ...s, children: s.children.map((c) => (c.id === id ? { ...c, ...patch } : c)) }));
 export const setProgress = (id, progress) => update((s) => ({ ...s, children: s.children.map((c) => (c.id === id ? { ...c, progress } : c)) }));
-export const removeChild = (id) => update((s) => ({ ...s, children: s.children.filter((c) => c.id !== id), redemptions: s.redemptions.filter((r) => r.childId !== id) }));
+export const removeChild = (id) => update((s) => ({ ...s, children: s.children.filter((c) => c.id !== id), redemptions: s.redemptions.filter((r) => r.childId !== id), removedChildren: [...new Set([...(s.removedChildren || []), id])].slice(-50) }));
 export const setGuardians = (childId, guardianIds) => patchChild(childId, { guardianIds });
 export const patchSettings = (patch) => update((s) => ({ ...s, settings: { ...s.settings, ...patch } }));
 export const saveRewards = (rewards) => update((s) => ({ ...s, rewards }));

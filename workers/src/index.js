@@ -65,16 +65,19 @@ export default {
     if (await rateLimited(request, env)) return json({ error: 'slow down' }, 429, h);
 
     const model = env.GEMINI_MODEL || 'gemini-flash-latest';
-    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+    const ctl = new AbortController(); const timer = setTimeout(() => ctl.abort(), 12000);
+    let res;
+    try { res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
       method: 'POST',
       headers: { 'content-type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },
       body: JSON.stringify({
         systemInstruction: { parts: [{ text: SYSTEM }] },
         contents: [{ role: 'user', parts: [{ text: buildPrompt(q) }] }],
-        generationConfig: { temperature: 0.4, maxOutputTokens: 300 },
+        generationConfig: { temperature: 0.4, maxOutputTokens: 700 },
       }),
-    });
-    if (!res.ok) return json({ error: 'upstream' }, 502, h);
+      signal: ctl.signal,
+    }); } catch { return json({ error: 'timeout' }, 504, h); } finally { clearTimeout(timer); }
+    if (!res.ok) return json({ error: 'upstream', status: res.status }, 502, h);
     const data = await res.json();
     const text = data?.candidates?.[0]?.content?.parts?.map((p) => p.text).join(' ').trim();
     if (!text) return json({ error: 'empty' }, 502, h);

@@ -1,6 +1,6 @@
 {
   "name": "lumo-learn",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -12,14 +12,17 @@
     "icons": "node scripts/make-icons.mjs",
     "test": "vitest run",
     "worker:dev": "wrangler dev workers/src/index.js --port 8787",
-    "worker:deploy": "wrangler deploy --config workers/wrangler.toml"
+    "worker:deploy": "wrangler deploy --config workers/wrangler.toml",
+    "test:rules": "firebase emulators:exec --only auth,firestore --project demo-lumo \"vitest run --config vitest.rules.config.js\""
   },
   "dependencies": {
     "firebase": "^10.14.1",
     "preact": "^10.24.3"
   },
   "devDependencies": {
+    "@firebase/rules-unit-testing": "^3.0.4",
     "@preact/preset-vite": "^2.9.1",
+    "firebase-tools": "^16.0.1",
     "jsdom": "^25.0.1",
     "sharp": "^0.33.5",
     "vite": "^5.4.11",

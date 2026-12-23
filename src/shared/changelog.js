@@ -1,6 +1,16 @@
 // Source of truth for the app version (package.json "version" must match CHANGELOG[0].version).
 export const CHANGELOG = [
   {
+    version: '0.3.0',
+    date: '2026-12-23',
+    changes: [
+      'Family sync: sign in on a new device and your family, children and progress appear. Changes flow between devices.',
+      'Invite another parent with a family code (works for 48 hours).',
+      'Smoother look: a centred brain map, cleaner subject cards, even reward cards, calmer question screen and gentle motion.',
+      'The AI helper now gives up politely instead of waiting forever. Small wording fixes (night greeting, “1 more coin”).',
+    ],
+  },
+  {
     version: '0.2.0',
     date: '2026-12-22',
     changes: [

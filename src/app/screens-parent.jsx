@@ -10,7 +10,8 @@ import { SPECIES, SPECIES_IDS } from '../shared/creature-data.js';
 import { freshProgress } from '../shared/engine.js';
 import * as store from '../shared/store.js';
 import { makePin, checkPin } from '../shared/crypto.js';
-import { cloudEnabled, onCloud, cloudUser, signInWithGoogle, signInWithEmail, signOutCloud, WORKER_URL, pushNow } from '../shared/cloud.js';
+import { WORKER_URL } from '../shared/cloud.js';
+import { CloudPanel } from './cloud-ui.jsx';
 import { APP_VERSION, CHANGELOG } from '../shared/changelog.js';
 import { loadBank } from '../shared/bank.js';
 
@@ -38,7 +39,7 @@ function ChildOverview({ c }) {
       </Card>
       <div class="grid2">
         <Card><h3>Skill balance (1–10 practice scale)</h3><Radar values={vals} /></Card>
-        <Card><h3>Questions per day</h3><Bars data={days14} />
+        <Card><h3>Questions per day</h3><Bars data={days14} height={150} />
           <p class="muted">Last 7 days accuracy: <b>{r7 ?? '–'}{r7 != null ? '%' : ''}</b>{prev != null && r7 != null ? ` (${r7 >= prev ? '▲' : '▼'} vs ${prev}% the week before)` : ''}</p></Card>
       </div>
       <div class="dim-cards">
@@ -175,23 +176,6 @@ function Family({ pid }) {
   );
 }
 
-function CloudPanel() {
-  const [u, setU] = useState(cloudUser()); const [info, setInfo] = useState(''); const [f, setF] = useState({ email: '', pw: '' });
-  useEffect(() => onCloud((e) => { setU(e.user || null); if (e.error) setInfo('Sync problem: ' + e.error); else if (e.pushedAt) setInfo('Synced ' + new Date(e.pushedAt).toLocaleTimeString()); }), []);
-  if (!cloudEnabled) return <Card><h3>Sync across devices</h3><p class="muted">Cloud sync is <b>off</b>: everything is stored privately on this device. To use it on several devices (and let a second parent sign in), follow the setup checklist in the guide, then add the Firebase keys to the app’s build settings.</p><p class="muted small">Meanwhile you can move data between devices with <b>Export</b> / <b>Import</b> below.</p></Card>;
-  return (
-    <Card><h3>Sync across devices</h3>
-      {u ? <><p>Signed in as <b>{u.email}</b>. {info}</p><div class="row"><Btn onClick={pushNow}>Sync now</Btn><Btn kind="ghost" onClick={signOutCloud}>Sign out</Btn></div></> : (
-        <>
-          <div class="row wrap"><Btn onClick={() => signInWithGoogle().catch((e) => setInfo(e.message))}>Sign in with Google</Btn></div>
-          <div class="row wrap"><label>Email<input type="email" value={f.email} onInput={(e) => setF({ ...f, email: e.target.value })} /></label><label>Password<input type="password" value={f.pw} onInput={(e) => setF({ ...f, pw: e.target.value })} /></label>
-            <Btn kind="soft" onClick={() => signInWithEmail(f.email, f.pw).catch((e) => setInfo(e.message))}>Sign in</Btn><Btn kind="ghost" onClick={() => signInWithEmail(f.email, f.pw, true).catch((e) => setInfo(e.message))}>Create account</Btn></div>
-          {info && <p class="err">{info}</p>}
-        </>)}
-      <p class="muted small">Only parents sign in. Children are profiles inside your family and never need an email address.</p>
-    </Card>
-  );
-}
 
 function SettingsPane() {
   const s = store.getState(); const set = s.settings; const [msg, setMsg] = useState('');

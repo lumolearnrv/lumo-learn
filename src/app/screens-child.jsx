@@ -25,7 +25,7 @@ export function Home({ c }) {
   const sessionsToday = p.daily?.date === today ? p.daily.sessions : 0;
   const nextEvo = p.buddy.stage < 3 ? EVOLVE_AT[p.buddy.stage + 1] : null;
   const hour = new Date().getHours();
-  const greet = hour < 12 ? 'Good morning' : hour < 18 ? 'Good afternoon' : 'Good evening';
+  const greet = hour < 5 ? 'Hi there' : hour < 12 ? 'Good morning' : hour < 18 ? 'Good afternoon' : 'Good evening';
   const mood = questDone ? 'cheer' : st.atRisk ? 'think' : 'happy';
   return (
     <div class="home">
@@ -308,7 +308,7 @@ export function BuddyRoom({ c }) {
   const save = (nb, extra = {}) => setProgress(c.id, { ...p, buddy: nb, ...extra });
   const equip = (acc) => { const eq = { ...b.equipped }; if (eq[acc.slot] === acc.id) delete eq[acc.slot]; else eq[acc.slot] = acc.id; save({ ...b, equipped: eq }); };
   function buy(acc) {
-    if (p.coins < acc.price) { setMsg(`You need ${acc.price - p.coins} more coins.`); return; }
+    if (p.coins < acc.price) { setMsg(`You need ${acc.price - p.coins} more ${acc.price - p.coins === 1 ? 'coin' : 'coins'}.`); return; }
     const owned = [...b.owned, acc.id];
     save({ ...b, owned, equipped: { ...b.equipped, [acc.slot]: acc.id } }, { coins: p.coins - acc.price });
     setMsg(`${acc.name} is yours! 🎉`);
@@ -401,7 +401,7 @@ export function ProgressView({ c }) {
       <h1>My progress</h1>
       <div class="grid2">
         <Card><h2>My brain map</h2><Radar values={vals} /></Card>
-        <Card><h2>Questions per day</h2><Bars data={last14} /><p class="muted">Last 14 days · {p.stats.answered} answered in total · {p.stats.correct} correct</p></Card>
+        <Card><h2>Questions per day</h2><Bars data={last14} height={150} /><p class="muted">Last 14 days · {p.stats.answered} answered in total · {p.stats.correct} correct</p></Card>
       </div>
       <h2 class="sec">Skills</h2>
       <div class="skill-cols">

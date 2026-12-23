@@ -69,21 +69,27 @@ export function PinPad({ title, sub, onSubmit, onCancel, len = 4, error }) {
 }
 
 // ---------- charts ----------
-export function Radar({ values, size = 240, max = 10 }) {
-  const c = size / 2, R = size / 2 - 58;
-  const pts = DIM_IDS.map((d, i) => { const a = -Math.PI / 2 + (i * 2 * Math.PI) / DIM_IDS.length; const r = (Math.max(0.5, values[d] ?? 4) / max) * R; return [c + Math.cos(a) * r, c + Math.sin(a) * r, a, d]; });
-  const ring = (f) => DIM_IDS.map((d, i) => { const a = -Math.PI / 2 + (i * 2 * Math.PI) / DIM_IDS.length; return `${c + Math.cos(a) * R * f},${c + Math.sin(a) * R * f}`; }).join(' ');
+export function Radar({ values, max = 10 }) {
+  const W = 380, H = 250, cx = W / 2, cy = H / 2, R = 78;
+  const ang = (i) => -Math.PI / 2 + (i * 2 * Math.PI) / DIM_IDS.length;
+  const pts = DIM_IDS.map((d, i) => { const a = ang(i); const r = (Math.max(0.5, values[d] ?? 4) / max) * R; return [cx + Math.cos(a) * r, cy + Math.sin(a) * r, a, d]; });
+  const ring = (f) => DIM_IDS.map((d, i) => `${cx + Math.cos(ang(i)) * R * f},${cy + Math.sin(ang(i)) * R * f}`).join(' ');
   return (
-    <svg viewBox={`0 0 ${size} ${size}`} width="100%" style={{ maxWidth: size }} role="img" aria-label={DIM_IDS.map((d) => `${DIMENSIONS[d].label} ${(values[d] ?? 4).toFixed(1)}`).join(', ')}>
-      {[0.25, 0.5, 0.75, 1].map((f) => <polygon key={f} points={ring(f)} fill="none" stroke="var(--line)" stroke-width="1" />)}
-      {pts.map(([x, y, a, d]) => <line key={d} x1={c} y1={c} x2={c + Math.cos(a) * R} y2={c + Math.sin(a) * R} stroke="var(--line)" />)}
-      <polygon points={pts.map((p) => `${p[0]},${p[1]}`).join(' ')} fill="rgba(109,40,217,.18)" stroke="var(--brand)" stroke-width="2.5" stroke-linejoin="round" />
-      {pts.map(([x, y, a, d]) => (
-        <g key={d}>
-          <circle cx={x} cy={y} r="5" fill={DIMENSIONS[d].color} stroke="#fff" stroke-width="2" />
-          <text x={c + Math.cos(a) * (R + 22)} y={c + Math.sin(a) * (R + 22) + 4} text-anchor={Math.abs(Math.cos(a)) < 0.3 ? 'middle' : Math.cos(a) > 0 ? 'start' : 'end'} font-size="12" font-weight="700" fill="var(--ink)">{DIMENSIONS[d].icon} {DIMENSIONS[d].short}</text>
-        </g>
-      ))}
+    <svg class="radar" viewBox={`0 0 ${W} ${H}`} width="100%" style={{ maxWidth: 380, display: 'block', margin: '0 auto' }} role="img" aria-label={DIM_IDS.map((d) => `${DIMENSIONS[d].label} ${(values[d] ?? 4).toFixed(1)}`).join(', ')}>
+      {[0.25, 0.5, 0.75, 1].map((f) => <polygon key={f} points={ring(f)} fill={f === 1 ? '#faf8ff' : 'none'} stroke="var(--line)" stroke-width="1" />)}
+      {pts.map(([x, y, a, d]) => <line key={d} x1={cx} y1={cy} x2={cx + Math.cos(a) * R} y2={cy + Math.sin(a) * R} stroke="var(--line)" />)}
+      <polygon points={pts.map((p) => `${p[0]},${p[1]}`).join(' ')} fill="rgba(109,40,217,.2)" stroke="var(--brand)" stroke-width="2.5" stroke-linejoin="round" />
+      {pts.map(([x, y, a, d]) => {
+        const lx = cx + Math.cos(a) * (R + 16), ly = cy + Math.sin(a) * (R + 16) + (Math.sin(a) > 0.5 ? 12 : Math.sin(a) < -0.5 ? -2 : 4);
+        const anchor = Math.abs(Math.cos(a)) < 0.3 ? 'middle' : Math.cos(a) > 0 ? 'start' : 'end';
+        return (
+          <g key={d}>
+            <circle cx={x} cy={y} r="5.5" fill={DIMENSIONS[d].color} stroke="#fff" stroke-width="2" />
+            <text x={lx} y={ly} text-anchor={anchor} font-size="13" font-weight="800" fill="var(--ink)">{DIMENSIONS[d].icon} {DIMENSIONS[d].short}</text>
+            <text x={lx} y={ly + 14} text-anchor={anchor} font-size="12" font-weight="700" fill={DIMENSIONS[d].color}>{(values[d] ?? 4).toFixed(1)}</text>
+          </g>
+        );
+      })}
     </svg>
   );
 }

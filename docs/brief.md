@@ -110,3 +110,12 @@ npm run build      # rebuilds the bank, then the PWA into dist/
 
 ## 9. Learning XP rule (v0.2.0)
 After a wrong answer the child can tap **Try a similar question** (a sibling item of the same skill, from `planRetry` in `engine.js`). A correct answer earns `XP_LEARN` plus the fix-it XP/coins and removes the item from the end-of-session fix-it round. A wrong check-in earns nothing and the item stays in the fix-it round. Reading the explanation alone earns no XP, except when no sibling item exists. Wrong answers still never cost points.
+
+## 10. Cloud sync (v0.3.0)
+- One family = one `households/{hid}` document plus `households/{hid}/children/{cid}` documents. All parents in `members` can read and write everything in the household (it is one family). No per-child access control in the cloud; the parent/child links in the app are for the UI.
+- Sign in (Google or email) in Parent > Settings, or on the first-run screen ("Already use Lumo on another device?"). A new device adopts the account's family. If the device already has a different family, the parent is asked which one to keep; nothing is replaced silently.
+- A second parent signs in and enters an 8-character family code (created in Settings, valid 48 hours). Conflict policy: last writer wins per document. Removed children are deleted from the cloud via `removedChildren`.
+- Parent and child PIN hashes (salted SHA-256) are stored in the household document. They are a convenience lock, not security. The Firestore rules are the security boundary.
+- Tests: `npm run test:rules` starts the Firebase Auth and Firestore emulators (needs Java) and runs 13 rules tests and 3 end-to-end sync tests (two devices, invite join, conflict choice). It is not part of `npm test`.
+- **The rules in `firestore.rules` changed in v0.3.0 and must be published** to the live project before sync works: `npx firebase-tools login`, then `npx firebase-tools deploy --only firestore:rules --project lumo-learn-d2d38` (or paste the file into Console > Firestore > Rules).
+- Still untested: Google popup sign-in on real devices, offline edits followed by reconnect, and two devices playing the same child at once (last writer wins, so one session's progress can be lost).
