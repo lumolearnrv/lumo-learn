@@ -1,6 +1,15 @@
 // Source of truth for the app version (package.json "version" must match CHANGELOG[0].version).
 export const CHANGELOG = [
   {
+    version: '0.5.0',
+    date: '2026-12-24',
+    changes: [
+      'Children can have their own device. In Parent > Family, make a one-time code for a child (valid 2 hours). The child enters it and sees only their own practice, buddy and rewards shop, with no parent area.',
+      'Reward requests from a child device appear in Approvals as usual. A declined request refunds the coins.',
+      'A parent can remove a linked device at any time.',
+    ],
+  },
+  {
     version: '0.4.1',
     date: '2026-12-24',
     changes: [

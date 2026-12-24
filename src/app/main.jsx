@@ -1,16 +1,17 @@
 import { h, render, Fragment } from 'preact';
 import { useEffect } from 'preact/hooks';
-import { useStore, useAuth, useRoute, go, setAuth, Logo, Coin, Btn } from './ui.jsx';
+import { useStore, useAuth, useRoute, go, setAuth, Logo, Coin, Btn, Card } from './ui.jsx';
 import { Setup, Picker } from './screens-entry.jsx';
 import { Home, Play, BuddyRoom, Shop, ProgressView } from './screens-child.jsx';
 import { Parent } from './screens-parent.jsx';
 import { child as getChild, parent as getParent, flushSave, getState } from '../shared/store.js';
 import { loadBank } from '../shared/bank.js';
+import { UnlinkLink } from './cloud-ui.jsx';
 import { initCloud } from '../shared/cloud.js';
 import { seedDemo } from './demo.js';
 import './styles.css';
 
-function ChildShell({ c, route }) {
+function ChildShell({ c, route, childDevice }) {
   const tab = route.startsWith('/buddy') ? 'buddy' : route.startsWith('/shop') ? 'shop' : route.startsWith('/progress') ? 'progress' : 'home';
   const playing = route.startsWith('/play');
   const NAV = [['home', '🏠', 'Home', '/home'], ['buddy', '🐾', 'Buddy', '/buddy'], ['shop', '🎁', 'Shop', '/shop'], ['progress', '📈', 'Progress', '/progress']];
@@ -26,10 +27,10 @@ function ChildShell({ c, route }) {
         <header class="topbar">
           <a href="#/home" class="brand"><Logo size={30} /><b>Lumo</b></a>
           <nav class="nav" aria-label="Main">{NAV.map(([id, ico, label, path]) => <a key={id} href={`#${path}`} class={tab === id ? 'on' : ''} aria-current={tab === id ? 'page' : undefined}><span>{ico}</span>{label}</a>)}</nav>
-          <div class="top-right"><Coin n={c.progress.coins} /><Btn kind="ghost" size="sm" onClick={() => { setAuth(null); go('/'); }}>Switch</Btn></div>
+          <div class="top-right"><Coin n={c.progress.coins} />{!childDevice && <Btn kind="ghost" size="sm" onClick={() => { setAuth(null); go('/'); }}>Switch</Btn>}</div>
         </header>
       )}
-      <main id="main" class="content">{body}</main>
+      <main id="main" class="content">{body}{childDevice && !playing && <p class="center small"><UnlinkLink /></p>}</main>
     </div>
   );
 }
@@ -50,6 +51,7 @@ function App() {
   const s = useStore(); const auth = useAuth(); const route = useRoute();
   useEffect(() => { [...new Set(getState().children.map((c) => c.grade || 4))].forEach((g) => loadBank(g).catch(() => {})); initCloud().catch(() => {}); const f = () => flushSave(); addEventListener('pagehide', f); addEventListener('visibilitychange', f); return () => { removeEventListener('pagehide', f); removeEventListener('visibilitychange', f); }; }, []);
   useEffect(() => { window.scrollTo(0, 0); }, [route]);
+  if (s.device?.role === 'child') { const kc = getChild(s, s.device.cid); if (!kc) return <Card class="narrow center"><div class="spinner" /><p>Connecting…</p></Card>; return <ChildShell c={kc} route={route} childDevice />; }
   if (!s.household) return <Setup />;
   if (!auth) return <Picker />;
   if (auth.role === 'parent') { const p = getParent(s, auth.id); if (!p) { setAuth(null); return null; } return <ParentShell p={p} />; }

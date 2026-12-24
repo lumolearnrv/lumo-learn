@@ -11,7 +11,7 @@ export const STATE_VERSION = 1;
 export const emptyState = () => ({
   v: STATE_VERSION, household: null, parents: [], children: [], rewards: DEFAULT_REWARDS.map((r) => ({ ...r })), redemptions: [],
   settings: { sessionSize: 12, aiTutor: false, sound: true, reducedMotion: false },
-  flagged: [], removedChildren: [], updatedAt: 0,
+  flagged: [], removedChildren: [], device: null, updatedAt: 0,
 });
 
 function load() {
@@ -76,14 +76,14 @@ export const saveRewards = (rewards) => update((s) => ({ ...s, rewards }));
 export const addRedemption = (r) => update((s) => ({ ...s, redemptions: [r, ...s.redemptions] }));
 export const flagItem = (itemId, note) => update((s) => ({ ...s, flagged: [{ id: itemId, note, ts: Date.now() }, ...(s.flagged || [])].slice(0, 200) }));
 
-/** Parent approves/declines. Declining refunds the held coins. */
+/** Parent approves/declines. Declining refunds the held coins (requests from a child device are refunded by that device). */
 export function resolveRedemption(id, status, byParentId) {
   update((s) => {
     const r = s.redemptions.find((x) => x.id === id);
     if (!r || r.status !== 'pending') return s;
     const redemptions = s.redemptions.map((x) => (x.id === id ? { ...x, status, resolvedAt: Date.now(), by: byParentId } : x));
     let children = s.children;
-    if (status === 'declined') children = children.map((c) => (c.id === r.childId ? { ...c, progress: { ...c.progress, coins: c.progress.coins + r.cost } } : c));
+    if (status === 'declined' && !r.viaDevice) children = children.map((c) => (c.id === r.childId ? { ...c, progress: { ...c.progress, coins: c.progress.coins + r.cost } } : c));
     return { ...s, redemptions, children };
   });
 }

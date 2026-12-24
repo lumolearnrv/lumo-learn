@@ -11,7 +11,7 @@ import { freshProgress } from '../shared/engine.js';
 import * as store from '../shared/store.js';
 import { makePin, checkPin } from '../shared/crypto.js';
 import { WORKER_URL } from '../shared/cloud.js';
-import { CloudPanel } from './cloud-ui.jsx';
+import { CloudPanel, ChildDevicesCard } from './cloud-ui.jsx';
 import { APP_VERSION, CHANGELOG } from '../shared/changelog.js';
 import { findItems } from '../shared/bank.js';
 
@@ -165,6 +165,7 @@ function Family({ pid }) {
           ))}
         </div>
       </Card>
+      <ChildDevicesCard children={s.children} />
       <div class="grid2">
         <Card><h3>Add a child</h3>
           <label>First name<input value={nc.name} onInput={(e) => setNc({ ...nc, name: e.target.value })} /></label>

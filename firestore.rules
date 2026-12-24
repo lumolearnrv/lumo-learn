@@ -4,12 +4,19 @@ rules_version = '2';
 //    including all child profiles (it is one family).
 //  - A new parent joins with an invite code created by a member (valid 48 hours). The join may only
 //    add the caller to `members` (and record `joinCode`); nothing else changes.
+//  - A CHILD DEVICE joins with a single-use child invite (role 'child', valid 2 hours). It signs in
+//    anonymously and registers `households/{hid}/kids/{uid}` -> { cid }. From then on that device may
+//    read its own child profile, update only `progress` (and `updatedAt`) of it, read the shared reward
+//    list, and file reward requests. It can never see parents, other children, or household settings.
 //  - Nobody can delete a household or remove other members. Everything else is denied.
 // Tested with the Firebase emulator: `npm run test:rules`.
 service cloud.firestore {
   match /databases/{database}/documents {
     function signedIn() { return request.auth != null; }
     function isMember(hid) { return signedIn() && request.auth.uid in get(/databases/$(database)/documents/households/$(hid)).data.members; }
+    function kidPath(hid) { return /databases/$(database)/documents/households/$(hid)/kids/$(request.auth.uid); }
+    function isKid(hid) { return signedIn() && exists(kidPath(hid)); }
+    function isKidOf(hid, cid) { return isKid(hid) && get(kidPath(hid)).data.cid == cid; }
 
     match /households/{hid} {
       allow read: if signedIn() && request.auth.uid in resource.data.members;
@@ -23,10 +30,42 @@ service cloud.firestore {
                     && request.resource.data.members.size() == resource.data.members.size() + 1
                     && exists(/databases/$(database)/documents/invites/$(request.resource.data.joinCode))
                     && get(/databases/$(database)/documents/invites/$(request.resource.data.joinCode)).data.hid == hid
+                    && get(/databases/$(database)/documents/invites/$(request.resource.data.joinCode)).data.get('role', 'parent') == 'parent'
                     && get(/databases/$(database)/documents/invites/$(request.resource.data.joinCode)).data.expiresAt > request.time.toMillis();
 
       match /children/{cid} {
-        allow read, create, update, delete: if isMember(hid);
+        allow read: if isMember(hid) || isKidOf(hid, cid);
+        allow create, delete: if isMember(hid);
+        allow update: if isMember(hid)
+                      || (isKidOf(hid, cid) && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['progress', 'updatedAt']));
+      }
+
+      // Linked child devices. A device creates its own record with a valid child invite; a parent can remove it.
+      match /kids/{kuid} {
+        allow read: if signedIn() && (request.auth.uid == kuid || isMember(hid));
+        allow create: if signedIn() && request.auth.uid == kuid
+                      && request.resource.data.keys().hasOnly(['cid', 'code', 'createdAt'])
+                      && exists(/databases/$(database)/documents/invites/$(request.resource.data.code))
+                      && get(/databases/$(database)/documents/invites/$(request.resource.data.code)).data.hid == hid
+                      && get(/databases/$(database)/documents/invites/$(request.resource.data.code)).data.get('role', 'parent') == 'child'
+                      && get(/databases/$(database)/documents/invites/$(request.resource.data.code)).data.cid == request.resource.data.cid
+                      && get(/databases/$(database)/documents/invites/$(request.resource.data.code)).data.expiresAt > request.time.toMillis();
+        allow delete: if signedIn() && (request.auth.uid == kuid || isMember(hid));
+      }
+
+      // Rewards and settings a child device may read (written by parent devices; contains no names or PINs).
+      match /shared/{docId} {
+        allow read: if isMember(hid) || isKid(hid);
+        allow write: if isMember(hid);
+      }
+
+      // Reward requests filed by a child device; parents approve or decline.
+      match /requests/{rid} {
+        allow read: if isMember(hid) || (signedIn() && resource.data.uid == request.auth.uid);
+        allow create: if signedIn() && request.resource.data.uid == request.auth.uid
+                      && request.resource.data.status == 'pending'
+                      && isKidOf(hid, request.resource.data.cid);
+        allow update, delete: if isMember(hid);
       }
     }
 
@@ -34,7 +73,9 @@ service cloud.firestore {
       allow get: if signedIn();
       allow list: if false;
       allow create: if signedIn() && request.resource.data.createdBy == request.auth.uid && isMember(request.resource.data.hid);
-      allow delete: if signedIn() && resource.data.createdBy == request.auth.uid;
+      allow delete: if signedIn() && (resource.data.createdBy == request.auth.uid
+                    || (resource.data.get('role', 'parent') == 'child'
+                        && getAfter(/databases/$(database)/documents/households/$(resource.data.hid)/kids/$(request.auth.uid)).data.code == code));
     }
 
     match /{document=**} { allow read, write: if false; }

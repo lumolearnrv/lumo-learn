@@ -95,3 +95,56 @@ describe('cloud sync (emulator)', () => {
     expect(B.store.getState().household.name).toBe('Cloud fam');
   }, 60000);
 });
+
+describe('child devices (emulator)', () => {
+  it('a child links with a one-time code, syncs progress, files a reward request, and can be removed', async () => {
+    const A = await device();
+    const pid = A.store.createHousehold({ name: 'Kid fam', parentName: 'Pat', parentPin: null });
+    const cid = A.store.addChild({ name: 'Mia', species: 'blob', buddyName: null, guardianIds: [pid], grade: 3 });
+    A.store.addChild({ name: 'Sam', species: 'blob', buddyName: null, guardianIds: [pid] });
+    await A.cloud.signInWithEmail(email(), 'pw123456', true);
+    await until(() => A.cloud.cloudUser());
+    await new Promise((r) => setTimeout(r, 1500));
+    const { code, expiresAt } = await until(() => A.cloud.createChildInvite(cid));
+    expect(code).toMatch(/^[A-Z2-9]{8}$/);
+    expect(expiresAt - Date.now()).toBeLessThanOrEqual(2 * 3600 * 1000 + 5000);
+
+    const K = await device();
+    await expect(K.cloud.joinAsChild('AAAAAAAA')).rejects.toThrow();
+    await K.cloud.joinAsChild(code);
+    const ks = K.store.getState();
+    expect(ks.device).toMatchObject({ role: 'child', cid });
+    expect(ks.children).toHaveLength(1);           // only their own profile
+    expect(ks.children[0].name).toBe('Mia');
+    expect(ks.parents).toHaveLength(0);            // no parent data on the child's device
+    expect(JSON.stringify(ks)).not.toMatch(/Pat/);
+
+    // one-time code
+    const J = await device();
+    await expect(J.cloud.joinAsChild(code)).rejects.toThrow();
+
+    // child progress reaches the parent
+    const c = K.store.getState().children[0];
+    K.store.setProgress(cid, { ...c.progress, xp: 321, coins: 50 });
+    await until(() => A.store.child(A.store.getState(), cid).progress.xp === 321);
+
+    // reward request reaches the parent as pending; decline refunds the child
+    const reward = K.store.getState().rewards[0];
+    const { makeRedemption } = await import('../src/shared/rewards.js');
+    const r = makeRedemption(reward, cid);
+    K.store.addRedemption(r);
+    K.store.setProgress(cid, { ...K.store.getState().children[0].progress, coins: 50 - reward.cost });
+    await until(() => A.store.getState().redemptions.find((x) => x.id === r.id && x.status === 'pending' && x.viaDevice));
+    A.store.resolveRedemption(r.id, 'declined', pid);
+    await until(() => K.store.getState().redemptions.find((x) => x.id === r.id)?.status === 'declined');
+    await until(() => K.store.getState().children[0].progress.coins === 50);
+    await until(() => A.store.child(A.store.getState(), cid).progress.coins === 50);
+
+    // parent removes the device: the next time it tries to save, access is refused and it is wiped
+    const devs = await A.cloud.listDevices();
+    expect(devs).toHaveLength(1);
+    await A.cloud.removeDevice(devs[0].uid);
+    K.store.setProgress(cid, { ...K.store.getState().children[0].progress, xp: 400 });
+    await until(() => !K.store.getState().device && K.store.getState().children.length === 0, 12000);
+  }, 90000);
+});

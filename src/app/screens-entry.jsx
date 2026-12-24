@@ -6,7 +6,7 @@ import { SPECIES, SPECIES_IDS, freshBuddy } from '../shared/creature-data.js';
 import { createHousehold, addChild, addParent, childrenOf, importJson } from '../shared/store.js';
 import { makePin, checkPin } from '../shared/crypto.js';
 import { cloudEnabled } from '../shared/cloud.js';
-import { RestoreFromCloud } from './cloud-ui.jsx';
+import { RestoreFromCloud, ChildJoin } from './cloud-ui.jsx';
 
 function BuddyChooser({ value, onChange }) {
   return (
@@ -54,11 +54,12 @@ export function Setup() {
             <label>Your name (parent)<input value={f.parent} onInput={set('parent')} placeholder="Your first name" autoComplete="given-name" /></label>
             <div class="row"><Btn onClick={() => { if (!f.parent.trim()) return setErr('Please enter your name.'); setErr(''); setStep(1); }}>Continue</Btn>
               <label class="btn btn-ghost file-btn">Restore a backup<input type="file" accept="application/json" onChange={restore} hidden /></label></div>
-            {cloudEnabled && <p class="center"><button type="button" class="linklike" onClick={() => setStep('cloud')}>Joining a family that already exists? Sign in or enter a family code</button><br /><span class="muted small">For a second parent, or a new device. Use this instead of the form above.</span></p>}
+            {cloudEnabled && <p class="center"><button type="button" class="linklike" onClick={() => setStep('cloud')}>Joining a family that already exists? Sign in or enter a family code</button><br /><span class="muted small">For a second parent, or a new device. Use this instead of the form above.</span><br /><button type="button" class="linklike" onClick={() => setStep('child')}>This is a child’s own device? Enter the code from your parent</button></p>}
             {err && <p class="err">{err}</p>}
           </>
         )}
         {step === 'cloud' && <RestoreFromCloud onBack={() => setStep(0)} />}
+        {step === 'child' && <ChildJoin onBack={() => setStep(0)} />}
         {step === 1 && (
           <>
             {!pinStage ? <PinPad title="Choose your parent PIN" sub="4 digits. You will need it to open the parent area." onSubmit={(p) => { setF({ ...f, pin: p }); setPinStage(true); }} onCancel={() => setStep(0)} /> :

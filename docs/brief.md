@@ -128,3 +128,13 @@ After a wrong answer the child can tap **Try a similar question** (a sibling ite
 - Quality gates are the same as grade 4: validator, code-computed answers, blind-solve audit (`scripts/make-audit-sets.mjs`, `scripts/audit-compare.mjs`), plus a check that each item suits a 3rd grader.
 - Grade-3 audit: 1,700 items (all 1,380 authored plus a generated sample) answered blind. 9 apparent mismatches: 7 were mis-indexed answers from one reader (keys verified correct by hand), and 2 were ambiguous (rejected). Paired-text reading items were merged so both texts show together. 20 ambiguous items and 11 number-analogy items rejected. Final grade-3 bank: 3,631 items (math 1,862, reading 590, science 355, reasoning 824). Known limit: the solvers are the same model family as the authors, and a few generated number analogies may still admit more than one rule.
 - Known limits: grade-3 items are original and aligned to CCSS/NGSS grade 3; there is no official grade-3 ALP benchmark behind them. Grade-3 picture-based items come only from the figure generators (matrices and sequences).
+
+## 12. Children's own devices (v0.5.0)
+
+- A parent makes a **single-use code for one child**, valid **2 hours** (Parent > Family > Your own device). The child enters it on their device. No email, no password.
+- The device signs in to Firebase **anonymously** and registers itself at `households/{hid}/kids/{uid}`. It can then: read its own child profile, update only `progress` of it, read the reward list and settings (`shared/info`, which holds no names or PINs), and file reward requests (`requests/{id}`, always `pending`).
+- It cannot read the household document, the parents, other children, or change settings. A child code cannot be used to join as a parent (the join rule requires a parent invite).
+- Rewards: a request deducts the coins at once; the parent approves or declines in Approvals; a decline refunds the coins on the child's device.
+- A parent can remove a device. Firestore does not re-check an open connection, so the removed device is cut off and wiped the next time it saves or the app starts.
+- The device keeps working offline and syncs when back online (same last-writer-wins rule as before, per document).
+- Needs: Anonymous sign-in switched on in the Firebase console, and the updated `firestore.rules` published. Tests: `npm run test:rules` (21 rules tests including 8 for child devices, plus an end-to-end test with a parent and a child device).
