@@ -15,7 +15,7 @@ function ChildShell({ c, route }) {
   const playing = route.startsWith('/play');
   const NAV = [['home', '🏠', 'Home', '/home'], ['buddy', '🐾', 'Buddy', '/buddy'], ['shop', '🎁', 'Shop', '/shop'], ['progress', '📈', 'Progress', '/progress']];
   let body;
-  if (route.startsWith('/play')) body = <Play c={c} dim={route.split('/')[2] || 'mixed'} key={route + c.progress.stats.sessions} />;
+  if (route.startsWith('/play')) body = <Play c={c} dim={route.split('/')[2] || 'mixed'} key={route} />;
   else if (tab === 'buddy') body = <BuddyRoom c={c} />;
   else if (tab === 'shop') body = <Shop c={c} />;
   else if (tab === 'progress') body = <ProgressView c={c} />;
