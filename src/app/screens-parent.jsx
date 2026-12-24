@@ -35,11 +35,11 @@ function ChildOverview({ c }) {
       <Card class="p-head">
         <Buddy buddy={p.buddy} size={96} />
         <div><h2>{c.name} <small class="pill">Grade {c.grade || 4}</small></h2><p class="muted">Level {levelFromXp(p.xp)} · {p.xp} XP · 🔥 {st.count}-day streak (best {p.streak?.best || 0}) · 🪙 {p.coins}</p>
-          <p class="muted">{last ? `Last practice: ${fmtDate(last)}` : 'No practice yet'} · {activeDays} of the last 14 days active · {p.stats.answered} questions answered ({pctOf(p.stats.correct, p.stats.answered) ?? '–'}% correct)</p></div>
+          <p class="muted">{last ? `Last practice: ${fmtDate(last)}` : 'No practice yet'} · {activeDays} of the last 14 days active · {p.stats.answered} questions answered in total ({pctOf(p.stats.correct, p.stats.answered) ?? '–'}% correct)</p></div>
       </Card>
       <div class="grid2">
         <Card><h3>Skill balance (1–10 practice scale)</h3><Radar values={vals} /></Card>
-        <Card><h3>Questions per day</h3><Bars data={days14} height={150} />
+        <Card><h3>Questions per day <small class="muted">(last 14 days: {days14.reduce((a, d) => a + d.v, 0)} in total)</small></h3><Bars data={days14} height={150} />
           <p class="muted">Last 7 days accuracy: <b>{r7 ?? '–'}{r7 != null ? '%' : ''}</b>{prev != null && r7 != null ? ` (${r7 >= prev ? '▲' : '▼'} vs ${prev}% the week before)` : ''}</p></Card>
       </div>
       <div class="dim-cards">
@@ -174,7 +174,7 @@ function Family({ pid }) {
           <Btn disabled={!nc.name.trim()} onClick={() => { store.addChild({ name: nc.name.trim(), species: nc.species, grade: nc.grade, guardianIds: [pid] }); setNc({ name: '', species: 'fenn', grade: 4 }); }}>Add child</Btn></Card>
         <Card><h3>Add a parent</h3>
           <label>Name<input value={np.name} onInput={(e) => setNp({ ...np, name: e.target.value })} /></label>
-          <label>4-digit PIN<input inputMode="numeric" maxLength={4} value={np.pin} onInput={(e) => setNp({ ...np, pin: e.target.value.replace(/\D/g, '') })} /></label>
+          <label>4-digit PIN<input type="password" inputMode="numeric" autoComplete="off" maxLength={4} value={np.pin} onInput={(e) => setNp({ ...np, pin: e.target.value.replace(/\D/g, '') })} /></label>
           <Btn disabled={!np.name.trim() || np.pin.length !== 4} onClick={async () => { const id = store.addParent({ name: np.name.trim(), pin: await makePin(np.pin) }); setNp({ name: '', pin: '' }); }}>Add parent</Btn>
           <p class="muted small">New parents are not linked to any child until you tick them in the table. With cloud sync on, a second parent can also sign in from their own device.</p></Card>
       </div>

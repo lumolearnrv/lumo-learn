@@ -60,4 +60,14 @@ function App() {
 }
 
 seedDemo();
-render(<App />, document.getElementById('app'));
+const root = document.getElementById('app'); root.textContent = ''; // remove the "Loading Lumo…" placeholder
+render(<App />, root);
+
+// A new version installs in the background. Reload into it as soon as the child is not in the middle of a quiz.
+if ('serviceWorker' in navigator) {
+  const had = !!navigator.serviceWorker.controller; let done = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!had || done) return; done = true;
+    if (!location.hash.startsWith('#/play')) location.reload(); else addEventListener('hashchange', () => location.reload(), { once: true });
+  });
+}

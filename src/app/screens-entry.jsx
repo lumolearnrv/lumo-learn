@@ -91,11 +91,19 @@ export function Picker() {
   const [err, setErr] = useState('');
   const [pickParent, setPickParent] = useState(null);
 
+  // Lockout: after 5 wrong PINs in a row, wait 60 seconds (kept for this browser tab).
+  const lockLeft = () => Math.max(0, Math.ceil(((Number(sessionStorage.getItem('lumo:lock')) || 0) - Date.now()) / 1000));
+  function miss(kind) {
+    const n = (Number(sessionStorage.getItem('lumo:miss')) || 0) + 1;
+    if (n >= 5) { sessionStorage.setItem('lumo:lock', String(Date.now() + 60000)); sessionStorage.removeItem('lumo:miss'); setErr('Too many wrong tries. Wait a minute and try again.'); } else { sessionStorage.setItem('lumo:miss', String(n)); setErr('Wrong PIN. Try again.'); }
+  }
   async function tryParent(pin, p) {
-    if (await checkPin(pin, p.pin)) { setAuth({ role: 'parent', id: p.id }); go('/parent'); } else setErr('Wrong PIN. Try again.');
+    if (lockLeft()) return setErr(`Too many wrong tries. Wait ${lockLeft()} seconds and try again.`);
+    if (await checkPin(pin, p.pin)) { sessionStorage.removeItem('lumo:miss'); setAuth({ role: 'parent', id: p.id }); go('/parent'); } else miss('parent');
   }
   async function tryChild(pin, c) {
-    if (await checkPin(pin, c.pin)) { setAuth({ role: 'child', id: c.id }); go('/home'); } else setErr('Wrong PIN. Try again.');
+    if (lockLeft()) return setErr(`Too many wrong tries. Wait ${lockLeft()} seconds and try again.`);
+    if (await checkPin(pin, c.pin)) { sessionStorage.removeItem('lumo:miss'); setAuth({ role: 'child', id: c.id }); go('/home'); } else miss('child');
   }
   function openChild(c) { if (c.pin) { setErr(''); setPinFor(c); } else { setAuth({ role: 'child', id: c.id }); go('/home'); } }
 

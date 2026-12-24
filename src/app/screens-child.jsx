@@ -354,10 +354,10 @@ export function Shop({ c }) {
   const [confirm2, setConfirm2] = useState(null); const [msg, setMsg] = useState('');
   const mine = s.redemptions.filter((r) => r.childId === c.id);
   function request(r) {
-    const chk = canRedeem(r, p.coins, s.redemptions, c.id);
+    const fresh = getChild(getState(), c.id).progress; const chk = canRedeem(r, fresh.coins, getState().redemptions, c.id); // live balance, never a stale one
     if (!chk.ok) { setMsg(chk.reason); setConfirm2(null); return; }
     addRedemption(makeRedemption(r, c.id));
-    setProgress(c.id, { ...p, coins: p.coins - r.cost });
+    setProgress(c.id, { ...fresh, coins: fresh.coins - r.cost });
     setConfirm2(null); setMsg('Request sent! A parent will say yes soon. 🙌');
   }
   return (

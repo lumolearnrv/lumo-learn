@@ -1,6 +1,16 @@
 // Source of truth for the app version (package.json "version" must match CHANGELOG[0].version).
 export const CHANGELOG = [
   {
+    version: '0.5.1',
+    date: '2026-12-24',
+    changes: [
+      'PIN pads lock for a minute after 5 wrong tries.',
+      'The app updates itself: a new version loads as soon as a quiz is not in progress.',
+      'Reward requests always check the live coin balance. The "Loading Lumo…" text no longer lingers.',
+      'Parent overview labels are clearer (14-day chart total vs. all-time total). Disabled answers are easier to read. The new-parent PIN field is hidden.',
+    ],
+  },
+  {
     version: '0.5.0',
     date: '2026-12-24',
     changes: [
