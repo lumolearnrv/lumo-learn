@@ -140,7 +140,7 @@ const DEFAULTS = new Set(['screen-15', 'screen-30', 'bed-15', 'bed-30', 'read-15
 function Family({ pid }) {
   const s = store.getState();
   const [nc, setNc] = useState({ name: '', species: 'fenn', grade: 4 }); const [np, setNp] = useState({ name: '', pin: '' }); const [confirm2, setConfirm2] = useState(null);
-  const [pinFor, setPinFor] = useState(null);
+  const [pinFor, setPinFor] = useState(null); const [parentPinFor, setParentPinFor] = useState(null);
   async function setChildPin(c, pin) { store.patchChild(c.id, { pin: pin ? await makePin(pin) : null }); setPinFor(null); }
   function changeGrade(c, g) {
     if (Number(g) === (c.grade || 4)) return;
@@ -165,6 +165,15 @@ function Family({ pid }) {
           ))}
         </div>
       </Card>
+      <Card>
+        <h3>Parents</h3>
+        <div class="stack">{s.parents.map((x) => (
+          <div class="fam-row2 row between" key={x.id}>
+            <span><b>{x.name}</b> <small class="muted">{x.pin ? 'PIN set' : 'no PIN yet (asked at next sign-in)'}{x.id === pid ? ' · you' : ''}</small></span>
+            <span class="row"><Btn size="sm" kind="ghost" onClick={() => setParentPinFor(x)}>{x.pin ? 'Change PIN' : 'Set PIN'}</Btn>{x.id !== pid && <Btn size="sm" kind="ghost" onClick={() => { if (confirm(`Remove ${x.name} as a parent? Their children stay with the other parents.`)) { if (!store.removeParent(x.id)) alert(`${x.name} is the only parent of a child. Tick another parent for that child first.`); } }}>Remove</Btn>}</span>
+          </div>
+        ))}</div>
+      </Card>
       <ChildDevicesCard children={s.children} />
       <div class="grid2">
         <Card><h3>Add a child</h3>
@@ -178,6 +187,7 @@ function Family({ pid }) {
           <Btn disabled={!np.name.trim() || np.pin.length !== 4} onClick={async () => { const id = store.addParent({ name: np.name.trim(), pin: await makePin(np.pin) }); setNp({ name: '', pin: '' }); }}>Add parent</Btn>
           <p class="muted small">New parents are not linked to any child until you tick them in the table. With cloud sync on, a second parent can also sign in from their own device.</p></Card>
       </div>
+      {parentPinFor && <Modal onClose={() => setParentPinFor(null)}><PinPad title={`New PIN for ${parentPinFor.name}`} sub="4 digits." onSubmit={async (pin) => { store.setParentPin(parentPinFor.id, await makePin(pin)); setParentPinFor(null); }} onCancel={() => setParentPinFor(null)} /></Modal>}
       {pinFor && <Modal onClose={() => setPinFor(null)}><PinPad title={`PIN for ${pinFor.name}`} sub="4 digits (optional — keeps siblings out of each other’s profiles)." onSubmit={(p) => setChildPin(pinFor, p)} onCancel={() => setPinFor(null)} /></Modal>}
       {confirm2 && <Modal onClose={() => setConfirm2(null)}><h3>{confirm2.type === 'remove' ? `Remove ${confirm2.c.name}?` : `Reset ${confirm2.c.name}’s progress?`}</h3><p>{confirm2.type === 'remove' ? 'This deletes the profile and its progress.' : 'XP, ratings, coins and the buddy go back to the start.'} This cannot be undone.</p><div class="row"><Btn kind="danger" onClick={() => { if (confirm2.type === 'remove') store.removeChild(confirm2.c.id); else store.setProgress(confirm2.c.id, freshProgress(confirm2.c.progress.buddy.species)); setConfirm2(null); }}>Yes, {confirm2.type}</Btn><Btn kind="ghost" onClick={() => setConfirm2(null)}>Cancel</Btn></div></Modal>}
     </div>

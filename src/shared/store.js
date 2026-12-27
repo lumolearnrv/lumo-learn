@@ -70,6 +70,14 @@ export const patchChild = (id, patch) => update((s) => ({ ...s, children: s.chil
 export const setProgress = (id, progress) => update((s) => ({ ...s, children: s.children.map((c) => (c.id === id ? { ...c, progress } : c)) }));
 export const removeChild = (id) => update((s) => ({ ...s, children: s.children.filter((c) => c.id !== id), redemptions: s.redemptions.filter((r) => r.childId !== id), removedChildren: [...new Set([...(s.removedChildren || []), id])].slice(-50) }));
 export const setChildGrade = (id, grade) => patchChild(id, { grade: Number(grade) === 3 ? 3 : 4 });
+export const setParentPin = (id, pin) => update((s) => ({ ...s, parents: s.parents.map((p) => (p.id === id ? { ...p, pin } : p)) }));
+/** Removes a parent. Refused if a child would be left with no parent. */
+export function removeParent(id) {
+  const s = state; if (s.parents.length < 2) return false;
+  if (s.children.some((c) => c.guardianIds.length === 1 && c.guardianIds[0] === id)) return false;
+  update((x) => ({ ...x, parents: x.parents.filter((p) => p.id !== id), children: x.children.map((c) => ({ ...c, guardianIds: c.guardianIds.filter((g) => g !== id) })) }));
+  return true;
+}
 export const setGuardians = (childId, guardianIds) => patchChild(childId, { guardianIds });
 export const patchSettings = (patch) => update((s) => ({ ...s, settings: { ...s.settings, ...patch } }));
 export const saveRewards = (rewards) => update((s) => ({ ...s, rewards }));

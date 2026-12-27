@@ -6,7 +6,7 @@ workers_dev = true
 [vars]
 # Lock CORS to your site (no trailing slash), e.g. "https://YOUR-GITHUB-USER.github.io"
 ALLOWED_ORIGIN = "https://lumolearnrv.github.io"
-GEMINI_MODEL = "gemini-flash-latest"
+GEMINI_MODEL = "gemini-3.5-flash-lite"
 
 # Optional per-client rate limit. Create with:  wrangler kv namespace create RATE_KV
 # then paste the id below and uncomment.

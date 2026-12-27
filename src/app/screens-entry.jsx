@@ -3,7 +3,7 @@ import { useState } from 'preact/hooks';
 import { Btn, Card, Logo, PinPad, setAuth, go, useStore } from './ui.jsx';
 import { Buddy } from './Buddy.jsx';
 import { SPECIES, SPECIES_IDS, freshBuddy } from '../shared/creature-data.js';
-import { createHousehold, addChild, addParent, childrenOf, importJson } from '../shared/store.js';
+import { createHousehold, addChild, addParent, childrenOf, importJson, setParentPin as saveParentPin } from '../shared/store.js';
 import { makePin, checkPin } from '../shared/crypto.js';
 import { cloudEnabled } from '../shared/cloud.js';
 import { RestoreFromCloud, ChildJoin } from './cloud-ui.jsx';
@@ -90,6 +90,7 @@ export function Picker() {
   const [pinFor, setPinFor] = useState(null);
   const [err, setErr] = useState('');
   const [pickParent, setPickParent] = useState(null);
+  const [newPin, setNewPin] = useState(null);
 
   // Lockout: after 5 wrong PINs in a row, wait 60 seconds (kept for this browser tab).
   const lockLeft = () => Math.max(0, Math.ceil(((Number(sessionStorage.getItem('lumo:lock')) || 0) - Date.now()) / 1000));
@@ -112,6 +113,12 @@ export function Picker() {
     if (!p) return (
       <main class="center-wrap"><Card><h2>Which parent?</h2><div class="stack">{s.parents.map((x) => <Btn key={x.id} kind="soft" onClick={() => setPickParent(x)}>{x.name}</Btn>)}<Btn kind="ghost" onClick={() => setParentPin(false)}>Back</Btn></div></Card></main>
     );
+    if (!p.pin && !s.demo) {
+      // A parent profile with no PIN would be open to anyone: make them choose one first.
+      return <main class="center-wrap"><Card>{newPin === null
+        ? <PinPad title={`${p.name}, create your PIN`} sub="4 digits. It keeps the parent area locked." error={err} onSubmit={(pin) => { setErr(''); setNewPin(pin); }} onCancel={() => { setParentPin(false); setPickParent(null); setErr(''); }} />
+        : <PinPad title="Type it once more" error={err} onSubmit={async (pin) => { if (pin !== newPin) { setErr('Those did not match. Start again.'); setNewPin(null); return; } saveParentPin(p.id, await makePin(pin)); setNewPin(null); setErr(''); setAuth({ role: 'parent', id: p.id }); go('/parent'); }} onCancel={() => { setNewPin(null); setErr(''); }} />}</Card></main>;
+    }
     return <main class="center-wrap"><Card><PinPad title={`${p.name}, enter your PIN`} error={err} onSubmit={(pin) => tryParent(pin, p)} onCancel={() => { setParentPin(false); setPickParent(null); setErr(''); }} /></Card></main>;
   }
   if (pinFor) return <main class="center-wrap"><Card><PinPad title={`${pinFor.name}’s PIN`} error={err} onSubmit={(pin) => tryChild(pin, pinFor)} onCancel={() => { setPinFor(null); setErr(''); }} /></Card></main>;

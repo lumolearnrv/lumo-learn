@@ -1,6 +1,15 @@
 // Source of truth for the app version (package.json "version" must match CHANGELOG[0].version).
 export const CHANGELOG = [
   {
+    version: '0.5.2',
+    date: '2026-12-27',
+    changes: [
+      'Fixed: a reward request could fail to appear in Approvals when another device had newer changes. Requests are now merged, never overwritten.',
+      'The AI helper works again: it now uses a faster model, so "Explain another way" returns a clear answer in a few seconds.',
+      'A parent profile with no PIN must create one before opening the parent area. Parents can change their PIN or be removed in Parent > Family.',
+    ],
+  },
+  {
     version: '0.5.1',
     date: '2026-12-24',
     changes: [

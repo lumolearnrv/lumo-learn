@@ -46,6 +46,13 @@ export async function signOutCloud() { const l = await lib(); await l.a.signOut(
 // ---------- sync ----------
 // One family = one household document + one document per child. Every signed-in parent in `members`
 // can read and write all of it. Conflict policy: last writer wins per document.
+/** Reward requests are merged by id, never replaced wholesale: a request filed on one device must not be lost because another device had newer unrelated changes. A decision (approved/declined) wins over pending. */
+export function mergeRedemptions(a = [], b = []) {
+  const m = new Map();
+  for (const r of [...b, ...a]) { const o = m.get(r.id); if (!o || (o.status === 'pending' && r.status !== 'pending')) m.set(r.id, { ...o, ...r }); }
+  return [...m.values()].sort((x, y) => (y.ts || 0) - (x.ts || 0)).slice(0, 200);
+}
+const sameRed = (a = [], b = []) => a.length === b.length && a.every((r, i) => r.id === b[i].id && r.status === b[i].status);
 let unsubs = []; let pushTimer = null; let applying = false;
 const stamps = {};      // doc key -> updatedAt we last wrote (to ignore our own echo)
 const hashes = {};      // doc key -> JSON we last wrote (to skip unchanged docs)
@@ -104,9 +111,16 @@ async function listen(hid) {
   const l = await lib(); const { f, db } = l;
   unsubs.push(f.onSnapshot(f.doc(db, 'households', hid), (d) => {
     if (!d.exists() || d.metadata.hasPendingWrites) return; const r = d.data();
+    { // merge reward requests first, whatever the timestamps say
+      const cur0 = getState(); const merged = mergeRedemptions(cur0.redemptions, r.redemptions).filter((x) => cur0.children.some((k) => k.id === x.childId));
+      if (!sameRed(merged, cur0.redemptions)) {
+        applying = true; try { replaceFromCloud({ ...cur0, redemptions: merged }); } finally { applying = false; }
+        clearTimeout(pushTimer); pushTimer = setTimeout(() => push(getState(), true), 1200); // share the merged list back
+      }
+    }
     if (r.updatedAt === stamps.house || (r.updatedAt || 0) <= (getState().updatedAt || 0)) return;
     const { members, ...rest } = r; const cur = getState();
-    applying = true; try { replaceFromCloud({ ...cur, ...rest, children: cur.children, removedChildren: cur.removedChildren || [] }); } finally { applying = false; }
+    applying = true; try { replaceFromCloud({ ...cur, ...rest, redemptions: mergeRedemptions(cur.redemptions, rest.redemptions).filter((x) => cur.children.some((k) => k.id === x.childId)), children: cur.children, removedChildren: cur.removedChildren || [] }); } finally { applying = false; }
   }, (e) => emit({ error: friendly(e) })));
   unsubs.push(f.onSnapshot(f.collection(db, 'households', hid, 'children'), (qs) => {
     let st = getState(); let changed = false;

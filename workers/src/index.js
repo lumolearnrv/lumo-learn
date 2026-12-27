@@ -4,12 +4,12 @@
 //
 // Secrets / vars (wrangler.toml + `wrangler secret put GEMINI_API_KEY`):
 //   GEMINI_API_KEY  (secret)   – from Google AI Studio (use a BILLED project: no training on your data)
-//   GEMINI_MODEL    (var)      – defaults to "gemini-flash-latest"
+//   GEMINI_MODEL    (var)      – defaults to "gemini-3.5-flash-lite" (pinned: the -latest alias moved to a slow thinking model)
 //   ALLOWED_ORIGIN  (var)      – e.g. https://<user>.github.io  (CORS lock)
 //   RATE_KV         (binding, optional) – KV namespace for per-IP rate limiting
 
 const MAX_BODY = 6000;
-const SYSTEM = `You are a warm, encouraging tutor for a 9-year-old (4th grade). You are given ONE practice question,
+const SYSTEM = `You are a warm, encouraging tutor for a child in 3rd or 4th grade (age 8 to 10). You are given ONE practice question,
 the answer choices, which choice is correct, and which choice the child picked. In 3-4 SHORT sentences, explain the idea
 behind the correct answer a different way than a textbook would (use a simple example or picture-in-words), then gently say
 what likely led to the picked choice. Never shame the child. Plain words, no markdown, no emojis, no lists.
@@ -64,7 +64,7 @@ export default {
     if (!q) return json({ error: 'bad request' }, 400, h);
     if (await rateLimited(request, env)) return json({ error: 'slow down' }, 429, h);
 
-    const model = env.GEMINI_MODEL || 'gemini-flash-latest';
+    const model = env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
     const ctl = new AbortController(); const timer = setTimeout(() => ctl.abort(), 12000);
     let res;
     try { res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
@@ -79,7 +79,7 @@ export default {
     }); } catch { return json({ error: 'timeout' }, 504, h); } finally { clearTimeout(timer); }
     if (!res.ok) return json({ error: 'upstream', status: res.status }, 502, h);
     const data = await res.json();
-    const text = data?.candidates?.[0]?.content?.parts?.map((p) => p.text).join(' ').trim();
+    const text = data?.candidates?.[0]?.content?.parts?.filter((p) => !p.thought).map((p) => p.text || '').join('').trim();
     if (!text) return json({ error: 'empty' }, 502, h);
     return json({ text: text.slice(0, 900) }, 200, h);
   },
