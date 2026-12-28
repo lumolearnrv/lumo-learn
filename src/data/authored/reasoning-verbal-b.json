@@ -1,0 +1,3125 @@
+{
+ "passages": {},
+ "items": [
+  {
+   "id": "reasoning-verbal-b-0001",
+   "skill": "reasoning.v-analogy",
+   "diff": 1,
+   "stem": "Rabbit is to burrow as horse is to ?\nRabbit : burrow :: horse : ?",
+   "choices": [
+    "saddle",
+    "stable",
+    "hay",
+    "gallop"
+   ],
+   "answer": 1,
+   "rationale": "The relationship is an animal and its home. A rabbit lives in a burrow and a horse lives in a stable. Ask what each animal uses as its home.",
+   "notes": [
+    "A saddle is gear a horse wears, not its home.",
+    "",
+    "Hay is food for a horse, not where it lives.",
+    "Gallop is something a horse does, not a home."
+   ],
+   "time": 17,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0002",
+   "skill": "reasoning.v-analogy",
+   "diff": 1,
+   "stem": "Fast is to slow as wet is to ?\nFast : slow :: wet : ?",
+   "choices": [
+    "rain",
+    "water",
+    "cold",
+    "dry"
+   ],
+   "answer": 3,
+   "rationale": "The relationship is antonyms (opposites). Fast and slow are opposites, and the opposite of wet is dry.",
+   "notes": [
+    "Rain makes things wet, so it goes with wet instead of opposing it.",
+    "Water is wet, so it is a match for wet, not its opposite.",
+    "Cold is a temperature, not the opposite of wet.",
+    ""
+   ],
+   "time": 17,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0003",
+   "skill": "reasoning.v-analogy",
+   "diff": 1,
+   "stem": "Bee is to honey as sheep is to ?\nBee : honey :: sheep : ?",
+   "choices": [
+    "wool",
+    "grass",
+    "lamb",
+    "barn"
+   ],
+   "answer": 0,
+   "rationale": "The relationship is an animal and what it makes. A bee makes honey and a sheep grows wool.",
+   "notes": [
+    "",
+    "Grass is what a sheep eats, not what it makes.",
+    "A lamb is a baby sheep, not something the sheep produces for people.",
+    "A barn is a building where sheep may stay, not something they make."
+   ],
+   "time": 17,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0004",
+   "skill": "reasoning.v-analogy",
+   "diff": 1,
+   "stem": "Bed is to sleep as chair is to ?\nBed : sleep :: chair : ?",
+   "choices": [
+    "table",
+    "stand",
+    "sit",
+    "wood"
+   ],
+   "answer": 2,
+   "rationale": "The relationship is an object and what you do with it. You sleep on a bed and you sit on a chair.",
+   "notes": [
+    "A table is another piece of furniture, not an action.",
+    "Stand is the opposite of what you do on a chair.",
+    "",
+    "Wood is what a chair may be made of, not what you do on it."
+   ],
+   "time": 17,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0005",
+   "skill": "reasoning.v-analogy",
+   "diff": 1,
+   "stem": "Ring is to finger as necklace is to ?\nRing : finger :: necklace : ?",
+   "choices": [
+    "chain",
+    "gold",
+    "wrist",
+    "neck"
+   ],
+   "answer": 3,
+   "rationale": "The relationship is an accessory and the body part where it is worn. A ring goes on a finger and a necklace goes around the neck.",
+   "notes": [
+    "A chain can be part of a necklace, which is the wrong direction for this pair.",
+    "Gold is what a necklace may be made of, not where it is worn.",
+    "A wrist wears a bracelet or watch, not a necklace.",
+    ""
+   ],
+   "time": 17,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0006",
+   "skill": "reasoning.v-analogy",
+   "diff": 2,
+   "stem": "Wheel is to car as leg is to ?\nWheel : car :: leg : ?",
+   "choices": [
+    "table",
+    "walk",
+    "floor",
+    "shoe"
+   ],
+   "answer": 0,
+   "rationale": "The relationship is part and whole. A wheel is part of a car and a leg is part of a table.",
+   "notes": [
+    "",
+    "Walking is an action, but the pair names a part and the thing it belongs to.",
+    "A floor is under a table but is not what the leg is part of.",
+    "A shoe is not something a leg is part of."
+   ],
+   "time": 19,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0007",
+   "skill": "reasoning.v-analogy",
+   "diff": 2,
+   "stem": "Open is to closed as awake is to ?\nOpen : closed :: awake : ?",
+   "choices": [
+    "tired",
+    "sleep",
+    "asleep",
+    "bed"
+   ],
+   "answer": 2,
+   "rationale": "The relationship is antonyms. Open is the opposite of closed and awake is the opposite of asleep.",
+   "notes": [
+    "Tired is not the exact opposite of awake; a tired person can still be awake.",
+    "Sleep is an action word and does not fit the pattern of describing words.",
+    "",
+    "A bed is where you sleep, not the opposite of awake."
+   ],
+   "time": 19,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0008",
+   "skill": "reasoning.v-analogy",
+   "diff": 2,
+   "stem": "Sheep is to flock as fish is to ?\nSheep : flock :: fish : ?",
+   "choices": [
+    "pond",
+    "school",
+    "water",
+    "swim"
+   ],
+   "answer": 1,
+   "rationale": "The relationship is an animal and the name of its group. Sheep gather in a flock and fish gather in a school.",
+   "notes": [
+    "A pond is where fish live, not what we call a group of them.",
+    "",
+    "Water is the fish habitat, not the name for a group.",
+    "Swim is an action fish do, not a group name."
+   ],
+   "time": 19,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0009",
+   "skill": "reasoning.v-analogy",
+   "diff": 2,
+   "stem": "Farmer is to farm as cook is to ?\nFarmer : farm :: cook : ?",
+   "choices": [
+    "kitchen",
+    "stove",
+    "recipe",
+    "dinner"
+   ],
+   "answer": 0,
+   "rationale": "The relationship is a worker and the place where the worker works. A farmer works on a farm and a cook works in a kitchen.",
+   "notes": [
+    "",
+    "A stove is a tool inside the kitchen, not the place where the cook works.",
+    "A recipe is a set of directions, not a place.",
+    "Dinner is what the cook makes, not where the cook works."
+   ],
+   "time": 19,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0010",
+   "skill": "reasoning.v-analogy",
+   "diff": 2,
+   "stem": "Baker is to bread as painter is to ?\nBaker : bread :: painter : ?",
+   "choices": [
+    "brush",
+    "color",
+    "painting",
+    "wall"
+   ],
+   "answer": 2,
+   "rationale": "The relationship is a worker and what the worker makes. A baker makes bread and a painter makes a painting.",
+   "notes": [
+    "A brush is the painter's tool, but the pair names a worker and what the worker makes.",
+    "Color is something used in painting, not the finished product.",
+    "",
+    "A wall may be painted, but a painter's creation is a painting."
+   ],
+   "time": 19,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0011",
+   "skill": "reasoning.v-analogy",
+   "diff": 3,
+   "stem": "Tadpole is to frog as caterpillar is to ?\nTadpole : frog :: caterpillar : ?",
+   "choices": [
+    "cocoon",
+    "butterfly",
+    "leaf",
+    "wing"
+   ],
+   "answer": 1,
+   "rationale": "The relationship is a young animal and the adult it grows into. A tadpole becomes a frog and a caterpillar becomes a butterfly.",
+   "notes": [
+    "A cocoon is a stage in between, not the adult animal.",
+    "",
+    "A leaf is food for a caterpillar, not what it grows into.",
+    "A wing is a body part, not the full-grown animal."
+   ],
+   "time": 21,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0012",
+   "skill": "reasoning.v-analogy",
+   "diff": 3,
+   "stem": "Hungry is to eat as tired is to ?\nHungry : eat :: tired : ?",
+   "choices": [
+    "play",
+    "read",
+    "swim",
+    "sleep"
+   ],
+   "answer": 3,
+   "rationale": "The relationship is a need and the action that meets it. When you are hungry you eat, and when you are tired you sleep.",
+   "notes": [
+    "Playing is not what a tired body needs.",
+    "Reading does not answer being tired.",
+    "Swimming takes more energy; it does not fix tiredness.",
+    ""
+   ],
+   "time": 21,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0013",
+   "skill": "reasoning.v-analogy",
+   "diff": 3,
+   "stem": "Inch is to foot as ounce is to ?\nInch : foot :: ounce : ?",
+   "choices": [
+    "weight",
+    "scale",
+    "pound",
+    "heavy"
+   ],
+   "answer": 2,
+   "rationale": "The relationship is a smaller unit and the larger unit built from it. Twelve inches make a foot and sixteen ounces make a pound.",
+   "notes": [
+    "Weight is the general idea, not a bigger unit.",
+    "A scale is a tool for measuring, not a unit.",
+    "",
+    "Heavy is a describing word, not a unit."
+   ],
+   "time": 21,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0014",
+   "skill": "reasoning.v-analogy",
+   "diff": 3,
+   "stem": "Soft is to hard as smooth is to ?\nSoft : hard :: smooth : ?",
+   "choices": [
+    "flat",
+    "rough",
+    "shiny",
+    "slippery"
+   ],
+   "answer": 1,
+   "rationale": "The relationship is antonyms. Soft is the opposite of hard and smooth is the opposite of rough.",
+   "notes": [
+    "Flat describes shape, not the opposite of smooth.",
+    "",
+    "Shiny describes how light reflects, not the opposite of smooth.",
+    "Slippery goes with smooth, so it is not an opposite."
+   ],
+   "time": 21,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0015",
+   "skill": "reasoning.v-analogy",
+   "diff": 3,
+   "stem": "Captain is to ship as pilot is to ?\nCaptain : ship :: pilot : ?",
+   "choices": [
+    "sky",
+    "uniform",
+    "flight",
+    "plane"
+   ],
+   "answer": 3,
+   "rationale": "The relationship is a worker and the vehicle the worker is in charge of. A captain steers a ship and a pilot steers a plane.",
+   "notes": [
+    "The sky is where a plane flies, not what the pilot steers.",
+    "A uniform is clothing, not the vehicle that is steered.",
+    "A flight is a trip, not the vehicle itself.",
+    ""
+   ],
+   "time": 21,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0016",
+   "skill": "reasoning.v-analogy",
+   "diff": 4,
+   "stem": "Librarian is to library as lifeguard is to ?\nLibrarian : library :: lifeguard : ?",
+   "choices": [
+    "pool",
+    "whistle",
+    "swim",
+    "towel"
+   ],
+   "answer": 0,
+   "rationale": "The relationship is a worker and the workplace. A librarian works in a library and a lifeguard works at a pool.",
+   "notes": [
+    "",
+    "A whistle is a tool the lifeguard may use, not the workplace.",
+    "Swim is an action, not a place.",
+    "A towel is not where a lifeguard works."
+   ],
+   "time": 23,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0017",
+   "skill": "reasoning.v-analogy",
+   "diff": 4,
+   "stem": "Pleased is to thrilled as annoyed is to ?\nPleased : thrilled :: annoyed : ?",
+   "choices": [
+    "calm",
+    "furious",
+    "cheerful",
+    "bored"
+   ],
+   "answer": 1,
+   "rationale": "The relationship is degree: the second word is a much stronger form of the first. Thrilled is stronger than pleased and furious is stronger than annoyed.",
+   "notes": [
+    "Calm is the opposite of annoyed, not a stronger form.",
+    "",
+    "Cheerful is a happy feeling, so it does not match annoyed.",
+    "Bored is a different feeling, not a stronger annoyed."
+   ],
+   "time": 23,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0018",
+   "skill": "reasoning.v-analogy",
+   "diff": 4,
+   "stem": "Needle is to tailor as wrench is to ?\nNeedle : tailor :: wrench : ?",
+   "choices": [
+    "farmer",
+    "teacher",
+    "singer",
+    "mechanic"
+   ],
+   "answer": 3,
+   "rationale": "The relationship is a tool and the worker who uses it. A tailor uses a needle and a mechanic uses a wrench.",
+   "notes": [
+    "A farmer does not rely on a wrench.",
+    "A teacher's tools are not a wrench.",
+    "A singer does not use a wrench.",
+    ""
+   ],
+   "time": 23,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0019",
+   "skill": "reasoning.v-analogy",
+   "diff": 4,
+   "stem": "Lens is to camera as wick is to ?\nLens : camera :: wick : ?",
+   "choices": [
+    "candle",
+    "wax",
+    "flame",
+    "match"
+   ],
+   "answer": 0,
+   "rationale": "The relationship is part and whole. A lens is part of a camera and a wick is part of a candle.",
+   "notes": [
+    "",
+    "Wax is what the candle is made of; a wick is a part of the whole candle.",
+    "A flame is produced by the candle but it is not the whole that the wick belongs to.",
+    "A match lights a candle but is not the whole object that has a wick."
+   ],
+   "time": 23,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0020",
+   "skill": "reasoning.v-analogy",
+   "diff": 4,
+   "stem": "Cold is to shiver as embarrassed is to ?\nCold : shiver :: embarrassed : ?",
+   "choices": [
+    "sneeze",
+    "yawn",
+    "blush",
+    "whisper"
+   ],
+   "answer": 2,
+   "rationale": "The relationship is cause and body reaction. Feeling cold makes you shiver and feeling embarrassed makes you blush.",
+   "notes": [
+    "Embarrassment does not cause a sneeze.",
+    "A yawn comes from being tired, not embarrassed.",
+    "",
+    "A whisper is a way of speaking, not a body reaction."
+   ],
+   "time": 23,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0021",
+   "skill": "reasoning.v-analogy",
+   "diff": 5,
+   "stem": "Begin is to commence as finish is to ?\nBegin : commence :: finish : ?",
+   "choices": [
+    "delay",
+    "repeat",
+    "ignore",
+    "complete"
+   ],
+   "answer": 3,
+   "rationale": "The relationship is synonyms. Begin and commence mean the same thing, and finish and complete mean the same thing.",
+   "notes": [
+    "To delay is to wait, which is different from finishing.",
+    "To repeat means do it again.",
+    "To ignore means pay no attention.",
+    ""
+   ],
+   "time": 25,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0022",
+   "skill": "reasoning.v-analogy",
+   "diff": 5,
+   "stem": "Victory is to defeat as arrival is to ?\nVictory : defeat :: arrival : ?",
+   "choices": [
+    "departure",
+    "journey",
+    "destination",
+    "visit"
+   ],
+   "answer": 0,
+   "rationale": "The relationship is antonyms. Victory is the opposite of defeat and arrival is the opposite of departure.",
+   "notes": [
+    "",
+    "A journey is the trip between leaving and arriving, not the opposite.",
+    "A destination is where you arrive.",
+    "A visit is a stay, not the opposite of arriving."
+   ],
+   "time": 25,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0023",
+   "skill": "reasoning.v-analogy",
+   "diff": 5,
+   "stem": "Compass is to direction as clock is to ?\nCompass : direction :: clock : ?",
+   "choices": [
+    "hour",
+    "wall",
+    "time",
+    "hands"
+   ],
+   "answer": 2,
+   "rationale": "The relationship is a tool and what it tells you. A compass shows direction and a clock shows time.",
+   "notes": [
+    "An hour is only one piece of what a clock shows.",
+    "A wall may hold a clock but is not what it tells.",
+    "",
+    "Hands are a part of a clock, not what it measures."
+   ],
+   "time": 25,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0024",
+   "skill": "reasoning.v-analogy",
+   "diff": 5,
+   "stem": "Nibble is to eat as sip is to ?\nNibble : eat :: sip : ?",
+   "choices": [
+    "thirst",
+    "drink",
+    "cup",
+    "water"
+   ],
+   "answer": 1,
+   "rationale": "The relationship is a small way of doing an action. A nibble is a small bit of eating and a sip is a small bit of drinking.",
+   "notes": [
+    "Thirst is a feeling, not an action.",
+    "",
+    "A cup holds a drink but does not name an action.",
+    "Water is something you drink, not the action of drinking."
+   ],
+   "time": 25,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0025",
+   "skill": "reasoning.v-analogy",
+   "diff": 5,
+   "stem": "Astronaut is to space as diver is to ?\nAstronaut : space :: diver : ?",
+   "choices": [
+    "ocean",
+    "desert",
+    "mountain",
+    "jungle"
+   ],
+   "answer": 0,
+   "rationale": "The relationship is a worker and the place the work happens. An astronaut works in space and a diver works in the ocean.",
+   "notes": [
+    "",
+    "A diver does not work in the desert.",
+    "Diving does not happen on a mountain.",
+    "A jungle has no deep water to dive in."
+   ],
+   "time": 25,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0026",
+   "skill": "reasoning.v-analogy",
+   "diff": 6,
+   "stem": "Ascend is to descend as advance is to ?\nAscend : descend :: advance : ?",
+   "choices": [
+    "proceed",
+    "hurry",
+    "retreat",
+    "march"
+   ],
+   "answer": 2,
+   "rationale": "The relationship is antonyms. Ascend (go up) is the opposite of descend (go down), and advance (go forward) is the opposite of retreat (go back).",
+   "notes": [
+    "Proceed means to go forward, so it matches advance.",
+    "Hurry is about speed, not the opposite direction.",
+    "",
+    "To march can be moving forward, so it does not oppose advance."
+   ],
+   "time": 27,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0027",
+   "skill": "reasoning.v-analogy",
+   "diff": 6,
+   "stem": "Goggles is to eyes as helmet is to ?\nGoggles : eyes :: helmet : ?",
+   "choices": [
+    "hair",
+    "head",
+    "shoulders",
+    "ears"
+   ],
+   "answer": 1,
+   "rationale": "The relationship is a protective gear and the body part it protects. Goggles protect the eyes and a helmet protects the head.",
+   "notes": [
+    "Hair is not what a helmet is mainly built to protect.",
+    "",
+    "A helmet does not cover the shoulders.",
+    "Some helmets cover ears but they mainly protect the head as a whole."
+   ],
+   "time": 27,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0028",
+   "skill": "reasoning.v-analogy",
+   "diff": 6,
+   "stem": "Stanza is to poem as act is to ?\nStanza : poem :: act : ?",
+   "choices": [
+    "actor",
+    "stage",
+    "audience",
+    "play"
+   ],
+   "answer": 3,
+   "rationale": "The relationship is part and whole. A stanza is a section of a poem and an act is a section of a play.",
+   "notes": [
+    "An actor performs in the play but is not what an act is part of.",
+    "A stage holds a play, but an act is a section of the play itself.",
+    "An audience watches the play but is not the whole of which an act is part.",
+    ""
+   ],
+   "time": 27,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0029",
+   "skill": "reasoning.v-analogy",
+   "diff": 6,
+   "stem": "Overeating is to stomachache as carelessness is to ?\nOvereating : stomachache :: carelessness : ?",
+   "choices": [
+    "safety",
+    "praise",
+    "accident",
+    "relax"
+   ],
+   "answer": 2,
+   "rationale": "The relationship is cause and effect. Overeating can cause a stomachache and carelessness can cause an accident.",
+   "notes": [
+    "Safety is what care brings, so it is the opposite effect.",
+    "Praise is not a likely result of carelessness.",
+    "",
+    "Relaxing is not a direct result of being careless."
+   ],
+   "time": 27,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0030",
+   "skill": "reasoning.v-analogy",
+   "diff": 6,
+   "stem": "Trumpet is to brass as flute is to ?\nTrumpet : brass :: flute : ?",
+   "choices": [
+    "percussion",
+    "woodwind",
+    "strings",
+    "orchestra"
+   ],
+   "answer": 1,
+   "rationale": "The relationship is an instrument and its family. A trumpet is a brass instrument and a flute is a woodwind instrument.",
+   "notes": [
+    "Percussion instruments are hit or shaken, and a flute is blown.",
+    "",
+    "A flute has no strings.",
+    "An orchestra is a group, not a family of instruments."
+   ],
+   "time": 27,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0031",
+   "skill": "reasoning.v-analogy",
+   "diff": 7,
+   "stem": "Hungry is to ravenous as tired is to ?\nHungry : ravenous :: tired : ?",
+   "choices": [
+    "sleepy",
+    "rested",
+    "awake",
+    "exhausted"
+   ],
+   "answer": 3,
+   "rationale": "The relationship is degree: the second word is a stronger form of the first. Ravenous is extremely hungry and exhausted is extremely tired.",
+   "notes": [
+    "Sleepy is a milder feeling, which does not match the stronger step.",
+    "Rested is the opposite of tired.",
+    "Awake is not a stronger form of tired.",
+    ""
+   ],
+   "time": 29,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0032",
+   "skill": "reasoning.v-analogy",
+   "diff": 7,
+   "stem": "Accept is to reject as praise is to ?\nAccept : reject :: praise : ?",
+   "choices": [
+    "criticize",
+    "applaud",
+    "thank",
+    "admire"
+   ],
+   "answer": 0,
+   "rationale": "The relationship is antonyms. Accept is the opposite of reject, and praise is the opposite of criticize.",
+   "notes": [
+    "",
+    "Applaud is a kind of praise, so it is a synonym.",
+    "Thank goes along with praise, so it is not an opposite.",
+    "Admire is close to praise, not the opposite."
+   ],
+   "time": 29,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0033",
+   "skill": "reasoning.v-analogy",
+   "diff": 7,
+   "stem": "Gavel is to judge as easel is to ?\nGavel : judge :: easel : ?",
+   "choices": [
+    "singer",
+    "painter",
+    "baker",
+    "pilot"
+   ],
+   "answer": 1,
+   "rationale": "The relationship is a tool and the person who uses it. A judge uses a gavel and a painter uses an easel.",
+   "notes": [
+    "A singer does not use an easel.",
+    "",
+    "A baker does not use an easel.",
+    "A pilot does not use an easel."
+   ],
+   "time": 29,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0034",
+   "skill": "reasoning.v-analogy",
+   "diff": 7,
+   "stem": "Careless is to accident as diligent is to ?\nCareless : accident :: diligent : ?",
+   "choices": [
+    "laziness",
+    "failure",
+    "accident",
+    "success"
+   ],
+   "answer": 3,
+   "rationale": "The relationship is a cause and its likely result. Careless work leads to an accident and diligent work leads to success.",
+   "notes": [
+    "Laziness is the opposite of diligence, not its result.",
+    "Failure is more likely the result of careless work, so it does not fit diligent.",
+    "Accident is the result of being careless.",
+    ""
+   ],
+   "time": 29,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0035",
+   "skill": "reasoning.v-analogy",
+   "diff": 7,
+   "stem": "Observatory is to stars as laboratory is to ?\nObservatory : stars :: laboratory : ?",
+   "choices": [
+    "experiments",
+    "parades",
+    "concerts",
+    "auctions"
+   ],
+   "answer": 0,
+   "rationale": "The relationship is a place and what is done there. People study stars in an observatory and carry out experiments in a laboratory.",
+   "notes": [
+    "",
+    "Parades do not happen in a laboratory.",
+    "Concerts are held in other places, not a laboratory.",
+    "Auctions are not held in laboratories."
+   ],
+   "time": 29,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0036",
+   "skill": "reasoning.v-analogy",
+   "diff": 8,
+   "stem": "Vivid is to dull as pungent is to ?\nVivid : dull :: pungent : ?",
+   "choices": [
+    "sour",
+    "strong",
+    "mild",
+    "smelly"
+   ],
+   "answer": 2,
+   "rationale": "The relationship is antonyms. Vivid (bright) is the opposite of dull and pungent (sharp and strong) is the opposite of mild.",
+   "notes": [
+    "Sour is a flavor, not the opposite of a strong smell.",
+    "Strong matches pungent instead of opposing it.",
+    "",
+    "Smelly is close to pungent in meaning."
+   ],
+   "time": 31,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0037",
+   "skill": "reasoning.v-analogy",
+   "diff": 8,
+   "stem": "Dislike is to despise as like is to ?\nDislike : despise :: like : ?",
+   "choices": [
+    "tolerate",
+    "notice",
+    "forget",
+    "adore"
+   ],
+   "answer": 3,
+   "rationale": "The relationship is degree. Despise is a much stronger form of dislike, and adore is a much stronger form of like.",
+   "notes": [
+    "To tolerate is weaker than liking.",
+    "To notice is not a feeling of liking.",
+    "Forgetting is not a stronger form of liking.",
+    ""
+   ],
+   "time": 31,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0038",
+   "skill": "reasoning.v-analogy",
+   "diff": 8,
+   "stem": "Anvil is to blacksmith as lectern is to ?\nAnvil : blacksmith :: lectern : ?",
+   "choices": [
+    "speaker",
+    "farmer",
+    "athlete",
+    "nurse"
+   ],
+   "answer": 0,
+   "rationale": "The relationship is a piece of equipment and the person who uses it. A blacksmith works at an anvil and a speaker stands at a lectern.",
+   "notes": [
+    "",
+    "A farmer does not rely on a lectern.",
+    "An athlete does not use a lectern.",
+    "A nurse does not use a lectern."
+   ],
+   "time": 31,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0039",
+   "skill": "reasoning.v-analogy",
+   "diff": 8,
+   "stem": "Link is to chain as vertebra is to ?\nLink : chain :: vertebra : ?",
+   "choices": [
+    "skull",
+    "muscle",
+    "spine",
+    "nerve"
+   ],
+   "answer": 2,
+   "rationale": "The relationship is part and whole. Many links make a chain and many vertebrae make a spine.",
+   "notes": [
+    "The skull is a separate bone, not what a vertebra is part of.",
+    "A muscle is not made of vertebrae.",
+    "",
+    "A nerve runs through the spine but is not built from vertebrae."
+   ],
+   "time": 31,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0040",
+   "skill": "reasoning.v-analogy",
+   "diff": 8,
+   "stem": "Antidote is to poison as extinguisher is to ?\nAntidote : poison :: extinguisher : ?",
+   "choices": [
+    "water",
+    "fire",
+    "smoke",
+    "alarm"
+   ],
+   "answer": 1,
+   "rationale": "The relationship is something that works against a danger. An antidote works against poison and an extinguisher works against fire.",
+   "notes": [
+    "Water can put out fire, but the pair names the thing that is stopped.",
+    "",
+    "Smoke is produced by fire, not stopped by an extinguisher.",
+    "An alarm warns about a fire but does not stop it."
+   ],
+   "time": 31,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0041",
+   "skill": "reasoning.v-analogy",
+   "diff": 9,
+   "stem": "Sporadic is to constant as brief is to ?\nSporadic : constant :: brief : ?",
+   "choices": [
+    "lengthy",
+    "short",
+    "quick",
+    "sudden"
+   ],
+   "answer": 0,
+   "rationale": "The relationship is antonyms. Sporadic (happening now and then) is the opposite of constant, and brief is the opposite of lengthy.",
+   "notes": [
+    "",
+    "Short is a synonym of brief, not an opposite.",
+    "Quick means nearly the same as brief.",
+    "Sudden describes how something starts, not how long it lasts."
+   ],
+   "time": 33,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0042",
+   "skill": "reasoning.v-analogy",
+   "diff": 9,
+   "stem": "Sprinkle is to downpour as murmur is to ?\nSprinkle : downpour :: murmur : ?",
+   "choices": [
+    "hum",
+    "chat",
+    "roar",
+    "silence"
+   ],
+   "answer": 2,
+   "rationale": "The relationship is degree: a small amount and a very large amount of the same thing. A sprinkle is a tiny rain and a downpour is a huge one; a murmur is a faint sound and a roar is a huge one.",
+   "notes": [
+    "A hum is also quiet, so it matches murmur rather than being its extreme.",
+    "A chat is a normal conversation, not an extreme loud sound.",
+    "",
+    "Silence is the lack of sound, not a stronger form."
+   ],
+   "time": 33,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0043",
+   "skill": "reasoning.v-analogy",
+   "diff": 9,
+   "stem": "Abridge is to shorten as amplify is to ?\nAbridge : shorten :: amplify : ?",
+   "choices": [
+    "shrink",
+    "enlarge",
+    "mute",
+    "stop"
+   ],
+   "answer": 1,
+   "rationale": "The relationship is synonyms. To abridge a text is to shorten it, and to amplify something is to make it larger or louder.",
+   "notes": [
+    "Shrink is the opposite of amplify.",
+    "",
+    "Mute makes something quieter, which is the opposite effect.",
+    "Stopping something is not the same as making it bigger."
+   ],
+   "time": 33,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0044",
+   "skill": "reasoning.v-analogy",
+   "diff": 9,
+   "stem": "Rung is to ladder as stair is to ?\nRung : ladder :: stair : ?",
+   "choices": [
+    "floor",
+    "climb",
+    "railing",
+    "staircase"
+   ],
+   "answer": 3,
+   "rationale": "The relationship is part and whole. A rung is one step of a ladder and a stair is one step of a staircase.",
+   "notes": [
+    "A floor is not what a stair is part of.",
+    "Climb is an action, not a whole object.",
+    "A railing is another part of a staircase, not the whole.",
+    ""
+   ],
+   "time": 33,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0045",
+   "skill": "reasoning.v-analogy",
+   "diff": 9,
+   "stem": "Elegy is to mourning as ode is to ?\nElegy : mourning :: ode : ?",
+   "choices": [
+    "humor",
+    "argument",
+    "praise",
+    "mystery"
+   ],
+   "answer": 2,
+   "rationale": "The relationship is a type of poem and its purpose. An elegy expresses mourning and an ode expresses praise.",
+   "notes": [
+    "An ode does not aim to be funny.",
+    "An ode is not written to argue a point.",
+    "",
+    "An ode is not meant to puzzle the reader."
+   ],
+   "time": 33,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0046",
+   "skill": "reasoning.v-analogy",
+   "diff": 10,
+   "stem": "Ambiguous is to clear as tedious is to ?\nAmbiguous : clear :: tedious : ?",
+   "choices": [
+    "boring",
+    "thrilling",
+    "long",
+    "repetitive"
+   ],
+   "answer": 1,
+   "rationale": "The relationship is antonyms. Ambiguous is the opposite of clear and tedious is the opposite of thrilling.",
+   "notes": [
+    "Boring is a synonym of tedious, not an opposite.",
+    "",
+    "Long can describe tedious things but is not an opposite.",
+    "Repetitive often goes with tedious, so it is not an opposite."
+   ],
+   "time": 35,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0047",
+   "skill": "reasoning.v-analogy",
+   "diff": 10,
+   "stem": "Chronicle is to events as ledger is to ?\nChronicle : events :: ledger : ?",
+   "choices": [
+    "recipes",
+    "poems",
+    "melodies",
+    "transactions"
+   ],
+   "answer": 3,
+   "rationale": "The relationship is a record and what it records. A chronicle records events and a ledger records money transactions.",
+   "notes": [
+    "A ledger does not record recipes.",
+    "A ledger does not record poems.",
+    "A ledger does not record melodies.",
+    ""
+   ],
+   "time": 35,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0048",
+   "skill": "reasoning.v-analogy",
+   "diff": 10,
+   "stem": "Rudder is to direction as throttle is to ?\nRudder : direction :: throttle : ?",
+   "choices": [
+    "speed",
+    "direction",
+    "fuel",
+    "distance"
+   ],
+   "answer": 0,
+   "rationale": "The relationship is a control and what it controls. A rudder controls direction and a throttle controls speed.",
+   "notes": [
+    "",
+    "Direction is controlled by the rudder, so it repeats the first pair.",
+    "Fuel powers a vehicle but a throttle controls how fast it goes.",
+    "Distance is how far, not what a throttle controls."
+   ],
+   "time": 35,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0049",
+   "skill": "reasoning.v-analogy",
+   "diff": 10,
+   "stem": "Prune is to tree as edit is to ?\nPrune : tree :: edit : ?",
+   "choices": [
+    "pencil",
+    "essay",
+    "library",
+    "printing"
+   ],
+   "answer": 1,
+   "rationale": "The relationship is an action and the thing it improves. You prune a tree to trim it and you edit an essay to improve it.",
+   "notes": [
+    "A pencil is a tool for editing, not the thing being improved.",
+    "",
+    "A library is a place, not the thing being edited.",
+    "Printing comes after editing."
+   ],
+   "time": 35,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0050",
+   "skill": "reasoning.v-analogy",
+   "diff": 10,
+   "stem": "Philanthropist is to generosity as hermit is to ?\nPhilanthropist : generosity :: hermit : ?",
+   "choices": [
+    "travel",
+    "silence",
+    "wealth",
+    "solitude"
+   ],
+   "answer": 3,
+   "rationale": "The relationship is a person and the quality that defines that person. A philanthropist is known for generosity and a hermit is known for living in solitude.",
+   "notes": [
+    "A hermit does not become known for travel.",
+    "Silence is related but is not the way of life that defines a hermit.",
+    "Wealth is unrelated to being a hermit.",
+    ""
+   ],
+   "time": 35,
+   "tags": [
+    "verbal-analogy"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0051",
+   "skill": "reasoning.v-classify",
+   "diff": 1,
+   "stem": "Which word belongs with these three?\ncow, pig, sheep",
+   "choices": [
+    "goat",
+    "barn",
+    "farmer",
+    "milk"
+   ],
+   "answer": 0,
+   "rationale": "The three words are all farm animals. Goat is a farm animal too, but a barn, a farmer and milk are not animals.",
+   "notes": [
+    "",
+    "A barn is a building, not an animal.",
+    "A farmer is a person, not a farm animal.",
+    "Milk is a food, not an animal."
+   ],
+   "time": 17,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0052",
+   "skill": "reasoning.v-classify",
+   "diff": 1,
+   "stem": "Which word belongs with these three?\npencil, crayon, marker",
+   "choices": [
+    "paper",
+    "desk",
+    "pen",
+    "glue"
+   ],
+   "answer": 2,
+   "rationale": "All three are tools you write or draw with. A pen is also a writing tool.",
+   "notes": [
+    "Paper is what you write on, not what you write with.",
+    "A desk is furniture, not a writing tool.",
+    "",
+    "Glue sticks things together; it does not write."
+   ],
+   "time": 17,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0053",
+   "skill": "reasoning.v-classify",
+   "diff": 1,
+   "stem": "Which word belongs with these three?\ntable, chair, bed",
+   "choices": [
+    "apple",
+    "sofa",
+    "truck",
+    "hat"
+   ],
+   "answer": 1,
+   "rationale": "The three words are all furniture. A sofa is furniture too.",
+   "notes": [
+    "An apple is a food, not furniture.",
+    "",
+    "A truck is a vehicle, not furniture.",
+    "A hat is clothing, not furniture."
+   ],
+   "time": 17,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0054",
+   "skill": "reasoning.v-classify",
+   "diff": 1,
+   "stem": "Which word belongs with these three?\none, two, three",
+   "choices": [
+    "seven",
+    "circle",
+    "green",
+    "window"
+   ],
+   "answer": 0,
+   "rationale": "The three words are all numbers. Seven is a number as well.",
+   "notes": [
+    "",
+    "A circle is a shape, not a number.",
+    "Green is a color, not a number.",
+    "A window is part of a building, not a number."
+   ],
+   "time": 17,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0055",
+   "skill": "reasoning.v-classify",
+   "diff": 2,
+   "stem": "Which word belongs with these three?\nsummer, winter, spring",
+   "choices": [
+    "July",
+    "weather",
+    "autumn",
+    "holiday"
+   ],
+   "answer": 2,
+   "rationale": "The three words are seasons of the year. Autumn is the fourth season.",
+   "notes": [
+    "July is one month, not a season.",
+    "Weather is a general idea, not one of the four seasons.",
+    "",
+    "A holiday is a special day, not a season."
+   ],
+   "time": 19,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0056",
+   "skill": "reasoning.v-classify",
+   "diff": 2,
+   "stem": "Which word belongs with these three?\nnose, mouth, eyes",
+   "choices": [
+    "hat",
+    "ears",
+    "knees",
+    "gloves"
+   ],
+   "answer": 1,
+   "rationale": "The three words are parts of the head that help us sense things. Ears fit, while a hat and gloves are clothing and knees are on the legs.",
+   "notes": [
+    "A hat is worn on the head but is not a body part.",
+    "",
+    "Knees are on the legs, not the head.",
+    "Gloves are clothing, not body parts."
+   ],
+   "time": 19,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0057",
+   "skill": "reasoning.v-classify",
+   "diff": 2,
+   "stem": "Which word belongs with these three?\nwhale, shark, dolphin",
+   "choices": [
+    "kangaroo",
+    "eagle",
+    "elephant",
+    "octopus"
+   ],
+   "answer": 3,
+   "rationale": "The three animals all live in the ocean. An octopus lives in the ocean too, while the other choices live on land or in the air.",
+   "notes": [
+    "A kangaroo lives on land.",
+    "An eagle is a bird that lives in the air and on land.",
+    "An elephant lives on land.",
+    ""
+   ],
+   "time": 19,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0058",
+   "skill": "reasoning.v-classify",
+   "diff": 2,
+   "stem": "Which word belongs with these three?\ncarrot, potato, onion",
+   "choices": [
+    "apple",
+    "bread",
+    "broccoli",
+    "cheese"
+   ],
+   "answer": 2,
+   "rationale": "The three foods are vegetables. Broccoli is a vegetable too, while an apple is a fruit, bread is a grain food and cheese is dairy.",
+   "notes": [
+    "An apple is a fruit, not a vegetable.",
+    "Bread is made from grain and is not a vegetable.",
+    "",
+    "Cheese is a dairy food, not a vegetable."
+   ],
+   "time": 19,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0059",
+   "skill": "reasoning.v-classify",
+   "diff": 3,
+   "stem": "Which word belongs with these three?\nTexas, Ohio, Maine",
+   "choices": [
+    "Canada",
+    "Oregon",
+    "Paris",
+    "Africa"
+   ],
+   "answer": 1,
+   "rationale": "The three words are U.S. states. Oregon is a state, while Canada is a country, Paris is a city and Africa is a continent.",
+   "notes": [
+    "Canada is a country, not a state.",
+    "",
+    "Paris is a city, not a state.",
+    "Africa is a continent, not a state."
+   ],
+   "time": 21,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0060",
+   "skill": "reasoning.v-classify",
+   "diff": 3,
+   "stem": "Which word belongs with these three?\nsneakers, sandals, boots",
+   "choices": [
+    "scarf",
+    "gloves",
+    "hat",
+    "slippers"
+   ],
+   "answer": 3,
+   "rationale": "The three words are all things worn on the feet. Slippers are too.",
+   "notes": [
+    "A scarf is worn on the neck, not on the feet.",
+    "Gloves are worn on the hands.",
+    "A hat is worn on the head.",
+    ""
+   ],
+   "time": 21,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0061",
+   "skill": "reasoning.v-classify",
+   "diff": 3,
+   "stem": "Which word belongs with these three?\nteacher, doctor, firefighter",
+   "choices": [
+    "mechanic",
+    "hospital",
+    "uniform",
+    "school"
+   ],
+   "answer": 0,
+   "rationale": "The three words are jobs that people do. A mechanic is a job too, while a hospital and school are places and a uniform is clothing.",
+   "notes": [
+    "",
+    "A hospital is a place, not a job.",
+    "A uniform is clothing, not a job.",
+    "A school is a place, not a person with a job."
+   ],
+   "time": 21,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0062",
+   "skill": "reasoning.v-classify",
+   "diff": 3,
+   "stem": "Which word belongs with these three?\nhop, skip, leap",
+   "choices": [
+    "crawl",
+    "bound",
+    "stroll",
+    "shuffle"
+   ],
+   "answer": 1,
+   "rationale": "The three words are all quick springing, jumping movements. To bound is to move in springing jumps, while crawl, stroll and shuffle are low or slow moves.",
+   "notes": [
+    "Crawling keeps the body low to the ground instead of jumping.",
+    "",
+    "Strolling is a slow walk with no jumping.",
+    "Shuffling is sliding feet along the ground, not jumping."
+   ],
+   "time": 21,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0063",
+   "skill": "reasoning.v-classify",
+   "diff": 4,
+   "stem": "Which word belongs with these three?\npitcher, catcher, shortstop",
+   "choices": [
+    "goalie",
+    "quarterback",
+    "referee",
+    "outfielder"
+   ],
+   "answer": 3,
+   "rationale": "The three words are positions in baseball. An outfielder is a baseball position too, while a goalie and quarterback are other sports and a referee is not a player.",
+   "notes": [
+    "A goalie plays soccer or hockey, not baseball.",
+    "A quarterback plays football.",
+    "A referee is an official, not a baseball player.",
+    ""
+   ],
+   "time": 23,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0064",
+   "skill": "reasoning.v-classify",
+   "diff": 4,
+   "stem": "Which word belongs with these three?\nviolin, cello, viola",
+   "choices": [
+    "harp",
+    "tuba",
+    "clarinet",
+    "drum"
+   ],
+   "answer": 0,
+   "rationale": "All three are string instruments. A harp has strings too, while a tuba, clarinet and drum make sound in other ways.",
+   "notes": [
+    "",
+    "A tuba is blown and is a brass instrument, not a string instrument.",
+    "A clarinet is blown and is a woodwind, not a string instrument.",
+    "A drum is hit and is a percussion instrument."
+   ],
+   "time": 23,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0065",
+   "skill": "reasoning.v-classify",
+   "diff": 4,
+   "stem": "Which word belongs with these three?\ncheddar, mozzarella, brie",
+   "choices": [
+    "butter",
+    "yogurt",
+    "Swiss",
+    "milk"
+   ],
+   "answer": 2,
+   "rationale": "The three words are kinds of cheese. Swiss is a cheese too, while butter, yogurt and milk are other dairy foods.",
+   "notes": [
+    "Butter is a dairy food but is not a cheese.",
+    "Yogurt is a dairy food but is not a cheese.",
+    "",
+    "Milk is a dairy drink but is not a cheese."
+   ],
+   "time": 23,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0066",
+   "skill": "reasoning.v-classify",
+   "diff": 4,
+   "stem": "Which word belongs with these three?\nsunny, cloudy, rainy",
+   "choices": [
+    "snowflake",
+    "umbrella",
+    "forecast",
+    "foggy"
+   ],
+   "answer": 3,
+   "rationale": "The three words describe weather conditions. Foggy is a weather condition, while a snowflake, an umbrella and a forecast are not.",
+   "notes": [
+    "A snowflake is a thing, not a type of weather condition.",
+    "An umbrella is an object used in the rain.",
+    "A forecast is a prediction, not a weather condition.",
+    ""
+   ],
+   "time": 23,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0067",
+   "skill": "reasoning.v-classify",
+   "diff": 5,
+   "stem": "Which word belongs with these three?\nnoun, verb, adjective",
+   "choices": [
+    "adverb",
+    "sentence",
+    "comma",
+    "vowel"
+   ],
+   "answer": 0,
+   "rationale": "The three words are parts of speech. Adverb is also a part of speech, while a sentence, comma and vowel are not.",
+   "notes": [
+    "",
+    "A sentence is made of parts of speech; it is not one itself.",
+    "A comma is punctuation, not a part of speech.",
+    "A vowel is a kind of letter, not a part of speech."
+   ],
+   "time": 25,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0068",
+   "skill": "reasoning.v-classify",
+   "diff": 5,
+   "stem": "Which word belongs with these three?\ngills, fins, scales",
+   "choices": [
+    "wings",
+    "fur",
+    "tail",
+    "claws"
+   ],
+   "answer": 2,
+   "rationale": "The three words are body parts of a fish. A tail is also a fish part, while wings, fur and claws are not.",
+   "notes": [
+    "Fish do not have wings.",
+    "Fish do not have fur.",
+    "",
+    "Fish do not have claws."
+   ],
+   "time": 25,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0069",
+   "skill": "reasoning.v-classify",
+   "diff": 5,
+   "stem": "Which word belongs with these three?\nfirst, second, third",
+   "choices": [
+    "four",
+    "fourth",
+    "half",
+    "double"
+   ],
+   "answer": 1,
+   "rationale": "The three words show order or position, called ordinal numbers. Fourth is the next ordinal number, while four, half and double do not show order.",
+   "notes": [
+    "Four tells how many; fourth tells the position.",
+    "",
+    "Half is a fraction.",
+    "Double means twice as much."
+   ],
+   "time": 25,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0070",
+   "skill": "reasoning.v-classify",
+   "diff": 5,
+   "stem": "Which word belongs with these three?\ntundra, rainforest, desert",
+   "choices": [
+    "grassland",
+    "volcano",
+    "island",
+    "river"
+   ],
+   "answer": 0,
+   "rationale": "The three words are biomes, large regions with a typical climate and living things. Grassland is a biome too.",
+   "notes": [
+    "",
+    "A volcano is a landform, not a biome.",
+    "An island is a landform surrounded by water.",
+    "A river is a body of water, not a biome."
+   ],
+   "time": 25,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0071",
+   "skill": "reasoning.v-classify",
+   "diff": 6,
+   "stem": "Which word belongs with these three?\nevaporation, condensation, collection",
+   "choices": [
+    "erosion",
+    "pollution",
+    "precipitation",
+    "irrigation"
+   ],
+   "answer": 2,
+   "rationale": "The three words are steps in the water cycle. Precipitation is a step too.",
+   "notes": [
+    "Erosion wears away land and is not a step in the water cycle.",
+    "Pollution is a problem, not a step in the water cycle.",
+    "",
+    "Irrigation is a farming method, not a natural step."
+   ],
+   "time": 27,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0072",
+   "skill": "reasoning.v-classify",
+   "diff": 6,
+   "stem": "Which word belongs with these three?\nmammals, reptiles, amphibians",
+   "choices": [
+    "insects",
+    "birds",
+    "spiders",
+    "snails"
+   ],
+   "answer": 1,
+   "rationale": "The three words are groups of animals with backbones. Birds have a backbone, while insects, spiders and snails do not.",
+   "notes": [
+    "Insects have no backbone.",
+    "",
+    "Spiders have no backbone.",
+    "Snails have no backbone."
+   ],
+   "time": 27,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0073",
+   "skill": "reasoning.v-classify",
+   "diff": 6,
+   "stem": "Which word belongs with these three?\nsum, difference, product",
+   "choices": [
+    "factor",
+    "digit",
+    "symbol",
+    "quotient"
+   ],
+   "answer": 3,
+   "rationale": "The three words are answers to math operations: add, subtract and multiply. A quotient is the answer to division.",
+   "notes": [
+    "A factor is a number that is multiplied, not the result of an operation.",
+    "A digit is one numeral, not a result.",
+    "A symbol is a sign, not a result.",
+    ""
+   ],
+   "time": 27,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0074",
+   "skill": "reasoning.v-classify",
+   "diff": 6,
+   "stem": "Which word belongs with these three?\npredator, prey, scavenger",
+   "choices": [
+    "habitat",
+    "climate",
+    "decomposer",
+    "season"
+   ],
+   "answer": 2,
+   "rationale": "The three words are roles that living things play in a food web. A decomposer is also a role, while habitat, climate and season are not.",
+   "notes": [
+    "A habitat is a place, not a role.",
+    "Climate is a weather pattern, not a role.",
+    "",
+    "A season is a time of year, not a role."
+   ],
+   "time": 27,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0075",
+   "skill": "reasoning.v-classify",
+   "diff": 7,
+   "stem": "Which word belongs with these three?\nunhappy, undo, unfair",
+   "choices": [
+    "uncle",
+    "unlock",
+    "under",
+    "unit"
+   ],
+   "answer": 1,
+   "rationale": "Each word is made of the prefix un- plus a base word (happy, do, fair). Unlock is un- plus lock, while uncle, under and unit just start with the letters un.",
+   "notes": [
+    "Uncle only starts with the letters un; it is not a word with the prefix un-.",
+    "",
+    "Under only starts with the letters un; it is not made with the prefix un-.",
+    "Unit only starts with the letters un; it is not made with the prefix un-."
+   ],
+   "time": 29,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0076",
+   "skill": "reasoning.v-classify",
+   "diff": 7,
+   "stem": "Which word belongs with these three?\nacute, obtuse, right",
+   "choices": [
+    "parallel",
+    "square",
+    "diagonal",
+    "straight"
+   ],
+   "answer": 3,
+   "rationale": "The three words are kinds of angles. A straight angle is an angle of 180°, while parallel, square and diagonal are not angles.",
+   "notes": [
+    "Parallel describes lines, not an angle.",
+    "Square is a shape, not an angle type.",
+    "Diagonal is a line between corners, not an angle type.",
+    ""
+   ],
+   "time": 29,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0077",
+   "skill": "reasoning.v-classify",
+   "diff": 7,
+   "stem": "Which word belongs with these three?\npistil, stamen, petal",
+   "choices": [
+    "sepal",
+    "root",
+    "trunk",
+    "bark"
+   ],
+   "answer": 0,
+   "rationale": "The three words are parts of a flower. A sepal is a flower part, while a root, trunk and bark are other plant parts.",
+   "notes": [
+    "",
+    "A root belongs to the plant but not the flower.",
+    "A trunk is a tree part, not a flower part.",
+    "Bark covers a tree, not a flower."
+   ],
+   "time": 29,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0078",
+   "skill": "reasoning.v-classify",
+   "diff": 7,
+   "stem": "Which word belongs with these three?\ncarnivore, herbivore, omnivore",
+   "choices": [
+    "predator",
+    "insectivore",
+    "nocturnal",
+    "mammal"
+   ],
+   "answer": 1,
+   "rationale": "The three words name what an animal eats (its diet). An insectivore eats insects, while predator, nocturnal and mammal do not name a diet.",
+   "notes": [
+    "A predator hunts, but the pattern names what an animal eats.",
+    "",
+    "Nocturnal tells when an animal is active, not what it eats.",
+    "Mammal is a type of animal, not a diet."
+   ],
+   "time": 29,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0079",
+   "skill": "reasoning.v-classify",
+   "diff": 8,
+   "stem": "Which word belongs with these three?\nmean, median, mode",
+   "choices": [
+    "equation",
+    "fraction",
+    "angle",
+    "range"
+   ],
+   "answer": 3,
+   "rationale": "The three words are ways to describe a set of numbers in data. Range is a data measure too, while equation, fraction and angle are not.",
+   "notes": [
+    "An equation is a statement of equal values, not a data measure.",
+    "A fraction is a number, not a data measure.",
+    "An angle belongs to geometry, not data.",
+    ""
+   ],
+   "time": 31,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0080",
+   "skill": "reasoning.v-classify",
+   "diff": 8,
+   "stem": "Which word belongs with these three?\nbiology, biography, biome",
+   "choices": [
+    "biosphere",
+    "bicycle",
+    "biscuit",
+    "bison"
+   ],
+   "answer": 0,
+   "rationale": "The three words share the Greek root bio, meaning life. Biosphere (the part of Earth with life) does too, while bicycle, biscuit and bison do not.",
+   "notes": [
+    "",
+    "Bicycle starts with bi, meaning two, not bio, meaning life.",
+    "Biscuit just starts with the letters bi.",
+    "Bison only starts with the letters bi and is a name of an animal."
+   ],
+   "time": 31,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0081",
+   "skill": "reasoning.v-classify",
+   "diff": 8,
+   "stem": "Which word belongs with these three?\nballad, ode, haiku",
+   "choices": [
+    "novel",
+    "essay",
+    "limerick",
+    "fable"
+   ],
+   "answer": 2,
+   "rationale": "The three words are kinds of poems. A limerick is a poem too, while a novel, essay and fable are prose.",
+   "notes": [
+    "A novel is a long story, not a poem.",
+    "An essay is prose, not a poem.",
+    "",
+    "A fable is a short story with a lesson, not a poem."
+   ],
+   "time": 31,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0082",
+   "skill": "reasoning.v-classify",
+   "diff": 8,
+   "stem": "Which word belongs with these three?\nchord, melody, rhythm",
+   "choices": [
+    "audience",
+    "concert",
+    "recital",
+    "harmony"
+   ],
+   "answer": 3,
+   "rationale": "The three words are elements that make up music. Harmony is also an element of music, while audience, concert and recital are people or events.",
+   "notes": [
+    "An audience listens; it is not an element of music.",
+    "A concert is an event, not an element of music.",
+    "A recital is an event, not an element of music.",
+    ""
+   ],
+   "time": 31,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0083",
+   "skill": "reasoning.v-classify",
+   "diff": 9,
+   "stem": "Which word belongs with these three?\nsprint, dash, bolt",
+   "choices": [
+    "dart",
+    "plod",
+    "trudge",
+    "linger"
+   ],
+   "answer": 0,
+   "rationale": "The three words all mean to move very quickly. Dart means to move suddenly and fast, while plod, trudge and linger mean to move slowly or to stay.",
+   "notes": [
+    "",
+    "To plod is to walk slowly and heavily.",
+    "To trudge is to walk slowly with effort.",
+    "To linger is to stay behind, not move fast."
+   ],
+   "time": 33,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0084",
+   "skill": "reasoning.v-classify",
+   "diff": 9,
+   "stem": "Which word belongs with these three?\ngranite, basalt, obsidian",
+   "choices": [
+    "limestone",
+    "marble",
+    "pumice",
+    "sandstone"
+   ],
+   "answer": 2,
+   "rationale": "The three rocks are igneous, formed from cooled melted rock. Pumice forms the same way, while limestone and sandstone are sedimentary and marble is metamorphic.",
+   "notes": [
+    "Limestone is a sedimentary rock, not an igneous rock.",
+    "Marble is a metamorphic rock, not an igneous rock.",
+    "",
+    "Sandstone is a sedimentary rock, not an igneous rock."
+   ],
+   "time": 33,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0085",
+   "skill": "reasoning.v-classify",
+   "diff": 9,
+   "stem": "Which word belongs with these three?\nnovelist, poet, playwright",
+   "choices": [
+    "editor",
+    "essayist",
+    "publisher",
+    "reader"
+   ],
+   "answer": 1,
+   "rationale": "The three words are people who write literature. An essayist writes essays, while an editor, publisher and reader work with writing without creating it.",
+   "notes": [
+    "An editor improves writing but is not the author of it.",
+    "",
+    "A publisher prints and sells books.",
+    "A reader reads the work; he or she does not write it."
+   ],
+   "time": 33,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0086",
+   "skill": "reasoning.v-classify",
+   "diff": 9,
+   "stem": "Which word belongs with these three?\ngratitude, loyalty, honesty",
+   "choices": [
+    "compassion",
+    "jealousy",
+    "greed",
+    "envy"
+   ],
+   "answer": 0,
+   "rationale": "The three words are virtues, good qualities of character. Compassion is a virtue too, while jealousy, greed and envy are faults.",
+   "notes": [
+    "",
+    "Jealousy is a negative feeling, not a virtue.",
+    "Greed is a fault, not a virtue.",
+    "Envy is a negative feeling, not a virtue."
+   ],
+   "time": 33,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0087",
+   "skill": "reasoning.v-classify",
+   "diff": 10,
+   "stem": "Which word belongs with these three?\nruthless, callous, merciless",
+   "choices": [
+    "lenient",
+    "benevolent",
+    "pitiless",
+    "sentimental"
+   ],
+   "answer": 2,
+   "rationale": "The three words all mean having no pity or kindness. Pitiless means the same, while lenient and benevolent mean the opposite.",
+   "notes": [
+    "Lenient means gentle in punishment, the opposite meaning.",
+    "Benevolent means kind, the opposite meaning.",
+    "",
+    "Sentimental means emotional, which is different from cold-hearted."
+   ],
+   "time": 35,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0088",
+   "skill": "reasoning.v-classify",
+   "diff": 10,
+   "stem": "Which word belongs with these three?\nephemeral, fleeting, transient",
+   "choices": [
+    "eternal",
+    "momentary",
+    "vivid",
+    "gradual"
+   ],
+   "answer": 1,
+   "rationale": "The three words all mean lasting only a short time. Momentary means lasting a moment, while eternal means forever.",
+   "notes": [
+    "Eternal means lasting forever, the opposite.",
+    "",
+    "Vivid means bright or clear, which is unrelated to length of time.",
+    "Gradual means slow, which is different from short-lived."
+   ],
+   "time": 35,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0089",
+   "skill": "reasoning.v-classify",
+   "diff": 10,
+   "stem": "Which word belongs with these three?\nambassador, envoy, diplomat",
+   "choices": [
+    "senator",
+    "soldier",
+    "tourist",
+    "emissary"
+   ],
+   "answer": 3,
+   "rationale": "The three words all name a person sent to represent a nation or leader. An emissary is sent on a mission, while a senator, soldier and tourist have different roles.",
+   "notes": [
+    "A senator makes laws at home rather than representing a nation abroad.",
+    "A soldier fights; he or she does not negotiate for a nation.",
+    "A tourist travels for fun and does not represent a nation.",
+    ""
+   ],
+   "time": 35,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0090",
+   "skill": "reasoning.v-classify",
+   "diff": 10,
+   "stem": "Which word belongs with these three?\nkinetic, potential, thermal",
+   "choices": [
+    "friction",
+    "gravity",
+    "chemical",
+    "inertia"
+   ],
+   "answer": 2,
+   "rationale": "The three words are forms of energy. Chemical energy is also a form of energy, while friction, gravity and inertia are forces or properties.",
+   "notes": [
+    "Friction is a force, not a kind of energy.",
+    "Gravity is a force, not a kind of energy.",
+    "",
+    "Inertia is a property of matter, not a kind of energy."
+   ],
+   "time": 35,
+   "tags": [
+    "verbal-classification"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0091",
+   "skill": "reasoning.v-sentence",
+   "diff": 1,
+   "stem": "Choose the word that best completes the sentence.\nI use a ____ to dry my body after a bath.",
+   "choices": [
+    "cup",
+    "pillow",
+    "spoon",
+    "towel"
+   ],
+   "answer": 3,
+   "rationale": "Drying yourself needs something soft that soaks up water. A towel does that.",
+   "notes": [
+    "A cup holds drinks; it cannot dry you.",
+    "A pillow is for sleeping on.",
+    "A spoon is for eating.",
+    ""
+   ],
+   "time": 20,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0092",
+   "skill": "reasoning.v-sentence",
+   "diff": 1,
+   "stem": "Choose the word that best completes the sentence.\nThe fish swam happily in the ____.",
+   "choices": [
+    "closet",
+    "tree",
+    "pond",
+    "sky"
+   ],
+   "answer": 2,
+   "rationale": "Fish swim in water, so the best place is a pond.",
+   "notes": [
+    "A closet is a room for clothes.",
+    "Fish cannot swim in a tree.",
+    "",
+    "Fish live in water, not in the sky."
+   ],
+   "time": 20,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0093",
+   "skill": "reasoning.v-sentence",
+   "diff": 1,
+   "stem": "Choose the word that best completes the sentence.\nBecause the dog was ____, it drank a whole bowl of water.",
+   "choices": [
+    "sleepy",
+    "thirsty",
+    "tall",
+    "proud"
+   ],
+   "answer": 1,
+   "rationale": "The word because tells us the dog drank water due to a need. A thirsty dog needs water.",
+   "notes": [
+    "A sleepy dog would nap, not drink.",
+    "",
+    "Being tall does not make a dog drink water.",
+    "Pride is not a reason to drink water."
+   ],
+   "time": 20,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0094",
+   "skill": "reasoning.v-sentence",
+   "diff": 1,
+   "stem": "Choose the word that best completes the sentence.\nZoe was ____ when she saw her birthday cake with candles.",
+   "choices": [
+    "sad",
+    "angry",
+    "sleepy",
+    "excited"
+   ],
+   "answer": 3,
+   "rationale": "A birthday cake is a happy surprise, so Zoe would feel excited.",
+   "notes": [
+    "A birthday cake is usually a happy sight.",
+    "A cake with candles would not usually make her angry.",
+    "Sleepiness does not fit a happy moment like this.",
+    ""
+   ],
+   "time": 20,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0095",
+   "skill": "reasoning.v-sentence",
+   "diff": 2,
+   "stem": "Choose the word that best completes the sentence.\nThe little boy was ____ of the dark, so he asked for a night-light.",
+   "choices": [
+    "afraid",
+    "proud",
+    "hungry",
+    "tall"
+   ],
+   "answer": 0,
+   "rationale": "Someone asks for a night-light because the dark scares him, so afraid fits.",
+   "notes": [
+    "",
+    "Pride is not a reason to want a light.",
+    "Hunger is not linked to the dark.",
+    "Being tall does not explain wanting a light."
+   ],
+   "time": 22,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0096",
+   "skill": "reasoning.v-sentence",
+   "diff": 2,
+   "stem": "Choose the word that best completes the sentence.\nA ____ rainbow stretched across the sky after the storm.",
+   "choices": [
+    "heavy",
+    "colorful",
+    "loud",
+    "sticky"
+   ],
+   "answer": 1,
+   "rationale": "A rainbow is known for its many colors, so colorful is the best word.",
+   "notes": [
+    "A rainbow is light and has no weight.",
+    "",
+    "A rainbow makes no sound.",
+    "A rainbow cannot be touched."
+   ],
+   "time": 22,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0097",
+   "skill": "reasoning.v-sentence",
+   "diff": 2,
+   "stem": "Choose the word that best completes the sentence.\nThe cat ____ onto the high shelf with one jump.",
+   "choices": [
+    "crawled",
+    "spilled",
+    "whispered",
+    "leaped"
+   ],
+   "answer": 3,
+   "rationale": "One jump onto a high shelf describes a leap. Leaped matches the action.",
+   "notes": [
+    "Crawling is slow and does not match one jump.",
+    "A cat can spill a drink, but not itself onto a shelf.",
+    "Whispering is speaking softly.",
+    ""
+   ],
+   "time": 22,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0098",
+   "skill": "reasoning.v-sentence",
+   "diff": 2,
+   "stem": "Choose the word that best completes the sentence.\nWe use a ____ to find out how much a bag of apples weighs.",
+   "choices": [
+    "scale",
+    "ruler",
+    "clock",
+    "thermometer"
+   ],
+   "answer": 0,
+   "rationale": "Weight is measured with a scale, the tool made to find how heavy something is.",
+   "notes": [
+    "",
+    "A ruler measures length, not weight.",
+    "A clock tells the time.",
+    "A thermometer measures temperature."
+   ],
+   "time": 22,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0099",
+   "skill": "reasoning.v-sentence",
+   "diff": 3,
+   "stem": "Choose the word that best completes the sentence.\nThe tired hikers took a ____ before climbing higher.",
+   "choices": [
+    "race",
+    "bath",
+    "rest",
+    "trick"
+   ],
+   "answer": 2,
+   "rationale": "Tired hikers need to stop and relax. A rest is what they take.",
+   "notes": [
+    "Tired people do not start a race.",
+    "Hikers on a trail cannot take a bath.",
+    "",
+    "A trick has nothing to do with being tired."
+   ],
+   "time": 24,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0100",
+   "skill": "reasoning.v-sentence",
+   "diff": 3,
+   "stem": "Choose the word that best completes the sentence.\nOur teacher asked us to ____ our names at the top of the page.",
+   "choices": [
+    "eat",
+    "whisper",
+    "carry",
+    "write"
+   ],
+   "answer": 3,
+   "rationale": "A name on a page is put there by writing it.",
+   "notes": [
+    "You cannot eat a name.",
+    "Whispering is speaking, not putting a name on the page.",
+    "Carrying does not put a name on the page.",
+    ""
+   ],
+   "time": 24,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0101",
+   "skill": "reasoning.v-sentence",
+   "diff": 3,
+   "stem": "Choose the word that best completes the sentence.\nThe kitten was so ____ that it fit in the palm of my hand.",
+   "choices": [
+    "tiny",
+    "enormous",
+    "heavy",
+    "noisy"
+   ],
+   "answer": 0,
+   "rationale": "Fitting in a palm means being very small, so tiny is the best choice.",
+   "notes": [
+    "",
+    "An enormous kitten could not fit in a palm.",
+    "A heavy kitten would not fit comfortably in a palm.",
+    "Noise does not affect size."
+   ],
+   "time": 24,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0102",
+   "skill": "reasoning.v-sentence",
+   "diff": 3,
+   "stem": "Choose the word that best completes the sentence.\nKai was ____ for his friend's help, so he said thank you.",
+   "choices": [
+    "rude",
+    "bored",
+    "grateful",
+    "jealous"
+   ],
+   "answer": 2,
+   "rationale": "Saying thank you shows thankfulness, so grateful is the best fit.",
+   "notes": [
+    "A rude person would not say thank you.",
+    "Boredom does not lead to thanks.",
+    "",
+    "Jealousy does not lead to thanks."
+   ],
+   "time": 24,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0103",
+   "skill": "reasoning.v-sentence",
+   "diff": 4,
+   "stem": "Choose the word that best completes the sentence.\nThe farmer was ____ about the storm because it might ruin his crops.",
+   "choices": [
+    "delighted",
+    "worried",
+    "bored",
+    "careless"
+   ],
+   "answer": 1,
+   "rationale": "The word because explains the feeling: a storm that could ruin crops would make him worried.",
+   "notes": [
+    "A farmer would not be delighted by a storm that could ruin crops.",
+    "",
+    "Boredom does not match a possible loss.",
+    "Careless describes how someone acts, not how a storm makes him feel."
+   ],
+   "time": 26,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0104",
+   "skill": "reasoning.v-sentence",
+   "diff": 4,
+   "stem": "Choose the word that best completes the sentence.\nPlease ____ your voices in the library so others can read.",
+   "choices": [
+    "lower",
+    "raise",
+    "share",
+    "record"
+   ],
+   "answer": 0,
+   "rationale": "Readers need quiet, so we should make our voices quieter. Lower means to make less loud.",
+   "notes": [
+    "",
+    "Raising voices would disturb readers.",
+    "Sharing voices does not fit the sentence.",
+    "Recording voices does not help others read."
+   ],
+   "time": 26,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0105",
+   "skill": "reasoning.v-sentence",
+   "diff": 4,
+   "stem": "Choose the word that best completes the sentence.\nThe ____ through the cave was so narrow that we had to crawl.",
+   "choices": [
+    "cliff",
+    "window",
+    "passage",
+    "puddle"
+   ],
+   "answer": 2,
+   "rationale": "A narrow way through a cave is a passage.",
+   "notes": [
+    "A cliff is a steep rock face, not something you crawl through.",
+    "A cave does not have a window to crawl through.",
+    "",
+    "A puddle would not need crawling."
+   ],
+   "time": 26,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0106",
+   "skill": "reasoning.v-sentence",
+   "diff": 4,
+   "stem": "Choose the word that best completes the sentence.\nAlthough she was nervous, Lila spoke ____ and clearly to the whole class.",
+   "choices": [
+    "nervously",
+    "confidently",
+    "carelessly",
+    "sleepily"
+   ],
+   "answer": 1,
+   "rationale": "The word although signals a contrast. She was nervous, but spoke confidently.",
+   "notes": [
+    "Although signals a contrast, but nervously would not contrast with nervous.",
+    "",
+    "Careless speech would not be clear.",
+    "Sleepy speech would not be clear."
+   ],
+   "time": 26,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0107",
+   "skill": "reasoning.v-sentence",
+   "diff": 5,
+   "stem": "Choose the word that best completes the sentence.\nThe soup was too salty, so Dad added water to ____ the flavor.",
+   "choices": [
+    "boil",
+    "spoil",
+    "strengthen",
+    "dilute"
+   ],
+   "answer": 3,
+   "rationale": "Adding water makes a strong taste weaker. Dilute means to make weaker by adding liquid.",
+   "notes": [
+    "Boiling would not weaken the flavor by itself.",
+    "Spoil means to ruin, which is not the goal.",
+    "Strengthening would make it saltier, the opposite of the goal.",
+    ""
+   ],
+   "time": 28,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0108",
+   "skill": "reasoning.v-sentence",
+   "diff": 5,
+   "stem": "Choose the word that best completes the sentence.\nThe thick fog made driving ____, so the bus moved slowly.",
+   "choices": [
+    "easy",
+    "quick",
+    "difficult",
+    "pleasant"
+   ],
+   "answer": 2,
+   "rationale": "The bus moved slowly because fog makes it hard to see. Difficult fits that reason.",
+   "notes": [
+    "If driving were easy, the bus would not slow down.",
+    "Fog does not make driving quicker.",
+    "",
+    "A slow bus suggests a problem, not a pleasant ride."
+   ],
+   "time": 28,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0109",
+   "skill": "reasoning.v-sentence",
+   "diff": 5,
+   "stem": "Choose the word that best completes the sentence.\nThe shy girl ____ behind her mother when the stranger spoke.",
+   "choices": [
+    "marched",
+    "hid",
+    "danced",
+    "stared"
+   ],
+   "answer": 1,
+   "rationale": "A shy child who meets a stranger would hide.",
+   "notes": [
+    "Marching is a bold act, not shy.",
+    "",
+    "Dancing is not a shy reaction.",
+    "Staring would not happen from behind her mother."
+   ],
+   "time": 28,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0110",
+   "skill": "reasoning.v-sentence",
+   "diff": 5,
+   "stem": "Choose the word that best completes the sentence.\nShe ____ the old jar and used it as a vase instead of throwing it away.",
+   "choices": [
+    "broke",
+    "hid",
+    "forgot",
+    "reused"
+   ],
+   "answer": 3,
+   "rationale": "She used the jar again for a new purpose, which is what reused means.",
+   "notes": [
+    "Breaking the jar would not let her use it as a vase.",
+    "Hiding it does not match using it as a vase.",
+    "Forgetting it does not match using it.",
+    ""
+   ],
+   "time": 28,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0111",
+   "skill": "reasoning.v-sentence",
+   "diff": 6,
+   "stem": "Choose the word that best completes the sentence.\nThe runner ____ her energy early, so she had plenty left for the final lap.",
+   "choices": [
+    "conserved",
+    "wasted",
+    "borrowed",
+    "forgot"
+   ],
+   "answer": 0,
+   "rationale": "Having plenty left means she saved energy. Conserved means saved or used carefully.",
+   "notes": [
+    "",
+    "Wasting energy would leave her tired.",
+    "Energy cannot be borrowed in a race.",
+    "Forgot does not describe how she used energy."
+   ],
+   "time": 30,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0112",
+   "skill": "reasoning.v-sentence",
+   "diff": 6,
+   "stem": "Choose the word that best completes the sentence.\nThe ____ detective noticed details that others overlooked.",
+   "choices": [
+    "forgetful",
+    "observant",
+    "careless",
+    "sleepy"
+   ],
+   "answer": 1,
+   "rationale": "Noticing what others miss means being observant, or good at watching closely.",
+   "notes": [
+    "A forgetful person would miss details.",
+    "",
+    "A careless person would overlook details.",
+    "A sleepy person would miss details."
+   ],
+   "time": 30,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0113",
+   "skill": "reasoning.v-sentence",
+   "diff": 6,
+   "stem": "Choose the word that best completes the sentence.\nThe two teams were so evenly ____ that the game ended in a tie.",
+   "choices": [
+    "divided",
+    "rested",
+    "blamed",
+    "matched"
+   ],
+   "answer": 3,
+   "rationale": "A tie happens when both sides are equal in strength. Evenly matched means equal.",
+   "notes": [
+    "Divided does not describe teams of equal skill.",
+    "Rested does not explain a tie.",
+    "Blamed does not explain a tie.",
+    ""
+   ],
+   "time": 30,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0114",
+   "skill": "reasoning.v-sentence",
+   "diff": 6,
+   "stem": "Choose the word that best completes the sentence.\nDespite the long wait, the crowd stayed ____ and cheerful.",
+   "choices": [
+    "patient",
+    "angry",
+    "bored",
+    "impatient"
+   ],
+   "answer": 0,
+   "rationale": "Despite signals that the wait could cause trouble, but they stayed calm. Patient fits that and cheerful.",
+   "notes": [
+    "",
+    "The crowd stayed cheerful, so angry does not fit.",
+    "Bored does not pair well with cheerful.",
+    "Impatient is the opposite of staying calm during a wait."
+   ],
+   "time": 30,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0115",
+   "skill": "reasoning.v-sentence",
+   "diff": 7,
+   "stem": "Choose the word that best completes the sentence.\nThe mayor's speech was ____, lasting only two minutes.",
+   "choices": [
+    "rambling",
+    "tedious",
+    "concise",
+    "lengthy"
+   ],
+   "answer": 2,
+   "rationale": "Lasting only two minutes means short and to the point. Concise means brief and clear.",
+   "notes": [
+    "A rambling speech would be long.",
+    "A tedious speech would seem long.",
+    "",
+    "Lengthy means long, the opposite of two minutes."
+   ],
+   "time": 32,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0116",
+   "skill": "reasoning.v-sentence",
+   "diff": 7,
+   "stem": "Choose the word that best completes the sentence.\nThe scientist ____ her prediction with a careful experiment.",
+   "choices": [
+    "ignored",
+    "copied",
+    "hid",
+    "tested"
+   ],
+   "answer": 3,
+   "rationale": "An experiment is how scientists find out if a prediction is true. They test it.",
+   "notes": [
+    "Ignoring does not match careful experiments.",
+    "Copying does not describe an experiment.",
+    "Hiding does not describe an experiment.",
+    ""
+   ],
+   "time": 32,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0117",
+   "skill": "reasoning.v-sentence",
+   "diff": 7,
+   "stem": "Choose the word that best completes the sentence.\nHeavy snow ____ the roads, and no cars could pass.",
+   "choices": [
+    "blocked",
+    "cleaned",
+    "widened",
+    "built"
+   ],
+   "answer": 0,
+   "rationale": "If no cars could pass, the snow must have stopped them. Blocked fits.",
+   "notes": [
+    "",
+    "Cleaned would not stop cars.",
+    "Widened would help cars pass.",
+    "Built does not describe snow."
+   ],
+   "time": 32,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0118",
+   "skill": "reasoning.v-sentence",
+   "diff": 7,
+   "stem": "Choose the word that best completes the sentence.\nThe hungry guests ____ the cake until only crumbs remained.",
+   "choices": [
+    "admired",
+    "baked",
+    "devoured",
+    "ignored"
+   ],
+   "answer": 2,
+   "rationale": "Only crumbs remained, so the guests ate it greedily. Devoured means ate quickly and eagerly.",
+   "notes": [
+    "Admiring would not leave only crumbs.",
+    "Baking does not leave crumbs.",
+    "",
+    "Ignoring the cake would leave it whole."
+   ],
+   "time": 32,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0119",
+   "skill": "reasoning.v-sentence",
+   "diff": 8,
+   "stem": "Choose the word that best completes the sentence.\nThe detective's theory seemed ____, but a hidden fact proved it wrong.",
+   "choices": [
+    "ridiculous",
+    "plausible",
+    "outdated",
+    "secret"
+   ],
+   "answer": 1,
+   "rationale": "The word but signals contrast. It seemed believable (plausible) but was wrong.",
+   "notes": [
+    "A ridiculous theory would not need hidden facts to be proved wrong.",
+    "",
+    "Outdated does not fit a theory about a case.",
+    "Secret describes hiding, not how believable it seems."
+   ],
+   "time": 34,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0120",
+   "skill": "reasoning.v-sentence",
+   "diff": 8,
+   "stem": "Choose the word that best completes the sentence.\nA good leader should be ____ and listen to others' ideas.",
+   "choices": [
+    "receptive",
+    "stubborn",
+    "indifferent",
+    "hasty"
+   ],
+   "answer": 0,
+   "rationale": "Listening to ideas means being open to them. Receptive means willing to accept ideas.",
+   "notes": [
+    "",
+    "Stubborn people do not listen.",
+    "Indifferent people do not care to listen.",
+    "Hasty means rushing, not listening."
+   ],
+   "time": 34,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0121",
+   "skill": "reasoning.v-sentence",
+   "diff": 8,
+   "stem": "Choose the word that best completes the sentence.\nThe merchant ____ the price after the customer complained it was too high.",
+   "choices": [
+    "raised",
+    "doubled",
+    "lowered",
+    "hid"
+   ],
+   "answer": 2,
+   "rationale": "A complaint that the price is too high leads to making it lower.",
+   "notes": [
+    "Raising the price would make the customer angrier.",
+    "Doubling it would make the problem worse.",
+    "",
+    "Hiding the price would not respond to the complaint."
+   ],
+   "time": 34,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0122",
+   "skill": "reasoning.v-sentence",
+   "diff": 8,
+   "stem": "Choose the word that best completes the sentence.\nHer ____ handwriting was so hard to read that I needed help.",
+   "choices": [
+    "tidy",
+    "illegible",
+    "graceful",
+    "bold"
+   ],
+   "answer": 1,
+   "rationale": "Hard to read means can not be read easily. Illegible means impossible to read.",
+   "notes": [
+    "Tidy writing is easy to read.",
+    "",
+    "Graceful does not mean hard to read.",
+    "Bold means thick and strong, not hard to read."
+   ],
+   "time": 34,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0123",
+   "skill": "reasoning.v-sentence",
+   "diff": 9,
+   "stem": "Choose the word that best completes the sentence.\nThe ____ mood of the crowd changed quickly from joy to anger.",
+   "choices": [
+    "serene",
+    "modest",
+    "sluggish",
+    "volatile"
+   ],
+   "answer": 3,
+   "rationale": "A mood that quickly changes from one extreme to another is volatile.",
+   "notes": [
+    "Serene means calm and does not change.",
+    "Modest describes how someone acts, not mood.",
+    "Sluggish means slow, not quick to change.",
+    ""
+   ],
+   "time": 36,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0124",
+   "skill": "reasoning.v-sentence",
+   "diff": 9,
+   "stem": "Choose the word that best completes the sentence.\nThough the offer sounded generous, the buyer was ____ because of the many hidden fees.",
+   "choices": [
+    "delighted",
+    "eager",
+    "wary",
+    "grateful"
+   ],
+   "answer": 2,
+   "rationale": "The word though signals contrast. The offer sounded good, but hidden fees make the buyer careful, or wary.",
+   "notes": [
+    "Hidden fees would not make her delighted.",
+    "Hidden fees would not make her eager.",
+    "",
+    "Hidden fees would not make her grateful."
+   ],
+   "time": 36,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0125",
+   "skill": "reasoning.v-sentence",
+   "diff": 9,
+   "stem": "Choose the word that best completes the sentence.\nThe author's ____ style, with rich images in every line, made the book a pleasure to read.",
+   "choices": [
+    "plain",
+    "evocative",
+    "hasty",
+    "repetitive"
+   ],
+   "answer": 1,
+   "rationale": "Rich images that bring scenes to mind are evocative.",
+   "notes": [
+    "Plain writing does not have rich images.",
+    "",
+    "Hasty means rushed.",
+    "Repetitive writing is not a pleasure to read."
+   ],
+   "time": 36,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0126",
+   "skill": "reasoning.v-sentence",
+   "diff": 9,
+   "stem": "Choose the word that best completes the sentence.\nThe engineer's design was ____, using a minimum of materials to achieve maximum strength.",
+   "choices": [
+    "wasteful",
+    "ornate",
+    "risky",
+    "efficient"
+   ],
+   "answer": 3,
+   "rationale": "Using little to achieve a lot describes efficient design.",
+   "notes": [
+    "Wasteful is the opposite of using a minimum of materials.",
+    "Ornate means decorated and is not about saving materials.",
+    "Risky does not describe saving materials.",
+    ""
+   ],
+   "time": 36,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0127",
+   "skill": "reasoning.v-sentence",
+   "diff": 10,
+   "stem": "Choose the word that best completes the sentence.\nThe diplomat's ____ remarks avoided offending either side.",
+   "choices": [
+    "tactful",
+    "blunt",
+    "inflammatory",
+    "hasty"
+   ],
+   "answer": 0,
+   "rationale": "Remarks that avoid offending anyone are tactful.",
+   "notes": [
+    "",
+    "Blunt remarks would offend.",
+    "Inflammatory remarks cause anger.",
+    "Hasty means rushed, not careful about feelings."
+   ],
+   "time": 38,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0128",
+   "skill": "reasoning.v-sentence",
+   "diff": 10,
+   "stem": "Choose the word that best completes the sentence.\nThe treaty was ____ by both nations, making it officially binding.",
+   "choices": [
+    "rejected",
+    "ratified",
+    "drafted",
+    "forgotten"
+   ],
+   "answer": 1,
+   "rationale": "A treaty becomes binding once nations formally approve it. Ratified means formally approved.",
+   "notes": [
+    "If it were rejected, it would not be binding.",
+    "",
+    "Drafting writes a treaty but does not make it binding.",
+    "Forgotten does not make it binding."
+   ],
+   "time": 38,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0129",
+   "skill": "reasoning.v-sentence",
+   "diff": 10,
+   "stem": "Choose the word that best completes the sentence.\nHer argument was ____: every claim was supported by solid evidence and logic.",
+   "choices": [
+    "flimsy",
+    "emotional",
+    "tentative",
+    "cogent"
+   ],
+   "answer": 3,
+   "rationale": "An argument with strong evidence and logic is cogent, meaning clear and convincing.",
+   "notes": [
+    "Flimsy means weak, the opposite of well supported.",
+    "Emotional does not match logic and evidence.",
+    "Tentative means unsure, not well supported.",
+    ""
+   ],
+   "time": 38,
+   "tags": [
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "reasoning-verbal-b-0130",
+   "skill": "reasoning.v-sentence",
+   "diff": 10,
+   "stem": "Choose the word that best completes the sentence.\nThe company's ____ growth, from ten workers to ten thousand in five years, astonished analysts.",
+   "choices": [
+    "meteoric",
+    "gradual",
+    "modest",
+    "steady"
+   ],
+   "answer": 0,
+   "rationale": "Growth from ten to ten thousand workers in five years is extremely fast. Meteoric means very fast and brilliant.",
+   "notes": [
+    "",
+    "Gradual is the opposite of very fast.",
+    "Modest means small, which does not match 1000 times larger.",
+    "Steady means regular, not astonishing."
+   ],
+   "time": 38,
+   "tags": [
+    "sentence-completion"
+   ]
+  }
+ ]
+}

@@ -1,6 +1,15 @@
 // Source of truth for the app version (package.json "version" must match CHANGELOG[0].version).
 export const CHANGELOG = [
   {
+    version: '0.6.1',
+    date: '2026-12-28',
+    changes: [
+      'About 1,200 new questions: grade 4 now has about 5,850 and grade 3 about 4,100. Most new ones are science, reading, verbal reasoning and conceptual math.',
+      'A child device now has an Unlink button at the top, so it is easy to leave a child session on a phone.',
+      'The Family tab fits better on wide screens.',
+    ],
+  },
+  {
     version: '0.6.0',
     date: '2026-12-27',
     changes: [

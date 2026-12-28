@@ -105,8 +105,9 @@ export function ChildJoin({ onBack }) {
   );
 }
 
-export function UnlinkLink() {
-  return <button type="button" class="linklike" onClick={async () => { if (confirm('Unlink this device? You will need a new code from a parent to connect again. Your progress stays saved.')) await unlinkThisDevice(); }}>Not your device? Unlink it</button>;
+export function UnlinkLink({ button = false }) {
+  const run = async () => { if (confirm('Unlink this device? You will need a new code from a parent to connect again. Your progress stays saved.')) await unlinkThisDevice(); };
+  return button ? <Btn kind="ghost" size="sm" onClick={run}>Unlink</Btn> : <button type="button" class="linklike" onClick={run}>Not your device? Unlink it</button>;
 }
 
 /** Parent: give a child their own device. One card, one row per child. */

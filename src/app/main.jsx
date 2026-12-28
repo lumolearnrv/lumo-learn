@@ -27,7 +27,7 @@ function ChildShell({ c, route, childDevice }) {
         <header class="topbar">
           <a href="#/home" class="brand"><Logo size={30} /><b>Lumo</b></a>
           <nav class="nav" aria-label="Main">{NAV.map(([id, ico, label, path]) => <a key={id} href={`#${path}`} class={tab === id ? 'on' : ''} aria-current={tab === id ? 'page' : undefined}><span>{ico}</span>{label}</a>)}</nav>
-          <div class="top-right"><Coin n={c.progress.coins} />{!childDevice && <Btn kind="ghost" size="sm" onClick={() => { setAuth(null); go('/'); }}>Switch</Btn>}</div>
+          <div class="top-right"><Coin n={c.progress.coins} />{childDevice ? <UnlinkLink button /> : <Btn kind="ghost" size="sm" onClick={() => { setAuth(null); go('/'); }}>Switch</Btn>}</div>
         </header>
       )}
       <main id="main" class="content">{body}{childDevice && !playing && <p class="center small"><UnlinkLink /></p>}</main>

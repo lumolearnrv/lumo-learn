@@ -144,3 +144,10 @@ After a wrong answer the child can tap **Try a similar question** (a sibling ite
 - **Evolutions:** 5 stages. Stage 3 at level 12 picks the form from the strongest subject (as before). Stage 4 "Radiant" at level 16 and stage 5 "Legend" at level 22 keep that form and add a glow, a star crest and (stage 5) rays and orbiting stars; each species also gets bigger wings, ears, crests or an extra tail. Thresholds are in `EVOLVE_AT` (src/shared/points.js). Children already past those levels evolve at their next finished session.
 - **Buddy items:** 45 new items (75 total) across hats, faces, necks, backs, held items, scenes and auras. Prices and unlocks in src/shared/creature-data.js; artwork is original SVG in src/app/Buddy.jsx. A test checks every item has artwork and every "earn it" item points to a real badge.
 - **Badges:** 50 in total (31 new), computed from existing progress data, so existing children earn the ones they have already qualified for at their next finished session.
+
+## 14. Question bank growth (v0.6.1)
+
+- 10 new authored files (about 1,290 items) aimed at the thinnest areas: grade 4 reading (reading-e, -f), science (science-e, -f), verbal reasoning (reasoning-verbal-b) and conceptual math (math-conceptual-b); grade 3 science (g3-science-e, -f), reading (g3-reading-f) and verbal reasoning (g3-reasoning-c).
+- All 1,288 were solved blind by fresh readers (no keys). 7 apparent mismatches, all checked by hand: the keys were right and the readers slipped (five were consecutive items, the usual sign of a misaligned reader). 22 items with a defensible second answer were rejected (src/data/rejected.json).
+- Totals after rejections: grade 4 = 5,848 (math 2,825, reading 848, science 862, reasoning 1,313); grade 3 = 4,097 (math 1,862, reading 718, science 590, reasoning 927).
+- Same limits as before: difficulty is by design, not calibrated on children, and the solvers are the same model family as the authors.

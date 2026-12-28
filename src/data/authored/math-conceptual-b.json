@@ -1,0 +1,2525 @@
+{
+ "passages": {},
+ "items": [
+  {
+   "id": "math-conceptual-b-0001",
+   "skill": "math.factors",
+   "diff": 1,
+   "stem": "Which number is a factor of 30?",
+   "choices": [
+    "10",
+    "4",
+    "7",
+    "9"
+   ],
+   "answer": 0,
+   "rationale": "A factor divides a number with nothing left over. 30 ÷ 10 = 3 exactly, so 10 is a factor of 30. Test a choice by dividing or by looking for it in a times table.",
+   "notes": [
+    "",
+    "30 ÷ 4 = 7 with 2 left over, so 4 does not divide 30 evenly.",
+    "7 × 4 = 28 and 7 × 5 = 35, so 30 is not in the 7 times table.",
+    "9 × 3 = 27 and 9 × 4 = 36, so 9 skips over 30."
+   ],
+   "time": 25
+  },
+  {
+   "id": "math-conceptual-b-0002",
+   "skill": "math.factors",
+   "diff": 2,
+   "stem": "Which list shows only multiples of 3?",
+   "choices": [
+    "3, 6, 9, 13",
+    "6, 12, 18, 24",
+    "9, 12, 15, 17",
+    "12, 15, 18, 20"
+   ],
+   "answer": 1,
+   "rationale": "Multiples of 3 are what you get by counting by 3s: 3, 6, 9, 12, 15, 18, 21, 24. Every number in the list 6, 12, 18, 24 is on that count. Each of the other lists has one number that is not.",
+   "notes": [
+    "13 is not a multiple of 3. After 12 the next multiple is 15.",
+    "",
+    "17 is not a multiple of 3. The multiples go 15, 18, 21.",
+    "20 is not a multiple of 3. The multiples go 18, 21, 24."
+   ],
+   "time": 30
+  },
+  {
+   "id": "math-conceptual-b-0003",
+   "skill": "math.factors",
+   "diff": 3,
+   "stem": "Which of these numbers is prime?",
+   "choices": [
+    "21",
+    "27",
+    "31",
+    "39"
+   ],
+   "answer": 2,
+   "rationale": "A prime number has exactly two factors, 1 and itself. 21, 27 and 39 are all in the 3 times table (digits add to a multiple of 3). 31 is not divisible by 2, 3 or 5, and 6 × 6 = 36 is already past it, so 31 is prime.",
+   "notes": [
+    "21 = 3 × 7, so it has more than two factors.",
+    "27 = 3 × 9, so it is not prime.",
+    "",
+    "39 = 3 × 13, so it is not prime."
+   ],
+   "time": 35
+  },
+  {
+   "id": "math-conceptual-b-0004",
+   "skill": "math.factors",
+   "diff": 4,
+   "stem": "Noah says, '1 is a prime number because it can only be divided by 1 and itself.' What is the best reply?",
+   "choices": [
+    "Noah is right, because 1 is the smallest prime number.",
+    "1 is not prime because it is an odd number.",
+    "1 is a composite number, because it is a factor of every number.",
+    "A prime number must have exactly two different factors, and 1 has only one factor."
+   ],
+   "answer": 3,
+   "rationale": "Prime means exactly two different factors. The number 1 has only one factor (itself), so it is not prime. It is also not composite. Always count the factors.",
+   "notes": [
+    "1 is the smallest counting number, but it is not prime because it has just one factor.",
+    "Many odd numbers, like 3 and 5, are prime, so being odd is not the reason.",
+    "Composite numbers have more than two factors. 1 has fewer than two, so it is neither prime nor composite.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-b-0005",
+   "skill": "math.factors",
+   "diff": 4,
+   "stem": "Which number is a common multiple of 4 and 6?",
+   "choices": [
+    "18",
+    "24",
+    "20",
+    "28"
+   ],
+   "answer": 1,
+   "rationale": "A common multiple must be in both times tables. 4: 4, 8, 12, 16, 20, 24. 6: 6, 12, 18, 24. The numbers 12 and 24 appear in both, and 24 is the one offered.",
+   "notes": [
+    "18 is a multiple of 6 but not of 4, since 4 × 4 = 16 and 4 × 5 = 20.",
+    "",
+    "20 is a multiple of 4 but not of 6, since 6 × 3 = 18 and 6 × 4 = 24.",
+    "28 is a multiple of 4 but not of 6, since 6 × 4 = 24 and 6 × 5 = 30."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-b-0006",
+   "skill": "math.factors",
+   "diff": 5,
+   "stem": "Lia says, 'Every even number is composite.' (A composite number has more than two factors.) Which even number shows that Lia is wrong?",
+   "choices": [
+    "4",
+    "6",
+    "2",
+    "8"
+   ],
+   "answer": 2,
+   "rationale": "To disprove 'every,' find one example that breaks the rule. The even number 2 has only two factors, 1 and 2, so it is prime, not composite. In fact 2 is the only even prime number.",
+   "notes": [
+    "4 has the factors 1, 2 and 4, so it is composite and does not disprove Lia.",
+    "6 has the factors 1, 2, 3 and 6, so it is composite.",
+    "",
+    "8 has the factors 1, 2, 4 and 8, so it is composite."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-b-0007",
+   "skill": "math.factors",
+   "diff": 5,
+   "stem": "Which pair of numbers has a greatest common factor of 12?",
+   "choices": [
+    "12 and 18",
+    "24 and 30",
+    "20 and 30",
+    "24 and 36"
+   ],
+   "answer": 3,
+   "rationale": "12 divides both 24 (24 ÷ 12 = 2) and 36 (36 ÷ 12 = 3), and nothing larger divides both. The other pairs share a smaller biggest factor: 6, 6 and 10.",
+   "notes": [
+    "Their greatest common factor is 6, not 12.",
+    "Their greatest common factor is 6, not 12.",
+    "Their greatest common factor is 10, not 12.",
+    ""
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-b-0008",
+   "skill": "math.factors",
+   "diff": 6,
+   "stem": "A number is greater than 40 and less than 55. It is a multiple of both 4 and 6. What is the number?",
+   "choices": [
+    "48",
+    "44",
+    "52",
+    "54"
+   ],
+   "answer": 0,
+   "rationale": "A multiple of both 4 and 6 is a multiple of 12. The multiples of 12 are 12, 24, 36, 48, 60. Only 48 is between 40 and 55.",
+   "notes": [
+    "",
+    "44 = 4 × 11 is a multiple of 4, but 44 ÷ 6 leaves a remainder.",
+    "52 = 4 × 13 is a multiple of 4, but 52 ÷ 6 leaves a remainder.",
+    "54 = 6 × 9 is a multiple of 6, but 54 ÷ 4 leaves a remainder."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-b-0009",
+   "skill": "math.factors",
+   "diff": 6,
+   "stem": "Mia lists the factor pairs of 36: 1 × 36, 2 × 18, 3 × 12, 4 × 9 and 6 × 6. How many different factors does 36 have?",
+   "choices": [
+    "10",
+    "8",
+    "9",
+    "12"
+   ],
+   "answer": 2,
+   "rationale": "The factors are 1, 2, 3, 4, 6, 9, 12, 18, 36. The four pairs with different numbers give 8 factors, and 6 × 6 adds just one more, since 6 is its own partner. Total: 9.",
+   "notes": [
+    "This counts the 6 twice. The pair 6 × 6 gives only one new factor.",
+    "This forgets one pair member, likely the single 6.",
+    "",
+    "12 is one of the factors, not the count of factors."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-b-0010",
+   "skill": "math.factors",
+   "diff": 7,
+   "stem": "Kofi says, '91 is prime because it is not a multiple of 2, 3 or 5.' What is the best reply?",
+   "choices": [
+    "Kofi is right: a number that is not in the 2, 3 or 5 times tables is always prime.",
+    "91 is composite because it is an odd number.",
+    "91 is prime because it ends in 1.",
+    "Checking only 2, 3 and 5 is not enough, because 7 × 13 = 91, so 91 is composite."
+   ],
+   "answer": 3,
+   "rationale": "To show a number is prime you must rule out every smaller prime factor. 91 = 7 × 13, so it has factors besides 1 and 91. Quick checks with 2, 3 and 5 are not enough.",
+   "notes": [
+    "Numbers like 49 and 77 are also outside those tables but are composite.",
+    "Odd numbers such as 7 and 11 are prime, so being odd does not make a number composite.",
+    "The last digit alone cannot show that a number is prime. 21 and 51 end in 1 and are composite.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "math-conceptual-b-0011",
+   "skill": "math.factors",
+   "diff": 7,
+   "stem": "Two different prime numbers multiply to give 35. What is their sum?",
+   "choices": [
+    "12",
+    "36",
+    "35",
+    "14"
+   ],
+   "answer": 0,
+   "rationale": "35 = 5 × 7, and both 5 and 7 are prime. Their sum is 5 + 7 = 12.",
+   "notes": [
+    "",
+    "This adds 1 and 35, but neither is a prime pair for 35 (1 is not prime and 35 is not prime).",
+    "This is the product, not the sum.",
+    "This doubles 7, but 7 × 7 = 49, and the two primes must be different."
+   ],
+   "time": 35
+  },
+  {
+   "id": "math-conceptual-b-0012",
+   "skill": "math.factors",
+   "diff": 8,
+   "stem": "A number is a factor of 72 and a multiple of 8. It is greater than 12 and less than 40. What is the number?",
+   "choices": [
+    "16",
+    "24",
+    "36",
+    "72"
+   ],
+   "answer": 1,
+   "rationale": "Multiples of 8 between 12 and 40 are 16, 24, 32 and 40 is excluded. Test each in 72: 72 ÷ 24 = 3 works, but 72 ÷ 16 and 72 ÷ 32 do not. So 24.",
+   "notes": [
+    "16 is a multiple of 8, but 72 ÷ 16 = 4.5, so it is not a factor of 72.",
+    "",
+    "36 is a factor of 72, but 36 ÷ 8 = 4.5, so it is not a multiple of 8.",
+    "72 is a factor and a multiple of 8, but it is not less than 40."
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-b-0013",
+   "skill": "math.factors",
+   "diff": 9,
+   "stem": "A hallway has lockers numbered 1 to 12, all closed. Student 1 flips every locker (open becomes closed, closed becomes open). Student 2 flips every 2nd locker, student 3 flips every 3rd locker, and so on up to student 12. When all 12 students are done, how many lockers are open?",
+   "choices": [
+    "4",
+    "6",
+    "12",
+    "3"
+   ],
+   "answer": 3,
+   "rationale": "Locker n is flipped once for every factor of n. A locker ends up open only if it is flipped an odd number of times, so it needs an odd number of factors. Factors come in pairs, except for a square number, where one factor is its own partner. The squares up to 12 are 1, 4 and 9, so 3 lockers are open.",
+   "notes": [
+    "Only lockers up to 12 count. 1, 4, 9 are the squares and 16 is too far.",
+    "6 is the number of even lockers, but evenness does not decide how many flips a locker gets.",
+    "Many lockers are flipped an even number of times, which leaves them closed.",
+    ""
+   ],
+   "time": 85
+  },
+  {
+   "id": "math-conceptual-b-0014",
+   "skill": "math.factors",
+   "diff": 10,
+   "stem": "Three runners start together at the starting line of a circular track. They take 6, 8 and 9 minutes per lap. After how many minutes will all three be at the starting line together again for the first time?",
+   "choices": [
+    "72",
+    "24",
+    "48",
+    "144"
+   ],
+   "answer": 0,
+   "rationale": "We want the least common multiple of 6, 8 and 9. 6 = 2 × 3, 8 = 2 × 2 × 2, 9 = 3 × 3. Take the most 2s (three) and the most 3s (two): 8 × 9 = 72. Check: 72 ÷ 6 = 12, 72 ÷ 8 = 9, 72 ÷ 9 = 8.",
+   "notes": [
+    "",
+    "24 is the first time the 6-minute and 8-minute runners meet, but 24 ÷ 9 is not a whole number.",
+    "48 is a multiple of 6 and 8, but 48 ÷ 9 leaves a remainder.",
+    "144 works, but it is the second time. The first time is the least common multiple."
+   ],
+   "time": 85
+  },
+  {
+   "id": "math-conceptual-b-0015",
+   "skill": "math.fraction-equiv",
+   "diff": 1,
+   "stem": "Which fraction is equal to 1/2?",
+   "choices": [
+    "1/4",
+    "2/4",
+    "2/3",
+    "3/4"
+   ],
+   "answer": 1,
+   "rationale": "If you cut each half into 2 equal pieces, 1 half becomes 2 pieces out of 4. So 1/2 = 2/4. Multiply the top and bottom by the same number to find equal fractions.",
+   "notes": [
+    "1/4 is half of a half, which is smaller than 1/2.",
+    "",
+    "2/3 is bigger than 1/2. It comes from adding 1 to the top and bottom.",
+    "3/4 is more than 1/2. It comes from adding 2 to the top and bottom."
+   ],
+   "time": 25
+  },
+  {
+   "id": "math-conceptual-b-0016",
+   "skill": "math.fraction-equiv",
+   "diff": 2,
+   "stem": "Ana ate 3/8 of a pizza and Ben ate 5/8 of an identical pizza. Who ate more?",
+   "choices": [
+    "Ana, because 3 is smaller, so her slices are bigger.",
+    "They ate the same, because both pizzas were cut into 8 slices.",
+    "Ben, because 5 slices are more than 3 slices of the same size.",
+    "It cannot be told without knowing how big the pizzas are."
+   ],
+   "answer": 2,
+   "rationale": "When the bottom numbers (denominators) are the same, the pieces are the same size, so the bigger top number means more. 5 slices is more than 3 slices.",
+   "notes": [
+    "Both pizzas are cut into 8 equal slices, so the slices are the same size.",
+    "Same size slices does not mean the same number of slices were eaten.",
+    "",
+    "The pizzas are identical, so the fractions can be compared directly."
+   ],
+   "time": 35
+  },
+  {
+   "id": "math-conceptual-b-0017",
+   "skill": "math.fraction-equiv",
+   "diff": 3,
+   "stem": "Which fraction is closest to 1 whole?",
+   "choices": [
+    "7/8",
+    "1/2",
+    "3/4",
+    "5/6"
+   ],
+   "answer": 0,
+   "rationale": "Each fraction is missing a piece to make 1. 7/8 is missing 1/8. 5/6 is missing 1/6, 3/4 is missing 1/4, 1/2 is missing 1/2. Smaller pieces are missing for 7/8, so it is closest to 1.",
+   "notes": [
+    "",
+    "1/2 is a full half away from 1.",
+    "3/4 is 1/4 away from 1, which is farther than 1/8.",
+    "5/6 is 1/6 away from 1, which is a bit farther than 1/8."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-b-0018",
+   "skill": "math.fraction-equiv",
+   "diff": 4,
+   "stem": "Raj says, '1/3 is bigger than 1/2 because 3 is bigger than 2.' What is his mistake?",
+   "choices": [
+    "He should have compared 1 and 1 and said they are the same.",
+    "When the top numbers match, a bigger bottom number means more pieces to share, so each piece is smaller.",
+    "He is not wrong, because 3 is bigger than 2.",
+    "He should add 1 to both fractions before comparing."
+   ],
+   "answer": 1,
+   "rationale": "A fraction with a bigger bottom number cut the whole into more parts, so each part is smaller. A third is smaller than a half. For unit fractions (top number 1), the bigger the denominator, the smaller the fraction.",
+   "notes": [
+    "The top numbers are the same, but the pieces are different sizes, so the fractions are not equal.",
+    "",
+    "The bottom number is how many equal parts the whole is cut into. More parts means smaller parts.",
+    "Adding the same number to both does not change which is bigger or help the comparison."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-b-0019",
+   "skill": "math.fraction-equiv",
+   "diff": 4,
+   "stem": "Which fraction is equivalent to 3/5?",
+   "choices": [
+    "3/10",
+    "6/15",
+    "6/10",
+    "4/6"
+   ],
+   "answer": 2,
+   "rationale": "Equivalent fractions come from multiplying the top and bottom by the same number. 3 × 2 = 6 and 5 × 2 = 10, so 3/5 = 6/10.",
+   "notes": [
+    "This changes only the bottom number, which makes the pieces smaller but keeps 3 of them.",
+    "This multiplies the top by 2 but the bottom by 3. Both must be multiplied by the same number.",
+    "",
+    "This adds 1 to both numbers. Adding does not keep a fraction equal."
+   ],
+   "time": 35
+  },
+  {
+   "id": "math-conceptual-b-0020",
+   "skill": "math.fraction-equiv",
+   "diff": 5,
+   "stem": "Which list shows the fractions in order from least to greatest?",
+   "choices": [
+    "5/6, 3/4, 2/3",
+    "3/4, 2/3, 5/6",
+    "2/3, 5/6, 3/4",
+    "2/3, 3/4, 5/6"
+   ],
+   "answer": 3,
+   "rationale": "Use a common denominator of 12: 2/3 = 8/12, 3/4 = 9/12, 5/6 = 10/12. Since 8 < 9 < 10, the order is 2/3, 3/4, 5/6. Notice each is one piece short of a whole: 1/3, 1/4 and 1/6 are missing, and the smallest missing piece belongs to the greatest fraction.",
+   "notes": [
+    "This is the order from greatest to least.",
+    "3/4 is bigger than 2/3, so these two are out of order.",
+    "5/6 is bigger than 3/4, so these two are out of order.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "math-conceptual-b-0021",
+   "skill": "math.fraction-equiv",
+   "diff": 5,
+   "stem": "Which comparison is true?",
+   "choices": [
+    "3/8 > 1/2",
+    "4/5 > 7/10",
+    "2/3 < 3/5",
+    "5/12 > 1/2"
+   ],
+   "answer": 1,
+   "rationale": "4/5 = 8/10, and 8/10 is greater than 7/10. Always rename fractions with the same bottom number, or compare each to 1/2, to check an inequality.",
+   "notes": [
+    "3/8 is less than 1/2, since 4/8 equals 1/2.",
+    "",
+    "2/3 = 10/15 and 3/5 = 9/15, so 2/3 is greater, not less.",
+    "5/12 is less than 6/12, which is 1/2."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-b-0022",
+   "skill": "math.fraction-equiv",
+   "diff": 6,
+   "stem": "A number line from 0 to 1 is split into 12 equal parts. Point P is at the 9th mark after 0. Which fraction names P in simplest form?",
+   "choices": [
+    "9/12",
+    "12/9",
+    "3/4",
+    "3/9"
+   ],
+   "answer": 2,
+   "rationale": "P is at 9/12. Divide the top and bottom by 3, the greatest common factor: 9 ÷ 3 = 3 and 12 ÷ 3 = 4. So P is at 3/4.",
+   "notes": [
+    "9/12 is correct as an amount but is not in simplest form. It can be divided by 3.",
+    "This flips the fraction. It is more than 1, but P is between 0 and 1.",
+    "",
+    "This uses the wrong bottom number. 3/9 is the same as 1/3."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-b-0023",
+   "skill": "math.fraction-equiv",
+   "diff": 6,
+   "stem": "Which fraction is closest to 1/2?",
+   "choices": [
+    "3/5",
+    "5/12",
+    "2/3",
+    "4/9"
+   ],
+   "answer": 3,
+   "rationale": "Compare how far each fraction is from 1/2. 4/9 is 1/18 away (since 1/2 = 4.5/9). 5/12 is 1/12 away, 3/5 is 1/10 away and 2/3 is 1/6 away. 1/18 is the smallest gap, so 4/9 is closest.",
+   "notes": [
+    "3/5 is 1/10 above 1/2, while 4/9 is only 1/18 below it.",
+    "5/12 is 1/12 below 1/2, which is farther than 1/18.",
+    "2/3 is 1/6 above 1/2, which is the farthest.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-b-0024",
+   "skill": "math.fraction-equiv",
+   "diff": 7,
+   "stem": "Which of these fractions is the greatest?",
+   "choices": [
+    "2/3",
+    "5/8",
+    "3/5",
+    "7/12"
+   ],
+   "answer": 0,
+   "rationale": "Rename all four with a common denominator of 120: 5/8 = 75/120, 3/5 = 72/120, 7/12 = 70/120, 2/3 = 80/120. The greatest numerator is 80, so 2/3 is greatest. A bigger numerator or denominator by itself does not tell you the size.",
+   "notes": [
+    "",
+    "5/8 = 75/120, less than 2/3 = 80/120.",
+    "3/5 = 72/120, less than 80/120.",
+    "7/12 = 70/120, which is the smallest of the four."
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-b-0025",
+   "skill": "math.fraction-equiv",
+   "diff": 8,
+   "stem": "The fraction n/12 is greater than 1/3 and less than 1/2, where n is a whole number. What is n?",
+   "choices": [
+    "4",
+    "6",
+    "5",
+    "7"
+   ],
+   "answer": 2,
+   "rationale": "Rename the fractions with a denominator of 12: 1/3 = 4/12 and 1/2 = 6/12. The numerator must be between 4 and 6, so n = 5.",
+   "notes": [
+    "4/12 equals 1/3, not greater than it.",
+    "6/12 equals 1/2, not less than it.",
+    "",
+    "7/12 is greater than 1/2."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-b-0026",
+   "skill": "math.fraction-equiv",
+   "diff": 9,
+   "stem": "Which fraction is the greatest?",
+   "choices": [
+    "5/7",
+    "8/11",
+    "3/4",
+    "7/9"
+   ],
+   "answer": 3,
+   "rationale": "Each fraction is a bit short of 1. Missing pieces: 7/9 is missing 2/9 (about 0.22), 3/4 is missing 1/4 (0.25), 8/11 is missing 3/11 (about 0.27), 5/7 is missing 2/7 (about 0.29). The smallest missing piece belongs to the greatest fraction, 7/9.",
+   "notes": [
+    "5/7 is missing 2/7 to reach 1, which is more than the 2/9 missing from 7/9.",
+    "8/11 is missing 3/11 to reach 1, which is more than 2/9.",
+    "3/4 is missing 1/4 to reach 1, which is more than 2/9.",
+    ""
+   ],
+   "time": 75
+  },
+  {
+   "id": "math-conceptual-b-0027",
+   "skill": "math.fraction-equiv",
+   "diff": 10,
+   "stem": "For how many whole numbers n from 1 to 11 is the fraction n/12 already in simplest form?",
+   "choices": [
+    "4",
+    "3",
+    "5",
+    "6"
+   ],
+   "answer": 0,
+   "rationale": "A fraction is in simplest form if the top and bottom share no factor other than 1. 12 has the prime factors 2 and 3, so n cannot be a multiple of 2 or 3. The numbers that work are 1, 5, 7 and 11, which is 4 numbers.",
+   "notes": [
+    "",
+    "This misses one of the numbers that works, probably 1.",
+    "This is one too many. A number like 9 shares the factor 3 with 12, so 9/12 is not in simplest form.",
+    "This counts all the odd numbers, but 3 and 9 share the factor 3 with 12."
+   ],
+   "time": 80
+  },
+  {
+   "id": "math-conceptual-b-0028",
+   "skill": "math.fraction-ops",
+   "diff": 1,
+   "stem": "A pizza is cut into 8 equal slices. Tia eats 3 slices. What fraction of the pizza is left?",
+   "choices": [
+    "3/8",
+    "5/8",
+    "5/3",
+    "5/5"
+   ],
+   "answer": 1,
+   "rationale": "The whole pizza is 8/8. Tia ate 3/8, so 8/8 - 3/8 = 5/8 is left. Fractions of the same whole with the same denominator subtract by subtracting the tops.",
+   "notes": [
+    "3/8 is the part Tia ate, not what is left.",
+    "",
+    "This compares the left-over slices to the eaten slices instead of to the whole pizza.",
+    "5/5 is a whole. The pizza was cut into 8 slices, not 5."
+   ],
+   "time": 25
+  },
+  {
+   "id": "math-conceptual-b-0029",
+   "skill": "math.fraction-ops",
+   "diff": 2,
+   "stem": "Which is equal to 1/3 + 1/3?",
+   "choices": [
+    "2/6",
+    "1/6",
+    "1/9",
+    "2/3"
+   ],
+   "answer": 3,
+   "rationale": "Two thirds is 2/3. When you add fractions with the same denominator, add only the numerators. The size of the pieces stays the same.",
+   "notes": [
+    "This adds the bottom numbers too. The pieces are still thirds.",
+    "1/6 is half of 1/3, not double it.",
+    "1/9 is 1/3 × 1/3, which is multiplying, not adding.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "math-conceptual-b-0030",
+   "skill": "math.fraction-ops",
+   "diff": 3,
+   "stem": "Maya ran 1/2 mile. Jo ran 1/4 mile. How much farther did Maya run than Jo?",
+   "choices": [
+    "1/4 mile",
+    "1/2 mile",
+    "3/4 mile",
+    "1/8 mile"
+   ],
+   "answer": 0,
+   "rationale": "1/2 = 2/4. Then 2/4 - 1/4 = 1/4. Maya ran 1/4 mile farther.",
+   "notes": [
+    "",
+    "This is how far Maya ran, not the difference.",
+    "This adds the distances instead of finding the difference.",
+    "This splits 1/4 in half, which does not find the difference."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-b-0031",
+   "skill": "math.fraction-ops",
+   "diff": 4,
+   "stem": "Ravi says, '1/5 + 1/5 = 2/10.' What is his mistake?",
+   "choices": [
+    "He should have multiplied the bottom numbers, so the answer is 1/25.",
+    "He added the bottom numbers. The pieces are still fifths, so the answer is 2/5.",
+    "He should have subtracted, so the answer is 0.",
+    "He is right, because 1 + 1 = 2 and 5 + 5 = 10."
+   ],
+   "answer": 1,
+   "rationale": "In 1/5 + 1/5 each piece is a fifth. Adding just counts how many fifths you have: 1 fifth + 1 fifth = 2 fifths. The denominator tells the piece size and does not change.",
+   "notes": [
+    "Multiplying the bottoms is for multiplying fractions, not adding them.",
+    "",
+    "The problem says add. Subtracting 1/5 from 1/5 would give 0.",
+    "Adding bottoms changes the size of the pieces. Two fifths is not equal to two tenths."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-b-0032",
+   "skill": "math.fraction-ops",
+   "diff": 4,
+   "stem": "A recipe uses 1/4 cup of sugar for each batch. How much sugar is needed for 3 batches?",
+   "choices": [
+    "3/12 cup",
+    "1/12 cup",
+    "3/4 cup",
+    "4/4 cup"
+   ],
+   "answer": 2,
+   "rationale": "3 batches is 1/4 + 1/4 + 1/4 = 3/4. Multiplying a whole number by a fraction multiplies only the numerator: 3 × 1/4 = 3/4.",
+   "notes": [
+    "This multiplies the bottom number too. The pieces are still fourths.",
+    "This divides 1/4 into 3 parts, which makes the amount smaller instead of bigger.",
+    "",
+    "This adds 3 to the top, which is not what 3 batches means."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-b-0033",
+   "skill": "math.fraction-ops",
+   "diff": 5,
+   "stem": "Which is the best estimate of 7/8 + 6/7?",
+   "choices": [
+    "2",
+    "1",
+    "13/15",
+    "3"
+   ],
+   "answer": 0,
+   "rationale": "7/8 is just under 1 and 6/7 is just under 1. Two numbers just under 1 add to just under 2. The best estimate is 2.",
+   "notes": [
+    "",
+    "Each fraction is almost 1, so the sum is close to 2, not 1.",
+    "This adds the tops and the bottoms. That is not how fractions add, and 13/15 is less than 1, so it cannot be the sum of two numbers that are each almost 1.",
+    "Each fraction is less than 1, so the sum is less than 3."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-b-0034",
+   "skill": "math.fraction-ops",
+   "diff": 5,
+   "stem": "Which fraction is equal to 1 3/4?",
+   "choices": [
+    "5/4",
+    "7/4",
+    "4/7",
+    "4/3"
+   ],
+   "answer": 1,
+   "rationale": "One whole is 4/4. So 1 3/4 = 4/4 + 3/4 = 7/4. To change a mixed number, multiply the whole number by the denominator and add the numerator: 1 × 4 + 3 = 7.",
+   "notes": [
+    "5/4 is only 1 1/4, one fourth past the whole.",
+    "",
+    "4/7 is less than 1, so it cannot equal 1 3/4.",
+    "4/3 is 1 1/3, not 1 3/4."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-b-0035",
+   "skill": "math.fraction-ops",
+   "diff": 6,
+   "stem": "Kai had 5/6 of a tank of gas. He used 1/3 of a tank. How much is left?",
+   "choices": [
+    "4/3 of a tank",
+    "4/6 of a tank",
+    "1/2 of a tank",
+    "1/3 of a tank"
+   ],
+   "answer": 2,
+   "rationale": "Rename 1/3 as 2/6. Then 5/6 - 2/6 = 3/6 = 1/2.",
+   "notes": [
+    "This subtracts the tops and the bottoms. Left over cannot be more than he started with.",
+    "This subtracts 1 from 5 but forgets that 1/3 is 2/6.",
+    "",
+    "This is the amount he used, not what is left."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-b-0036",
+   "skill": "math.fraction-ops",
+   "diff": 6,
+   "stem": "Which sum is greater than 1?",
+   "choices": [
+    "3/8 + 1/2",
+    "1/3 + 1/4",
+    "3/5 + 1/5",
+    "2/3 + 1/2"
+   ],
+   "answer": 3,
+   "rationale": "Compare with 1/2. 2/3 is more than 1/2, so 2/3 + 1/2 is more than 1/2 + 1/2 = 1. Exactly, it is 7/6. The other sums use at least one fraction less than 1/2 with a fraction no more than 1/2, so they stay below 1.",
+   "notes": [
+    "3/8 is less than 1/2, so the sum is less than 1/2 + 1/2 = 1.",
+    "Both are less than 1/2, so the sum is less than 1.",
+    "3/5 + 1/5 = 4/5, which is less than 1.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "math-conceptual-b-0037",
+   "skill": "math.fraction-ops",
+   "diff": 7,
+   "stem": "A board is 3 feet long. Sam cuts it into pieces that are each 3/4 foot long. How many pieces does he get?",
+   "choices": [
+    "9/4",
+    "4",
+    "2 1/4",
+    "3"
+   ],
+   "answer": 1,
+   "rationale": "Count how many 3/4 foot pieces fit: 3/4 + 3/4 + 3/4 + 3/4 = 12/4 = 3 feet. Four pieces make exactly 3 feet, so 3 ÷ 3/4 = 4. Dividing by a fraction less than 1 gives a number bigger than you started with.",
+   "notes": [
+    "This multiplies 3 × 3/4. It finds 3 pieces' length, not how many pieces fit.",
+    "",
+    "This subtracts 3/4 from 3. The question asks how many pieces fit.",
+    "This gives the number of feet, but the pieces are shorter than a foot, so there are more of them."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-b-0038",
+   "skill": "math.fraction-ops",
+   "diff": 8,
+   "stem": "Nia spent 2/5 of her allowance on books and 1/4 of it on snacks. What fraction of her allowance is left?",
+   "choices": [
+    "13/20",
+    "2/3",
+    "7/20",
+    "1/3"
+   ],
+   "answer": 2,
+   "rationale": "Use a common denominator of 20: 2/5 = 8/20 and 1/4 = 5/20. She spent 13/20. The rest is 20/20 - 13/20 = 7/20.",
+   "notes": [
+    "This is the fraction she spent (8/20 + 5/20), not what is left.",
+    "This comes from adding the tops and bottoms (3/9 = 1/3 spent) and then taking that from 1. Adding the bottoms is not a valid way to add fractions.",
+    "",
+    "This is the result of adding the tops and bottoms (2 + 1 over 5 + 4 = 3/9), which is not a valid way to add fractions, and it is not the amount left."
+   ],
+   "time": 65
+  },
+  {
+   "id": "math-conceptual-b-0039",
+   "skill": "math.fraction-ops",
+   "diff": 9,
+   "stem": "A rope is cut in two steps. First, 1/3 of the whole rope is removed. Then 1/4 of the rope that is left is removed. What fraction of the original rope remains?",
+   "choices": [
+    "5/12",
+    "7/12",
+    "1/6",
+    "1/2"
+   ],
+   "answer": 3,
+   "rationale": "After removing 1/3, 2/3 of the rope is left. Removing 1/4 of that leaves 3/4 of the 2/3. 3/4 × 2/3 = 6/12 = 1/2 of the original rope.",
+   "notes": [
+    "This subtracts 1/3 and 1/4 from 1, but the second cut is 1/4 of what is left, not 1/4 of the original.",
+    "This is 1/3 + 1/4, the pieces cut if both were fractions of the whole.",
+    "This multiplies 1/3 × 1/2, which does not match either step.",
+    ""
+   ],
+   "time": 80
+  },
+  {
+   "id": "math-conceptual-b-0040",
+   "skill": "math.fraction-ops",
+   "diff": 10,
+   "stem": "What is 1/(1×2) + 1/(2×3) + 1/(3×4) + 1/(4×5), that is, 1/2 + 1/6 + 1/12 + 1/20?",
+   "choices": [
+    "4/5",
+    "3/4",
+    "5/6",
+    "1"
+   ],
+   "answer": 0,
+   "rationale": "Each term can be split: 1/(1×2) = 1 - 1/2, then 1/2 - 1/3, then 1/3 - 1/4, then 1/4 - 1/5. Everything in the middle cancels, leaving 1 - 1/5 = 4/5. Check: 1/2 + 1/6 = 2/3, + 1/12 = 3/4, + 1/20 = 4/5.",
+   "notes": [
+    "",
+    "This stops after three terms (1/2 + 1/6 + 1/12). The fourth term 1/20 is missing.",
+    "This is the sum of five terms. The sum of four terms is one step earlier.",
+    "The terms are positive and each partial sum stays below 1."
+   ],
+   "time": 90
+  },
+  {
+   "id": "math-conceptual-b-0041",
+   "skill": "math.decimals",
+   "diff": 1,
+   "stem": "Which decimal shows one tenth?",
+   "choices": [
+    "0.01",
+    "1.0",
+    "0.1",
+    "10"
+   ],
+   "answer": 2,
+   "rationale": "The first place after the decimal point is the tenths place. One tenth is written 0.1, the same as 1/10.",
+   "notes": [
+    "0.01 is one hundredth, which is ten times smaller than a tenth.",
+    "1.0 is one whole.",
+    "",
+    "10 is ten wholes."
+   ],
+   "time": 25
+  },
+  {
+   "id": "math-conceptual-b-0042",
+   "skill": "math.decimals",
+   "diff": 2,
+   "stem": "Which decimal is the greatest?",
+   "choices": [
+    "0.4",
+    "0.404",
+    "0.04",
+    "0.44"
+   ],
+   "answer": 3,
+   "rationale": "Compare place by place from the left. All except 0.04 have 4 tenths. Then 0.44 has 4 hundredths, 0.404 has 0 hundredths and 0.4 has 0 hundredths. So 0.44 is the greatest. A longer decimal is not always bigger.",
+   "notes": [
+    "0.4 = 0.40, which is less than 0.44.",
+    "0.404 has 0 hundredths, while 0.44 has 4 hundredths, so 0.404 is smaller.",
+    "0.04 is only 4 hundredths, much smaller than 0.44.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-b-0043",
+   "skill": "math.decimals",
+   "diff": 3,
+   "stem": "Which decimal is equal to 3/10?",
+   "choices": [
+    "0.3",
+    "0.03",
+    "3.10",
+    "0.13"
+   ],
+   "answer": 0,
+   "rationale": "Tenths are written in the first place after the decimal point. Three tenths is 0.3.",
+   "notes": [
+    "",
+    "0.03 is 3/100, which is ten times smaller.",
+    "3.10 is more than 3 wholes.",
+    "0.13 is 13/100, not 3/10."
+   ],
+   "time": 30
+  },
+  {
+   "id": "math-conceptual-b-0044",
+   "skill": "math.decimals",
+   "diff": 4,
+   "stem": "Maya says, '0.6 is less than 0.45 because 6 is less than 45.' What is her mistake?",
+   "choices": [
+    "She is right, because 0.6 has fewer digits than 0.45.",
+    "She compared the digits as whole numbers. 0.6 is 6 tenths, which is more than 4 tenths, so 0.6 > 0.45.",
+    "She should have compared 0.6 with 0.045.",
+    "She should have rounded 0.45 down to 0 before comparing."
+   ],
+   "answer": 1,
+   "rationale": "Compare decimals place by place from the left. 0.6 has 6 tenths and 0.45 has 4 tenths. 6 tenths is more than 4 tenths, so 0.6 is greater. Writing 0.6 as 0.60 helps: 60 hundredths > 45 hundredths.",
+   "notes": [
+    "Having fewer digits does not make a decimal smaller. 0.6 is the same as 0.60.",
+    "",
+    "0.45 is not 0.045. The decimal point stays where it is.",
+    "Rounding to 0 loses all the information, and 0.6 would still be bigger than 0."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-b-0045",
+   "skill": "math.decimals",
+   "diff": 4,
+   "stem": "Which number is between 2.3 and 2.4?",
+   "choices": [
+    "2.04",
+    "2.5",
+    "2.25",
+    "2.35"
+   ],
+   "answer": 3,
+   "rationale": "Write the ends as 2.30 and 2.40. Then 2.35 fits between them. Adding a hundredths place lets you find numbers between tenths.",
+   "notes": [
+    "2.04 is less than 2.3.",
+    "2.5 is greater than 2.4.",
+    "2.25 is less than 2.3.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-b-0046",
+   "skill": "math.decimals",
+   "diff": 5,
+   "stem": "Which number rounds to 5.3 when rounded to the nearest tenth?",
+   "choices": [
+    "5.26",
+    "5.36",
+    "5.45",
+    "5.19"
+   ],
+   "answer": 0,
+   "rationale": "Look at the hundredths digit. 5.26 has a 6 in the hundredths place, so the tenths digit goes up from 2 to 3, giving 5.3. For 5.36 the tenths digit goes up to 4 and 5.19 rounds to 5.2.",
+   "notes": [
+    "",
+    "5.36 is closer to 5.4, since the hundredths digit 6 rounds up.",
+    "5.45 rounds to 5.5.",
+    "5.19 rounds to 5.2."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-b-0047",
+   "skill": "math.decimals",
+   "diff": 5,
+   "stem": "What is the best estimate of 4.9 + 3.1 + 2.05?",
+   "choices": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": 1,
+   "rationale": "Round each number to the nearest whole number: 4.9 is about 5, 3.1 is about 3 and 2.05 is about 2. Then 5 + 3 + 2 = 10.",
+   "notes": [
+    "This rounds some numbers down: 4 + 3 + 2 = 9, which ignores the decimals.",
+    "",
+    "This rounds 2.05 up to 3, which is too much.",
+    "This rounds 3.1 up to 4 and 2.05 up to 3, so the estimate is too big."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-b-0048",
+   "skill": "math.decimals",
+   "diff": 6,
+   "stem": "Which number is 10 times as large as 0.37?",
+   "choices": [
+    "0.037",
+    "37",
+    "3.7",
+    "10.37"
+   ],
+   "answer": 2,
+   "rationale": "Multiplying by 10 moves every digit one place to the left. 0.37 becomes 3.7.",
+   "notes": [
+    "This is 0.37 divided by 10, not multiplied.",
+    "37 is 100 times as large as 0.37.",
+    "",
+    "This adds 10 instead of multiplying by 10."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-b-0049",
+   "skill": "math.decimals",
+   "diff": 6,
+   "stem": "A pen costs $0.35. The cashier says 4 pens cost $14.00. How can you tell, without finding the exact price, that this is wrong?",
+   "choices": [
+    "Each pen costs less than $0.50, so 4 pens cost less than $2.00.",
+    "Each pen costs more than $1, so the total should be more than $14.",
+    "4 × 5 = 20, so the total should be $20.",
+    "Prices with a decimal point cannot be multiplied."
+   ],
+   "answer": 0,
+   "rationale": "Estimate with a friendly number. 0.35 is less than 0.50, and 4 × 0.50 = 2.00. So 4 pens cost less than $2. The real total is 4 × 0.35 = $1.40. The cashier's $14.00 has the decimal point in the wrong place.",
+   "notes": [
+    "",
+    "$0.35 is less than $1.",
+    "The price is $0.35, not $5.",
+    "Decimals can be multiplied. The answer must be reasonable, and $14.00 is not."
+   ],
+   "time": 55
+  },
+  {
+   "id": "math-conceptual-b-0050",
+   "skill": "math.decimals",
+   "diff": 7,
+   "stem": "How many times as great is the value of the digit 4 in 3.40 than the value of the digit 4 in 0.034?",
+   "choices": [
+    "10",
+    "100",
+    "1,000",
+    "40"
+   ],
+   "answer": 1,
+   "rationale": "In 3.40 the 4 is worth 4 tenths = 0.4. In 0.034 the 4 is worth 4 thousandths = 0.004. 0.4 ÷ 0.004 = 100. Each place to the left is 10 times bigger, and tenths is two places to the left of thousandths.",
+   "notes": [
+    "The 4 in 3.40 is in the tenths place, and the 4 in 0.034 is in the thousandths place. These are 2 places apart, not 1.",
+    "",
+    "This is 3 places apart. The places are tenths and thousandths, which are 2 apart.",
+    "This compares 40 with 1, which does not use the place values."
+   ],
+   "time": 65
+  },
+  {
+   "id": "math-conceptual-b-0051",
+   "skill": "math.decimals",
+   "diff": 7,
+   "stem": "What is 0.3 × 0.3?",
+   "choices": [
+    "0.9",
+    "0.6",
+    "0.09",
+    "0.009"
+   ],
+   "answer": 2,
+   "rationale": "Multiply as whole numbers: 3 × 3 = 9. Each factor has one decimal place, so the answer has two decimal places: 0.09. Tenths times tenths make hundredths.",
+   "notes": [
+    "This is 3 × 0.3. Taking 0.3 of a number less than 1 makes it smaller than 0.3, so 0.9 is too big.",
+    "This adds 0.3 + 0.3 instead of multiplying.",
+    "",
+    "This puts three decimal places in the answer. Two decimal places (tenths × tenths = hundredths) are needed."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-b-0052",
+   "skill": "math.decimals",
+   "diff": 8,
+   "stem": "A number is between 1 and 2 and has two decimal places (1.__ __). The tenths digit is 3 times the hundredths digit. All three digits of the number add to 9. What is the number?",
+   "choices": [
+    "1.26",
+    "1.93",
+    "1.71",
+    "1.62"
+   ],
+   "answer": 3,
+   "rationale": "Let the hundredths digit be y. Then the tenths digit is 3y. The digits are 1, 3y and y, which add to 1 + 4y = 9. So 4y = 8 and y = 2. The tenths digit is 6, giving 1.62.",
+   "notes": [
+    "The tenths digit is 2 and the hundredths digit is 6, but the tenths digit should be 3 times the hundredths.",
+    "The tenths digit 9 is 3 times 3, but the digits add to 1 + 9 + 3 = 13.",
+    "The digits add to 9, but 7 is not 3 times 1.",
+    ""
+   ],
+   "time": 75
+  },
+  {
+   "id": "math-conceptual-b-0053",
+   "skill": "math.decimals",
+   "diff": 9,
+   "stem": "A robot hops 0.35 meter on every hop. After how many hops will the total distance first be exactly a whole number of meters?",
+   "choices": [
+    "10",
+    "20",
+    "7",
+    "35"
+   ],
+   "answer": 1,
+   "rationale": "0.35 meter is 35/100 = 7/20 of a meter per hop. The total n × 7/20 is a whole number only when n is a multiple of 20, because 7 shares no factor with 20. The first is n = 20, which is 7 meters.",
+   "notes": [
+    "10 hops is 3.5 meters, which is not a whole number.",
+    "",
+    "7 hops is 2.45 meters, not a whole number.",
+    "35 hops is 12.25 meters, not a whole number. It is also not the first."
+   ],
+   "time": 90
+  },
+  {
+   "id": "math-conceptual-b-0054",
+   "skill": "math.decimals",
+   "diff": 10,
+   "stem": "The digits 1, 2, 3 and 4 are each used once to make two numbers of the form _._ (such as 1.3 and 2.4). What is the smallest possible sum of the two numbers?",
+   "choices": [
+    "4.6",
+    "7.3",
+    "3.7",
+    "3.1"
+   ],
+   "answer": 2,
+   "rationale": "The ones digits are worth the most, so give them the two smallest digits, 1 and 2 (adding to 3). The tenths digits are 3 and 4 (adding to 0.7). The sum is 3 + 0.7 = 3.7, for example 1.3 + 2.4 or 1.4 + 2.3.",
+   "notes": [
+    "This pairs 1.2 + 3.4, which puts the big digit 3 in the ones place.",
+    "This puts the small digits in the tenths place: 3.1 + 4.2. The ones digits matter more.",
+    "",
+    "3.1 is not possible. The tenths digits alone, 3 and 4, add to 0.7, and the ones digits add to at least 3."
+   ],
+   "time": 85
+  },
+  {
+   "id": "math-conceptual-b-0055",
+   "skill": "math.geometry",
+   "diff": 1,
+   "stem": "Which shape ALWAYS has 4 equal sides and 4 right angles?",
+   "choices": [
+    "A rectangle",
+    "A rhombus",
+    "A trapezoid",
+    "A square"
+   ],
+   "answer": 3,
+   "rationale": "A square needs both: all 4 sides equal and all 4 angles right angles. A rectangle only needs the right angles, and a rhombus only needs the equal sides.",
+   "notes": [
+    "A rectangle has 4 right angles, but only its opposite sides have to be equal.",
+    "A rhombus has 4 equal sides, but its angles do not have to be right angles.",
+    "A trapezoid has only one pair of parallel sides and does not need equal sides or right angles.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "math-conceptual-b-0056",
+   "skill": "math.geometry",
+   "diff": 2,
+   "stem": "Which measurement tells you the distance around the outside of a shape?",
+   "choices": [
+    "Perimeter",
+    "Area",
+    "Angle",
+    "Volume"
+   ],
+   "answer": 0,
+   "rationale": "Perimeter is the total length of all the sides of a shape, the distance around it. Area is the space inside.",
+   "notes": [
+    "",
+    "Area measures the space inside the shape in square units.",
+    "An angle measures how wide two lines open, not a distance around.",
+    "Volume measures how much space a 3-D object takes up."
+   ],
+   "time": 25
+  },
+  {
+   "id": "math-conceptual-b-0057",
+   "skill": "math.geometry",
+   "diff": 3,
+   "stem": "An angle measures 60°. Which word describes it?",
+   "choices": [
+    "Right",
+    "Obtuse",
+    "Acute",
+    "Straight"
+   ],
+   "answer": 2,
+   "rationale": "An acute angle is smaller than a right angle (90°). 60° is less than 90°, so it is acute.",
+   "notes": [
+    "A right angle measures exactly 90°.",
+    "An obtuse angle is greater than 90°.",
+    "",
+    "A straight angle measures 180°."
+   ],
+   "time": 25
+  },
+  {
+   "id": "math-conceptual-b-0058",
+   "skill": "math.geometry",
+   "diff": 4,
+   "stem": "Tara says, 'A square is also a rectangle.' Is she right?",
+   "choices": [
+    "No. A rectangle must have two long sides and two short sides.",
+    "No. A square has 4 equal sides, and a rectangle cannot.",
+    "Yes, but only if the square is turned on its side.",
+    "Yes. A rectangle needs 4 right angles and opposite sides equal, and a square has both."
+   ],
+   "answer": 3,
+   "rationale": "A rectangle is a four-sided shape with 4 right angles. A square has 4 right angles, so it is a rectangle. It is a special rectangle whose sides are all equal.",
+   "notes": [
+    "Nothing in the definition requires the sides to be different lengths.",
+    "A rectangle can have equal sides. A square is a special rectangle.",
+    "Turning a shape does not change what it is.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-b-0059",
+   "skill": "math.geometry",
+   "diff": 4,
+   "stem": "Jo says, 'A 6 m by 4 m rectangle has an area of 20 m² because 6 + 4 + 6 + 4 = 20.' What did Jo actually find, and what is the area?",
+   "choices": [
+    "Jo found the perimeter, 20 m. The area is 6 × 4 = 24 square meters.",
+    "Jo found the area, and it is correct.",
+    "Jo found the perimeter, 20 m. The area is 6 + 4 = 10 square meters.",
+    "Jo found the area, which should be 20 m² + 4."
+   ],
+   "answer": 0,
+   "rationale": "Adding all the sides gives the perimeter: 20 m. Area counts the square meters inside: 6 rows of 4 squares, or 6 × 4 = 24 m².",
+   "notes": [
+    "",
+    "6 + 4 + 6 + 4 adds the side lengths, which gives the distance around.",
+    "The area is found by multiplying length times width, not by adding.",
+    "Adding up the sides gives the perimeter, which is measured in meters, not square meters."
+   ],
+   "time": 55
+  },
+  {
+   "id": "math-conceptual-b-0060",
+   "skill": "math.geometry",
+   "diff": 5,
+   "stem": "Rectangle A is 6 cm by 4 cm. Rectangle B is 12 cm by 2 cm. Both have an area of 24 square cm. Which statement is true?",
+   "choices": [
+    "They have equal perimeters, because their areas are equal.",
+    "Rectangle B has the greater perimeter.",
+    "Rectangle A has the greater perimeter.",
+    "The perimeters differ by exactly 2 cm."
+   ],
+   "answer": 1,
+   "rationale": "Perimeter of A: 2 × (6 + 4) = 20 cm. Perimeter of B: 2 × (12 + 2) = 28 cm. Long, thin shapes have more edge than the same area in a squarer shape.",
+   "notes": [
+    "Equal area does not mean equal perimeter. A is 20 cm around, and B is 28 cm.",
+    "",
+    "A has a perimeter of 6 + 4 + 6 + 4 = 20 cm, which is less than B's 28 cm.",
+    "The perimeters are 20 cm and 28 cm, which differ by 8 cm."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-b-0061",
+   "skill": "math.geometry",
+   "diff": 5,
+   "stem": "Which set of angles could be the three angles of a triangle?",
+   "choices": [
+    "90°, 90°, 30°",
+    "40°, 60°, 70°",
+    "100°, 50°, 40°",
+    "50°, 60°, 70°"
+   ],
+   "answer": 3,
+   "rationale": "The three angles of every triangle add to 180°. 50 + 60 + 70 = 180. The other sets add to 210, 170 and 190.",
+   "notes": [
+    "These add to 210°. A triangle's angles add to 180°.",
+    "These add to 170°, which is 10° short of 180°.",
+    "These add to 190°, which is 10° more than 180°.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-b-0062",
+   "skill": "math.geometry",
+   "diff": 6,
+   "stem": "A rectangle has an area of 36 square cm and a length of 9 cm. What is its perimeter?",
+   "choices": [
+    "26 cm",
+    "13 cm",
+    "22 cm",
+    "45 cm"
+   ],
+   "answer": 0,
+   "rationale": "Width = area ÷ length = 36 ÷ 9 = 4 cm. Perimeter = 9 + 4 + 9 + 4 = 26 cm.",
+   "notes": [
+    "",
+    "This is half the perimeter (length + width). Both lengths and both widths must be counted.",
+    "This adds 9 + 4 + 9 and leaves out the last side.",
+    "This is 36 + 9, which mixes area and length."
+   ],
+   "time": 55
+  },
+  {
+   "id": "math-conceptual-b-0063",
+   "skill": "math.geometry",
+   "diff": 6,
+   "stem": "A square has a perimeter of 24 cm. A rectangle that is 12 cm long has the same area as the square. How wide is the rectangle?",
+   "choices": [
+    "6 cm",
+    "3 cm",
+    "2 cm",
+    "4 cm"
+   ],
+   "answer": 1,
+   "rationale": "The square's side is 24 ÷ 4 = 6 cm, so its area is 6 × 6 = 36 square cm. For the rectangle, width = 36 ÷ 12 = 3 cm.",
+   "notes": [
+    "This is the side of the square, not the width of the rectangle.",
+    "",
+    "This is 24 ÷ 12 and mixes up perimeter with area.",
+    "This divides 36 by 9, not by 12."
+   ],
+   "time": 65
+  },
+  {
+   "id": "math-conceptual-b-0064",
+   "skill": "math.geometry",
+   "diff": 7,
+   "stem": "Both the length and the width of a rectangle are doubled. The area of the new rectangle is how many times as large as the original?",
+   "choices": [
+    "2",
+    "8",
+    "4",
+    "3"
+   ],
+   "answer": 2,
+   "rationale": "Try a 1 by 1 square (area 1). Doubling both sides gives a 2 by 2 square (area 4). In general, 2 × 2 = 4: one factor of 2 for the length and one for the width.",
+   "notes": [
+    "The perimeter doubles, but the area grows by more.",
+    "This would be right if the shape were also made taller, like a box.",
+    "",
+    "Doubling both sides does not triple anything. Try a 1 by 1 square, which becomes 2 by 2."
+   ],
+   "time": 55
+  },
+  {
+   "id": "math-conceptual-b-0065",
+   "skill": "math.geometry",
+   "diff": 7,
+   "stem": "Two angles sit side by side on a straight line. One angle is 3 times as big as the other. What is the measure of the smaller angle?",
+   "choices": [
+    "45°",
+    "60°",
+    "90°",
+    "135°"
+   ],
+   "answer": 0,
+   "rationale": "A straight line is 180°. The two angles make 1 part + 3 parts = 4 equal parts. 180° ÷ 4 = 45°. The larger angle is 135°, and 45° + 135° = 180°.",
+   "notes": [
+    "",
+    "This is 180° ÷ 3, but the two angles together make 4 equal parts.",
+    "This would make the other angle 90° and not 3 times as large.",
+    "This is the larger angle."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-b-0066",
+   "skill": "math.geometry",
+   "diff": 8,
+   "stem": "A triangle has two sides of 5 cm and 8 cm. The third side is a whole number of centimeters. How many different whole-number lengths could the third side have?",
+   "choices": [
+    "7",
+    "9",
+    "11",
+    "13"
+   ],
+   "answer": 1,
+   "rationale": "The two shorter sides must add to more than the longest side. The third side x must be more than 8 - 5 = 3 and less than 8 + 5 = 13. The whole numbers 4, 5, 6, 7, 8, 9, 10, 11, 12 give 9 lengths.",
+   "notes": [
+    "This misses some possible lengths. The third side can be any whole number from 4 to 12.",
+    "",
+    "This counts 3 and 13, but 5 + 3 = 8 and 5 + 8 = 13 would make a flat line, not a triangle.",
+    "This counts every number from 1 to 13, but the third side must be longer than 3 and shorter than 13."
+   ],
+   "time": 80
+  },
+  {
+   "id": "math-conceptual-b-0067",
+   "skill": "math.geometry",
+   "diff": 9,
+   "stem": "A 4 by 4 grid is made of 16 small squares. Counting squares of all sizes (1 by 1, 2 by 2, 3 by 3 and 4 by 4), how many squares can you find in all?",
+   "choices": [
+    "16",
+    "20",
+    "30",
+    "29"
+   ],
+   "answer": 2,
+   "rationale": "1 by 1: 16 squares. 2 by 2: 9 (3 positions across, 3 down). 3 by 3: 4 squares. 4 by 4: 1 square. Total: 16 + 9 + 4 + 1 = 30.",
+   "notes": [
+    "This counts only the small 1 by 1 squares.",
+    "This counts only the 1 by 1 and 2 by 2 squares and misses the larger squares (16 + 4 = 20).",
+    "",
+    "This forgets the one big 4 by 4 square."
+   ],
+   "time": 85
+  },
+  {
+   "id": "math-conceptual-b-0068",
+   "skill": "math.geometry",
+   "diff": 10,
+   "stem": "A 3 by 3 grid is made of 9 small squares. How many rectangles of any size (squares count as rectangles) can be traced along the grid lines?",
+   "choices": [
+    "9",
+    "14",
+    "16",
+    "36"
+   ],
+   "answer": 3,
+   "rationale": "A rectangle is made by choosing 2 of the 4 vertical lines and 2 of the 4 horizontal lines. There are 6 ways to pick 2 of 4 lines (3 + 2 + 1). So 6 × 6 = 36 rectangles.",
+   "notes": [
+    "This counts only the 1 by 1 squares.",
+    "This counts only the squares of all sizes (9 + 4 + 1).",
+    "16 is the number of corner points where the grid lines meet, not the number of rectangles.",
+    ""
+   ],
+   "time": 90
+  },
+  {
+   "id": "math-conceptual-b-0069",
+   "skill": "math.measurement",
+   "diff": 1,
+   "stem": "Which unit would you use to measure the length of a pencil?",
+   "choices": [
+    "Kilometers",
+    "Centimeters",
+    "Liters",
+    "Grams"
+   ],
+   "answer": 1,
+   "rationale": "A pencil is about 15 centimeters long. Use a small unit for a short length.",
+   "notes": [
+    "A kilometer is much too long, about the length of ten football fields.",
+    "",
+    "Liters measure how much liquid something holds.",
+    "Grams measure mass, not length."
+   ],
+   "time": 20
+  },
+  {
+   "id": "math-conceptual-b-0070",
+   "skill": "math.measurement",
+   "diff": 2,
+   "stem": "A movie lasts 90 minutes. How long is that in hours?",
+   "choices": [
+    "2 hours",
+    "1 hour 15 minutes",
+    "1 1/2 hours",
+    "9 hours"
+   ],
+   "answer": 2,
+   "rationale": "One hour is 60 minutes. 90 minutes is 60 minutes + 30 minutes, which is 1 hour and half an hour: 1 1/2 hours.",
+   "notes": [
+    "2 hours is 120 minutes.",
+    "1 hour 15 minutes is only 75 minutes.",
+    "",
+    "This treats 90 minutes as 9 tens of minutes, but an hour is 60 minutes."
+   ],
+   "time": 30
+  },
+  {
+   "id": "math-conceptual-b-0071",
+   "skill": "math.measurement",
+   "diff": 3,
+   "stem": "Which of these amounts is the greatest?",
+   "choices": [
+    "1,500 milliliters",
+    "1 liter",
+    "900 milliliters",
+    "2 liters"
+   ],
+   "answer": 3,
+   "rationale": "Change them all to the same unit. 1 liter = 1,000 milliliters, so 2 liters = 2,000 mL. That beats 1,500 mL, 1,000 mL and 900 mL.",
+   "notes": [
+    "1,500 mL is 1.5 liters, which is less than 2 liters.",
+    "1 liter is less than 2 liters.",
+    "900 mL is less than 1 liter.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "math-conceptual-b-0072",
+   "skill": "math.measurement",
+   "diff": 4,
+   "stem": "Which is the best estimate for the mass of one slice of bread?",
+   "choices": [
+    "30 grams",
+    "300 grams",
+    "3 kilograms",
+    "30 kilograms"
+   ],
+   "answer": 0,
+   "rationale": "A slice of bread is very light, about as heavy as a few paper clips on each side of a balance. Grams are the right unit, and about 30 g makes sense. A kilogram is 1,000 g.",
+   "notes": [
+    "",
+    "300 grams is about a whole small loaf, not one slice.",
+    "3 kilograms is about the weight of a small bag of flour and a bit more.",
+    "30 kilograms is about the weight of a child."
+   ],
+   "time": 35
+  },
+  {
+   "id": "math-conceptual-b-0073",
+   "skill": "math.measurement",
+   "diff": 4,
+   "stem": "A class starts reading at 1:50 pm and stops at 2:35 pm. How long did the class read?",
+   "choices": [
+    "1 hour 15 minutes",
+    "55 minutes",
+    "45 minutes",
+    "85 minutes"
+   ],
+   "answer": 2,
+   "rationale": "Count up in steps. From 1:50 to 2:00 is 10 minutes. From 2:00 to 2:35 is 35 minutes. 10 + 35 = 45 minutes.",
+   "notes": [
+    "This subtracts 35 - 50 as 15 and ignores that the hour changes.",
+    "This adds 50 - 35 and a bit extra, which does not follow the clock.",
+    "",
+    "This adds 50 and 35 instead of finding the time in between."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-b-0074",
+   "skill": "math.measurement",
+   "diff": 5,
+   "stem": "Tia buys a book for $6.45 and a puzzle for $8.30 and pays with a $20 bill. How much change does she get?",
+   "choices": [
+    "$14.75",
+    "$5.75",
+    "$6.25",
+    "$5.25"
+   ],
+   "answer": 3,
+   "rationale": "Total: 6.45 + 8.30 = 14.75. Change: 20.00 - 14.75 = 5.25. You can check by counting up: 14.75 + 0.25 = 15.00, then + 5.00 = 20.00. That is $5.25.",
+   "notes": [
+    "This is the total cost, not the change.",
+    "This makes a mistake when taking 14.75 from 20.",
+    "This is a subtraction slip: 20 - 14.75 is 5.25.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-b-0075",
+   "skill": "math.measurement",
+   "diff": 5,
+   "stem": "A ribbon is 2 meters long. Lena cuts it into pieces that are each 25 cm long. How many full pieces does she get?",
+   "choices": [
+    "8",
+    "4",
+    "50",
+    "12"
+   ],
+   "answer": 0,
+   "rationale": "Change to the same unit: 2 meters = 200 cm. Then 200 ÷ 25 = 8. Check: 8 × 25 = 200.",
+   "notes": [
+    "",
+    "This changes only one meter to 100 cm and forgets the second meter.",
+    "This multiplies 2 × 25 instead of dividing 200 by 25.",
+    "This does not match the lengths. 12 pieces of 25 cm would need 300 cm."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-b-0076",
+   "skill": "math.measurement",
+   "diff": 6,
+   "stem": "A train leaves at 10:25 am and arrives at 1:10 pm. How long is the trip?",
+   "choices": [
+    "3 hours 15 minutes",
+    "2 hours 45 minutes",
+    "3 hours 45 minutes",
+    "2 hours 15 minutes"
+   ],
+   "answer": 1,
+   "rationale": "Count up: 10:25 to 12:25 is 2 hours. 12:25 to 1:10 is 45 minutes (to 1:00 is 35, then 10 more). Total: 2 hours 45 minutes.",
+   "notes": [
+    "This is 45 minutes too long. It is what you get by counting from 10:25 to 1:40, not to 1:10.",
+    "",
+    "This is a full hour too long. From 10:25 to 1:10 is less than 3 hours.",
+    "This is 30 minutes too short. From 12:25 to 1:10 is 45 minutes, not 15."
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-b-0077",
+   "skill": "math.measurement",
+   "diff": 6,
+   "stem": "Rosa says, '3/4 of an hour is 75 minutes, because 3/4 looks like .75.' What is the correct amount, and what went wrong?",
+   "choices": [
+    "3/4 of an hour is 40 minutes, because 3/4 of 10 is about 7.",
+    "3/4 of an hour is 35 minutes, because half an hour is 30.",
+    "Rosa is right, because 75 minutes is 3/4 of an hour.",
+    "3/4 of an hour is 45 minutes, because an hour has 60 minutes, not 100."
+   ],
+   "answer": 3,
+   "rationale": "An hour is 60 minutes, not 100. 1/4 of 60 is 15, so 3/4 is 3 × 15 = 45 minutes. Decimals can be written as .75, but time does not work in hundreds.",
+   "notes": [
+    "The whole is 60 minutes. 3/4 × 60 is 45.",
+    "Half an hour is 30 minutes, and 3/4 is more than that. 3/4 of 60 is 45.",
+    "75 minutes is more than an hour, so it cannot be 3/4 of an hour.",
+    ""
+   ],
+   "time": 65
+  },
+  {
+   "id": "math-conceptual-b-0078",
+   "skill": "math.measurement",
+   "diff": 7,
+   "stem": "Which length is the longest?",
+   "choices": [
+    "3,100 millimeters",
+    "3 meters",
+    "250 centimeters",
+    "0.0029 kilometers"
+   ],
+   "answer": 0,
+   "rationale": "Change all lengths to centimeters. 3 m = 300 cm. 250 cm. 3,100 mm = 310 cm. 0.0029 km = 2.9 m = 290 cm. The longest is 310 cm, which is 3,100 mm.",
+   "notes": [
+    "",
+    "3 meters = 300 cm, which is less than 310 cm.",
+    "250 cm is less than 310 cm.",
+    "0.0029 km = 2.9 meters = 290 cm, which is less than 310 cm."
+   ],
+   "time": 75
+  },
+  {
+   "id": "math-conceptual-b-0079",
+   "skill": "math.measurement",
+   "diff": 8,
+   "stem": "Jo has exactly 6 coins worth $1.00 in all. The coins are only quarters, dimes and nickels, and Jo has at least one of each kind. How many dimes does Jo have?",
+   "choices": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "rationale": "Try 3 quarters (75¢). That leaves 25¢ using 3 coins: 2 dimes (20¢) and 1 nickel (5¢). Check: 3 + 2 + 1 = 6 coins and 75 + 20 + 5 = 100¢. With 1 or 2 quarters, no mix of dimes and nickels reaches $1.00 in 6 coins.",
+   "notes": [
+    "With 1 dime, the coins cannot make exactly $1.00 in 6 coins. For example 3 quarters, 1 dime and 2 nickels is only 95 cents.",
+    "",
+    "With 3 dimes, 3 quarters make $1.05 already, and 2 quarters plus 3 dimes and a nickel is only 6 coins worth 85 cents.",
+    "With 4 dimes, the 2 remaining coins must be a quarter and a nickel (exactly 70 cents), so 6 coins never reach $1.00."
+   ],
+   "time": 90
+  },
+  {
+   "id": "math-conceptual-b-0080",
+   "skill": "math.measurement",
+   "diff": 9,
+   "stem": "Box A and Box B together weigh 5 kg 100 g. Box A weighs 2 kg 300 g more than Box B. How much does Box A weigh?",
+   "choices": [
+    "1 kg 400 g",
+    "2 kg 550 g",
+    "3 kg 700 g",
+    "2 kg 800 g"
+   ],
+   "answer": 2,
+   "rationale": "Take away the extra 2,300 g from the total: 5,100 - 2,300 = 2,800 g. That is two equal boxes, so Box B = 1,400 g. Box A = 1,400 + 2,300 = 3,700 g = 3 kg 700 g.",
+   "notes": [
+    "This is the weight of Box B.",
+    "This splits the total in half, which would make the boxes equal.",
+    "",
+    "This is 5,100 - 2,300 = 2,800 g, which is the weight of two equal boxes the size of Box B (1,400 g each), not Box A."
+   ],
+   "time": 85
+  },
+  {
+   "id": "math-conceptual-b-0081",
+   "skill": "math.measurement",
+   "diff": 10,
+   "stem": "Tap A alone fills a bathtub in 20 minutes. Tap B alone fills the same tub in 30 minutes. If both taps run at the same time, how long does it take to fill the tub?",
+   "choices": [
+    "12 minutes",
+    "10 minutes",
+    "25 minutes",
+    "50 minutes"
+   ],
+   "answer": 0,
+   "rationale": "In one minute, Tap A fills 1/20 of the tub and Tap B fills 1/30. Together: 1/20 + 1/30 = 3/60 + 2/60 = 5/60 = 1/12 of the tub per minute. So the tub fills in 12 minutes.",
+   "notes": [
+    "",
+    "This is half of 20 minutes. Tap B also helps, but it is slower than Tap A, so the time is not that short.",
+    "This averages 20 and 30, but two taps together must be faster than either one alone.",
+    "This adds 20 and 30, but two taps together are faster, not slower."
+   ],
+   "time": 90
+  },
+  {
+   "id": "math-conceptual-b-0082",
+   "skill": "math.patterns",
+   "diff": 1,
+   "stem": "Which rule describes this pattern? 3, 6, 9, 12, 15",
+   "choices": [
+    "Add 2",
+    "Add 3",
+    "Multiply by 3",
+    "Multiply by 2"
+   ],
+   "answer": 1,
+   "rationale": "Find the change from one number to the next: 6 - 3 = 3, 9 - 6 = 3, 12 - 9 = 3. The same amount is added each time, so the rule is add 3.",
+   "notes": [
+    "Each number is 3 more than the one before, not 2 more.",
+    "",
+    "Multiplying by 3 would give 3, 9, 27.",
+    "Multiplying by 2 would give 3, 6, 12, 24."
+   ],
+   "time": 25
+  },
+  {
+   "id": "math-conceptual-b-0083",
+   "skill": "math.patterns",
+   "diff": 2,
+   "stem": "Four of these numbers follow a pattern. Which number does NOT belong? 4, 8, 12, 15, 20",
+   "choices": [
+    "8",
+    "12",
+    "15",
+    "20"
+   ],
+   "answer": 2,
+   "rationale": "The numbers 4, 8, 12 and 20 are all multiples of 4 (counting by 4s). 15 is not in the 4 times table; the next number would be 16.",
+   "notes": [
+    "8 is 4 × 2, so it fits the multiples of 4.",
+    "12 is 4 × 3, so it fits the multiples of 4.",
+    "",
+    "20 is 4 × 5, so it fits the multiples of 4."
+   ],
+   "time": 30
+  },
+  {
+   "id": "math-conceptual-b-0084",
+   "skill": "math.patterns",
+   "diff": 3,
+   "stem": "Which rule makes this pattern? 2, 6, 18, 54",
+   "choices": [
+    "Add 4",
+    "Multiply by 2",
+    "Add 12",
+    "Multiply by 3"
+   ],
+   "answer": 3,
+   "rationale": "2 × 3 = 6, 6 × 3 = 18 and 18 × 3 = 54. The numbers grow faster and faster, which tells you the rule is multiplying, not adding.",
+   "notes": [
+    "Adding 4 would give 2, 6, 10, 14.",
+    "Multiplying by 2 would give 2, 4, 8, 16.",
+    "Adding 12 works from 6 to 18 only, but 2 to 6 is only 4 more.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "math-conceptual-b-0085",
+   "skill": "math.patterns",
+   "diff": 4,
+   "stem": "Eli says, 'When you add two odd numbers, the sum is always odd.' Which example shows he is wrong?",
+   "choices": [
+    "2 + 3 = 5",
+    "3 + 5 = 8",
+    "4 + 6 = 10",
+    "7 + 8 = 15"
+   ],
+   "answer": 1,
+   "rationale": "One example that breaks a rule is enough to show it is wrong. 3 and 5 are both odd, and their sum 8 is even. In fact, odd + odd is always even.",
+   "notes": [
+    "This adds an even and an odd number. It does not test his claim about two odd numbers.",
+    "",
+    "This adds two even numbers.",
+    "This adds an odd and an even number."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-b-0086",
+   "skill": "math.patterns",
+   "diff": 4,
+   "stem": "Which statement about adding three odd numbers is always true?",
+   "choices": [
+    "The sum is always even.",
+    "The sum can be even or odd, depending on the numbers.",
+    "The sum is always odd.",
+    "The sum is always a multiple of 3."
+   ],
+   "answer": 2,
+   "rationale": "Odd + odd = even. Then even + odd = odd. So three odd numbers always add to an odd number. Test: 1 + 3 + 5 = 9, and 7 + 9 + 11 = 27.",
+   "notes": [
+    "Try 1 + 1 + 1 = 3, which is odd.",
+    "Odd + odd is always even, and even + odd is always odd, so the answer never changes.",
+    "",
+    "1 + 3 + 5 = 9 is, but 1 + 1 + 3 = 5 is not."
+   ],
+   "time": 55
+  },
+  {
+   "id": "math-conceptual-b-0087",
+   "skill": "math.patterns",
+   "diff": 5,
+   "stem": "A pattern of dots: figure 1 has 4 dots, figure 2 has 7 dots, figure 3 has 10 dots, and it keeps growing in the same way. How many dots does figure 10 have?",
+   "choices": [
+    "34",
+    "40",
+    "30",
+    "31"
+   ],
+   "answer": 3,
+   "rationale": "The dots go up by 3 each time. Figure 10 is 9 jumps after figure 1: 4 + 9 × 3 = 4 + 27 = 31. In general figure n has 3n + 1 dots.",
+   "notes": [
+    "This adds 3 ten times to 4, but there are only 9 jumps from figure 1 to figure 10.",
+    "This multiplies 4 × 10 and does not use the pattern.",
+    "This is 3 × 10, which leaves out the extra 1.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "math-conceptual-b-0088",
+   "skill": "math.patterns",
+   "diff": 5,
+   "stem": "A rule says: multiply the input by 3, then subtract 2. Which input-output pair follows the rule?",
+   "choices": [
+    "Input 4, output 10",
+    "Input 3, output 9",
+    "Input 5, output 17",
+    "Input 2, output 8"
+   ],
+   "answer": 0,
+   "rationale": "Test each pair. 4 × 3 = 12, and 12 - 2 = 10. So an input of 4 gives an output of 10. The others do not work: the outputs would be 7, 13 and 4.",
+   "notes": [
+    "",
+    "3 × 3 - 2 = 7, not 9.",
+    "5 × 3 - 2 = 13, not 17.",
+    "2 × 3 - 2 = 4, not 8."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-b-0089",
+   "skill": "math.patterns",
+   "diff": 6,
+   "stem": "A table shows input → output pairs: 2 → 7, 4 → 13, 6 → 19. Which rule fits all three pairs?",
+   "choices": [
+    "Add 5",
+    "Multiply by 2, then add 3",
+    "Multiply by 3, then add 1",
+    "Multiply by 4, then subtract 1"
+   ],
+   "answer": 2,
+   "rationale": "A rule must work for every pair, not just the first. 2 × 3 + 1 = 7, 4 × 3 + 1 = 13 and 6 × 3 + 1 = 19. The other rules all work for the first pair only.",
+   "notes": [
+    "2 + 5 = 7 fits, but 4 + 5 = 9, not 13.",
+    "2 × 2 + 3 = 7 fits, but 4 × 2 + 3 = 11, not 13.",
+    "",
+    "2 × 4 - 1 = 7 fits, but 4 × 4 - 1 = 15, not 13."
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-b-0090",
+   "skill": "math.patterns",
+   "diff": 6,
+   "stem": "Figure 1 has 1 square, figure 2 has 4 squares (a 2 by 2 block), figure 3 has 9 squares (3 by 3), and so on. How many more squares does figure 7 have than figure 6?",
+   "choices": [
+    "7",
+    "11",
+    "14",
+    "13"
+   ],
+   "answer": 3,
+   "rationale": "Figure 7 has 7 × 7 = 49 squares and figure 6 has 6 × 6 = 36 squares. 49 - 36 = 13. Each new figure adds an L-shaped border of 2n - 1 squares, and 2 × 7 - 1 = 13.",
+   "notes": [
+    "This is just the figure number, but the squares added are more than that.",
+    "This is the difference between figure 6 and figure 5 (36 - 25).",
+    "This doubles 7, but the difference is one less than that (49 - 36).",
+    ""
+   ],
+   "time": 65
+  },
+  {
+   "id": "math-conceptual-b-0091",
+   "skill": "math.patterns",
+   "diff": 7,
+   "stem": "The pattern 4, 7, 10, 13, ... keeps adding 3. What is the 50th number in the pattern?",
+   "choices": [
+    "151",
+    "154",
+    "150",
+    "147"
+   ],
+   "answer": 0,
+   "rationale": "The 50th number is 49 jumps after the first: 4 + 49 × 3 = 4 + 147 = 151. The rule is 3n + 1: for n = 50 it gives 151.",
+   "notes": [
+    "",
+    "This adds 3 fifty times to 4, but there are only 49 jumps to the 50th number.",
+    "This is 50 × 3, which leaves off the extra 1.",
+    "This is 49 × 3, which leaves off the starting value."
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-b-0092",
+   "skill": "math.patterns",
+   "diff": 8,
+   "stem": "Tiles repeat this color pattern over and over: red, red, blue, green. How many blue tiles are among the first 50 tiles?",
+   "choices": [
+    "13",
+    "12",
+    "25",
+    "24"
+   ],
+   "answer": 1,
+   "rationale": "One cycle has 4 tiles and exactly 1 blue. 50 ÷ 4 = 12 remainder 2. The first 48 tiles hold 12 full cycles, so 12 blue tiles. The last 2 tiles are red and red, so no more blue.",
+   "notes": [
+    "50 ÷ 4 is 12 with a remainder of 2. The 2 leftover tiles are red and red, so no extra blue.",
+    "",
+    "This is half of 50, but only 1 tile in every 4 is blue.",
+    "24 is the number of red tiles in 12 full cycles (2 per cycle), not blue."
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-b-0093",
+   "skill": "math.patterns",
+   "diff": 9,
+   "stem": "A pattern starts at 3. Each number is one less than double the number before it: 3, 5, 9, 17, 33, ... What is the 8th number?",
+   "choices": [
+    "129",
+    "255",
+    "513",
+    "257"
+   ],
+   "answer": 3,
+   "rationale": "Keep going: 33 → 2 × 33 - 1 = 65 → 129 → 257. So the numbers are 3, 5, 9, 17, 33, 65, 129, 257. The 8th is 257. (Each number is 1 more than a power of 2: 2 + 1, 4 + 1, 8 + 1, ...)",
+   "notes": [
+    "129 is the 7th number.",
+    "This is 256 - 1, which fits the doubling idea but is not in this pattern.",
+    "513 is the 9th number.",
+    ""
+   ],
+   "time": 85
+  },
+  {
+   "id": "math-conceptual-b-0094",
+   "skill": "math.patterns",
+   "diff": 10,
+   "stem": "The ones digits of the powers of 7 are: 7¹ = 7, 7² = 49, 7³ = 343, 7⁴ = 2401, and so on. What is the ones digit of 7 multiplied by itself 25 times (7²⁵)?",
+   "choices": [
+    "7",
+    "9",
+    "3",
+    "1"
+   ],
+   "answer": 0,
+   "rationale": "The ones digits repeat in a cycle of 4: 7, 9, 3, 1. 25 ÷ 4 = 6 remainder 1, so 7²⁵ ends in the first digit of the cycle, which is 7.",
+   "notes": [
+    "",
+    "9 is the ones digit when the number of sevens is 2, 6, 10, and so on, not 25.",
+    "3 is the ones digit when the number of sevens is 3, 7, 11, and so on.",
+    "1 is the ones digit when the number of sevens is a multiple of 4, such as 4, 8 or 24, but 25 is one more than 24."
+   ],
+   "time": 90
+  },
+  {
+   "id": "math-conceptual-b-0095",
+   "skill": "math.word-problems",
+   "diff": 1,
+   "stem": "Mia has 8 stickers. She gets 5 more and then gives 3 to a friend. How many stickers does Mia have now?",
+   "choices": [
+    "16",
+    "10",
+    "6",
+    "5"
+   ],
+   "answer": 1,
+   "rationale": "Do the steps in order: 8 + 5 = 13, then 13 - 3 = 10. Getting stickers adds and giving stickers away subtracts.",
+   "notes": [
+    "This adds all three numbers, but giving stickers away takes them off.",
+    "",
+    "This does 8 - 5 + 3, which uses the wrong operations.",
+    "This is 8 - 3 and leaves out the 5 she got."
+   ],
+   "time": 30
+  },
+  {
+   "id": "math-conceptual-b-0096",
+   "skill": "math.word-problems",
+   "diff": 2,
+   "stem": "There are 24 students split into 4 teams of the same size. Which number sentence finds how many students are on each team?",
+   "choices": [
+    "24 + 4",
+    "24 - 4",
+    "24 ÷ 4",
+    "24 × 4"
+   ],
+   "answer": 2,
+   "rationale": "Sharing 24 students equally among 4 teams is division: 24 ÷ 4 = 6 students on each team.",
+   "notes": [
+    "Adding makes a bigger number, but each team is smaller than the class.",
+    "This takes 4 away, but sharing equally is not subtraction of the number of teams.",
+    "",
+    "Multiplying makes a number bigger than the whole class."
+   ],
+   "time": 30
+  },
+  {
+   "id": "math-conceptual-b-0097",
+   "skill": "math.word-problems",
+   "diff": 3,
+   "stem": "Dev had some marbles. He lost 6 of them and has 9 left. Which equation shows this story, if m is the number of marbles he started with?",
+   "choices": [
+    "m - 6 = 9",
+    "m + 6 = 9",
+    "6 - m = 9",
+    "9 - 6 = m"
+   ],
+   "answer": 0,
+   "rationale": "He started with m, lost 6, and had 9 left: m - 6 = 9. To find m, add 6 back: m = 15.",
+   "notes": [
+    "",
+    "This would mean he gained 6 marbles.",
+    "This would take m away from 6, which does not match the story.",
+    "This subtracts from the number he has left. The start must be more than 9."
+   ],
+   "time": 40
+  },
+  {
+   "id": "math-conceptual-b-0098",
+   "skill": "math.word-problems",
+   "diff": 4,
+   "stem": "A zoo exhibit shows 3 lions, 4 tigers, 12 monkeys and 2 parrots. How many big cats (lions and tigers) are in the exhibit?",
+   "choices": [
+    "21",
+    "7",
+    "12",
+    "9"
+   ],
+   "answer": 1,
+   "rationale": "Read the question for what is asked. Big cats are lions and tigers: 3 + 4 = 7. The monkeys and parrots are extra information.",
+   "notes": [
+    "This adds all the animals, including those that are not big cats.",
+    "",
+    "This is the number of monkeys.",
+    "This adds the lions, tigers and parrots."
+   ],
+   "time": 35
+  },
+  {
+   "id": "math-conceptual-b-0099",
+   "skill": "math.word-problems",
+   "diff": 4,
+   "stem": "Maya has 52 trading cards. Each page of her album holds 8 cards. How many pages does she need to hold all the cards?",
+   "choices": [
+    "6",
+    "8",
+    "7",
+    "44"
+   ],
+   "answer": 2,
+   "rationale": "52 ÷ 8 = 6 with 4 left over. Those 4 cards still need a page, so Maya needs 6 + 1 = 7 pages. When something is left over and must still be held, round up.",
+   "notes": [
+    "6 pages hold only 48 cards, so 4 cards would not have a place.",
+    "8 pages would be more than needed. 7 pages hold 56 cards.",
+    "",
+    "This subtracts 52 - 8, which does not tell how many pages."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-b-0100",
+   "skill": "math.word-problems",
+   "diff": 5,
+   "stem": "Kid tickets cost $6 and adult tickets cost $9. A group buys 4 kid tickets and 2 adult tickets and pays with $60. How much change does the group get?",
+   "choices": [
+    "$42",
+    "$36",
+    "$24",
+    "$18"
+   ],
+   "answer": 3,
+   "rationale": "Kid tickets: 4 × 6 = 24. Adult tickets: 2 × 9 = 18. Total: 24 + 18 = 42. Change: 60 - 42 = 18 dollars.",
+   "notes": [
+    "This is the total cost, not the change.",
+    "This subtracts only the kid tickets (24) from 60.",
+    "This is the cost of the kid tickets alone.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "math-conceptual-b-0101",
+   "skill": "math.word-problems",
+   "diff": 5,
+   "stem": "A class collects 85 cans. Each box holds 12 cans. What is the fewest number of boxes needed to hold all of the cans?",
+   "choices": [
+    "7",
+    "8",
+    "12",
+    "73"
+   ],
+   "answer": 1,
+   "rationale": "85 ÷ 12 is 7 with 1 left over. That last can needs a box too, so 7 + 1 = 8 boxes. Check: 7 × 12 = 84, and 84 is one short of 85.",
+   "notes": [
+    "7 boxes hold only 84 cans, so one can would be left out.",
+    "",
+    "This is the number of cans in a box, not the number of boxes.",
+    "This subtracts 85 - 12, which does not give a number of boxes."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-b-0102",
+   "skill": "math.word-problems",
+   "diff": 6,
+   "stem": "Aisha is 4 years older than her brother. In 6 years, their ages will add up to 28. How old is Aisha now?",
+   "choices": [
+    "6",
+    "8",
+    "10",
+    "14"
+   ],
+   "answer": 2,
+   "rationale": "In 6 years, each of them is 6 years older, so together they will be 12 years older than now. Their ages now add to 28 - 12 = 16. With a 4-year gap: brother 6, Aisha 10. Check: in 6 years they are 12 and 16, and 12 + 16 = 28.",
+   "notes": [
+    "This is her brother's age now. Aisha is 4 years older.",
+    "This splits 16 into two equal halves, but Aisha is older than her brother.",
+    "",
+    "This halves 28, but the ages in 6 years are not equal."
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-b-0103",
+   "skill": "math.word-problems",
+   "diff": 6,
+   "stem": "A bakery has 20 cups of flour and 4 cups of sugar. Each loaf needs 3 cups of flour and 1/2 cup of sugar. What is the greatest number of whole loaves the bakery can make?",
+   "choices": [
+    "8",
+    "7",
+    "10",
+    "6"
+   ],
+   "answer": 3,
+   "rationale": "Check each ingredient. Flour: 20 ÷ 3 = 6 with 2 left, so 6 loaves. Sugar: 4 ÷ 1/2 = 8 loaves. The smaller number is the limit, so 6 loaves.",
+   "notes": [
+    "This uses only the sugar limit (4 ÷ 1/2 = 8). The flour runs out first.",
+    "This rounds 20 ÷ 3 up. 7 loaves need 21 cups of flour, and there are only 20.",
+    "This ignores how much each loaf needs.",
+    ""
+   ],
+   "time": 75
+  },
+  {
+   "id": "math-conceptual-b-0104",
+   "skill": "math.word-problems",
+   "diff": 7,
+   "stem": "Mia, Noor and Olga have 64 stickers in all. Mia has twice as many as Noor. Olga has 6 fewer than Mia. How many stickers does Noor have?",
+   "choices": [
+    "14",
+    "16",
+    "12",
+    "28"
+   ],
+   "answer": 0,
+   "rationale": "Let Noor have n. Then Mia has 2n and Olga has 2n - 6. Together: n + 2n + 2n - 6 = 5n - 6 = 64, so 5n = 70 and n = 14. Check: 14 + 28 + 22 = 64.",
+   "notes": [
+    "",
+    "This divides 64 by 4, but the three amounts are not equal parts.",
+    "This is a guess without checking. 12 + 24 + 18 = 54, not 64.",
+    "This is Mia's number of stickers."
+   ],
+   "time": 85
+  },
+  {
+   "id": "math-conceptual-b-0105",
+   "skill": "math.word-problems",
+   "diff": 8,
+   "stem": "At a play, 2 adult tickets and 3 child tickets cost $34. One adult ticket and 2 child tickets cost $19. How much does one child ticket cost?",
+   "choices": [
+    "$5",
+    "$6",
+    "$4",
+    "$11"
+   ],
+   "answer": 2,
+   "rationale": "Double the second purchase: 2 adults and 4 children cost $38. Compare that with 2 adults and 3 children at $34: the extra child ticket costs $38 - $34 = $4. Check: an adult ticket is $19 - $8 = $11, and 2 × 11 + 3 × 4 = $34.",
+   "notes": [
+    "1 adult and 2 child tickets would then cost 19 only if an adult ticket were $9, but then 2 adults and 3 children would cost $33.",
+    "Then an adult ticket would be $7 and 2 adults + 3 children would cost $32.",
+    "",
+    "This is the price of one adult ticket."
+   ],
+   "time": 90
+  },
+  {
+   "id": "math-conceptual-b-0106",
+   "skill": "math.word-problems",
+   "diff": 9,
+   "stem": "A mother and her daughter are 44 years old in total. In 4 years, the mother will be 3 times as old as her daughter. How old is the daughter now?",
+   "choices": [
+    "11",
+    "13",
+    "7",
+    "9"
+   ],
+   "answer": 3,
+   "rationale": "In 4 years, the total of their ages is 44 + 8 = 52. The mother is then 3 times her daughter's age, so together they are 4 equal parts. 52 ÷ 4 = 13 is the daughter's age in 4 years. Now she is 13 - 4 = 9. Check: the mother is 35 now, and 39 = 3 × 13 in 4 years.",
+   "notes": [
+    "In 4 years the daughter is 15 and the mother is 37, which is not 3 times.",
+    "Then the mother is 31 now, and in 4 years they are 35 and 17, which is not 3 times.",
+    "Then the mother is 37 now, and in 4 years they are 41 and 11, which is not 3 times.",
+    ""
+   ],
+   "time": 90
+  },
+  {
+   "id": "math-conceptual-b-0107",
+   "skill": "math.word-problems",
+   "diff": 10,
+   "stem": "A clock chimes once at each half hour (such as 3:30), and at each full hour it chimes the same number of times as the hour (once at 1:00, twice at 2:00, 12 times at 12:00). Starting at 10:15 am and ending at 2:45 pm, how many times does the clock chime in all?",
+   "choices": [
+    "31",
+    "26",
+    "30",
+    "41"
+   ],
+   "answer": 0,
+   "rationale": "Full hours inside the window are 11:00, 12:00, 1:00 and 2:00. They chime 11 + 12 + 1 + 2 = 26 times. Half hours are 10:30, 11:30, 12:30, 1:30 and 2:30, which chime once each: 5 more. 26 + 5 = 31.",
+   "notes": [
+    "",
+    "This counts the chimes at the full hours (11 + 12 + 1 + 2) and forgets the half-hour chimes.",
+    "This misses one of the five half-hour chimes.",
+    "This adds the 10 chimes of 10:00, but 10:00 is before the start time."
+   ],
+   "time": 90
+  },
+  {
+   "id": "math-conceptual-b-0108",
+   "skill": "math.data",
+   "diff": 1,
+   "stem": "In a picture graph, each star stands for 2 books. Monday's row has 3 stars. How many books does that stand for?",
+   "choices": [
+    "3",
+    "6",
+    "5",
+    "9"
+   ],
+   "answer": 1,
+   "rationale": "Use the key. 3 stars × 2 books per star = 6 books.",
+   "notes": [
+    "This counts the stars, but each star stands for 2 books.",
+    "",
+    "This adds 2 + 3, but each star must be multiplied.",
+    "This multiplies by 3 twice, instead of using the key of 2 books per star."
+   ],
+   "time": 25
+  },
+  {
+   "id": "math-conceptual-b-0109",
+   "skill": "math.data",
+   "diff": 2,
+   "stem": "In a vote, red got 9, blue got 14 and green got 6. How many more students voted for blue than for green?",
+   "choices": [
+    "20",
+    "6",
+    "29",
+    "8"
+   ],
+   "answer": 3,
+   "rationale": "'How many more' means subtract. 14 - 6 = 8 more votes for blue.",
+   "notes": [
+    "This adds the blue and green votes.",
+    "This is the number of green votes.",
+    "This is the total number of votes.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "math-conceptual-b-0110",
+   "skill": "math.data",
+   "diff": 3,
+   "stem": "A table shows the cars that passed a school: Monday 12, Tuesday 15, Wednesday 9, Thursday 15. How many cars passed in all four days?",
+   "choices": [
+    "51",
+    "36",
+    "15",
+    "54"
+   ],
+   "answer": 0,
+   "rationale": "Add all four days: 12 + 15 = 27, 27 + 9 = 36, 36 + 15 = 51.",
+   "notes": [
+    "",
+    "This leaves out Thursday's 15 cars.",
+    "This is the greatest number on one day, not the total.",
+    "This is a mistake adding: 12 + 15 + 9 + 15 is not 54."
+   ],
+   "time": 35
+  },
+  {
+   "id": "math-conceptual-b-0111",
+   "skill": "math.data",
+   "diff": 4,
+   "stem": "Four test scores are 6, 8, 8 and 10. Which statement is true?",
+   "choices": [
+    "The mode is 10, because 10 is the biggest score.",
+    "The mean, the median and the mode are all 8.",
+    "The median is 9, because 9 is the middle of 8 and 10.",
+    "The mean is 10."
+   ],
+   "answer": 1,
+   "rationale": "Mean: 32 ÷ 4 = 8. Median: the middle two scores are 8 and 8, so 8. Mode: 8 appears twice and the others once. All three equal 8.",
+   "notes": [
+    "The mode is the score that appears most often, which is 8 (twice).",
+    "",
+    "The two middle scores are 8 and 8, so the median is 8.",
+    "The mean is (6 + 8 + 8 + 10) ÷ 4 = 32 ÷ 4 = 8."
+   ],
+   "time": 55
+  },
+  {
+   "id": "math-conceptual-b-0112",
+   "skill": "math.data",
+   "diff": 4,
+   "stem": "In a survey of 20 students, 8 chose dogs, 7 chose cats and the rest chose fish. What fraction of the students chose fish?",
+   "choices": [
+    "1/5",
+    "5/8",
+    "1/4",
+    "5/15"
+   ],
+   "answer": 2,
+   "rationale": "Fish = 20 - 8 - 7 = 5 students. The fraction is 5/20, which simplifies to 1/4.",
+   "notes": [
+    "This uses 5 as the bottom number, but the whole group is 20 students.",
+    "This compares fish to the dog group, not to the whole class.",
+    "",
+    "This compares the fish students to only the dog and cat students (1/3)."
+   ],
+   "time": 50
+  },
+  {
+   "id": "math-conceptual-b-0113",
+   "skill": "math.data",
+   "diff": 5,
+   "stem": "A fair coin lands on heads 5 times in a row. What is the chance that the next flip lands on heads?",
+   "choices": [
+    "1/2",
+    "Less than 1/2, because tails is due.",
+    "More than 1/2, because heads is on a streak.",
+    "1/6, because it is the sixth flip."
+   ],
+   "answer": 0,
+   "rationale": "A fair coin has 2 equal outcomes, so each flip has a 1/2 chance of heads, no matter what happened before. Past flips do not change the next one.",
+   "notes": [
+    "",
+    "A coin has no memory. Each flip is a fresh 1/2 chance.",
+    "Past flips do not change a fair coin's next flip.",
+    "Having flipped 5 times does not change the chances of the next flip."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-b-0114",
+   "skill": "math.data",
+   "diff": 5,
+   "stem": "A spinner has 4 equal sections: red, blue, blue and green. Which statement is true?",
+   "choices": [
+    "Green is more likely than blue.",
+    "Blue is twice as likely as green.",
+    "Red is more likely than green.",
+    "All three colors are equally likely."
+   ],
+   "answer": 1,
+   "rationale": "Blue is 2 of 4 sections (1/2). Red and green are 1 of 4 sections (1/4) each. So blue is twice as likely as green.",
+   "notes": [
+    "Blue covers 2 of the 4 sections and green only 1.",
+    "",
+    "Red and green each cover 1 of the 4 sections, so they are equally likely.",
+    "Blue covers 2 sections, while red and green cover 1 each."
+   ],
+   "time": 45
+  },
+  {
+   "id": "math-conceptual-b-0115",
+   "skill": "math.data",
+   "diff": 6,
+   "stem": "A bar graph's vertical axis starts at 40 instead of 0. Team A's bar is for 60 and Team B's bar is for 50. Team A's bar looks twice as tall as Team B's. Which statement is true?",
+   "choices": [
+    "Team A's bar is twice as tall, so Team A's value is twice Team B's.",
+    "The bar heights show that Team A got 20 and Team B got 10.",
+    "Team A's bar looks twice as tall, but 60 is only 1.2 times as much as 50, because the axis starts at 40.",
+    "Team A's value is exactly 20 more than Team B's."
+   ],
+   "answer": 2,
+   "rationale": "With the axis starting at 40, the bars show 20 and 10 of height, which is a 2-to-1 look. The real values are 60 and 50, and 60 ÷ 50 = 1.2. A graph that does not start at 0 can exaggerate differences.",
+   "notes": [
+    "Only the part above 40 is twice as tall (20 vs 10). The values are 60 and 50.",
+    "Those are the heights above 40, not the values.",
+    "",
+    "60 - 50 = 10, not 20."
+   ],
+   "time": 75
+  },
+  {
+   "id": "math-conceptual-b-0116",
+   "skill": "math.data",
+   "diff": 6,
+   "stem": "Five students' travel times to school (minutes) are 5, 10, 10, 15 and 60. The 60 is changed to 12. Which statement is true after the change?",
+   "choices": [
+    "The median drops by 10 because the greatest value went down.",
+    "The mode changes to 12.",
+    "The mean stays about the same because only one number changed.",
+    "The mean drops from 20 to 10.4, but the median stays 10."
+   ],
+   "answer": 3,
+   "rationale": "Before: mean = 100 ÷ 5 = 20 and median = 10. After: 5, 10, 10, 12, 15 has a mean of 52 ÷ 5 = 10.4, a median of 10 and a mode of 10. An extreme value changes the mean but not the median.",
+   "notes": [
+    "The middle value is still 10 (5, 10, 10, 12, 15).",
+    "10 still appears twice, and 12 appears once.",
+    "The mean falls from 20 to 10.4. One very large value pulls the mean a lot.",
+    ""
+   ],
+   "time": 75
+  },
+  {
+   "id": "math-conceptual-b-0117",
+   "skill": "math.data",
+   "diff": 7,
+   "stem": "A number is picked at random from all the whole numbers from 10 to 99, where every number is equally likely. What is the chance that it is a multiple of 10?",
+   "choices": [
+    "1/9",
+    "1/10",
+    "1/5",
+    "1/90"
+   ],
+   "answer": 1,
+   "rationale": "The numbers from 10 to 99 make 99 - 10 + 1 = 90 numbers. The multiples of 10 are 10, 20, ..., 90, which is 9 numbers. 9 out of 90 is 1/10.",
+   "notes": [
+    "This divides by 9 multiples (10 to 90), but there are 90 numbers in total.",
+    "",
+    "This is the chance for a multiple of 5 and not 10.",
+    "This counts only one multiple of 10 out of 90 numbers."
+   ],
+   "time": 70
+  },
+  {
+   "id": "math-conceptual-b-0118",
+   "skill": "math.data",
+   "diff": 8,
+   "stem": "The mean of six numbers is 14. A seventh number is added, and the mean of all seven numbers is now 16. What is the seventh number?",
+   "choices": [
+    "16",
+    "30",
+    "28",
+    "2"
+   ],
+   "answer": 2,
+   "rationale": "The total of six numbers is 6 × 14 = 84. The total of seven numbers is 7 × 16 = 112. The seventh number is 112 - 84 = 28.",
+   "notes": [
+    "This is the new mean, but the new number must be larger to pull the mean up.",
+    "This adds 14 + 16, which is not how means work.",
+    "",
+    "This is the change in the mean, but the new number has to make up for 7 numbers."
+   ],
+   "time": 80
+  },
+  {
+   "id": "math-conceptual-b-0119",
+   "skill": "math.data",
+   "diff": 9,
+   "stem": "Two fair six-sided dice are rolled and the two numbers are added. What is the chance that the sum is greater than 9?",
+   "choices": [
+    "1/12",
+    "5/36",
+    "5/18",
+    "1/6"
+   ],
+   "answer": 3,
+   "rationale": "Sum 10: (4,6), (5,5), (6,4) is 3 ways. Sum 11: (5,6), (6,5) is 2 ways. Sum 12: (6,6) is 1 way. Total 6 ways out of 36, which is 1/6.",
+   "notes": [
+    "This counts only the 3 ways to roll a sum of 10 (3 out of 36).",
+    "This counts only sums of 10 and 11 and forgets 12.",
+    "This counts the sum of 9 as well, but 9 is not greater than 9.",
+    ""
+   ],
+   "time": 90
+  },
+  {
+   "id": "math-conceptual-b-0120",
+   "skill": "math.data",
+   "diff": 10,
+   "stem": "How many different even 3-digit numbers can be made using the digits 1, 2, 3 and 4 if no digit is used more than once in a number?",
+   "choices": [
+    "12",
+    "24",
+    "6",
+    "18"
+   ],
+   "answer": 0,
+   "rationale": "The ones digit must be even: 2 or 4, so 2 choices. Then 3 digits are left for the hundreds place, and then 2 for the tens place. 2 × 3 × 2 = 12 numbers.",
+   "notes": [
+    "",
+    "This counts all the 3-digit numbers, even and odd.",
+    "This has only one choice for the first digit instead of three.",
+    "This gives 3 choices for the last digit, but only 2 and 4 make an even number."
+   ],
+   "time": 90
+  }
+ ]
+}

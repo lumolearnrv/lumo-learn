@@ -1,0 +1,2525 @@
+{
+ "passages": {},
+ "items": [
+  {
+   "id": "science-e-0001",
+   "skill": "science.matter",
+   "diff": 1,
+   "stem": "Which of these is a solid at room temperature?",
+   "choices": [
+    "Orange juice",
+    "Air inside a balloon",
+    "A wooden spoon",
+    "Milk in a glass"
+   ],
+   "answer": 2,
+   "rationale": "A solid keeps its own shape and size. A wooden spoon does that. Liquids flow and gases spread out.",
+   "notes": [
+    "Juice flows and takes the shape of its cup, so it is a liquid.",
+    "Air is a gas that fills whatever holds it.",
+    "",
+    "Milk pours, so it is a liquid."
+   ],
+   "time": 15
+  },
+  {
+   "id": "science-e-0002",
+   "skill": "science.matter",
+   "diff": 1,
+   "stem": "Which tool would you use to find the mass of a small rock?",
+   "choices": [
+    "A balance scale",
+    "A thermometer",
+    "A ruler",
+    "A measuring cup"
+   ],
+   "answer": 0,
+   "rationale": "Mass is how much matter an object has, and a balance or scale measures it. Match the tool to what you are measuring.",
+   "notes": [
+    "",
+    "A thermometer measures temperature.",
+    "A ruler measures length.",
+    "A measuring cup measures the volume of liquids, not mass."
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-e-0003",
+   "skill": "science.matter",
+   "diff": 2,
+   "stem": "After a rainstorm, a puddle on the sidewalk slowly disappears on a sunny day. What happened to the water?",
+   "choices": [
+    "It froze into ice and sank into the ground",
+    "It was destroyed and no longer exists",
+    "It turned into sand",
+    "It evaporated and became water vapor in the air"
+   ],
+   "answer": 3,
+   "rationale": "Heat from the Sun changes liquid water into water vapor, a gas. This is evaporation. The water did not vanish; it moved into the air.",
+   "notes": [
+    "Freezing needs cold temperatures, and a sunny day is warm.",
+    "Matter is not destroyed when it changes state.",
+    "Water does not turn into a different material like sand.",
+    ""
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-e-0004",
+   "skill": "science.matter",
+   "diff": 2,
+   "stem": "A metal spoon in hot soup quickly gets hot, but a wooden spoon in the same soup stays much cooler. Which property is different for the two spoons?",
+   "choices": [
+    "Whether they are solids",
+    "How well they let heat move through them",
+    "Whether they take up space",
+    "How many senses they use"
+   ],
+   "answer": 1,
+   "rationale": "Metals let heat flow through them easily, so they are good heat conductors. Wood does not, so it stays cooler. Different materials have different properties.",
+   "notes": [
+    "Both spoons are solids, so this is the same for both.",
+    "",
+    "All matter takes up space, so this is the same for both.",
+    "Spoons do not have senses; this does not describe a material property."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-e-0005",
+   "skill": "science.matter",
+   "diff": 3,
+   "stem": "Which of these is a mixture?",
+   "choices": [
+    "A cup of distilled water",
+    "Trail mix made of nuts, raisins, and seeds",
+    "A bar of pure gold",
+    "A pile of table salt with nothing else in it"
+   ],
+   "answer": 1,
+   "rationale": "A mixture is made of two or more materials that are mixed but not changed into something new. In trail mix you can still see each part.",
+   "notes": [
+    "Distilled water is only water, one substance.",
+    "",
+    "Pure gold is one substance.",
+    "Salt with nothing else in it is one substance."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-e-0006",
+   "skill": "science.matter",
+   "diff": 3,
+   "stem": "A bowl holds a mixture of small iron nails and dry sand. Which is the best way to separate the nails from the sand?",
+   "choices": [
+    "Pour water into the bowl and stir",
+    "Put the bowl in the freezer",
+    "Shine a flashlight on it",
+    "Move a magnet over the mixture"
+   ],
+   "answer": 3,
+   "rationale": "Iron is attracted to a magnet and sand is not. Choose a separation method that uses a property that is different between the two materials.",
+   "notes": [
+    "Stirring in water would not pull the nails out of the sand.",
+    "Cold does not separate the materials.",
+    "Light does not move either material.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-e-0007",
+   "skill": "science.matter",
+   "diff": 4,
+   "stem": "Maya stirs sugar into water and the sugar seems to disappear. Which test would show the sugar is still there?",
+   "choices": [
+    "Let the water evaporate and look for sugar crystals left behind",
+    "Stir the water for a longer time",
+    "Add more water to the cup",
+    "Pour the sugar water through a coffee filter"
+   ],
+   "answer": 0,
+   "rationale": "Dissolved sugar is still in the water as tiny pieces. When the water evaporates, the sugar is left behind. Dissolving mixes matter; it does not destroy it.",
+   "notes": [
+    "",
+    "Stirring longer will not reveal the sugar.",
+    "More water only spreads the sugar out more.",
+    "Dissolved sugar is too small to be caught by a filter, so it would pass right through."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0008",
+   "skill": "science.matter",
+   "diff": 4,
+   "stem": "A 50 gram ice cube melts completely in a closed cup. What is the mass of the water in the cup afterward?",
+   "choices": [
+    "40 grams",
+    "60 grams",
+    "50 grams",
+    "0 grams"
+   ],
+   "answer": 2,
+   "rationale": "Melting changes the state of the matter but not how much matter there is. The mass stays the same: 50 grams.",
+   "notes": [
+    "Nothing was removed, so mass does not drop to 40.",
+    "Nothing was added, so mass does not rise to 60.",
+    "",
+    "The water is still there, so its mass is not 0."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-e-0009",
+   "skill": "science.matter",
+   "diff": 4,
+   "stem": "Which of these is a chemical change?",
+   "choices": [
+    "Cutting a sheet of paper into strips",
+    "Butter melting in a warm pan",
+    "Crushing an empty can",
+    "Wood burning in a campfire"
+   ],
+   "answer": 3,
+   "rationale": "In a chemical change, new substances form. Burning wood makes ash and gases that are different from wood. The other choices only change shape or state.",
+   "notes": [
+    "Cut paper is still paper.",
+    "Melted butter is still butter, just a liquid.",
+    "A crushed can is still the same metal.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-e-0010",
+   "skill": "science.matter",
+   "diff": 4,
+   "stem": "A builder needs a material for a window that lets light through so people can see outside. Which property matters most?",
+   "choices": [
+    "It is magnetic",
+    "It is transparent",
+    "It is a good conductor of electricity",
+    "It is very heavy"
+   ],
+   "answer": 1,
+   "rationale": "Transparent materials let light pass through so you can see clearly. Pick a material based on the property the job needs.",
+   "notes": [
+    "Being magnetic does not help people see through a window.",
+    "",
+    "Conducting electricity is not needed for seeing through.",
+    "Weight does not let light pass."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-e-0011",
+   "skill": "science.matter",
+   "diff": 5,
+   "stem": "Students tested which materials let an electric bulb light up in a circuit.\nMaterial / Bulb lit?\nCopper wire / Yes\nPlastic straw / No\nWooden stick / No\nRubber band / No\nWhich material is the best choice for the metal wire inside a lamp cord?",
+   "choices": [
+    "Copper wire",
+    "Plastic straw",
+    "Wooden stick",
+    "Rubber band"
+   ],
+   "answer": 0,
+   "rationale": "Only copper let the electricity flow and light the bulb, so it is the one to carry electricity. Use the data to choose a material by its property.",
+   "notes": [
+    "",
+    "The bulb did not light with plastic, so it does not carry electricity.",
+    "The bulb did not light with wood.",
+    "The bulb did not light with rubber."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0012",
+   "skill": "science.matter",
+   "diff": 5,
+   "stem": "Eli puts a cup with 200 grams of vinegar and 20 grams of baking soda on a scale. Before mixing, the scale reads 300 grams. He mixes them in the open cup and lots of bubbles form. After the bubbling stops, the scale reads less than 300 grams. What best explains this?",
+   "choices": [
+    "Matter was destroyed by the reaction",
+    "Vinegar is lighter once it is mixed",
+    "Some of the matter became a gas that escaped into the air",
+    "The scale stopped working properly"
+   ],
+   "answer": 2,
+   "rationale": "The bubbles are a gas made by the reaction. In an open cup the gas floats away, carrying its mass with it. Matter is not destroyed; it moved.",
+   "notes": [
+    "Matter is not destroyed in reactions.",
+    "Mixing does not make a material lighter by itself.",
+    "",
+    "Nothing in the story suggests the scale is broken."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-e-0013",
+   "skill": "science.matter",
+   "diff": 5,
+   "stem": "Students timed how long 10 grams of sugar took to dissolve in the same amount of water at different temperatures.\nWater temperature / Time to dissolve\nCold / 60 seconds\nRoom temperature / 35 seconds\nWarm / 15 seconds\nWhich conclusion is best supported by the data?",
+   "choices": [
+    "Sugar dissolved faster as the water got warmer",
+    "Sugar only dissolves in warm water",
+    "Stirring made the sugar dissolve faster",
+    "More sugar dissolves in warm water than in cold water"
+   ],
+   "answer": 0,
+   "rationale": "The times get shorter as the water gets warmer. Only claim what the data show; this test measured time, not stirring or amount.",
+   "notes": [
+    "",
+    "It dissolved in cold water too, just more slowly.",
+    "Stirring was not tested in this experiment.",
+    "The amount of sugar was always 10 grams, so no data show how much can dissolve."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0014",
+   "skill": "science.matter",
+   "diff": 5,
+   "stem": "Two clear liquids are poured together. The mixture turns cloudy and a solid forms. Which is the best conclusion?",
+   "choices": [
+    "The liquids only changed state",
+    "A solution formed from dissolving",
+    "A chemical change probably happened",
+    "Nothing changed because both liquids were clear"
+   ],
+   "answer": 2,
+   "rationale": "A new solid forming from liquids is a sign of a chemical reaction. A new substance with different properties was made.",
+   "notes": [
+    "A change of state, like melting, would not make a new solid from two liquids.",
+    "Dissolving mixes a solid into a liquid without making a new substance.",
+    "",
+    "Something clearly changed because a solid appeared."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0015",
+   "skill": "science.matter",
+   "diff": 5,
+   "stem": "An empty basketball is placed on a balance. Then it is pumped full of air and placed on the balance again. What will the balance show?",
+   "choices": [
+    "The same mass as before",
+    "A slightly larger mass than before",
+    "A smaller mass than before",
+    "The air has no mass, so we cannot tell"
+   ],
+   "answer": 1,
+   "rationale": "Air is matter, so it has mass. The pumped ball has more air in it, so its mass is a little greater.",
+   "notes": [
+    "Adding air adds matter, so the mass is not the same.",
+    "",
+    "Adding matter cannot make the mass smaller.",
+    "Air does have mass; it can be measured with a sensitive balance."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0016",
+   "skill": "science.matter",
+   "diff": 6,
+   "stem": "A sealed jar holds some steel wool and air. The jar and everything inside has a mass of 120 grams. After a week the steel wool has rusted. The jar is still sealed. What is the mass of the jar and its contents now?",
+   "choices": [
+    "More than 120 grams, because rust is heavier",
+    "Less than 120 grams, because the steel wool is damaged",
+    "Less than 120 grams, because rust is a different substance",
+    "120 grams"
+   ],
+   "answer": 3,
+   "rationale": "Nothing could enter or leave the sealed jar, so the total mass stays the same even though a chemical change happened.",
+   "notes": [
+    "The steel wool joined with oxygen that was already inside the jar, so no outside matter was added.",
+    "Damaged does not mean lighter; no matter left the jar.",
+    "New substances form, but matter is conserved in a closed jar.",
+    ""
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-e-0017",
+   "skill": "science.matter",
+   "diff": 6,
+   "stem": "Material / Density (g per cubic cm)\nWood / 0.6\nPlastic / 0.9\nGlass / 2.5\nIron / 7.8\nWater has a density of 1.0 g per cubic cm. A solid floats in water if its density is less than water's. Which pair would both float?",
+   "choices": [
+    "Wood and glass",
+    "Plastic and iron",
+    "Wood and plastic",
+    "Glass and iron"
+   ],
+   "answer": 2,
+   "rationale": "Wood (0.6) and plastic (0.9) are both less than 1.0, so both float. Glass and iron are denser than water and sink.",
+   "notes": [
+    "Glass is denser than water, so it sinks.",
+    "Iron is denser than water, so it sinks.",
+    "",
+    "Both of these sink."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-e-0018",
+   "skill": "science.matter",
+   "diff": 6,
+   "stem": "Mia has 40 grams of each powder. She adds each one to a separate 100 mL of water at the same temperature and stirs well. The table shows the most each powder can dissolve in 100 mL of water at that temperature.\nPowder A: 45 g\nPowder B: 12 g\nPowder C: 80 g\nPowder D: 33 g\nWhich powder will leave the most undissolved solid at the bottom?",
+   "choices": [
+    "Powder B",
+    "Powder A",
+    "Powder C",
+    "Powder D"
+   ],
+   "answer": 0,
+   "rationale": "Undissolved amount = 40 minus what can dissolve. B leaves 28 g, D leaves 7 g, and A and C dissolve completely. B leaves the most.",
+   "notes": [
+    "",
+    "A can dissolve 45 g, which is more than 40 g, so it all dissolves.",
+    "C can dissolve 80 g, so all 40 g dissolve.",
+    "D leaves 7 g, which is less than B's 28 g."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-e-0019",
+   "skill": "science.matter",
+   "diff": 6,
+   "stem": "Which method would get the salt back out of a bowl of salt water?",
+   "choices": [
+    "Pour the mixture through filter paper",
+    "Move a magnet through the water",
+    "Pick the salt out with tweezers",
+    "Let the water evaporate"
+   ],
+   "answer": 3,
+   "rationale": "Dissolved salt is too small to filter, magnetic pulls do not work on it, and tweezers cannot grab it. When the water evaporates, the salt stays behind.",
+   "notes": [
+    "Dissolved salt passes through filter paper.",
+    "Salt is not attracted to a magnet.",
+    "Dissolved salt cannot be seen or picked up.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-e-0020",
+   "skill": "science.matter",
+   "diff": 6,
+   "stem": "Which statement correctly compares melting and freezing?",
+   "choices": [
+    "Melting changes a liquid to a solid when it loses heat, and freezing changes a solid to a liquid",
+    "Melting changes a solid to a liquid when it gains heat, and freezing changes a liquid to a solid when it loses heat",
+    "Melting and freezing both happen when a material gains heat",
+    "Melting makes new substances, but freezing does not"
+   ],
+   "answer": 1,
+   "rationale": "Melting and freezing are opposite changes of state. Adding heat melts a solid; removing heat freezes a liquid. Neither makes a new substance.",
+   "notes": [
+    "This reverses the two changes.",
+    "",
+    "Freezing happens when heat is lost, not gained.",
+    "Both are physical changes; no new substance forms in either."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0021",
+   "skill": "science.matter",
+   "diff": 7,
+   "stem": "Four students want to test whether stirring makes sugar dissolve faster. Which plan is a fair test?",
+   "choices": [
+    "Stir warm water with a lot of sugar and leave cold water with a little sugar unstirred",
+    "Use the same amount of sugar and the same cool water in two cups; stir one and do not stir the other",
+    "Stir a cup of salt and leave a cup of sugar unstirred",
+    "Stir one cup for 10 seconds and the other for 60 seconds, using different amounts of sugar"
+   ],
+   "answer": 1,
+   "rationale": "In a fair test only one thing changes (stirring) and everything else stays the same. Only the first plan does that.",
+   "notes": [
+    "Temperature, amount and stirring all differ, so you cannot tell what caused any difference.",
+    "",
+    "The material and stirring both differ.",
+    "Stirring time and sugar amount both differ."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-e-0022",
+   "skill": "science.matter",
+   "diff": 7,
+   "stem": "Ben dissolves 30 grams of sugar in 200 grams of water. What is the mass of the sugar water?",
+   "choices": [
+    "200 grams",
+    "170 grams",
+    "30 grams",
+    "230 grams"
+   ],
+   "answer": 3,
+   "rationale": "The sugar did not disappear, so its mass is still part of the solution. 200 + 30 = 230 grams.",
+   "notes": [
+    "This ignores the sugar's mass.",
+    "This subtracts the sugar, but matter is not removed.",
+    "This ignores the water's mass.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-e-0023",
+   "skill": "science.matter",
+   "diff": 7,
+   "stem": "An iron nail left outside turns into flaky, orange-brown rust. Why is rusting a chemical change?",
+   "choices": [
+    "A new substance with different properties forms",
+    "The nail's shape stays the same",
+    "The nail is touched by water",
+    "The nail gets a little smaller in size"
+   ],
+   "answer": 0,
+   "rationale": "A chemical change makes a new substance. Rust is not iron; it has different properties, such as crumbling easily.",
+   "notes": [
+    "",
+    "Shape alone does not show whether a new substance formed.",
+    "Touching water is not enough; a new substance must form.",
+    "Size alone does not show a chemical change."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0024",
+   "skill": "science.matter",
+   "diff": 7,
+   "stem": "Which of these is a solution, meaning a mixture that looks the same all the way through?",
+   "choices": [
+    "Sand stirred into water",
+    "Oil poured on top of vinegar",
+    "Salt completely dissolved in water",
+    "Cereal floating in milk"
+   ],
+   "answer": 2,
+   "rationale": "In a solution the dissolved material spreads out evenly in tiny pieces and does not settle. Sand settles, oil and vinegar form layers, and cereal can be seen.",
+   "notes": [
+    "Sand settles to the bottom and can be seen.",
+    "Oil and vinegar separate into layers.",
+    "",
+    "You can see the cereal pieces; they are not evenly spread in tiny pieces."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0025",
+   "skill": "science.matter",
+   "diff": 8,
+   "stem": "Why does sugar seem to disappear when it dissolves in water?",
+   "choices": [
+    "The sugar turns into water",
+    "The sugar is destroyed by the water",
+    "The sugar floats away as a gas",
+    "It breaks into tiny pieces too small to see that spread out among the water"
+   ],
+   "answer": 3,
+   "rationale": "Matter is made of tiny particles. When sugar dissolves, its particles spread out among the water's particles. They are still there but cannot be seen.",
+   "notes": [
+    "Sugar stays sugar; it does not become water.",
+    "Matter is not destroyed.",
+    "Dissolving does not turn sugar into a gas.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0026",
+   "skill": "science.matter",
+   "diff": 8,
+   "stem": "A balloon is stretched over the mouth of a bottle. The bottle is put into a bowl of warm water, and the balloon slowly inflates. What best explains this?",
+   "choices": [
+    "Warm water adds new air particles to the bottle",
+    "The gas particles speed up and spread out, so the gas takes up more space",
+    "The gas particles get larger",
+    "The gas particles stop moving"
+   ],
+   "answer": 1,
+   "rationale": "Heating gas makes its particles move faster and push farther apart, so the gas expands and inflates the balloon. The number of particles stays the same.",
+   "notes": [
+    "The bottle is still closed; no new particles enter.",
+    "",
+    "Particles do not grow when heated.",
+    "Heat makes particles move more, not stop."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-e-0027",
+   "skill": "science.matter",
+   "diff": 9,
+   "stem": "Ms. Ortiz's class made a chart of four known white powders.\nSalt / dissolves in water / does not fizz in vinegar\nBaking soda / dissolves in water / fizzes in vinegar\nCornstarch / does not dissolve / does not fizz\nChalk powder / does not dissolve / fizzes in vinegar\nAn unknown white powder does not dissolve in water, and it fizzes in vinegar. Which powder is it most likely?",
+   "choices": [
+    "Chalk powder",
+    "Salt",
+    "Baking soda",
+    "Cornstarch"
+   ],
+   "answer": 0,
+   "rationale": "Match all the properties, not just one. Only chalk powder both fails to dissolve and fizzes.",
+   "notes": [
+    "",
+    "Salt dissolves, which does not match.",
+    "Baking soda dissolves, which does not match.",
+    "Cornstarch does not fizz, which does not match."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-e-0028",
+   "skill": "science.matter",
+   "diff": 9,
+   "stem": "Before an experiment, a cup with vinegar and baking soda has a total mass of 245 grams. The mixture is stirred in the open cup. When the fizzing stops, the total mass is 240 grams. What is the mass of the gas that escaped?",
+   "choices": [
+    "0 grams",
+    "240 grams",
+    "5 grams",
+    "485 grams"
+   ],
+   "answer": 2,
+   "rationale": "The missing mass left as gas: 245 - 240 = 5 grams. Mass is conserved when you include the gas that escaped.",
+   "notes": [
+    "Mass went down, so something left; it is not 0.",
+    "240 grams is the mass that stayed in the cup.",
+    "",
+    "Adding the two masses has no meaning in this problem."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0029",
+   "skill": "science.matter",
+   "diff": 10,
+   "stem": "A candle weighs 40 grams before burning in an open room and 36 grams after burning for an hour. Which is the best explanation?",
+   "choices": [
+    "Wax changed into gases such as carbon dioxide and water vapor that went into the air",
+    "Matter was destroyed as the candle burned",
+    "The wax turned into a kind of matter that has no mass",
+    "Burning makes things less heavy without losing any matter"
+   ],
+   "answer": 0,
+   "rationale": "Burning is a chemical change. The wax reacts with oxygen and forms new gases that drift away. The matter is still in the air; it just is not on the scale.",
+   "notes": [
+    "",
+    "Matter is never destroyed in a chemical change.",
+    "All matter has mass, so matter cannot turn into something with no mass.",
+    "Mass only decreases when matter leaves the object."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-e-0030",
+   "skill": "science.matter",
+   "diff": 10,
+   "stem": "A student heats a block of ice and records the temperature.\nTime (minutes) / Temperature\n0 / -10 °C\n2 / 0 °C\n4 / 0 °C\n6 / 0 °C\n8 / 10 °C\nBetween minutes 2 and 6 the ice is melting. Why does the temperature stay at 0 °C during this time?",
+   "choices": [
+    "The heater stopped working for those minutes",
+    "Ice cannot absorb any heat once it reaches 0 °C",
+    "The added heat is being used to melt the ice instead of raising its temperature",
+    "The ice is changing into a gas"
+   ],
+   "answer": 2,
+   "rationale": "While a solid melts, the added heat goes into changing the state. Once all the ice has melted, the temperature rises again, as seen at minute 8.",
+   "notes": [
+    "The temperature rises again later, so the heater kept working.",
+    "The ice does absorb heat; that is what melts it.",
+    "",
+    "Melting makes a liquid, not a gas."
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-e-0031",
+   "skill": "science.life-cycles",
+   "diff": 1,
+   "stem": "Which of these is a stage in the life cycle of a butterfly?",
+   "choices": [
+    "Tadpole",
+    "Chrysalis (pupa)",
+    "Seedling",
+    "Fawn"
+   ],
+   "answer": 1,
+   "rationale": "A butterfly goes through egg, caterpillar (larva), chrysalis (pupa), and adult. The chrysalis is the stage where it changes inside.",
+   "notes": [
+    "A tadpole is a young frog.",
+    "",
+    "A seedling is a young plant.",
+    "A fawn is a young deer."
+   ],
+   "time": 15
+  },
+  {
+   "id": "science-e-0032",
+   "skill": "science.life-cycles",
+   "diff": 1,
+   "stem": "Puppies grow up to look like dogs, not like cats. Why?",
+   "choices": [
+    "They eat dog food",
+    "They live with people",
+    "They are born in the summer",
+    "They inherit traits from their dog parents"
+   ],
+   "answer": 3,
+   "rationale": "Living things inherit traits, such as body shape and fur type, from their parents. That is why offspring look like the parents' kind of animal.",
+   "notes": [
+    "Food helps growth but does not decide what kind of animal a puppy is.",
+    "Where a puppy lives does not decide what kind of animal it is.",
+    "Season of birth does not decide what kind of animal it is.",
+    ""
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-e-0033",
+   "skill": "science.life-cycles",
+   "diff": 2,
+   "stem": "What comes right after the egg stage in a frog's life cycle?",
+   "choices": [
+    "Adult frog",
+    "Pupa",
+    "Tadpole",
+    "Seed"
+   ],
+   "answer": 2,
+   "rationale": "A frog's life cycle goes egg, tadpole, froglet, adult frog. The tadpole hatches from the egg and lives in water.",
+   "notes": [
+    "The adult frog comes last.",
+    "A pupa is a stage in some insects' life cycles, not frogs.",
+    "",
+    "A seed is part of a plant's life cycle."
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-e-0034",
+   "skill": "science.life-cycles",
+   "diff": 2,
+   "stem": "A farmer plants a bean seed. After it sprouts, what is the small young plant called?",
+   "choices": [
+    "A seedling",
+    "A larva",
+    "A pupa",
+    "A fruit"
+   ],
+   "answer": 0,
+   "rationale": "When a seed sprouts, the young plant that grows is called a seedling. It will keep growing into an adult plant.",
+   "notes": [
+    "",
+    "A larva is a young insect.",
+    "A pupa is an insect stage.",
+    "Fruit holds seeds and forms later on an adult plant."
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-e-0035",
+   "skill": "science.life-cycles",
+   "diff": 3,
+   "stem": "Which insect does NOT form a pupa as it grows up?",
+   "choices": [
+    "Butterfly",
+    "Ladybug",
+    "Housefly",
+    "Grasshopper"
+   ],
+   "answer": 3,
+   "rationale": "A grasshopper hatches as a nymph that looks like a small adult and grows by shedding its skin. Butterflies, ladybugs, and houseflies all have a pupa stage.",
+   "notes": [
+    "A butterfly makes a chrysalis (pupa).",
+    "A ladybug has a pupa stage.",
+    "A housefly has a pupa stage.",
+    ""
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-e-0036",
+   "skill": "science.life-cycles",
+   "diff": 3,
+   "stem": "Which of these is NOT an inherited trait?",
+   "choices": [
+    "Having brown eyes",
+    "Knowing how to play the piano",
+    "Having curly hair",
+    "Having dimples"
+   ],
+   "answer": 1,
+   "rationale": "Inherited traits are passed from parents to offspring. Playing the piano has to be learned through practice.",
+   "notes": [
+    "Eye color is inherited.",
+    "",
+    "Curly hair is an inherited trait.",
+    "Dimples are an inherited trait."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-e-0037",
+   "skill": "science.life-cycles",
+   "diff": 4,
+   "stem": "Which list shows a chicken's life cycle in the correct order?",
+   "choices": [
+    "Chick, egg, adult hen, egg",
+    "Egg, chick, adult hen, egg",
+    "Egg, adult hen, chick, egg",
+    "Adult hen, chick, egg, adult hen"
+   ],
+   "answer": 1,
+   "rationale": "A chicken hatches from an egg as a chick, grows into an adult hen, and the hen lays eggs. A life cycle is a repeating order of stages.",
+   "notes": [
+    "A chick cannot come before the egg it hatches from.",
+    "",
+    "A chick must grow before becoming an adult.",
+    "An adult hen cannot come before its egg and chick stages."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-e-0038",
+   "skill": "science.life-cycles",
+   "diff": 4,
+   "stem": "A tadpole lives in water and breathes with gills. Which change happens as it becomes an adult frog?",
+   "choices": [
+    "It grows wings and a hard shell",
+    "It stays the same but gets bigger",
+    "It grows gills on its legs",
+    "It grows legs and lungs and loses its gills"
+   ],
+   "answer": 3,
+   "rationale": "As a tadpole becomes a frog it grows legs, develops lungs, and its gills disappear. This big change in body form is called metamorphosis.",
+   "notes": [
+    "Frogs do not grow wings or shells.",
+    "The tadpole's body changes shape, not only its size.",
+    "Adult frogs lose their gills.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0039",
+   "skill": "science.life-cycles",
+   "diff": 4,
+   "stem": "Two bean seeds from the same package are planted in the same kind of soil and given the same water. One pot sits in sunlight and the other is kept in a dark closet. The plant in the dark is pale, thin, and weak. What is the main reason?",
+   "choices": [
+    "The environment, since it did not get light",
+    "It inherited weak traits from its parent",
+    "It got too much water",
+    "It is a different kind of plant"
+   ],
+   "answer": 0,
+   "rationale": "Both seeds came from the same package and got the same soil and water. The only difference was light, so the environment caused the difference.",
+   "notes": [
+    "",
+    "Both seeds came from the same package, so they have the same kind of traits.",
+    "Both pots got the same amount of water.",
+    "Both seeds are the same kind of bean."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0040",
+   "skill": "science.life-cycles",
+   "diff": 4,
+   "stem": "Which animal changes its body form the most as it grows from a young animal into an adult?",
+   "choices": [
+    "A kitten becoming a cat",
+    "A chick becoming a hen",
+    "A caterpillar becoming a butterfly",
+    "A puppy becoming a dog"
+   ],
+   "answer": 2,
+   "rationale": "A caterpillar looks completely different from the adult butterfly. Kittens, chicks, and puppies grow bigger, but they already look like small versions of their adults.",
+   "notes": [
+    "A kitten looks like a small cat.",
+    "A chick looks like a small bird, not a totally different animal.",
+    "",
+    "A puppy looks like a small dog."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-e-0041",
+   "skill": "science.life-cycles",
+   "diff": 5,
+   "stem": "A scientist records the stages of four insects.\nInsect P: egg, nymph, adult\nInsect Q: egg, larva, pupa, adult\nInsect R: egg, nymph, adult\nInsect S: egg, nymph, adult\nWhich insect goes through complete metamorphosis?",
+   "choices": [
+    "Insect P",
+    "Insect R",
+    "Insect S",
+    "Insect Q"
+   ],
+   "answer": 3,
+   "rationale": "Complete metamorphosis has four stages: egg, larva, pupa, adult. Only Insect Q has a pupa stage. The others have three stages and are incomplete.",
+   "notes": [
+    "P has no larva or pupa.",
+    "R has no larva or pupa.",
+    "S has no larva or pupa.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0042",
+   "skill": "science.life-cycles",
+   "diff": 5,
+   "stem": "A cat loses the tip of its tail in an accident. Which statement about its future kittens is true?",
+   "choices": [
+    "All of its kittens will be born with short tails",
+    "The kittens will not have shorter tails because of the injury",
+    "Half of its kittens will have short tails",
+    "The kittens will have no tails at all"
+   ],
+   "answer": 1,
+   "rationale": "An injury is not an inherited trait. Traits passed to offspring come from the parents' inherited instructions, not from things that happen to the body during life.",
+   "notes": [
+    "Injuries are not passed to offspring.",
+    "",
+    "Injuries are not passed to any of the offspring.",
+    "A lost tail tip does not change what kittens inherit."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0043",
+   "skill": "science.life-cycles",
+   "diff": 5,
+   "stem": "How does a bee that visits flowers help a flowering plant make seeds?",
+   "choices": [
+    "It carries pollen from flower to flower",
+    "It plants seeds in the soil",
+    "It makes food for the plant",
+    "It waters the plant with nectar"
+   ],
+   "answer": 0,
+   "rationale": "As a bee drinks nectar, pollen sticks to its body and is carried to other flowers. This pollination helps the plant make seeds.",
+   "notes": [
+    "",
+    "Bees do not plant seeds.",
+    "Plants make their own food with sunlight.",
+    "Bees collect nectar; they do not give water to plants."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-e-0044",
+   "skill": "science.life-cycles",
+   "diff": 5,
+   "stem": "Which trait of a dog is most likely inherited rather than learned or caused by something that happened to the dog?",
+   "choices": [
+    "Knowing how to fetch a ball",
+    "Having a scar on one leg",
+    "Having naturally curly fur",
+    "Having a muddy coat"
+   ],
+   "answer": 2,
+   "rationale": "Natural fur type is inherited from the dog's parents. Fetching is learned, a scar is caused by an injury, and mud comes from the environment.",
+   "notes": [
+    "Fetching has to be taught.",
+    "A scar comes from an injury.",
+    "",
+    "Mud comes from where the dog played."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-e-0045",
+   "skill": "science.life-cycles",
+   "diff": 5,
+   "stem": "Animal / Typical life span\nHousefly / 28 days\nMouse / 2 years\nDog / 12 years\nTortoise / 100 years\nWhich statement is supported by the table?",
+   "choices": [
+    "A dog's life span is longer than a mouse's and shorter than a tortoise's",
+    "A housefly lives longer than a mouse",
+    "A mouse lives longer than a dog",
+    "A tortoise lives for 12 years"
+   ],
+   "answer": 0,
+   "rationale": "Compare the numbers: 2 years is less than 12 years, which is less than 100 years. Make sure units match when comparing; 28 days is much less than 2 years.",
+   "notes": [
+    "",
+    "28 days is shorter than 2 years.",
+    "2 years is shorter than 12 years.",
+    "12 years is the dog's life span; a tortoise lives about 100 years."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0046",
+   "skill": "science.life-cycles",
+   "diff": 6,
+   "stem": "Students grew sunflowers in three pots with the same soil, the same seeds, and the same amount of water.\nPot A: full sun / 40 cm tall after 4 weeks\nPot B: partial shade / 28 cm tall\nPot C: dark closet / 12 cm tall\nWhat was the one thing the students changed on purpose?",
+   "choices": [
+    "The type of seed",
+    "The amount of water",
+    "The amount of light",
+    "The kind of soil"
+   ],
+   "answer": 2,
+   "rationale": "The one variable that was different between the pots was the amount of light. Everything else was kept the same so the test was fair.",
+   "notes": [
+    "All pots had the same seeds.",
+    "All pots got the same amount of water.",
+    "",
+    "All pots had the same soil."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0047",
+   "skill": "science.life-cycles",
+   "diff": 6,
+   "stem": "Maple seeds have a thin, flat wing. When they fall from the tree, they spin and drift away from it. How does this help the young maple trees?",
+   "choices": [
+    "It helps the seeds make their own food in the air",
+    "It spreads seeds farther from the parent so seedlings are less crowded",
+    "It keeps the seeds from ever touching the ground",
+    "It lets the seeds turn into insects"
+   ],
+   "answer": 1,
+   "rationale": "Seeds that land far from the parent tree have more room, light and water to grow. Seed structures like wings help seeds travel.",
+   "notes": [
+    "Seeds do not make food while falling.",
+    "",
+    "The seeds still land on the ground.",
+    "Seeds grow into trees, not insects."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0048",
+   "skill": "science.life-cycles",
+   "diff": 6,
+   "stem": "Which statement about the nymph stage of a grasshopper is true?",
+   "choices": [
+    "It is a stage where the insect is wrapped in a case and does not eat",
+    "It looks very different from the adult and eats only leaves",
+    "It is the egg stage",
+    "It looks like a small adult but does not have fully grown wings"
+   ],
+   "answer": 3,
+   "rationale": "An insect with incomplete metamorphosis hatches as a nymph that looks like a small version of the adult. It grows and sheds its skin until it becomes an adult with full wings.",
+   "notes": [
+    "This describes a pupa, which is not in a grasshopper's life cycle.",
+    "That describes a larva, which is a stage in complete metamorphosis.",
+    "The egg is a different stage that comes before the nymph.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0049",
+   "skill": "science.life-cycles",
+   "diff": 6,
+   "stem": "A butterfly lays an egg. The egg stage lasts 5 days, the caterpillar stage 14 days, and the chrysalis stage 10 days. How many days after the egg is laid does the adult butterfly come out of the chrysalis?",
+   "choices": [
+    "19 days",
+    "24 days",
+    "29 days",
+    "31 days"
+   ],
+   "answer": 2,
+   "rationale": "Add the lengths of the stages before the adult: 5 + 14 + 10 = 29 days.",
+   "notes": [
+    "19 leaves out the egg stage.",
+    "24 leaves out the chrysalis stage.",
+    "",
+    "31 adds an extra 2 days that are not in the story."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0050",
+   "skill": "science.life-cycles",
+   "diff": 6,
+   "stem": "A farmer wants a field of tomatoes that are large. Each year she saves seeds only from the plants with the largest tomatoes to plant next year. Why might this work?",
+   "choices": [
+    "Offspring tend to inherit traits from their parent plants",
+    "Seeds from large tomatoes get extra water",
+    "Seeds change into whatever tomato the farmer wants",
+    "Large seeds can only grow large tomatoes no matter what"
+   ],
+   "answer": 0,
+   "rationale": "Traits such as fruit size are partly inherited, so seeds from the largest plants tend to make plants with large fruit. Growing conditions also matter, but inheritance is the reason saving those seeds helps.",
+   "notes": [
+    "",
+    "Seeds do not get extra water because of the parent.",
+    "Seeds cannot change to match what a farmer wants.",
+    "Growing conditions also affect how large the tomatoes get."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0051",
+   "skill": "science.life-cycles",
+   "diff": 7,
+   "stem": "Two kittens from the same mother and father are born at the same time. One is orange and one is black. What best explains this?",
+   "choices": [
+    "The orange kitten ate more than the black kitten",
+    "The kittens are different kinds of animals",
+    "The black kitten was born in a darker room",
+    "Each kitten inherited a different mix of traits from its parents"
+   ],
+   "answer": 3,
+   "rationale": "Offspring of the same parents get different combinations of inherited traits, so brothers and sisters can look different.",
+   "notes": [
+    "Eating does not change fur color that kittens are born with.",
+    "They have the same parents, so they are the same kind of animal.",
+    "Where a kitten is born does not decide its fur color.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-e-0052",
+   "skill": "science.life-cycles",
+   "diff": 7,
+   "stem": "Two identical corn seeds from the same bag are planted. One is in rich soil and one is in poor soil, with the same sun and water. The corn in rich soil grows taller. What is the most likely reason?",
+   "choices": [
+    "The plants inherited different traits",
+    "The soil, because the environment affects how well a plant grows",
+    "One seed is a different kind of corn",
+    "Plants grow taller when they are alone"
+   ],
+   "answer": 1,
+   "rationale": "The seeds were identical, so inheritance was the same. Only the soil was different, so the soil is the likely cause.",
+   "notes": [
+    "The seeds were identical.",
+    "",
+    "The seeds were from the same bag and are the same kind.",
+    "The story does not mention anything about plants being alone."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0053",
+   "skill": "science.life-cycles",
+   "diff": 7,
+   "stem": "How is the life cycle of a dog different from the life cycle of a butterfly?",
+   "choices": [
+    "Dogs do not grow, but butterflies do",
+    "A puppy looks like a small dog, but a caterpillar does not look like a butterfly",
+    "Dogs have a pupa stage, but butterflies do not",
+    "A dog does not start life as a baby"
+   ],
+   "answer": 1,
+   "rationale": "Mammals like dogs are born looking like small adults and grow bigger. Butterflies go through large changes of form, which is complete metamorphosis.",
+   "notes": [
+    "Dogs do grow.",
+    "",
+    "Dogs do not have a pupa stage; butterflies do.",
+    "A dog begins as a puppy."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0054",
+   "skill": "science.life-cycles",
+   "diff": 7,
+   "stem": "Which of these is a learned behavior rather than an inherited one?",
+   "choices": [
+    "A baby bird opening its mouth when a parent lands",
+    "A spider spinning its first web",
+    "A newborn sea turtle crawling toward the ocean",
+    "A dog sitting when told to, to get a treat"
+   ],
+   "answer": 3,
+   "rationale": "Learned behaviors come from training or experience. The other three are instincts that animals show without being taught.",
+   "notes": [
+    "Baby birds do this by instinct.",
+    "Spiders spin webs by instinct.",
+    "Hatchlings head to the sea by instinct.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-e-0055",
+   "skill": "science.life-cycles",
+   "diff": 8,
+   "stem": "Ravi plants tomato seeds in three pots. Pot 1 gets no fertilizer, pot 2 gets a little, and pot 3 gets a lot. Ravi also puts pot 3 in a sunnier window. Pot 3 grows tallest. What is wrong with this experiment?",
+   "choices": [
+    "Two things changed at once, so he cannot tell which caused the difference",
+    "He used too many seeds",
+    "He should not have used fertilizer",
+    "Tomato seeds cannot grow in pots"
+   ],
+   "answer": 0,
+   "rationale": "A fair test changes only one variable. Pot 3 had both more fertilizer and more sun, so either could explain its height.",
+   "notes": [
+    "",
+    "The number of seeds is not the problem.",
+    "Fertilizer is fine; it is the variable he wanted to test.",
+    "Tomatoes can grow in pots."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0056",
+   "skill": "science.life-cycles",
+   "diff": 8,
+   "stem": "In a garden with dark brown soil, there are green and brown beetles. Birds can see the green beetles more easily. After many beetle generations, most beetles in the garden are brown. Which explanation is best?",
+   "choices": [
+    "Each green beetle turned brown to hide",
+    "The beetles decided to become brown",
+    "Brown beetles were more likely to survive and have young, passing on brown color",
+    "The soil made the new beetles brown"
+   ],
+   "answer": 2,
+   "rationale": "Traits that help survival become more common over generations because the animals that survive have more offspring.",
+   "notes": [
+    "Individual beetles do not change color to match what they need.",
+    "Animals cannot choose their inherited traits.",
+    "",
+    "Beetle color is inherited, not caused by soil."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-e-0057",
+   "skill": "science.life-cycles",
+   "diff": 9,
+   "stem": "Students grew bean plants from seeds taken from two kinds of parent plants, in rich or poor soil.\nSeeds from tall parent, rich soil / 60 cm\nSeeds from tall parent, poor soil / 35 cm\nSeeds from short parent, rich soil / 45 cm\nSeeds from short parent, poor soil / 20 cm\nWhich conclusion is best supported?",
+   "choices": [
+    "Only the soil affected height",
+    "Only the parent plant affected height",
+    "Neither the parent nor the soil affected height",
+    "Both the parent plant's traits and the soil affected height"
+   ],
+   "answer": 3,
+   "rationale": "With the same soil, tall-parent seeds grew taller (60 vs 45 and 35 vs 20). With the same parent, rich soil gave taller plants (60 vs 35 and 45 vs 20). So both matter.",
+   "notes": [
+    "Parent type also changed the heights in each soil.",
+    "Soil also changed the heights for each parent type.",
+    "The numbers differ across both parent and soil.",
+    ""
+   ],
+   "time": 55
+  },
+  {
+   "id": "science-e-0058",
+   "skill": "science.life-cycles",
+   "diff": 9,
+   "stem": "A caterpillar eats leaves all day. The adult butterfly drinks nectar from flowers. Why is it helpful to the species that young and adult stages eat different foods?",
+   "choices": [
+    "Adults can make food for the young",
+    "The young and adults do not compete with each other for the same food",
+    "Both stages can eat the same leaves",
+    "It makes the caterpillar turn into a butterfly sooner"
+   ],
+   "answer": 1,
+   "rationale": "Because caterpillars and butterflies eat different foods, they use different resources and do not compete with each other.",
+   "notes": [
+    "Butterflies do not make food for caterpillars.",
+    "",
+    "The question says they eat different foods.",
+    "Eating different foods does not speed up growth."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0059",
+   "skill": "science.life-cycles",
+   "diff": 10,
+   "stem": "A gardener takes 6 cuttings from one rose bush. Each cutting grows into a new bush that has the same inherited traits as the original. She plants 3 in a sunny spot and 3 in a shady spot. The shady bushes are smaller. What can she conclude?",
+   "choices": [
+    "The difference in size was caused by the environment, since inherited traits were the same",
+    "The bushes inherited different traits",
+    "Shade made the plants inherit smaller size",
+    "Cuttings always grow smaller than seeds"
+   ],
+   "answer": 0,
+   "rationale": "The cuttings have the same inheritance, so the only difference is the environment (sun or shade).",
+   "notes": [
+    "",
+    "They have the same traits because they came from one bush.",
+    "Traits cannot be changed by shade.",
+    "Nothing in the story is about comparing cuttings with seeds."
+   ],
+   "time": 50
+  },
+  {
+   "id": "science-e-0060",
+   "skill": "science.life-cycles",
+   "diff": 10,
+   "stem": "Why might it help a kind of animal survive if its offspring are not all exactly alike?",
+   "choices": [
+    "All offspring would live for the same number of years",
+    "It stops predators from finding them",
+    "If conditions change, some offspring might have traits that let them survive",
+    "It makes each animal grow faster"
+   ],
+   "answer": 2,
+   "rationale": "Variation means some individuals may have traits that fit new conditions, such as a colder winter, better than others.",
+   "notes": [
+    "Variation does not make everyone live the same length of time.",
+    "Variation does not hide animals from predators.",
+    "",
+    "Variation does not speed growth."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-e-0061",
+   "skill": "science.waves",
+   "diff": 1,
+   "stem": "What causes sound?",
+   "choices": [
+    "Vibrations",
+    "Shadows",
+    "Magnets",
+    "Reflections"
+   ],
+   "answer": 0,
+   "rationale": "Sound is made when an object vibrates, moving back and forth very fast. You can feel it by touching your throat while you hum.",
+   "notes": [
+    "",
+    "Shadows are made when light is blocked.",
+    "Magnets pull on some metals; they do not make sound.",
+    "Reflections are light bouncing off a surface."
+   ],
+   "time": 15
+  },
+  {
+   "id": "science-e-0062",
+   "skill": "science.waves",
+   "diff": 1,
+   "stem": "Which of these makes its own light?",
+   "choices": [
+    "The Moon",
+    "A mirror",
+    "The Sun",
+    "A white sheet of paper"
+   ],
+   "answer": 2,
+   "rationale": "The Sun is a source of light; it gives off its own light. The Moon, a mirror, and paper only reflect light from other sources.",
+   "notes": [
+    "The Moon only reflects sunlight.",
+    "A mirror only reflects light.",
+    "",
+    "Paper only reflects light."
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-e-0063",
+   "skill": "science.waves",
+   "diff": 2,
+   "stem": "Sound needs matter to travel through. In which place can sound NOT travel at all?",
+   "choices": [
+    "A swimming pool",
+    "Empty space with no air or other matter",
+    "A wooden door",
+    "A room full of air"
+   ],
+   "answer": 1,
+   "rationale": "Sound is a wave that needs matter (solid, liquid, or gas) to travel through. Most of outer space has almost no matter, so sound cannot travel there.",
+   "notes": [
+    "Sound travels well through water.",
+    "",
+    "Sound travels through solid wood.",
+    "Sound travels through air."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-e-0064",
+   "skill": "science.waves",
+   "diff": 2,
+   "stem": "Which material lets almost all light pass through so you can see clearly through it?",
+   "choices": [
+    "Wax paper",
+    "A cardboard box",
+    "Aluminum foil",
+    "Clear window glass"
+   ],
+   "answer": 3,
+   "rationale": "Transparent materials let light pass through so you can see clearly. Wax paper only lets some light through, and cardboard and foil block it.",
+   "notes": [
+    "Wax paper lets light through but you cannot see clearly.",
+    "Cardboard blocks light.",
+    "Foil blocks light.",
+    ""
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-e-0065",
+   "skill": "science.waves",
+   "diff": 3,
+   "stem": "Four sheets are held in front of a lamp: clear plastic, wax paper, cardboard, and a thin cloth with large holes. Which makes the darkest shadow?",
+   "choices": [
+    "The clear plastic",
+    "The wax paper",
+    "The cardboard",
+    "The cloth with large holes"
+   ],
+   "answer": 2,
+   "rationale": "An opaque object blocks light and makes a dark shadow. Cardboard is opaque; the other sheets let some or most light through.",
+   "notes": [
+    "Clear plastic lets most light through.",
+    "Wax paper lets some light through.",
+    "",
+    "Light passes through the holes."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-e-0066",
+   "skill": "science.waves",
+   "diff": 3,
+   "stem": "A guitar string is tightened so it vibrates faster. How will the sound change?",
+   "choices": [
+    "The pitch will be higher",
+    "The pitch will be lower",
+    "The sound will be quieter but the pitch the same",
+    "The sound will turn into light"
+   ],
+   "answer": 0,
+   "rationale": "Faster vibrations make a higher pitch. Pitch means how high or low a sound is.",
+   "notes": [
+    "",
+    "Slower vibrations make a lower pitch.",
+    "Faster vibrations change pitch, not only loudness.",
+    "Sound does not change into light."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-e-0067",
+   "skill": "science.waves",
+   "diff": 4,
+   "stem": "A flat, smooth mirror shows a clear picture of your face. A crumpled piece of foil does not. Why?",
+   "choices": [
+    "Foil makes its own light",
+    "Mirrors absorb all the light",
+    "Light cannot touch the foil",
+    "A smooth surface reflects light in an orderly way"
+   ],
+   "answer": 3,
+   "rationale": "A smooth surface sends reflected light back in a regular pattern so you see a clear image. A crumpled surface scatters the light in many directions.",
+   "notes": [
+    "Foil does not make light.",
+    "A mirror reflects light; it does not absorb it.",
+    "Light hits the foil and bounces off in many directions.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-e-0068",
+   "skill": "science.waves",
+   "diff": 4,
+   "stem": "Kai hits a drum softly and then hard. The hard hit sounds louder. What is different about the drum skin's vibration?",
+   "choices": [
+    "It vibrates more slowly",
+    "It moves back and forth by a larger amount",
+    "It stops vibrating",
+    "It makes light instead of sound"
+   ],
+   "answer": 1,
+   "rationale": "A harder hit makes bigger vibrations (larger amplitude) and a louder sound.",
+   "notes": [
+    "Loudness depends on the size of the vibrations, not how slow they are.",
+    "",
+    "A louder sound means more vibration, not none.",
+    "Drums do not make light."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0069",
+   "skill": "science.waves",
+   "diff": 4,
+   "stem": "You can see a red book on a table in a lit room. Which statement explains how you see it?",
+   "choices": [
+    "Your eyes shoot out light that hits the book",
+    "Light bounces off the book and enters your eyes",
+    "The book makes its own red light",
+    "Light bends around the book into your eyes only when it is dark"
+   ],
+   "answer": 1,
+   "rationale": "We see most objects because light from a source reflects off them and enters our eyes.",
+   "notes": [
+    "Eyes do not send out light; they receive it.",
+    "",
+    "A book does not give off its own light.",
+    "Seeing needs light, so it does not happen only in the dark."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0070",
+   "skill": "science.waves",
+   "diff": 4,
+   "stem": "A duck floats on the ocean. As waves move toward the beach, the duck bobs up and down but stays in about the same place. What does this show about waves?",
+   "choices": [
+    "Waves push every object to the shore",
+    "Waves move water only downward",
+    "Waves stop moving when they reach an object",
+    "Waves carry energy without carrying the water along with them"
+   ],
+   "answer": 3,
+   "rationale": "A wave moves energy through the water. The water mostly moves up and down in place, so the duck stays near the same spot.",
+   "notes": [
+    "The duck is not pushed to shore in this example.",
+    "The water moves up and down, not only down.",
+    "The duck bobs as waves keep passing.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0071",
+   "skill": "science.waves",
+   "diff": 5,
+   "stem": "Dani stretched a rubber band over a box and plucked it at different lengths.\nLength of band / Pitch heard\n5 cm / very high\n10 cm / high\n15 cm / low\n20 cm / very low\nWhich conclusion is supported by the data?",
+   "choices": [
+    "Shorter bands made higher pitches",
+    "Longer bands made higher pitches",
+    "Pitch did not depend on length",
+    "Louder sounds had lower pitches"
+   ],
+   "answer": 0,
+   "rationale": "As the band got shorter, the pitch went up. Use the pattern in the table, not guesses.",
+   "notes": [
+    "",
+    "The data show the opposite.",
+    "Pitch changed every time the length changed.",
+    "Loudness was not measured."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0072",
+   "skill": "science.waves",
+   "diff": 5,
+   "stem": "A pencil standing in a glass of water looks bent at the water's surface. Why?",
+   "choices": [
+    "The water makes the pencil soft",
+    "The glass absorbs the light",
+    "Light changes direction when it passes from water to air",
+    "The pencil really bends in water"
+   ],
+   "answer": 2,
+   "rationale": "Light bends (refracts) when it moves from one material to another, such as water to air. The pencil only looks bent.",
+   "notes": [
+    "Water does not change the pencil.",
+    "The glass lets light through.",
+    "",
+    "If you take the pencil out, it is straight."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0073",
+   "skill": "science.waves",
+   "diff": 5,
+   "stem": "Sound moves at different speeds through different materials.\nMaterial / Speed of sound\nAir / 343 meters per second\nWater / 1,480 meters per second\nSteel / 5,100 meters per second\nWhich statement is correct?",
+   "choices": [
+    "Sound travels fastest through air",
+    "Sound travels slowest through steel",
+    "Sound travels at the same speed in water and air",
+    "Sound travels fastest through steel"
+   ],
+   "answer": 3,
+   "rationale": "Compare the numbers: 5,100 is greater than 1,480, which is greater than 343. Sound moves fastest through steel.",
+   "notes": [
+    "Air has the smallest number.",
+    "Steel has the largest number.",
+    "1,480 is not the same as 343.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0074",
+   "skill": "science.waves",
+   "diff": 5,
+   "stem": "Three index cards each have a small hole at the same height, and they are lined up in a row. A flashlight shines through the first hole. A student can see the light spot on a wall behind the third card. She then moves the middle card up a bit, and the spot disappears. What does this show?",
+   "choices": [
+    "Light always bends around cards",
+    "Light travels in straight lines",
+    "Light cannot pass through holes",
+    "Light travels only in the dark"
+   ],
+   "answer": 1,
+   "rationale": "Light only gets through when all the holes are lined up. If light could bend around the card, the spot would not have disappeared.",
+   "notes": [
+    "If it always bent, the spot would not disappear.",
+    "",
+    "Light passed through when the holes lined up.",
+    "The test was not about dark rooms."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0075",
+   "skill": "science.waves",
+   "diff": 5,
+   "stem": "During a storm, Jo sees a flash of lightning and hears thunder a few seconds later. Why is there a delay?",
+   "choices": [
+    "Light travels much faster than sound",
+    "Thunder happens before the lightning",
+    "Sound travels faster than light",
+    "Lightning is made after thunder"
+   ],
+   "answer": 0,
+   "rationale": "The flash and thunder happen at the same time, but light travels much faster, so it reaches you first.",
+   "notes": [
+    "",
+    "They are made at the same moment.",
+    "Sound is slower than light.",
+    "Both are produced by the same event."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-e-0076",
+   "skill": "science.waves",
+   "diff": 6,
+   "stem": "Two waves travel along a long rope. Wave A has taller crests than wave B. Wave B has crests that are closer together than wave A's. Which statement is correct?",
+   "choices": [
+    "Wave A has the shorter wavelength and wave B has the greater amplitude",
+    "Both waves have the same amplitude",
+    "Wave A has the greater amplitude and wave B has the shorter wavelength",
+    "Wave A has the longer pitch"
+   ],
+   "answer": 2,
+   "rationale": "Amplitude is the height of a wave. Wavelength is the distance from one crest to the next. Taller crests mean greater amplitude, and crests closer together mean shorter wavelength.",
+   "notes": [
+    "This reverses the two ideas.",
+    "Tall crests differ from those of B.",
+    "",
+    "Pitch is for sound and is not a length of wave."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-e-0077",
+   "skill": "science.waves",
+   "diff": 6,
+   "stem": "Why does a red apple look red in white light?",
+   "choices": [
+    "It reflects red light and takes in most other colors",
+    "It makes its own red light",
+    "It absorbs red light and reflects all other colors",
+    "It lets red light pass through it"
+   ],
+   "answer": 0,
+   "rationale": "Objects appear the color of the light they reflect. A red apple reflects red and absorbs most of the other colors in white light.",
+   "notes": [
+    "",
+    "An apple does not give off its own light.",
+    "If it absorbed red, it would not look red.",
+    "Apples are opaque; light does not pass through."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0078",
+   "skill": "science.waves",
+   "diff": 6,
+   "stem": "A person claps in an empty gym with hard walls and floors and hears an echo. In which room would the echo be weakest?",
+   "choices": [
+    "A big empty hallway with tile floors",
+    "A swimming pool room with hard walls",
+    "A small bedroom with a carpet, curtains, and a bed",
+    "An empty concrete garage"
+   ],
+   "answer": 2,
+   "rationale": "Echoes are sound waves bouncing off hard surfaces. Soft materials absorb sound, so rooms with carpet and curtains have weaker echoes.",
+   "notes": [
+    "Hard floors reflect sound.",
+    "Hard walls reflect sound.",
+    "",
+    "Concrete reflects sound strongly."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0079",
+   "skill": "science.waves",
+   "diff": 6,
+   "stem": "Two students stand far apart. One flashes a flashlight in short and long flashes to send a message. The other reads the flashes. How is the light used?",
+   "choices": [
+    "Light is used to make sound",
+    "A pattern of light is used to send information",
+    "Light is used to change the pitch",
+    "Light is used to melt the message"
+   ],
+   "answer": 1,
+   "rationale": "Information can be sent as a pattern, such as long and short flashes. Light carries the pattern from sender to receiver.",
+   "notes": [
+    "The flashes are seen, not heard.",
+    "",
+    "Pitch is a property of sound.",
+    "The message is not melted by light."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0080",
+   "skill": "science.waves",
+   "diff": 6,
+   "stem": "Rosa blows across the top of bottles with different amounts of water and records the pitch.\nWater level / Pitch\nVery low / low\nMedium / medium\nVery high / high\nWhat pattern does the table show?",
+   "choices": [
+    "The more water, the lower the pitch",
+    "The pitch stayed the same",
+    "The less water, the louder the sound",
+    "The more water in the bottle, the higher the pitch"
+   ],
+   "answer": 3,
+   "rationale": "Read each row: higher water level goes with higher pitch.",
+   "notes": [
+    "The table shows the opposite.",
+    "The pitch changed in each row.",
+    "Loudness was not recorded.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0081",
+   "skill": "science.waves",
+   "diff": 7,
+   "stem": "A music teacher wants to reduce echoes inside a hard-walled room. Which change would help the most?",
+   "choices": [
+    "Cover the walls with smooth glass",
+    "Paint the walls a bright color",
+    "Hang thick foam panels on the walls",
+    "Turn off the lights"
+   ],
+   "answer": 2,
+   "rationale": "Soft, porous materials like foam absorb sound waves instead of reflecting them, which reduces echoes.",
+   "notes": [
+    "Glass reflects sound.",
+    "Paint does not change how sound behaves.",
+    "",
+    "Light has nothing to do with echoes."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0082",
+   "skill": "science.waves",
+   "diff": 7,
+   "stem": "Three materials are tested for how light passes through them.\nMaterial 1: you can see a picture clearly through it\nMaterial 2: light passes through, but a picture looks blurry\nMaterial 3: no light passes through\nWhich is the best description of Material 2?",
+   "choices": [
+    "It is translucent",
+    "It is transparent",
+    "It is opaque",
+    "It is a mirror"
+   ],
+   "answer": 0,
+   "rationale": "Translucent materials let some light through but scatter it, so shapes look blurry.",
+   "notes": [
+    "",
+    "Transparent materials let you see clearly.",
+    "Opaque materials block light.",
+    "A mirror reflects light."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0083",
+   "skill": "science.waves",
+   "diff": 7,
+   "stem": "Why can't you see anything in a completely dark closet with the door shut?",
+   "choices": [
+    "Your eyes stop working",
+    "Objects make less light when it is dark",
+    "Objects absorb all your sight",
+    "No light is available to reflect off objects and enter your eyes"
+   ],
+   "answer": 3,
+   "rationale": "We see because light reflects from objects into our eyes. With no light, nothing can be reflected.",
+   "notes": [
+    "Eyes work normally; they need light to see.",
+    "Most objects do not make light at all.",
+    "Objects do not absorb eyesight.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0084",
+   "skill": "science.waves",
+   "diff": 7,
+   "stem": "A school bell rings. Mark hears it loudly when he is close to it and softly when he is farther away. What is the best explanation?",
+   "choices": [
+    "The bell rings with a different pitch when he is far away",
+    "The sound waves spread out as they travel, so less energy reaches him farther away",
+    "The sound waves stop and start again",
+    "Far away, he is hearing a different bell"
+   ],
+   "answer": 1,
+   "rationale": "Sound waves spread over a larger area as they travel, so the energy that reaches your ears gets weaker with distance.",
+   "notes": [
+    "Pitch stays the same; the loudness changes.",
+    "",
+    "The waves do not stop and restart.",
+    "The story describes the same bell."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0085",
+   "skill": "science.waves",
+   "diff": 8,
+   "stem": "Large ocean waves can move boulders on a shore, while small ripples cannot. What does this show?",
+   "choices": [
+    "Small waves always travel faster",
+    "Waves with greater amplitude carry more energy",
+    "Large waves are made of different water",
+    "Waves only move water, never energy"
+   ],
+   "answer": 1,
+   "rationale": "A taller wave has more amplitude and carries more energy, so it can do more work, like moving boulders.",
+   "notes": [
+    "Wave size and speed are separate ideas.",
+    "",
+    "The water in big and small waves is the same.",
+    "Waves transfer energy."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0086",
+   "skill": "science.waves",
+   "diff": 8,
+   "stem": "A magnifying glass is held between the Sun and a piece of paper. It makes a small, bright spot of light on the paper. What is the lens doing?",
+   "choices": [
+    "Making new light",
+    "Absorbing all the light",
+    "Turning light into sound",
+    "Bending light so that it meets at one small spot"
+   ],
+   "answer": 3,
+   "rationale": "A convex lens bends (refracts) light rays toward a single point, which makes the spot bright.",
+   "notes": [
+    "Lenses do not create light.",
+    "The light still reaches the paper.",
+    "Light does not turn into sound.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0087",
+   "skill": "science.waves",
+   "diff": 9,
+   "stem": "Lena wants to test whether sound travels better through a solid than through air. She has a ticking watch and a long wooden table. Which test is best?",
+   "choices": [
+    "Listen to the watch with an ear against the table and with an ear in air at the same distance",
+    "Put the watch near a window and listen from the same room",
+    "Compare a loud watch and a quiet watch in the same room",
+    "Hold the watch in the dark and listen"
+   ],
+   "answer": 0,
+   "rationale": "To test solid versus air, keep distance and the watch the same, and change only how the sound travels (through the table or through air).",
+   "notes": [
+    "",
+    "This does not compare two materials.",
+    "This changes the watch, not the material.",
+    "Darkness has no effect on sound."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-e-0088",
+   "skill": "science.waves",
+   "diff": 9,
+   "stem": "A guitar string 20 cm long vibrates 440 times per second. When the same kind of string is 30 cm long, it vibrates 293 times per second; at 40 cm, it vibrates 220 times per second. About how many times per second would a 60 cm string vibrate?",
+   "choices": [
+    "About 110 times per second",
+    "About 190 times per second",
+    "About 147 times per second",
+    "About 330 times per second"
+   ],
+   "answer": 2,
+   "rationale": "Multiply length by vibrations: 20 × 440 = 8,800, 30 × 293 ≈ 8,800, 40 × 220 = 8,800. The product stays the same, so 60 cm gives 8,800 ÷ 60 ≈ 147.",
+   "notes": [
+    "That is too low; check the product pattern.",
+    "That is too high for a string longer than 40 cm.",
+    "",
+    "Longer strings vibrate more slowly, not faster."
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-e-0089",
+   "skill": "science.waves",
+   "diff": 10,
+   "stem": "Sound travels about 340 meters per second in air. Ana stands in front of a cliff and claps once. She hears the echo 4 seconds later. About how far away is the cliff?",
+   "choices": [
+    "340 meters",
+    "1,360 meters",
+    "85 meters",
+    "680 meters"
+   ],
+   "answer": 3,
+   "rationale": "In 4 seconds the sound travels 340 × 4 = 1,360 meters, but that is to the cliff and back. The cliff is half that distance: 680 meters.",
+   "notes": [
+    "That counts only one second of travel.",
+    "That is the total distance there and back.",
+    "That divides 340 by 4, which is not how distance works.",
+    ""
+   ],
+   "time": 60
+  },
+  {
+   "id": "science-e-0090",
+   "skill": "science.waves",
+   "diff": 10,
+   "stem": "At a fireworks show, Mia sees a burst and hears its bang 3 seconds later. Her friend Tomas is twice as far from the fireworks as Mia. Ignoring how fast light travels, about how long after seeing a burst will Tomas hear the bang?",
+   "choices": [
+    "About 3 seconds",
+    "About 6 seconds",
+    "About 1.5 seconds",
+    "About 9 seconds"
+   ],
+   "answer": 1,
+   "rationale": "Sound travels at about the same speed, so double the distance takes double the time: 3 × 2 = 6 seconds.",
+   "notes": [
+    "That would be Mia's delay.",
+    "",
+    "Tomas is farther, so the delay is longer.",
+    "That would be three times as far."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-e-0091",
+   "skill": "science.structure",
+   "diff": 1,
+   "stem": "Which part of a plant takes in water from the soil?",
+   "choices": [
+    "The roots",
+    "The flower",
+    "The leaves",
+    "The fruit"
+   ],
+   "answer": 0,
+   "rationale": "Roots grow in the soil and take in water and minerals. They also hold the plant in place.",
+   "notes": [
+    "",
+    "Flowers help make seeds.",
+    "Leaves make food using sunlight.",
+    "Fruit holds seeds."
+   ],
+   "time": 15
+  },
+  {
+   "id": "science-e-0092",
+   "skill": "science.structure",
+   "diff": 1,
+   "stem": "Which part of your body do you use to hear?",
+   "choices": [
+    "Your eyes",
+    "Your nose",
+    "Your ears",
+    "Your tongue"
+   ],
+   "answer": 2,
+   "rationale": "Ears take in sound waves. Each sense organ is built for a certain job.",
+   "notes": [
+    "Eyes are for seeing.",
+    "The nose is for smelling.",
+    "",
+    "The tongue is for tasting."
+   ],
+   "time": 15
+  },
+  {
+   "id": "science-e-0093",
+   "skill": "science.structure",
+   "diff": 2,
+   "stem": "Which part of a plant uses sunlight to make food?",
+   "choices": [
+    "The leaves",
+    "The roots",
+    "The stem",
+    "The seeds"
+   ],
+   "answer": 0,
+   "rationale": "Leaves take in sunlight, air, and water to make food for the plant.",
+   "notes": [
+    "",
+    "Roots take in water and hold the plant.",
+    "The stem holds the plant up and moves water.",
+    "Seeds grow into new plants."
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-e-0094",
+   "skill": "science.structure",
+   "diff": 2,
+   "stem": "What is the main job of the heart?",
+   "choices": [
+    "To break down food",
+    "To help you think",
+    "To pump blood through the body",
+    "To let you breathe in air"
+   ],
+   "answer": 2,
+   "rationale": "The heart is a muscle that pushes blood around the body, delivering oxygen and nutrients.",
+   "notes": [
+    "The stomach and intestines break down food.",
+    "The brain is used for thinking.",
+    "",
+    "The lungs let you breathe in air."
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-e-0095",
+   "skill": "science.structure",
+   "diff": 3,
+   "stem": "A fish has gills on the sides of its head. What is the job of the gills?",
+   "choices": [
+    "To help it hear sounds",
+    "To take in oxygen from the water",
+    "To help it digest food",
+    "To hold its eyes in place"
+   ],
+   "answer": 1,
+   "rationale": "Gills are structures that take oxygen out of the water so the fish can breathe.",
+   "notes": [
+    "Fish hear using other structures.",
+    "",
+    "Fish digest food in their stomachs and intestines.",
+    "Gills do not hold eyes."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-e-0096",
+   "skill": "science.structure",
+   "diff": 3,
+   "stem": "A giraffe has a very long neck. How does this help the giraffe survive?",
+   "choices": [
+    "It can swim faster",
+    "It can dig underground",
+    "It can hide in tall grass",
+    "It can reach leaves high in the trees"
+   ],
+   "answer": 3,
+   "rationale": "A long neck lets the giraffe eat leaves that shorter animals cannot reach. A structure that helps an animal get food helps it survive.",
+   "notes": [
+    "A neck does not help with swimming.",
+    "A neck does not help with digging.",
+    "A tall giraffe is easy to see.",
+    ""
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-e-0097",
+   "skill": "science.structure",
+   "diff": 4,
+   "stem": "Sam touches a hot cup of cocoa and decides to put it down. Which order best shows how his body senses and responds?",
+   "choices": [
+    "The brain senses heat, the skin tells the nerves, muscles carry the message",
+    "Muscles sense the heat, skin tells the brain to think, nerves move the cup",
+    "Skin senses heat, nerves carry the message to the brain, the brain tells muscles to move",
+    "Nerves sense the heat, muscles tell the skin, the brain puts the cup down"
+   ],
+   "answer": 2,
+   "rationale": "Senses detect information, nerves carry signals to the brain, and the brain sends signals to muscles to respond.",
+   "notes": [
+    "The brain does not sense heat on the hand; skin does.",
+    "Muscles do not sense heat.",
+    "",
+    "Nerves send signals; they do not tell skin what to do."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0098",
+   "skill": "science.structure",
+   "diff": 4,
+   "stem": "A hawk has a strong, hooked beak. What is that beak best suited for?",
+   "choices": [
+    "Tearing meat",
+    "Cracking hard seeds",
+    "Sipping nectar from flowers",
+    "Filtering tiny food out of water"
+   ],
+   "answer": 0,
+   "rationale": "A sharp, hooked beak works like a tool for tearing flesh. Beak shape matches the food a bird eats.",
+   "notes": [
+    "",
+    "Seed eaters have short, thick beaks.",
+    "Nectar drinkers have long, thin beaks.",
+    "Filtering needs a broad, flat beak."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-e-0099",
+   "skill": "science.structure",
+   "diff": 4,
+   "stem": "What is the main job of a plant's stem?",
+   "choices": [
+    "It makes seeds",
+    "It takes in sunlight to make flowers",
+    "It hides the roots",
+    "It holds up the plant and carries water to the leaves"
+   ],
+   "answer": 3,
+   "rationale": "The stem supports the plant and moves water and nutrients between roots and leaves.",
+   "notes": [
+    "Seeds are made by flowers.",
+    "Leaves take in sunlight.",
+    "Stems do not hide roots.",
+    ""
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-e-0100",
+   "skill": "science.structure",
+   "diff": 4,
+   "stem": "Which body part protects the brain?",
+   "choices": [
+    "The ribs",
+    "The skull",
+    "The spine",
+    "The skin"
+   ],
+   "answer": 1,
+   "rationale": "The skull is a hard bony case around the brain. The ribs protect the heart and lungs.",
+   "notes": [
+    "Ribs protect the heart and lungs.",
+    "",
+    "The spine protects the spinal cord.",
+    "Skin does not give much protection from bumps."
+   ],
+   "time": 20
+  },
+  {
+   "id": "science-e-0101",
+   "skill": "science.structure",
+   "diff": 5,
+   "stem": "Which pairing of structure and job is correct?\nWebbed feet / helps a duck swim\nThick fur / helps a polar bear hide in grass\nLong beak / helps a duck crack nuts\nLarge ears / help an elephant smell\nWhich is the only correct pair?",
+   "choices": [
+    "Thick fur helps a polar bear hide in grass",
+    "Webbed feet help a duck swim",
+    "A long beak helps a duck crack nuts",
+    "Large ears help an elephant smell"
+   ],
+   "answer": 1,
+   "rationale": "Webbed feet act like paddles. The other pairs mix up structures and jobs.",
+   "notes": [
+    "Thick fur keeps a polar bear warm, and polar bears do not live in grass.",
+    "",
+    "A duck's beak is not made for cracking nuts.",
+    "An elephant's large ears help cool it down."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0102",
+   "skill": "science.structure",
+   "diff": 5,
+   "stem": "A moth has wings that look like tree bark. How does this help the moth survive?",
+   "choices": [
+    "It helps the moth swim",
+    "It helps the moth make food",
+    "It helps the moth sing to its mates",
+    "Predators have trouble seeing it against the tree"
+   ],
+   "answer": 3,
+   "rationale": "Camouflage is a body structure that helps an animal blend into its surroundings so predators do not see it.",
+   "notes": [
+    "Moths do not swim.",
+    "Animals do not make food from bark.",
+    "Wing color does not make sound.",
+    ""
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-e-0103",
+   "skill": "science.structure",
+   "diff": 5,
+   "stem": "Which part of the eye is the opening that lets light in?",
+   "choices": [
+    "The pupil",
+    "The eyelid",
+    "The eyebrow",
+    "The eyelash"
+   ],
+   "answer": 0,
+   "rationale": "The pupil is the dark opening in the center of the eye where light enters.",
+   "notes": [
+    "",
+    "The eyelid covers and protects the eye.",
+    "Eyebrows keep sweat away from the eye.",
+    "Eyelashes protect against dust."
+   ],
+   "time": 25
+  },
+  {
+   "id": "science-e-0104",
+   "skill": "science.structure",
+   "diff": 5,
+   "stem": "How do muscles help you move your arm?",
+   "choices": [
+    "They push on bones by getting longer",
+    "They make bones grow",
+    "They pull on bones when they get shorter",
+    "They carry messages to the brain"
+   ],
+   "answer": 2,
+   "rationale": "Muscles contract (get shorter) and pull on bones. Muscles can only pull, which is why they work in pairs.",
+   "notes": [
+    "Muscles pull; they do not push.",
+    "Muscles do not make bones grow.",
+    "",
+    "Nerves carry messages."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0105",
+   "skill": "science.structure",
+   "diff": 5,
+   "stem": "Which two body systems work together to bring oxygen from the air to every part of the body?",
+   "choices": [
+    "The digestive system and the skeletal system",
+    "The muscular system and the nervous system",
+    "The skeletal system and the respiratory system",
+    "The respiratory system and the circulatory system"
+   ],
+   "answer": 3,
+   "rationale": "Lungs take in oxygen (respiratory system) and the heart and blood vessels carry it around the body (circulatory system).",
+   "notes": [
+    "Digestion breaks down food and bones give support.",
+    "Muscles move the body and nerves carry signals.",
+    "Bones do not move oxygen.",
+    ""
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0106",
+   "skill": "science.structure",
+   "diff": 6,
+   "stem": "An owl hunts at night. Which pair of structures helps it hunt in the dark?",
+   "choices": [
+    "Small eyes and bright feathers",
+    "Large eyes that gather dim light and soft feathers for quiet flight",
+    "Webbed feet and a long beak",
+    "Thick fur and sharp teeth"
+   ],
+   "answer": 1,
+   "rationale": "Large eyes collect more light in dim conditions, and soft feathers muffle sound so prey does not hear it coming.",
+   "notes": [
+    "Small eyes would let in less light.",
+    "",
+    "Owls do not have webbed feet.",
+    "Owls do not have fur or teeth."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0107",
+   "skill": "science.structure",
+   "diff": 6,
+   "stem": "Maya puts a celery stalk in water colored with red dye. A day later the leaves have red streaks. What does this show?",
+   "choices": [
+    "Stems have tubes that carry water up to the leaves",
+    "Leaves make dye",
+    "Water only moves down",
+    "Plants cannot take in any water through the stem"
+   ],
+   "answer": 0,
+   "rationale": "The red water moved up through the stem into the leaves, showing tiny tubes in the stem move water.",
+   "notes": [
+    "",
+    "The dye came from the water in the cup.",
+    "The red color reached the leaves, so water moved up.",
+    "Water clearly moved into the stem."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0108",
+   "skill": "science.structure",
+   "diff": 6,
+   "stem": "Which statement correctly describes digestion?",
+   "choices": [
+    "The lungs break food down and the heart absorbs nutrients",
+    "The brain breaks food down and the stomach absorbs oxygen",
+    "The stomach breaks food into smaller pieces, and the small intestine absorbs nutrients into the blood",
+    "The small intestine pumps blood and the stomach chews food"
+   ],
+   "answer": 2,
+   "rationale": "Digestion breaks food into small pieces the body can use. Nutrients pass into the blood mostly in the small intestine.",
+   "notes": [
+    "Lungs and heart do not digest food.",
+    "The brain does not break down food.",
+    "",
+    "The heart pumps blood; chewing is done in the mouth."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0109",
+   "skill": "science.structure",
+   "diff": 6,
+   "stem": "A teacher holds a ruler and drops it. Kevin catches it. Which order shows how his body responded?",
+   "choices": [
+    "Eyes see it fall, the brain decides, and muscles in the hand close",
+    "Muscles in the hand close, then the brain decides, then the eyes see it",
+    "The brain falls, then the eyes decide, and muscles see",
+    "Ears hear it fall and the stomach decides"
+   ],
+   "answer": 0,
+   "rationale": "Senses detect, the brain decides, and muscles move. Seeing comes first.",
+   "notes": [
+    "",
+    "The hand cannot close before the eyes see it.",
+    "This mixes up body parts and jobs.",
+    "Stomachs do not make decisions about catching."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0110",
+   "skill": "science.structure",
+   "diff": 6,
+   "stem": "A hummingbird has a long, thin beak. Which food is it best suited to eat?",
+   "choices": [
+    "Hard seeds that must be cracked",
+    "Large fish",
+    "Nectar deep inside tube-shaped flowers",
+    "Tough grass"
+   ],
+   "answer": 2,
+   "rationale": "A long thin beak can reach deep into flowers to get nectar.",
+   "notes": [
+    "Seed cracking needs a short, strong beak.",
+    "Catching fish needs a longer, stronger beak.",
+    "",
+    "Eating grass needs a different mouth structure."
+   ],
+   "time": 30
+  },
+  {
+   "id": "science-e-0111",
+   "skill": "science.structure",
+   "diff": 7,
+   "stem": "Ari records his heartbeat.\nAt rest: 70 beats per minute\nAfter 1 minute of jumping jacks: 110 beats per minute\nWhich is the best explanation?",
+   "choices": [
+    "His heart was tired and stopped",
+    "His muscles needed more oxygen, so his heart pumped faster to deliver it",
+    "His bones used more oxygen",
+    "His brain needed less blood"
+   ],
+   "answer": 1,
+   "rationale": "Exercise makes muscles work harder, so they need more oxygen. A faster heartbeat moves more blood to them.",
+   "notes": [
+    "The heart beat faster, not stopped.",
+    "",
+    "Muscles use most of the extra oxygen, not bones.",
+    "The brain still needs blood."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0112",
+   "skill": "science.structure",
+   "diff": 7,
+   "stem": "A cactus in a hot desert has thick stems that store water and roots that spread out wide near the surface. How does the root structure help?",
+   "choices": [
+    "It helps the cactus fly away from the heat",
+    "It lets the cactus make food from the ground",
+    "It keeps the cactus cool in the shade",
+    "It lets the plant quickly take in water from brief rains"
+   ],
+   "answer": 3,
+   "rationale": "Wide, shallow roots can soak up water fast when it rains, and the stem stores it for dry times.",
+   "notes": [
+    "Plants do not fly.",
+    "Plants make food using sunlight, not from the ground.",
+    "Roots do not create shade.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0113",
+   "skill": "science.structure",
+   "diff": 7,
+   "stem": "Which body structures help a polar bear survive in very cold places?",
+   "choices": [
+    "Thin skin and short fur",
+    "Large ears and thin fur",
+    "A thick layer of fat and thick fur",
+    "Feathers and a beak"
+   ],
+   "answer": 2,
+   "rationale": "Fat and fur keep body heat in. Animals in cold places have structures that hold in heat.",
+   "notes": [
+    "Thin skin loses heat quickly.",
+    "Large ears and thin fur lose heat.",
+    "",
+    "Polar bears have no feathers or beak."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0114",
+   "skill": "science.structure",
+   "diff": 7,
+   "stem": "A rabbit has its eyes on the sides of its head. How does this help?",
+   "choices": [
+    "It can see almost all the way around to spot predators",
+    "It can see much farther than hawks",
+    "It can see in total darkness",
+    "It can look underground"
+   ],
+   "answer": 0,
+   "rationale": "Eyes on the sides give a very wide view, which helps prey animals notice danger from many directions.",
+   "notes": [
+    "",
+    "The structure gives a wide view, not longer vision.",
+    "Eyes still need light to see.",
+    "Eye position does not let animals see through soil."
+   ],
+   "time": 35
+  },
+  {
+   "id": "science-e-0115",
+   "skill": "science.structure",
+   "diff": 8,
+   "stem": "Many plants in dry places have leaves covered with a waxy layer. How does this help?",
+   "choices": [
+    "It lets the plant take in more water from the air",
+    "It makes the leaves heavier so the plant stays put",
+    "It makes the plant grow roots in the leaf",
+    "It keeps the plant from losing too much water"
+   ],
+   "answer": 3,
+   "rationale": "A waxy coating works like a waterproof layer that slows water loss. This helps plants survive where there is little rain.",
+   "notes": [
+    "Wax would block water from getting in.",
+    "Weight of leaves does not help it survive.",
+    "Leaves do not grow roots from wax.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0116",
+   "skill": "science.structure",
+   "diff": 8,
+   "stem": "After running hard, Jada breathes faster and her heart beats faster. Why do both change at the same time?",
+   "choices": [
+    "Her lungs and heart are not connected",
+    "Her muscles need more oxygen, so the lungs and heart work together to supply it",
+    "Her stomach needs more air to digest food",
+    "Her bones need more blood to grow"
+   ],
+   "answer": 1,
+   "rationale": "Muscles use oxygen when you run. Faster breathing brings more oxygen in, and a faster heart delivers it.",
+   "notes": [
+    "The two systems work together.",
+    "",
+    "The stomach does not need extra oxygen for this change.",
+    "Bones do not use up the oxygen when you run."
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0117",
+   "skill": "science.structure",
+   "diff": 9,
+   "stem": "Nia covers one leaf of a healthy plant with foil for a week while the rest of the plant gets sunlight. At the end of the week the covered leaf is pale. What can she conclude?",
+   "choices": [
+    "Leaves do not need light",
+    "Leaves need light to stay healthy and make food",
+    "Foil adds food to leaves",
+    "Only roots need sunlight"
+   ],
+   "answer": 1,
+   "rationale": "The only difference was light. The covered leaf was pale, which suggests it could not make food and stay healthy without it.",
+   "notes": [
+    "The test shows that light matters.",
+    "",
+    "Foil does not give food to a plant.",
+    "Leaves are where light is used."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-e-0118",
+   "skill": "science.structure",
+   "diff": 9,
+   "stem": "Fish gills are made of many thin, feathery folds. How does this structure help the fish?",
+   "choices": [
+    "It makes the fish's body heavier",
+    "It gives the fish more eyes",
+    "It lets the fish breathe air above water",
+    "It gives a large surface to take in oxygen from the water"
+   ],
+   "answer": 3,
+   "rationale": "Many thin folds create a large surface area for gas exchange, so more oxygen can pass into the blood.",
+   "notes": [
+    "The folds are not for weight.",
+    "Gills have nothing to do with eyes.",
+    "Gills are built for breathing in water.",
+    ""
+   ],
+   "time": 40
+  },
+  {
+   "id": "science-e-0119",
+   "skill": "science.structure",
+   "diff": 10,
+   "stem": "Animal X has very long legs, large thin ears, and short light-colored fur. Animal Y has short legs, small round ears, and thick fur. Which habitat is each most likely to live in?",
+   "choices": [
+    "X in a hot desert, Y in a cold, snowy place",
+    "X in a cold, snowy place, Y in a hot desert",
+    "Both in a hot desert",
+    "Both in a cold, snowy place"
+   ],
+   "answer": 0,
+   "rationale": "Large ears and long legs give off heat and help keep an animal cool. Small ears, short legs, and thick fur hold heat in for cold places.",
+   "notes": [
+    "",
+    "This switches the habitats.",
+    "Y's thick fur would be too hot there.",
+    "X's large ears would lose too much heat."
+   ],
+   "time": 45
+  },
+  {
+   "id": "science-e-0120",
+   "skill": "science.structure",
+   "diff": 10,
+   "stem": "Ty puts a clear plastic bag around a leafy branch of a living tree and ties it shut. After a few hours there are drops of water inside the bag. What does this show?",
+   "choices": [
+    "The bag makes water out of the air",
+    "Roots drip water out of the leaf",
+    "Leaves release water as vapor into the air",
+    "Leaves cannot hold any water"
+   ],
+   "answer": 2,
+   "rationale": "Leaves lose water vapor through tiny openings. The vapor condensed into drops on the cool plastic.",
+   "notes": [
+    "The water came from the plant.",
+    "Roots are in the ground, not part of the branch.",
+    "",
+    "Leaves do hold water."
+   ],
+   "time": 45
+  }
+ ]
+}

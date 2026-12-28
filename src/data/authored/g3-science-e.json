@@ -1,0 +1,3005 @@
+{
+ "passages": {},
+ "items": [
+  {
+   "id": "g3-science-e-0001",
+   "skill": "science.waves",
+   "diff": 1,
+   "stem": "You hear a whistle from across the room. What carries the sound to your ears?",
+   "choices": [
+    "Light",
+    "Heat",
+    "Color",
+    "The air"
+   ],
+   "answer": 3,
+   "rationale": "Sound is made of vibrations. The vibrations travel through the air and reach your ears.",
+   "notes": [
+    "Light helps you see, but it does not carry sound.",
+    "Heat is not what carries sound.",
+    "Color is something you see, not something that carries sound.",
+    ""
+   ],
+   "time": 20,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0002",
+   "skill": "science.waves",
+   "diff": 1,
+   "stem": "Marta shouts in a big, empty canyon. A moment later she hears her shout again. What is this called?",
+   "choices": [
+    "A shadow",
+    "A rainbow",
+    "An echo",
+    "A pitch"
+   ],
+   "answer": 2,
+   "rationale": "An echo is sound that bounces off a hard surface and comes back to you.",
+   "notes": [
+    "A shadow is made when light is blocked.",
+    "A rainbow is made of light and water drops.",
+    "",
+    "Pitch means how high or low a sound is, not a sound coming back."
+   ],
+   "time": 20,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0003",
+   "skill": "science.waves",
+   "diff": 1,
+   "stem": "Which sound is the loudest?",
+   "choices": [
+    "A whisper",
+    "A cat purring",
+    "Leaves rustling",
+    "A fire truck siren"
+   ],
+   "answer": 3,
+   "rationale": "A siren makes very strong vibrations, so it is a very loud sound. The other sounds are quiet.",
+   "notes": [
+    "A whisper is a very soft sound.",
+    "A purr is a soft, low sound.",
+    "Rustling leaves make only a soft sound.",
+    ""
+   ],
+   "time": 20,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0004",
+   "skill": "science.waves",
+   "diff": 2,
+   "stem": "Maya can see light coming through a frosted bathroom window, but she cannot see clear shapes through it. What word describes the frosted glass?",
+   "choices": [
+    "Transparent",
+    "Opaque",
+    "Reflective",
+    "Translucent"
+   ],
+   "answer": 3,
+   "rationale": "Translucent materials let some light through, but you cannot see clear pictures through them.",
+   "notes": [
+    "Transparent materials let you see clearly, like clean glass.",
+    "Opaque materials block all light, but light does come through this window.",
+    "Reflective means light bounces off, like a mirror.",
+    ""
+   ],
+   "time": 30,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0005",
+   "skill": "science.waves",
+   "diff": 2,
+   "stem": "A flashlight is turned on in a dark room. What kind of path does its light travel in?",
+   "choices": [
+    "Curves",
+    "Circles",
+    "Straight lines",
+    "Zigzags"
+   ],
+   "answer": 2,
+   "rationale": "Light travels in straight lines until it hits something. That is why a flashlight beam looks like a straight stripe.",
+   "notes": [
+    "Light does not bend around in curves in the air.",
+    "Light does not go around in circles.",
+    "",
+    "Light does not zigzag by itself."
+   ],
+   "time": 25,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0006",
+   "skill": "science.waves",
+   "diff": 2,
+   "stem": "Which material is opaque?",
+   "choices": [
+    "Clean glass",
+    "Clear water",
+    "Thin plastic wrap",
+    "A wooden board"
+   ],
+   "answer": 3,
+   "rationale": "An opaque material blocks light, so you cannot see through it. Wood blocks light.",
+   "notes": [
+    "Clean glass lets light pass, so it is transparent.",
+    "Clear water lets light pass.",
+    "Thin plastic wrap lets light pass.",
+    ""
+   ],
+   "time": 20,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0007",
+   "skill": "science.waves",
+   "diff": 3,
+   "stem": "Kai says a word in a whisper and then says it again in a shout. What is different about the two sounds?",
+   "choices": [
+    "Only the shout is made by vibrations",
+    "The shout is louder",
+    "The whisper is a different color",
+    "The two sounds are exactly the same"
+   ],
+   "answer": 1,
+   "rationale": "A shout makes stronger vibrations than a whisper, so it sounds louder. Both sounds come from vibrations.",
+   "notes": [
+    "Every sound, even a whisper, is made by vibrations.",
+    "",
+    "Sounds do not have colors.",
+    "The loudness is different, so they are not exactly the same."
+   ],
+   "time": 30,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0008",
+   "skill": "science.waves",
+   "diff": 3,
+   "stem": "Why do we usually see lightning before we hear its thunder?",
+   "choices": [
+    "Thunder happens before lightning but is quiet",
+    "Sound cannot travel through air",
+    "Light travels much faster than sound",
+    "Lightning is always closer than thunder"
+   ],
+   "answer": 2,
+   "rationale": "Light is far faster than sound. The flash reaches your eyes almost at once, and the sound arrives later.",
+   "notes": [
+    "Thunder and lightning happen at the same time.",
+    "Sound does travel through air.",
+    "",
+    "They start at the same place, so one is not closer."
+   ],
+   "time": 30,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0009",
+   "skill": "science.waves",
+   "diff": 3,
+   "stem": "Pam wants her play tent to stay as dark as possible inside. Which cloth should she pick?",
+   "choices": [
+    "Thin white cloth",
+    "Clear plastic",
+    "Open lace net",
+    "Thick, dark canvas"
+   ],
+   "answer": 3,
+   "rationale": "Thick, dark cloth blocks the most light. The other choices let a lot of light through.",
+   "notes": [
+    "Thin white cloth lets a lot of light pass.",
+    "Clear plastic lets almost all light pass.",
+    "Lace has holes, so light comes through.",
+    ""
+   ],
+   "time": 30,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0010",
+   "skill": "science.waves",
+   "diff": 4,
+   "stem": "Ravi plays music from a speaker and walks away from it. He records what he hears.\nDistance | What he hears\n1 m | Loud\n5 m | Medium\n10 m | Soft\n20 m | Very faint\nWhat pattern does the table show?",
+   "choices": [
+    "The farther away he is, the louder the sound",
+    "The farther away he is, the softer the sound",
+    "The sound stays the same at every distance",
+    "The sound is loudest at 10 m"
+   ],
+   "answer": 1,
+   "rationale": "Each time the distance grows, the sound gets softer. Reading a table means looking for how one thing changes as the other changes.",
+   "notes": [
+    "The table shows the loudness going down, not up.",
+    "",
+    "The loudness changes in every row.",
+    "The loudest sound is at 1 m."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0011",
+   "skill": "science.waves",
+   "diff": 4,
+   "stem": "Which instrument makes its sound mostly by making the air inside a tube vibrate?",
+   "choices": [
+    "A drum",
+    "A flute",
+    "A guitar",
+    "A cymbal"
+   ],
+   "answer": 1,
+   "rationale": "When you blow across a flute, the air inside the tube vibrates and makes the sound.",
+   "notes": [
+    "A drum makes sound when its stretched skin vibrates.",
+    "",
+    "A guitar makes sound when its strings vibrate.",
+    "A cymbal makes sound when the metal disk vibrates."
+   ],
+   "time": 30,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0012",
+   "skill": "science.waves",
+   "diff": 4,
+   "stem": "A lamp is on in a dim room. How can you see a ball on the table?",
+   "choices": [
+    "The ball makes its own light, and your eyes catch it",
+    "Your eyes send light to the ball",
+    "The dark carries a picture of the ball to you",
+    "Light from the lamp bounces off the ball and into your eyes"
+   ],
+   "answer": 3,
+   "rationale": "We see most things because light bounces off them and enters our eyes. A ball does not make its own light.",
+   "notes": [
+    "A ball is not a light source.",
+    "Eyes do not send out light; they only take it in.",
+    "Darkness is just a lack of light and carries nothing.",
+    ""
+   ],
+   "time": 40,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0013",
+   "skill": "science.waves",
+   "diff": 5,
+   "stem": "Two paper cups are joined by a tight string. Lia talks into one cup, and Omar hears her in the other cup. What travels along the string?",
+   "choices": [
+    "Light",
+    "Vibrations",
+    "Heat",
+    "Color"
+   ],
+   "answer": 1,
+   "rationale": "Lia's voice makes the cup and string vibrate. The vibrations travel along the string to the other cup.",
+   "notes": [
+    "The string does not carry light.",
+    "",
+    "The string does not carry heat from the voice.",
+    "Color does not travel along a string."
+   ],
+   "time": 35,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0014",
+   "skill": "science.waves",
+   "diff": 5,
+   "stem": "Rosa shines a flashlight on a toy. First she holds the flashlight straight above it. Then she holds it low and to the side. When is the shadow longest?",
+   "choices": [
+    "When the flashlight is held straight above the toy",
+    "When the flashlight is low and to the side",
+    "The shadow is the same length both times",
+    "There is no shadow when it is low"
+   ],
+   "answer": 1,
+   "rationale": "A light that is low makes a long shadow. A light straight above makes a short shadow, just like the Sun at noon.",
+   "notes": [
+    "Straight above makes the shortest shadow.",
+    "",
+    "Changing the light's position changes the shadow length.",
+    "A low light still makes a shadow, and a long one."
+   ],
+   "time": 40,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0015",
+   "skill": "science.waves",
+   "diff": 5,
+   "stem": "Which statement is true about every sound?",
+   "choices": [
+    "It can travel through empty space as easily as air",
+    "It is made by something that vibrates",
+    "It is made of light",
+    "It is always loud enough to hear"
+   ],
+   "answer": 1,
+   "rationale": "All sounds start with a vibration. Even very quiet sounds are made this way.",
+   "notes": [
+    "Sound needs matter such as air to travel through.",
+    "",
+    "Sound and light are different things.",
+    "Some sounds are too quiet or too high to hear."
+   ],
+   "time": 35,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0016",
+   "skill": "science.waves",
+   "diff": 6,
+   "stem": "Tomas taps glasses holding different amounts of water.\nGlass | Water height | Pitch\nA | 2 cm | High\nB | 4 cm | Medium\nC | 6 cm | Low\nGlass D has 8 cm of water. What pitch will it most likely make?",
+   "choices": [
+    "Higher than glass A",
+    "Lower than glass C",
+    "The same as glass B",
+    "No sound at all"
+   ],
+   "answer": 1,
+   "rationale": "The more water, the lower the pitch in the table. Glass D has the most water, so its pitch should be lowest.",
+   "notes": [
+    "Less water gives a higher pitch, but D has the most water.",
+    "",
+    "B has less water than D, so D should not match it.",
+    "Tapping a glass with water still makes a sound."
+   ],
+   "time": 55,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0017",
+   "skill": "science.waves",
+   "diff": 6,
+   "stem": "Leo uses a mirror to bounce a flashlight beam onto a spot on the wall. He wants the spot to move up to the ceiling. What should he do?",
+   "choices": [
+    "Make the flashlight louder",
+    "Tilt the mirror so it faces more upward",
+    "Cover the mirror with paper",
+    "Hold the mirror farther from the wall only"
+   ],
+   "answer": 1,
+   "rationale": "A mirror bounces light, and the way the mirror is tilted decides where the light goes. Tilting it upward sends the spot up.",
+   "notes": [
+    "Light is not loud or quiet.",
+    "",
+    "Covering the mirror stops the light from bouncing at all.",
+    "Distance alone does not turn the beam upward."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0018",
+   "skill": "science.waves",
+   "diff": 6,
+   "stem": "Students put different barriers between a ticking clock and their ears. They rate the loudness from 0 to 10.\nBarrier | Loudness heard\nNone | 9\nCardboard | 6\nWooden board | 5\nThick foam | 2\nWhich barrier would be best for a quiet reading corner?",
+   "choices": [
+    "Cardboard",
+    "Thick foam",
+    "Wooden board",
+    "No barrier"
+   ],
+   "answer": 1,
+   "rationale": "The foam let the least sound through (2). Soft, thick materials soak up sound well.",
+   "notes": [
+    "Cardboard still let a loudness of 6 through.",
+    "",
+    "The wooden board still let a loudness of 5 through.",
+    "With no barrier the sound was loudest."
+   ],
+   "time": 55,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0019",
+   "skill": "science.waves",
+   "diff": 7,
+   "stem": "Three strings are plucked. String A vibrates 100 times each second. String B vibrates 300 times each second. String C vibrates 200 times each second. Which string has the lowest pitch?",
+   "choices": [
+    "String B",
+    "String A",
+    "String C",
+    "They all have the same pitch"
+   ],
+   "answer": 1,
+   "rationale": "The fewer vibrations each second, the lower the pitch. String A has the fewest.",
+   "notes": [
+    "String B vibrates the most, so it has the highest pitch.",
+    "",
+    "String C is in the middle.",
+    "The numbers are different, so the pitches are different."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0020",
+   "skill": "science.waves",
+   "diff": 7,
+   "stem": "Nia claps near a wall and hears an echo after 1 second. Then she claps near a different wall and hears the echo after 2 seconds. What is the best conclusion?",
+   "choices": [
+    "The second wall is closer",
+    "The second wall is farther away",
+    "Both walls are the same distance away",
+    "The second wall is softer to the touch"
+   ],
+   "answer": 1,
+   "rationale": "Sound takes more time to go to a far wall and back. A longer wait means a longer trip.",
+   "notes": [
+    "A closer wall would give a shorter wait.",
+    "",
+    "Different times mean different distances.",
+    "The wall's feel does not tell how long sound travels."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0021",
+   "skill": "science.waves",
+   "diff": 7,
+   "stem": "Eli stretches plastic wrap over a bowl and puts rice grains on top. When a pan is banged loudly next to the bowl, the grains jump. What does this show?",
+   "choices": [
+    "Rice grains make sound",
+    "Sound makes things vibrate",
+    "Plastic wrap makes light",
+    "Pans create wind inside the bowl"
+   ],
+   "answer": 1,
+   "rationale": "The sound from the pan made the plastic vibrate, and the vibrating plastic made the grains hop.",
+   "notes": [
+    "The grains only moved; the pan made the sound.",
+    "",
+    "Plastic wrap does not make light here.",
+    "Wind was not needed; sound alone moved the plastic."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0022",
+   "skill": "science.waves",
+   "diff": 8,
+   "stem": "Sound usually travels fastest through which of these?",
+   "choices": [
+    "Air",
+    "A steel rail",
+    "A thick foam pad",
+    "Water"
+   ],
+   "answer": 1,
+   "rationale": "Sound moves fastest through hard solids such as steel, slower through water, and slowest through air.",
+   "notes": [
+    "Air is the slowest of the choices that carry sound well.",
+    "",
+    "Soft foam soaks up sound and slows it down.",
+    "Water carries sound faster than air, but steel is faster still."
+   ],
+   "time": 35,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0023",
+   "skill": "science.waves",
+   "diff": 8,
+   "stem": "A straw in a glass of water looks bent where it meets the water. What is the best explanation?",
+   "choices": [
+    "The water presses on the straw and really bends it",
+    "The straw is vibrating",
+    "Water gives off its own light",
+    "Light bends when it passes between water and air"
+   ],
+   "answer": 3,
+   "rationale": "Light changes direction a little when it moves from water to air, so the straw looks bent. The straw itself is still straight.",
+   "notes": [
+    "Pull the straw out and it is still straight.",
+    "A vibrating straw would not look bent in this way.",
+    "Water is not a light source.",
+    ""
+   ],
+   "time": 50,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0024",
+   "skill": "science.waves",
+   "diff": 8,
+   "stem": "Sunlight shines through raindrops and makes a rainbow. What does this show about sunlight?",
+   "choices": [
+    "It is made of only one color, which the drops change",
+    "It is made of many colors mixed together",
+    "It only gets its color from clouds",
+    "It is made of sound and light"
+   ],
+   "answer": 1,
+   "rationale": "The drops spread the light into its colors, so white sunlight must contain all of them.",
+   "notes": [
+    "If sunlight had one color, the drops could not show many.",
+    "",
+    "Clouds do not give sunlight its colors.",
+    "Sunlight does not contain sound."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0025",
+   "skill": "science.waves",
+   "diff": 9,
+   "stem": "A shirt looks red in sunlight. Which statement best explains why?",
+   "choices": [
+    "It makes its own red light",
+    "It reflects red light and takes in most other colors",
+    "It takes in red light and bounces back all the other colors",
+    "It lets all the light pass through"
+   ],
+   "answer": 1,
+   "rationale": "We see the color of light that bounces off an object. A red shirt bounces red light to our eyes and soaks up most of the rest.",
+   "notes": [
+    "A shirt is not a light source.",
+    "",
+    "This would make the shirt look not red.",
+    "If light passed through, the shirt would look clear, like glass."
+   ],
+   "time": 55,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0026",
+   "skill": "science.waves",
+   "diff": 9,
+   "stem": "A concert hall has thick curtains and padded seats. How does this help the music?",
+   "choices": [
+    "Soft things make every sound louder and sharper",
+    "Soft things make sound vibrate faster",
+    "Soft things stop the music from reaching anyone",
+    "Soft things take in sound so there are fewer echoes"
+   ],
+   "answer": 3,
+   "rationale": "Soft, thick materials soak up sound. That cuts down on echoes, so the music sounds clear.",
+   "notes": [
+    "Soft things take in sound, so they do not add to it.",
+    "Pitch comes from the instrument, not the curtains.",
+    "Music still reaches the audience through the air.",
+    ""
+   ],
+   "time": 50,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0027",
+   "skill": "science.waves",
+   "diff": 9,
+   "stem": "A dog whistle makes a sound that people cannot hear, but dogs hear it and come running. What does this suggest?",
+   "choices": [
+    "The whistle makes no vibrations",
+    "Sound cannot reach people through the air at all",
+    "Dogs can hear some sounds that people cannot",
+    "Dogs make the sound themselves"
+   ],
+   "answer": 2,
+   "rationale": "Different animals hear different ranges of sound. The whistle's very high sound is out of range for people but not for dogs.",
+   "notes": [
+    "The whistle must vibrate to make any sound.",
+    "Sound travels through air to people and dogs alike.",
+    "",
+    "The whistle makes the sound, not the dog."
+   ],
+   "time": 50,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0028",
+   "skill": "science.waves",
+   "diff": 10,
+   "stem": "Students tested rubber bands and gave each a pitch rank (4 = highest pitch).\nBand | Thickness | Tightness | Pitch rank\nA | Thin | Tight | 4\nB | Thick | Tight | 2\nC | Thin | Loose | 3\nD | Thick | Loose | 1\nWhich conclusion do the data support?",
+   "choices": [
+    "Thicker bands gave a higher pitch",
+    "Thicker bands and looser bands each gave a lower pitch",
+    "Tightness did not change the pitch",
+    "Thin bands always gave the lowest pitch in each test"
+   ],
+   "answer": 1,
+   "rationale": "Compare A with B (thicker, lower) and A with C (looser, lower). Band D is both thick and loose and is lowest.",
+   "notes": [
+    "B and D are thick and have lower ranks than A and C.",
+    "",
+    "A tight band (A) had a higher rank than a loose one (C).",
+    "Thin bands A and C ranked above the thick bands."
+   ],
+   "time": 70,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0029",
+   "skill": "science.waves",
+   "diff": 10,
+   "stem": "A mirror shows your face clearly, but a sheet of white paper does not. Which is the best reason?",
+   "choices": [
+    "A mirror makes its own light, but paper is not able to",
+    "Paper takes in all of the light",
+    "Mirrors make shadows go away",
+    "A smooth mirror bounces light in one direction, and paper scatters it in many directions"
+   ],
+   "answer": 3,
+   "rationale": "A smooth, shiny surface sends light back in an orderly way, which makes a clear picture. A rough surface sends light every which way.",
+   "notes": [
+    "A mirror only bounces light that comes from somewhere else.",
+    "Paper looks white because it sends a lot of light back.",
+    "Mirrors do not remove shadows; you can still make one.",
+    ""
+   ],
+   "time": 60,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0030",
+   "skill": "science.waves",
+   "diff": 10,
+   "stem": "Ana wants to find out if the thickness of a string changes its pitch. Which setup is the best test?",
+   "choices": [
+    "Use strings of different thickness and different lengths",
+    "Use strings of the same thickness but different tightness",
+    "Use strings of the same length and tightness but different thickness",
+    "Use one string and pluck it softly and then hard"
+   ],
+   "answer": 2,
+   "rationale": "A fair test changes only one thing. Here that is the thickness. Length and tightness must stay the same.",
+   "notes": [
+    "Changing length too would mix up two causes.",
+    "This tests tightness, not thickness.",
+    "",
+    "This tests loudness, not thickness."
+   ],
+   "time": 50,
+   "tags": [
+    "grade3",
+    "waves"
+   ]
+  },
+  {
+   "id": "g3-science-e-0031",
+   "skill": "science.matter",
+   "diff": 1,
+   "stem": "Which of these is a solid?",
+   "choices": [
+    "Orange juice",
+    "Steam",
+    "Milk",
+    "A brick"
+   ],
+   "answer": 3,
+   "rationale": "A solid keeps its own shape. A brick is a solid. Juice and milk are liquids, and steam is a gas.",
+   "notes": [
+    "Juice is a liquid.",
+    "Steam is a gas.",
+    "Milk is a liquid.",
+    ""
+   ],
+   "time": 20,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0032",
+   "skill": "science.matter",
+   "diff": 1,
+   "stem": "Which tool tells you how hot or cold something is?",
+   "choices": [
+    "A ruler",
+    "A balance",
+    "A hand lens",
+    "A thermometer"
+   ],
+   "answer": 3,
+   "rationale": "A thermometer measures temperature. The other tools measure length, mass, and small details.",
+   "notes": [
+    "A ruler measures length.",
+    "A balance measures mass.",
+    "A hand lens makes small things look bigger.",
+    ""
+   ],
+   "time": 20,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0033",
+   "skill": "science.matter",
+   "diff": 1,
+   "stem": "Water in a tray is put in a freezer. What does the water become?",
+   "choices": [
+    "Steam",
+    "Mud",
+    "Ice",
+    "Salt"
+   ],
+   "answer": 2,
+   "rationale": "When water gets cold enough, it freezes into solid ice.",
+   "notes": [
+    "Steam comes from heating water, not cooling it.",
+    "Mud is made from soil and water.",
+    "",
+    "Salt is not made by freezing water."
+   ],
+   "time": 20,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0034",
+   "skill": "science.matter",
+   "diff": 2,
+   "stem": "Tom pours juice from a tall glass into a wide bowl. The juice now looks different. What stays the same?",
+   "choices": [
+    "The shape of the juice",
+    "The height of the juice",
+    "The way the juice looks in the container",
+    "The amount of juice"
+   ],
+   "answer": 3,
+   "rationale": "A liquid takes the shape of its container, but the amount stays the same. Nothing was added or taken away.",
+   "notes": [
+    "The shape changed to fit the bowl.",
+    "The juice is not as tall in a wide bowl.",
+    "How it looks in the container changed.",
+    ""
+   ],
+   "time": 30,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0035",
+   "skill": "science.matter",
+   "diff": 2,
+   "stem": "Which of these is flexible, so it bends easily?",
+   "choices": [
+    "A glass jar",
+    "A rock",
+    "A rubber band",
+    "A brick"
+   ],
+   "answer": 2,
+   "rationale": "A flexible material can bend or stretch without breaking. A rubber band does this.",
+   "notes": [
+    "Glass is hard and can break.",
+    "A rock is hard and does not bend.",
+    "",
+    "A brick is hard and stiff."
+   ],
+   "time": 20,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0036",
+   "skill": "science.matter",
+   "diff": 2,
+   "stem": "Which unit would you use to measure how much juice is in a cup?",
+   "choices": [
+    "g",
+    "°C",
+    "mL",
+    "cm"
+   ],
+   "answer": 2,
+   "rationale": "Milliliters (mL) measure how much space a liquid takes up.",
+   "notes": [
+    "Grams measure mass.",
+    "Degrees Celsius measure temperature.",
+    "",
+    "Centimeters measure length."
+   ],
+   "time": 20,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0037",
+   "skill": "science.matter",
+   "diff": 3,
+   "stem": "After a hot shower, a bathroom mirror gets covered with tiny drops of water. Where did the water come from?",
+   "choices": [
+    "The glass of the mirror made water inside itself",
+    "The water came up from the floor",
+    "The mirror turned into water",
+    "Water vapor in the air turned back into liquid on the cool mirror"
+   ],
+   "answer": 3,
+   "rationale": "Warm air holds water vapor. When the vapor touches the cooler mirror, it turns back into liquid drops. This is condensation.",
+   "notes": [
+    "Glass does not make water inside itself.",
+    "The drops are on the mirror, not the floor.",
+    "The mirror stays glass; only vapor changed.",
+    ""
+   ],
+   "time": 40,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0038",
+   "skill": "science.matter",
+   "diff": 3,
+   "stem": "Sam pours some oil into a glass of water and stirs it. He waits a few minutes. What does he see?",
+   "choices": [
+    "The oil sinks to the bottom",
+    "The oil disappears and the water looks the same",
+    "The oil floats in a layer on top of the water",
+    "The oil turns into water"
+   ],
+   "answer": 2,
+   "rationale": "Oil does not mix with water, and it is lighter than water. So it rises and floats on top.",
+   "notes": [
+    "Oil is lighter than water, so it does not sink.",
+    "Oil does not dissolve in water.",
+    "",
+    "Oil stays oil; it does not turn into water."
+   ],
+   "time": 40,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0039",
+   "skill": "science.matter",
+   "diff": 3,
+   "stem": "A little gas is put into a closed jar. Which is true about the gas?",
+   "choices": [
+    "It spreads out to fill the whole jar",
+    "It sinks to the bottom like a liquid",
+    "It stays in one corner",
+    "It keeps a shape of its own"
+   ],
+   "answer": 0,
+   "rationale": "A gas does not have a fixed shape or size. It spreads out to fill all the space it can.",
+   "notes": [
+    "",
+    "A liquid sinks to the bottom; a gas spreads out.",
+    "A gas does not stay in a corner.",
+    "A solid keeps a shape of its own; a gas does not."
+   ],
+   "time": 35,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0040",
+   "skill": "science.matter",
+   "diff": 4,
+   "stem": "Which change can easily be undone by cooling?",
+   "choices": [
+    "A cake batter baking in a hot oven",
+    "A log burning in a fire",
+    "An egg frying in a pan",
+    "Butter melting in a warm pan"
+   ],
+   "answer": 3,
+   "rationale": "Melted butter turns back to solid butter when cooled. The other changes make new materials that cannot go back.",
+   "notes": [
+    "A baked cake cannot become batter again.",
+    "Burnt wood cannot become a log again.",
+    "A cooked egg cannot become raw again.",
+    ""
+   ],
+   "time": 40,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0041",
+   "skill": "science.matter",
+   "diff": 4,
+   "stem": "Dev tests four materials to find one for a raincoat. He pours water on each.\nMaterial | Did water pass through?\nA | Yes\nB | No\nC | Yes\nD | Yes\nWhich material is the best choice for a raincoat?",
+   "choices": [
+    "Material A",
+    "Material C",
+    "Material B",
+    "Material D"
+   ],
+   "answer": 2,
+   "rationale": "A raincoat should keep water out. Only material B did not let water pass through.",
+   "notes": [
+    "A let water through.",
+    "C let water through.",
+    "",
+    "D let water through."
+   ],
+   "time": 40,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0042",
+   "skill": "science.matter",
+   "diff": 4,
+   "stem": "Two wet paper towels are put out to dry. One is on a sunny windowsill. The other is on a shady shelf. Which dries first, and why?",
+   "choices": [
+    "The sunny one, because warmth helps water change into a gas faster",
+    "The shady one, because cool air dries things faster",
+    "They dry at the same time because the Sun does not matter",
+    "The sunny one, because the Sun adds water to the towel"
+   ],
+   "answer": 0,
+   "rationale": "Warmth makes water evaporate faster. The warm sunny spot dries the towel first.",
+   "notes": [
+    "",
+    "Cool air slows evaporation.",
+    "Water does evaporate; that is how towels dry.",
+    "The Sun does not add water."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0043",
+   "skill": "science.matter",
+   "diff": 5,
+   "stem": "A metal spoon sits in a pot of hot soup. After a while, the handle feels warm. What does this show about metal?",
+   "choices": [
+    "Metal carries heat well",
+    "Metal makes its own heat",
+    "Metal is a gas",
+    "Metal cannot get hot"
+   ],
+   "answer": 0,
+   "rationale": "Heat moves along the metal from the hot soup up to the handle. Metals are good at carrying heat.",
+   "notes": [
+    "",
+    "The heat came from the soup, not from the metal.",
+    "Metal is a solid.",
+    "The handle did get warm."
+   ],
+   "time": 35,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0044",
+   "skill": "science.matter",
+   "diff": 5,
+   "stem": "Kira turns an empty cup upside down and pushes it straight down into a bowl of water. A paper towel stuffed in the bottom of the cup stays dry. Why?",
+   "choices": [
+    "Paper towels cannot get wet when they are in a cup",
+    "The cup is empty, so nothing is inside",
+    "Air in the cup takes up space and keeps the water out",
+    "Water cannot go into a cup"
+   ],
+   "answer": 2,
+   "rationale": "Air is matter and takes up space. The trapped air blocks the water from reaching the towel.",
+   "notes": [
+    "Paper towels get wet when they touch water.",
+    "The cup is not really empty; it is full of air.",
+    "",
+    "Water goes into a cup that is tipped or filled."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0045",
+   "skill": "science.matter",
+   "diff": 5,
+   "stem": "Zoe pours salt water through a coffee filter into a clean cup. What is in the cup?",
+   "choices": [
+    "Salt water",
+    "Plain water only; the salt stays in the filter",
+    "Only salt",
+    "Sand and water"
+   ],
+   "answer": 0,
+   "rationale": "Dissolved salt is broken into pieces too small to see, so it passes through the filter with the water.",
+   "notes": [
+    "",
+    "Dissolved salt is too small to be caught by the filter.",
+    "The water goes through too.",
+    "There was no sand in the mix."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0046",
+   "skill": "science.matter",
+   "diff": 6,
+   "stem": "A tablet is dropped into cups of water at different temperatures. The times to dissolve are:\nWater temperature | Time to dissolve\n10°C | 60 seconds\n30°C | 30 seconds\n50°C | 15 seconds\nAbout how long will it take in 40°C water?",
+   "choices": [
+    "About 22 seconds",
+    "About 10 seconds",
+    "About 45 seconds",
+    "About 70 seconds"
+   ],
+   "answer": 0,
+   "rationale": "Warmer water dissolves the tablet faster. 40°C is between 30°C and 50°C, so the time should be between 30 and 15 seconds.",
+   "notes": [
+    "",
+    "10 seconds is faster than the 50°C test, but 40°C is cooler than 50°C.",
+    "45 seconds is slower than the 30°C test, but 40°C is warmer than 30°C.",
+    "70 seconds is slower than the coldest water."
+   ],
+   "time": 55,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0047",
+   "skill": "science.matter",
+   "diff": 6,
+   "stem": "Max blows up a balloon and seals it. He puts it in a freezer for an hour. What most likely happens to the balloon?",
+   "choices": [
+    "It gets a little smaller",
+    "It gets a little bigger",
+    "It stays exactly the same size",
+    "It turns into a liquid"
+   ],
+   "answer": 0,
+   "rationale": "Gas takes up less space when it gets cold. So the air in the balloon shrinks and the balloon gets smaller.",
+   "notes": [
+    "",
+    "Cooling does not make gas spread out more.",
+    "The cold air shrinks.",
+    "The air stays a gas at this temperature."
+   ],
+   "time": 40,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0048",
+   "skill": "science.matter",
+   "diff": 6,
+   "stem": "Lena pours 20 g of salt into 100 g of water and stirs until the salt dissolves. What is the mass of the salt water?",
+   "choices": [
+    "120 g",
+    "80 g",
+    "100 g",
+    "20 g"
+   ],
+   "answer": 0,
+   "rationale": "The salt is still there, mixed into the water. 100 g + 20 g = 120 g.",
+   "notes": [
+    "",
+    "80 g would mean the salt was subtracted.",
+    "100 g would mean the salt weighs nothing.",
+    "20 g is only the salt, without the water."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0049",
+   "skill": "science.matter",
+   "diff": 7,
+   "stem": "Which is an example of a solution, where one thing is mixed all the way into another?",
+   "choices": [
+    "Sugar stirred into water until it vanishes",
+    "Fine sand stirred into a glass of water",
+    "Pebbles mixed with rice",
+    "Oil shaken with water"
+   ],
+   "answer": 0,
+   "rationale": "In a solution, the dissolved material spreads out evenly and you cannot see separate pieces. Sugar in water does this.",
+   "notes": [
+    "",
+    "Sand stays in separate grains and settles.",
+    "You can still see and pick out the pebbles.",
+    "Oil stays in separate drops and floats."
+   ],
+   "time": 40,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0050",
+   "skill": "science.matter",
+   "diff": 7,
+   "stem": "Sand can be poured like water. A student says that means sand is a liquid. Why is the student wrong?",
+   "choices": [
+    "Each grain of sand is a small solid that keeps its own shape",
+    "Sand has no mass",
+    "Sand is a gas",
+    "Sand takes the shape of its container, like a liquid does"
+   ],
+   "answer": 0,
+   "rationale": "Look at one grain: it keeps its shape. A pile of tiny solids can pour, but each piece is still a solid.",
+   "notes": [
+    "",
+    "Sand has mass.",
+    "Sand is not a gas.",
+    "A liquid flows together; sand grains stay separate."
+   ],
+   "time": 50,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0051",
+   "skill": "science.matter",
+   "diff": 7,
+   "stem": "An empty ball has a mass of 400 g. After Ira pumps air into it, the mass is 405 g. What does this show?",
+   "choices": [
+    "Air has mass",
+    "Air has no mass",
+    "Rubber gets heavier by itself when it is round",
+    "The pump added water"
+   ],
+   "answer": 0,
+   "rationale": "The only thing added was air, and the mass went up. So air is matter and has mass.",
+   "notes": [
+    "",
+    "The mass increased, so air must have mass.",
+    "The rubber did not change.",
+    "Only air was pumped in."
+   ],
+   "time": 50,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0052",
+   "skill": "science.matter",
+   "diff": 8,
+   "stem": "Which observation is the best sign that a new material was made?",
+   "choices": [
+    "Baking soda and vinegar fizz and leave behind a different liquid",
+    "An ice cube melts into a puddle of water",
+    "Sugar dissolves in tea",
+    "A puddle dries up"
+   ],
+   "answer": 0,
+   "rationale": "Fizzing gas and a new liquid show that something new was made. Melting, dissolving, and drying only change the state or the mix.",
+   "notes": [
+    "",
+    "Melted ice is still water.",
+    "The sugar is still sugar in the tea.",
+    "The water is still water as a gas."
+   ],
+   "time": 50,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0053",
+   "skill": "science.matter",
+   "diff": 8,
+   "stem": "Mia pours 100 mL of water into three containers: a tall cup, a wide bowl, and a bottle. She sees that the water measures 100 mL in each. What does this show?",
+   "choices": [
+    "A liquid keeps the same volume when its container changes",
+    "A liquid keeps the same shape in every container",
+    "A liquid has more volume in a wide bowl",
+    "A liquid has less volume in a bottle"
+   ],
+   "answer": 0,
+   "rationale": "The shape of the water changes with the container, but the volume stays at 100 mL.",
+   "notes": [
+    "",
+    "The shape changes with each container.",
+    "The measurement was the same in the bowl.",
+    "The measurement was the same in the bottle."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0054",
+   "skill": "science.matter",
+   "diff": 8,
+   "stem": "Three cubes are the same size.\nCube | Material | Mass\n1 | Wood | 20 g\n2 | Plastic | 35 g\n3 | Steel | 390 g\nWhat does the table show?",
+   "choices": [
+    "Objects of the same size can have different masses",
+    "Bigger objects always have more mass than small ones",
+    "Wood is the heaviest material",
+    "All cubes have the same mass"
+   ],
+   "answer": 0,
+   "rationale": "The cubes are all the same size, yet their masses are very different. Mass depends on the material.",
+   "notes": [
+    "",
+    "All three cubes are the same size.",
+    "Steel has the most mass here, not wood.",
+    "The masses are 20 g, 35 g, and 390 g."
+   ],
+   "time": 50,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0055",
+   "skill": "science.matter",
+   "diff": 9,
+   "stem": "Pat seals a jar that holds 200 g of water and a fizzing tablet. The tablet fizzes and makes gas bubbles. The gas stays inside the jar. What will the jar's mass be afterward?",
+   "choices": [
+    "Less, because the tablet turned into gas",
+    "More, because gas is lighter than water",
+    "The same as before the fizzing",
+    "Zero, because the gas escaped"
+   ],
+   "answer": 2,
+   "rationale": "Nothing could leave the sealed jar, so the total mass stays the same even when the material changes.",
+   "notes": [
+    "The gas is still in the jar and still counts.",
+    "The gas came from the tablet, so nothing was added.",
+    "",
+    "The jar is sealed, so the gas did not escape."
+   ],
+   "time": 60,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0056",
+   "skill": "science.matter",
+   "diff": 9,
+   "stem": "Salt dissolves in water and does not settle to the bottom. Sand stirred into water does settle. What is the best reason?",
+   "choices": [
+    "Dissolved salt is in pieces too tiny to see, so they spread out and stay mixed",
+    "Salt is lighter than air, so it floats in the water",
+    "Sand dissolves faster than salt",
+    "Salt has no mass"
+   ],
+   "answer": 0,
+   "rationale": "Salt breaks into tiny bits that mix evenly with the water. Sand grains are big and fall to the bottom.",
+   "notes": [
+    "",
+    "Salt is not lighter than air.",
+    "Sand does not dissolve in water.",
+    "Salt has mass, like all matter."
+   ],
+   "time": 55,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0057",
+   "skill": "science.matter",
+   "diff": 9,
+   "stem": "Wet laundry dries faster on a warm, windy day than on a cool, calm day. What is the best explanation?",
+   "choices": [
+    "Warmth and moving air help water change into a gas and carry it away",
+    "Wind adds heat that comes from the Sun to the cloth",
+    "Water on cloth is turned into a solid by wind",
+    "Cool days stop water from being a liquid"
+   ],
+   "answer": 0,
+   "rationale": "Warmth speeds up evaporation, and wind moves the water vapor away from the cloth.",
+   "notes": [
+    "",
+    "Wind does not make heat.",
+    "Wind does not freeze the water.",
+    "Water stays liquid on a cool day; it just dries more slowly."
+   ],
+   "time": 55,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0058",
+   "skill": "science.matter",
+   "diff": 10,
+   "stem": "Jo stirs a cup holding sand, salt, and water. She pours it through a coffee filter into a pan, then heats the pan until all the water is gone. What is left in the pan?",
+   "choices": [
+    "Sand",
+    "Sand and salt",
+    "Salt",
+    "Nothing"
+   ],
+   "answer": 2,
+   "rationale": "The filter caught the sand. The salt was dissolved, so it went through. When the water evaporated, the salt was left.",
+   "notes": [
+    "The sand stayed in the filter.",
+    "The sand was caught by the filter.",
+    "",
+    "The salt does not boil away with the water."
+   ],
+   "time": 65,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0059",
+   "skill": "science.matter",
+   "diff": 10,
+   "stem": "A block of ice is heated, and a student records the temperature.\nTime | Temperature\n0 min | -4°C\n2 min | 0°C\n4 min | 0°C\n6 min | 0°C\n8 min | 3°C\nWhat is most likely happening from 2 to 6 minutes?",
+   "choices": [
+    "The ice is freezing",
+    "The ice is not getting any heat",
+    "The water is turning into a gas",
+    "The ice is melting"
+   ],
+   "answer": 3,
+   "rationale": "While the ice melts, the heat is used to change ice to water, so the temperature stays at 0°C. After it is all melted, the temperature rises again.",
+   "notes": [
+    "Freezing happens when heat is taken away.",
+    "Heat is being added the whole time.",
+    "The temperature is at 0°C, far too cool for gas to form.",
+    ""
+   ],
+   "time": 70,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0060",
+   "skill": "science.matter",
+   "diff": 10,
+   "stem": "The table shows when each solid melts.\nSolid | Melting temperature\nCandle wax | 60°C\nButter | 33°C\nSalt | 801°C\nIce | 0°C\nA room is 25°C. Which one would be a liquid in the room?",
+   "choices": [
+    "Ice",
+    "Candle wax",
+    "Butter",
+    "Salt"
+   ],
+   "answer": 0,
+   "rationale": "A solid melts when it is warmer than its melting temperature. Only ice melts below 25°C.",
+   "notes": [
+    "",
+    "25°C is cooler than 60°C, so wax stays solid.",
+    "25°C is cooler than 33°C, so butter stays solid.",
+    "25°C is far cooler than 801°C."
+   ],
+   "time": 60,
+   "tags": [
+    "grade3",
+    "matter"
+   ]
+  },
+  {
+   "id": "g3-science-e-0061",
+   "skill": "science.earth-process",
+   "diff": 1,
+   "stem": "What is the name for hot, melted rock that flows out of a volcano?",
+   "choices": [
+    "Sand",
+    "Ice",
+    "Lava",
+    "Soil"
+   ],
+   "answer": 2,
+   "rationale": "Lava is melted rock that comes out of a volcano. When it cools, it becomes hard rock.",
+   "notes": [
+    "Sand is tiny bits of rock.",
+    "Ice is frozen water.",
+    "",
+    "Soil is a mix of tiny rocks and plant bits."
+   ],
+   "time": 20,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0062",
+   "skill": "science.earth-process",
+   "diff": 1,
+   "stem": "Which is the smallest?",
+   "choices": [
+    "A boulder",
+    "A pebble",
+    "A large rock",
+    "A grain of sand"
+   ],
+   "answer": 3,
+   "rationale": "A grain of sand is a tiny piece of rock. The other choices are much larger.",
+   "notes": [
+    "A boulder is very large.",
+    "A pebble is bigger than a grain of sand.",
+    "A large rock is bigger than sand.",
+    ""
+   ],
+   "time": 20,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0063",
+   "skill": "science.earth-process",
+   "diff": 1,
+   "stem": "Rain falls on the top of a hill. Which way will most of the water flow?",
+   "choices": [
+    "Uphill",
+    "Straight up",
+    "Downhill",
+    "It will stay at the top"
+   ],
+   "answer": 2,
+   "rationale": "Gravity pulls water down, so it runs downhill.",
+   "notes": [
+    "Water does not run uphill.",
+    "Water does not rise up by itself.",
+    "",
+    "Water on a slope runs down."
+   ],
+   "time": 20,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0064",
+   "skill": "science.earth-process",
+   "diff": 2,
+   "stem": "What is a canyon?",
+   "choices": [
+    "A tall mountain with a pointed top",
+    "A flat, dry plain",
+    "A deep valley with steep sides",
+    "A small hill of sand"
+   ],
+   "answer": 2,
+   "rationale": "Canyons are deep valleys. Rivers can cut them into the land over a very long time.",
+   "notes": [
+    "That describes a peak.",
+    "That describes a plain.",
+    "",
+    "That describes a dune."
+   ],
+   "time": 25,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0065",
+   "skill": "science.earth-process",
+   "diff": 2,
+   "stem": "Ocean waves hit a rocky shore for many years. What happens to the rocks?",
+   "choices": [
+    "They slowly grow bigger and bigger",
+    "They turn into water",
+    "They turn into soil right away",
+    "They break into smaller pieces and some turn into sand"
+   ],
+   "answer": 3,
+   "rationale": "Waves knock rocks together and rub them. Over time the rocks wear into smaller, smoother pieces and sand.",
+   "notes": [
+    "Rocks do not grow from waves.",
+    "Rocks do not turn into water.",
+    "Waves make sand first; soil needs plant material too.",
+    ""
+   ],
+   "time": 30,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0066",
+   "skill": "science.earth-process",
+   "diff": 2,
+   "stem": "Which landform can be made when lava cools and piles up layer after layer?",
+   "choices": [
+    "A canyon",
+    "A river delta",
+    "A volcano",
+    "A sand dune"
+   ],
+   "answer": 2,
+   "rationale": "Each time a volcano erupts, new lava piles on top of the old. Over time it builds a mountain.",
+   "notes": [
+    "Canyons are carved out by water.",
+    "Deltas are made of mud and sand from rivers.",
+    "",
+    "Dunes are piles of sand moved by wind."
+   ],
+   "time": 30,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0067",
+   "skill": "science.earth-process",
+   "diff": 3,
+   "stem": "A tree root grows into a crack in a big rock. Over many years, the crack gets wider. What kind of change is this?",
+   "choices": [
+    "Melting",
+    "Evaporation",
+    "Gravity",
+    "Weathering"
+   ],
+   "answer": 3,
+   "rationale": "Weathering is when rocks are broken into smaller pieces. Growing roots can push rock apart.",
+   "notes": [
+    "Melting is solid turning into liquid.",
+    "Evaporation is liquid turning into gas.",
+    "Gravity pulls things down; it does not describe this change.",
+    ""
+   ],
+   "time": 35,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0068",
+   "skill": "science.earth-process",
+   "diff": 3,
+   "stem": "What is an earthquake?",
+   "choices": [
+    "A river carrying mud into the sea",
+    "Wind blowing sand across the desert",
+    "Lava flowing out of a mountain top",
+    "The ground shaking because Earth's crust suddenly moves"
+   ],
+   "answer": 3,
+   "rationale": "Earth's crust is made of huge pieces. When pieces suddenly move, the ground shakes.",
+   "notes": [
+    "That describes a river.",
+    "That describes wind erosion.",
+    "That describes a volcano.",
+    ""
+   ],
+   "time": 35,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0069",
+   "skill": "science.earth-process",
+   "diff": 3,
+   "stem": "A hillside keeps losing soil when it rains. Which step would best slow this down?",
+   "choices": [
+    "Dig the soil loose so it is easy to rake",
+    "Take out all the plants",
+    "Plant grass and trees on it",
+    "Pour water over it"
+   ],
+   "answer": 2,
+   "rationale": "Roots hold soil in place and plants slow the rain down. This slows erosion.",
+   "notes": [
+    "Loose soil washes away more easily.",
+    "Without plants, soil washes away faster.",
+    "",
+    "More water carries more soil away."
+   ],
+   "time": 35,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0070",
+   "skill": "science.earth-process",
+   "diff": 4,
+   "stem": "Sandstone is made of tiny grains of sand pressed and stuck together. How did it most likely form?",
+   "choices": [
+    "Melted rock that cooled and hardened quickly",
+    "A volcano shot it out as ash",
+    "It grew from a seed",
+    "Layers of sand were buried, pressed, and glued together over time"
+   ],
+   "answer": 3,
+   "rationale": "Sedimentary rocks such as sandstone form when layers of sand are pressed and cemented together.",
+   "notes": [
+    "Cooled lava forms a different kind of rock.",
+    "Ash is not the same as sand grains.",
+    "Rocks do not grow from seeds.",
+    ""
+   ],
+   "time": 40,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0071",
+   "skill": "science.earth-process",
+   "diff": 4,
+   "stem": "Rock that forms when lava cools and hardens is called which kind of rock?",
+   "choices": [
+    "Sedimentary",
+    "Igneous",
+    "Fossil",
+    "Soil"
+   ],
+   "answer": 1,
+   "rationale": "Igneous rock forms from melted rock that cools and hardens.",
+   "notes": [
+    "Sedimentary rock forms from pressed layers of sediment.",
+    "",
+    "A fossil is a trace of a living thing.",
+    "Soil is a mix of tiny rocks and plant bits, not a rock."
+   ],
+   "time": 30,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0072",
+   "skill": "science.earth-process",
+   "diff": 4,
+   "stem": "A beach is covered in tiny grains of sand. Where did the sand come from?",
+   "choices": [
+    "Tiny rocks that slowly grew bigger",
+    "Water that turned into stone",
+    "Larger rocks that were worn into tiny pieces",
+    "Sea animals that turned to sand"
+   ],
+   "answer": 2,
+   "rationale": "Wind, water, and ice break rocks into smaller pieces. Over time, some become grains of sand.",
+   "notes": [
+    "Rocks do not grow bigger.",
+    "Water does not turn into stone this way.",
+    "",
+    "Most sand comes from rock, not animals."
+   ],
+   "time": 35,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0073",
+   "skill": "science.earth-process",
+   "diff": 5,
+   "stem": "Students test the hardness of minerals.\nMineral | Result\nA | Scratched by a fingernail\nB | Scratched by a penny, not by a fingernail\nC | Scratched by a steel nail, not by a penny\nWhich mineral is the hardest?",
+   "choices": [
+    "Mineral A",
+    "Mineral B",
+    "They are all equally hard",
+    "Mineral C"
+   ],
+   "answer": 3,
+   "rationale": "A harder object scratches a softer one. C could not be scratched by a penny, so it is harder than A and B.",
+   "notes": [
+    "A was scratched by a fingernail, so it is the softest.",
+    "B was scratched by a penny, but C was not.",
+    "They had different results, so they are different.",
+    ""
+   ],
+   "time": 55,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0074",
+   "skill": "science.earth-process",
+   "diff": 5,
+   "stem": "A cliff shows three layers of rock that have never been disturbed. The top layer is sand. The middle layer is clay. The bottom layer is gravel. Which layer formed first?",
+   "choices": [
+    "Sand",
+    "Gravel",
+    "Clay",
+    "They all formed at once"
+   ],
+   "answer": 1,
+   "rationale": "In layers that have not been disturbed, the oldest layer is on the bottom. New layers are added on top.",
+   "notes": [
+    "Sand is on top, so it is the newest.",
+    "",
+    "Clay is in the middle, so it is younger than the gravel.",
+    "Layers form one after another."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0075",
+   "skill": "science.earth-process",
+   "diff": 5,
+   "stem": "Kim makes a slope of sand in a pan. She pours water down it. The water carries sand to the bottom, where it spreads out in a fan shape. What does the fan model?",
+   "choices": [
+    "A volcano erupting and pouring out lava",
+    "Sand and mud dropped where a river slows down",
+    "A glacier melting",
+    "A fossil forming"
+   ],
+   "answer": 1,
+   "rationale": "When fast water slows, it drops the sand and mud it was carrying. This builds fan-shaped land such as a delta.",
+   "notes": [
+    "Volcanoes make land from lava, not from carried sand.",
+    "",
+    "A glacier is ice, not water running down.",
+    "Fossils form from living things."
+   ],
+   "time": 50,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0076",
+   "skill": "science.earth-process",
+   "diff": 6,
+   "stem": "Most earthquakes happen along long cracks in Earth's crust. What is moving there?",
+   "choices": [
+    "Rivers of hot lava under the ground",
+    "Waves of ocean water",
+    "Clouds of ash",
+    "Large pieces of the crust"
+   ],
+   "answer": 3,
+   "rationale": "Earth's crust is broken into huge pieces. Where they push or slide past each other, the ground shakes.",
+   "notes": [
+    "Lava is not what shakes the ground in most earthquakes.",
+    "Ocean waves do not cause quakes on land.",
+    "Ash comes from volcanoes.",
+    ""
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0077",
+   "skill": "science.earth-process",
+   "diff": 6,
+   "stem": "A jar holds muddy water with sand, silt, and clay mixed in. After a day, the water is in layers. Which material is most likely to be at the bottom?",
+   "choices": [
+    "Clay",
+    "Sand",
+    "Silt",
+    "Water"
+   ],
+   "answer": 1,
+   "rationale": "The heaviest and biggest bits fall first. Sand is the biggest, so it is at the bottom.",
+   "notes": [
+    "Clay is tiny, so it settles last.",
+    "",
+    "Silt is smaller than sand and settles after it.",
+    "Water is not a solid."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0078",
+   "skill": "science.earth-process",
+   "diff": 6,
+   "stem": "Which two things make up most of the soil in a garden?",
+   "choices": [
+    "Melted ice mixed with salt and sugar",
+    "Tiny bits of broken rock and rotted plants and animals",
+    "Lava and ash only",
+    "Sand and plastic"
+   ],
+   "answer": 1,
+   "rationale": "Soil is made of tiny bits of rock mixed with rotted plant and animal matter.",
+   "notes": [
+    "Ice and salt are not what soil is made of.",
+    "",
+    "Lava and ash are not found in most gardens.",
+    "Plastic is not part of natural soil."
+   ],
+   "time": 40,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0079",
+   "skill": "science.earth-process",
+   "diff": 7,
+   "stem": "A river runs over three rocks.\nRock | How hard\nA | Soft chalk\nB | Medium limestone\nC | Hard quartz\nWhich rock will most likely wear away the fastest?",
+   "choices": [
+    "Rock B",
+    "Rock A",
+    "Rock C",
+    "They will all wear away at the same speed"
+   ],
+   "answer": 1,
+   "rationale": "Softer rocks wear away faster. Chalk is the softest.",
+   "notes": [
+    "Limestone is harder than chalk.",
+    "",
+    "Quartz is the hardest of the three.",
+    "Hardness matters, so they differ."
+   ],
+   "time": 50,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0080",
+   "skill": "science.earth-process",
+   "diff": 7,
+   "stem": "A dinosaur walked on soft mud. The mud later hardened into rock with the footprint still in it. What kind of fossil is this?",
+   "choices": [
+    "A body fossil",
+    "A trace fossil",
+    "A mineral",
+    "A volcano"
+   ],
+   "answer": 1,
+   "rationale": "A trace fossil shows where an animal lived or moved, such as footprints. It is not part of the animal's body.",
+   "notes": [
+    "A body fossil is part of the animal itself.",
+    "",
+    "A mineral is not a record of an animal.",
+    "A volcano is a landform."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0081",
+   "skill": "science.earth-process",
+   "diff": 7,
+   "stem": "River A flows over flat ground, slowly. River B drops down a steep slope, quickly. Which river will most likely carve its channel deeper?",
+   "choices": [
+    "River A",
+    "River B",
+    "They will carve the same amount",
+    "Neither can carve anything"
+   ],
+   "answer": 1,
+   "rationale": "Fast water has more force and moves more soil and rock.",
+   "notes": [
+    "Slow water moves less material.",
+    "",
+    "Speed changes the force of the water.",
+    "Rivers do carve channels over time."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0082",
+   "skill": "science.earth-process",
+   "diff": 8,
+   "stem": "A fast river slows as it reaches a lake. It carries boulders, gravel, sand, and mud. Which will it drop first?",
+   "choices": [
+    "The mud",
+    "The boulders",
+    "The sand",
+    "They all drop at the same time"
+   ],
+   "answer": 1,
+   "rationale": "As water slows, it can no longer carry the heaviest pieces. Boulders drop first, then gravel, sand, and mud.",
+   "notes": [
+    "Mud is light and is carried the farthest.",
+    "",
+    "Sand is lighter than boulders and gravel.",
+    "Heavier pieces drop first."
+   ],
+   "time": 55,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0083",
+   "skill": "science.earth-process",
+   "diff": 8,
+   "stem": "Which landform is mostly built by deposition, where sediment is dropped, rather than carved out?",
+   "choices": [
+    "A canyon",
+    "A river delta",
+    "A valley",
+    "A gully"
+   ],
+   "answer": 1,
+   "rationale": "A delta forms where a river slows and drops sediment. The other landforms are carved out by water.",
+   "notes": [
+    "A canyon is cut by water.",
+    "",
+    "A valley is carved by a river or glacier.",
+    "A gully is washed out by water."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0084",
+   "skill": "science.earth-process",
+   "diff": 8,
+   "stem": "After a forest fire, heavy rain causes mud to slide down the burned hillside. What is the best reason?",
+   "choices": [
+    "Fire makes the soil heavier than the rain water",
+    "There are no plants left to hold the soil in place",
+    "Rain pushes soil up the hill",
+    "Soil is made of lava"
+   ],
+   "answer": 1,
+   "rationale": "Plant roots and leaves hold soil and slow the rain. Without them, the soil washes away.",
+   "notes": [
+    "Fire does not make soil heavier.",
+    "",
+    "Gravity moves the water and soil down, not up.",
+    "Soil is not made of lava."
+   ],
+   "time": 50,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0085",
+   "skill": "science.earth-process",
+   "diff": 9,
+   "stem": "The edge of a cliff wears away 2 cm every year. A house is 3 m from the edge. About how many years until the edge reaches the house? (1 m = 100 cm)",
+   "choices": [
+    "15 years",
+    "150 years",
+    "60 years",
+    "1,500 years"
+   ],
+   "answer": 1,
+   "rationale": "3 m is 300 cm. 300 ÷ 2 = 150, so about 150 years.",
+   "notes": [
+    "15 years comes from using 30 instead of 300.",
+    "",
+    "60 years does not match 300 ÷ 2.",
+    "1,500 years is ten times too many."
+   ],
+   "time": 70,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0086",
+   "skill": "science.earth-process",
+   "diff": 9,
+   "stem": "A rock has no layers and no fossils. It is made of tiny crystals locked together and was found in an old, hardened lava flow. What kind of rock is it most likely?",
+   "choices": [
+    "Sedimentary",
+    "Igneous",
+    "Soil",
+    "A fossil"
+   ],
+   "answer": 1,
+   "rationale": "Rocks in old lava flows formed from cooled melted rock. That makes them igneous.",
+   "notes": [
+    "Sedimentary rocks have layers and may have fossils.",
+    "",
+    "Soil is loose, not hard rock.",
+    "A fossil is a trace of life, and this rock has none."
+   ],
+   "time": 55,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0087",
+   "skill": "science.earth-process",
+   "diff": 9,
+   "stem": "A town wants to protect a riverbank from wearing away. Which plan is best?",
+   "choices": [
+    "Cut down all the plants along the bank",
+    "Dig the bank so it is steeper",
+    "Make the river flow faster there",
+    "Plant trees and grass along the bank"
+   ],
+   "answer": 3,
+   "rationale": "Roots hold soil in place and plants slow water down. This protects the bank.",
+   "notes": [
+    "Without plants the bank erodes faster.",
+    "Steeper banks wash away more easily.",
+    "Faster water erodes more.",
+    ""
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0088",
+   "skill": "science.earth-process",
+   "diff": 10,
+   "stem": "Students tested how much soil washed away when they poured water down slopes of different steepness.\nSlope | Soil washed away\n10° | 50 g\n20° | 120 g\n30° | 220 g\nAbout how much soil would they expect to wash away at 25°?",
+   "choices": [
+    "About 100 g",
+    "About 170 g",
+    "About 230 g",
+    "About 300 g"
+   ],
+   "answer": 1,
+   "rationale": "Steeper slopes wash away more soil. 25° is between 20° and 30°, so the amount should be between 120 g and 220 g.",
+   "notes": [
+    "100 g is less than the amount at 20°.",
+    "",
+    "230 g is more than the amount at 30°.",
+    "300 g is more than the amount at 30°."
+   ],
+   "time": 65,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0089",
+   "skill": "science.earth-process",
+   "diff": 10,
+   "stem": "Cliff A wears away 2 cm each year. Cliff B wears away 5 cm each year. After 20 years, how much more has Cliff B worn away than Cliff A?",
+   "choices": [
+    "30 cm",
+    "60 cm",
+    "100 cm",
+    "40 cm"
+   ],
+   "answer": 1,
+   "rationale": "A: 2 × 20 = 40 cm. B: 5 × 20 = 100 cm. The difference is 100 - 40 = 60 cm.",
+   "notes": [
+    "30 cm is not the difference of 100 and 40.",
+    "",
+    "100 cm is how much Cliff B wore away, not the difference.",
+    "40 cm is how much Cliff A wore away."
+   ],
+   "time": 70,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0090",
+   "skill": "science.earth-process",
+   "diff": 10,
+   "stem": "At a river bend, fast water wears away the outside bank, and slow water drops sand on the inside bank. At one bend, a steep bank is on one side and a sandy beach is on the other. Where is the fastest water?",
+   "choices": [
+    "Near the sandy beach",
+    "It is the same on both sides",
+    "There is no moving water at the bend",
+    "Near the steep bank"
+   ],
+   "answer": 3,
+   "rationale": "Fast water wears away the bank and makes it steep. The sandy beach is where slow water dropped its sand.",
+   "notes": [
+    "The sand was dropped where water is slow.",
+    "If the water were equal, the two banks would look alike.",
+    "Wearing and dropping both need moving water.",
+    ""
+   ],
+   "time": 60,
+   "tags": [
+    "grade3",
+    "earth-process"
+   ]
+  },
+  {
+   "id": "g3-science-e-0091",
+   "skill": "science.energy",
+   "diff": 1,
+   "stem": "Which of these gives Earth light and heat during the day?",
+   "choices": [
+    "The Moon",
+    "The wind",
+    "The Sun",
+    "The ocean"
+   ],
+   "answer": 2,
+   "rationale": "The Sun sends out light and heat. That is why it is bright and warm on a sunny day.",
+   "notes": [
+    "The Moon only reflects sunlight.",
+    "Wind moves air; it does not make light.",
+    "",
+    "The ocean does not make light."
+   ],
+   "time": 20,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0092",
+   "skill": "science.energy",
+   "diff": 1,
+   "stem": "Sara rubs her hands together very fast. How do her hands feel?",
+   "choices": [
+    "Colder",
+    "Warmer",
+    "Wet",
+    "Lighter"
+   ],
+   "answer": 1,
+   "rationale": "Rubbing makes heat because of friction. Her hands get warmer.",
+   "notes": [
+    "Rubbing does not cool them.",
+    "",
+    "Rubbing does not make them wet.",
+    "Rubbing does not change how heavy they are."
+   ],
+   "time": 20,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0093",
+   "skill": "science.energy",
+   "diff": 1,
+   "stem": "A flashlight uses batteries. What do the batteries give the bulb?",
+   "choices": [
+    "Water",
+    "Sound",
+    "Shadows",
+    "Electricity"
+   ],
+   "answer": 3,
+   "rationale": "Batteries store energy and send electricity through the wires. The bulb uses it to glow.",
+   "notes": [
+    "Water would not light a bulb.",
+    "Sound does not make a bulb glow.",
+    "A shadow is made by blocking light.",
+    ""
+   ],
+   "time": 20,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0094",
+   "skill": "science.energy",
+   "diff": 2,
+   "stem": "Which of these has energy of motion because it is moving?",
+   "choices": [
+    "A book on a shelf",
+    "A parked bike",
+    "A rolling ball",
+    "A sleeping cat"
+   ],
+   "answer": 2,
+   "rationale": "Moving things have energy of motion. The rolling ball is the only one that is moving.",
+   "notes": [
+    "The book is not moving.",
+    "The parked bike is not moving.",
+    "",
+    "The sleeping cat is not moving."
+   ],
+   "time": 25,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0095",
+   "skill": "science.energy",
+   "diff": 2,
+   "stem": "What does a switch do in a circuit?",
+   "choices": [
+    "It makes the battery last for a very long time",
+    "It stores heat",
+    "It makes the bulb a different color",
+    "It turns the flow of electricity on and off"
+   ],
+   "answer": 3,
+   "rationale": "A switch opens or closes the path. When the path is closed, electricity flows.",
+   "notes": [
+    "A switch does not change how long a battery lasts.",
+    "A switch does not store heat.",
+    "A switch does not change bulb color.",
+    ""
+   ],
+   "time": 25,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0096",
+   "skill": "science.energy",
+   "diff": 2,
+   "stem": "A solar panel on a roof uses which kind of energy to make electricity?",
+   "choices": [
+    "Sound",
+    "Wind only",
+    "Moving water only",
+    "Light from the Sun"
+   ],
+   "answer": 3,
+   "rationale": "Solar panels turn sunlight into electricity.",
+   "notes": [
+    "Solar panels do not use sound.",
+    "Wind turbines use wind.",
+    "Water wheels and dams use water.",
+    ""
+   ],
+   "time": 25,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0097",
+   "skill": "science.energy",
+   "diff": 3,
+   "stem": "A bulb is connected to a battery with wires. It glows. A wire comes loose from the battery. What happens?",
+   "choices": [
+    "The bulb gets brighter",
+    "The bulb glows the same",
+    "The bulb goes out",
+    "The battery gets bigger"
+   ],
+   "answer": 2,
+   "rationale": "Electricity needs a complete loop. A loose wire breaks the loop, so the bulb goes out.",
+   "notes": [
+    "A broken loop sends no electricity.",
+    "The bulb needs electricity to glow.",
+    "",
+    "The battery does not change size."
+   ],
+   "time": 35,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0098",
+   "skill": "science.energy",
+   "diff": 3,
+   "stem": "Which material lets electricity pass through it easily?",
+   "choices": [
+    "A rubber band",
+    "A wooden stick",
+    "A plastic spoon",
+    "A copper wire"
+   ],
+   "answer": 3,
+   "rationale": "Metals like copper carry electricity well. The others are insulators.",
+   "notes": [
+    "Rubber is an insulator.",
+    "Wood is an insulator.",
+    "Plastic is an insulator.",
+    ""
+   ],
+   "time": 25,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0099",
+   "skill": "science.energy",
+   "diff": 3,
+   "stem": "A cold metal spoon is put into a cup of hot cocoa. What happens to the spoon?",
+   "choices": [
+    "It gets colder",
+    "It stays the same",
+    "It gets warmer",
+    "It turns into cocoa"
+   ],
+   "answer": 2,
+   "rationale": "Heat moves from hot things to cooler things. The hot cocoa warms the spoon.",
+   "notes": [
+    "Heat flows from hot to cold, so the spoon warms.",
+    "The spoon touches something hotter, so it does change.",
+    "",
+    "The spoon stays metal."
+   ],
+   "time": 30,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0100",
+   "skill": "science.energy",
+   "diff": 4,
+   "stem": "Which is a source of renewable energy, meaning it will not run out?",
+   "choices": [
+    "Coal",
+    "Oil",
+    "Wind",
+    "Natural gas"
+   ],
+   "answer": 2,
+   "rationale": "Wind keeps blowing, so we can keep using it. Coal, oil, and gas take millions of years to form.",
+   "notes": [
+    "Coal can run out.",
+    "Oil can run out.",
+    "",
+    "Natural gas can run out."
+   ],
+   "time": 30,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0101",
+   "skill": "science.energy",
+   "diff": 4,
+   "stem": "Two toy cars are let go at the top of two ramps. One ramp is steep. The other ramp is low and gentle. Which car most likely rolls farther at the bottom?",
+   "choices": [
+    "The car from the low ramp",
+    "They roll the same distance",
+    "Neither car rolls",
+    "The car from the steep ramp"
+   ],
+   "answer": 3,
+   "rationale": "A steeper ramp gives the car more speed at the bottom, so it rolls farther.",
+   "notes": [
+    "A gentle ramp gives less speed.",
+    "The ramps are different, so the results are too.",
+    "Both cars roll.",
+    ""
+   ],
+   "time": 40,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0102",
+   "skill": "science.energy",
+   "diff": 4,
+   "stem": "A student tests materials in a circuit with a bulb.\nMaterial | Bulb lit?\nPaper clip | Yes\nRubber band | No\nCoin | Yes\nWooden stick | No\nWhich pair are insulators?",
+   "choices": [
+    "Paper clip and coin",
+    "The paper clip and the wooden stick",
+    "Rubber band and wooden stick",
+    "Coin and rubber band"
+   ],
+   "answer": 2,
+   "rationale": "An insulator does not let electricity pass, so the bulb stays off. That was true for the rubber band and wooden stick.",
+   "notes": [
+    "The paper clip and coin let electricity pass.",
+    "The paper clip lit the bulb.",
+    "",
+    "The coin lit the bulb."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0103",
+   "skill": "science.energy",
+   "diff": 5,
+   "stem": "A rolling marble hits a marble that is sitting still. What happens?",
+   "choices": [
+    "The still marble starts to move",
+    "The still marble disappears when it is hit",
+    "Neither marble is changed",
+    "The still marble gets heavier"
+   ],
+   "answer": 0,
+   "rationale": "Motion can pass from one object to another. The still marble gets some of the motion.",
+   "notes": [
+    "",
+    "Marbles do not disappear.",
+    "The hit makes the still marble move.",
+    "Mass does not change."
+   ],
+   "time": 35,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0104",
+   "skill": "science.energy",
+   "diff": 5,
+   "stem": "A toaster gets hot when it is plugged in and turned on. What energy change takes place?",
+   "choices": [
+    "Heat from the toaster changes into electricity",
+    "Sound changes into light",
+    "Light changes into motion",
+    "Electrical energy changes into heat"
+   ],
+   "answer": 3,
+   "rationale": "The toaster's wires get hot as electricity flows through them. Electrical energy becomes heat.",
+   "notes": [
+    "The change goes from electricity to heat.",
+    "The toaster does not mainly use sound.",
+    "A toaster's main change is to heat, not motion.",
+    ""
+   ],
+   "time": 40,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0105",
+   "skill": "science.energy",
+   "diff": 5,
+   "stem": "Ben drops the same ball onto soft sand from different heights and measures the dent.\nDrop height | Dent depth\n10 cm | 1 cm\n30 cm | 2 cm\n60 cm | 4 cm\nWhat can Ben conclude?",
+   "choices": [
+    "Higher drops make shallower dents",
+    "The height does not matter",
+    "Higher drops make deeper dents",
+    "The ball gets bigger as it falls"
+   ],
+   "answer": 2,
+   "rationale": "The dent gets deeper each time the height increases. Falling from higher up gives the ball more energy.",
+   "notes": [
+    "Dent depth grows with height in the table.",
+    "The dents are different for each height.",
+    "",
+    "The ball does not change size."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0106",
+   "skill": "science.energy",
+   "diff": 6,
+   "stem": "A bike rider travels 30 meters in 10 seconds at a steady speed. How far does the rider go each second?",
+   "choices": [
+    "3 meters",
+    "30 meters",
+    "10 meters",
+    "300 meters"
+   ],
+   "answer": 0,
+   "rationale": "Speed is distance divided by time. 30 ÷ 10 = 3 meters each second.",
+   "notes": [
+    "",
+    "30 m is the total distance.",
+    "10 is the time, not the distance each second.",
+    "300 would be 30 × 10."
+   ],
+   "time": 40,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0107",
+   "skill": "science.energy",
+   "diff": 6,
+   "stem": "After a car stops using its brakes, the brake parts feel hot. What energy change happened?",
+   "choices": [
+    "Energy of motion changed into heat",
+    "Heat changed into the motion of the car",
+    "Light changed into sound",
+    "Sound changed into electricity"
+   ],
+   "answer": 0,
+   "rationale": "Brakes rub on the wheels. Friction changes the motion energy into heat, and the car slows down.",
+   "notes": [
+    "",
+    "The brakes slow the car; heat is the result.",
+    "Light and sound are not the main change here.",
+    "Brakes do not make electricity from sound."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0108",
+   "skill": "science.energy",
+   "diff": 6,
+   "stem": "Which choice shows the energy chain in a wind turbine?",
+   "choices": [
+    "Electricity, spinning blades, moving wind",
+    "Heat, sound, light",
+    "Moving wind, spinning blades, electricity",
+    "Light, wind, heat"
+   ],
+   "answer": 2,
+   "rationale": "Wind pushes the blades, which turn a generator that makes electricity.",
+   "notes": [
+    "This chain is backward.",
+    "A wind turbine does not follow this chain.",
+    "",
+    "Wind does not come from light in this chain."
+   ],
+   "time": 40,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0109",
+   "skill": "science.energy",
+   "diff": 7,
+   "stem": "Lily rubs a balloon on her hair. The balloon then sticks to the wall. What kind of force makes the balloon stick?",
+   "choices": [
+    "An electric force from static electricity",
+    "A magnet force between the balloon and wall",
+    "The force of gravity",
+    "Friction between the balloon and the air"
+   ],
+   "answer": 0,
+   "rationale": "Rubbing builds up electric charge on the balloon. The charge attracts the wall.",
+   "notes": [
+    "",
+    "The wall and balloon are not magnets.",
+    "Gravity pulls the balloon down, not sideways.",
+    "Friction would slow the balloon, not stick it."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0110",
+   "skill": "science.energy",
+   "diff": 7,
+   "stem": "A ball bounces lower and lower until it stops. Where did its energy of motion go?",
+   "choices": [
+    "It changed into heat and sound",
+    "It was destroyed",
+    "It went back into the Sun and the air",
+    "It turned into water"
+   ],
+   "answer": 0,
+   "rationale": "Each bounce changes some energy to sound and tiny bits of heat. Energy is not destroyed.",
+   "notes": [
+    "",
+    "Energy is not destroyed; it changes form.",
+    "The Sun is not involved.",
+    "Energy does not turn into water."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0111",
+   "skill": "science.energy",
+   "diff": 7,
+   "stem": "Noah holds an ice cube, and his hand feels cold. Which statement tells what is happening?",
+   "choices": [
+    "Heat moves from his hand into the ice",
+    "Cold moves from the ice into his hand",
+    "His hand makes the ice colder",
+    "Heat stays in his hand"
+   ],
+   "answer": 0,
+   "rationale": "Heat always moves from warmer things to cooler things. His hand loses heat, so it feels cold.",
+   "notes": [
+    "",
+    "Cold is not a thing that moves; heat is.",
+    "His hand warms the ice, which melts it.",
+    "Heat moved, because the ice melts."
+   ],
+   "time": 50,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0112",
+   "skill": "science.energy",
+   "diff": 8,
+   "stem": "Two identical bulbs are connected one after the other in a loop with one battery. Compared with a single bulb, how do the two bulbs glow?",
+   "choices": [
+    "Each is dimmer",
+    "Each is brighter",
+    "Each is exactly the same",
+    "They do not glow"
+   ],
+   "answer": 0,
+   "rationale": "The battery's energy is shared between two bulbs in the same loop, so each is dimmer.",
+   "notes": [
+    "",
+    "A single bulb gets the whole battery's energy.",
+    "Adding a bulb to the loop changes the brightness.",
+    "A complete loop still lights the bulbs."
+   ],
+   "time": 55,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0113",
+   "skill": "science.energy",
+   "diff": 8,
+   "stem": "Students wrap ice cubes in different materials and time how long they take to melt.\nWrapping | Melting time\nNone | 20 min\nAluminum foil | 25 min\nWool sock | 60 min\nWhich material is the best insulator?",
+   "choices": [
+    "Wool sock",
+    "Aluminum foil",
+    "No wrapping",
+    "They are equally good"
+   ],
+   "answer": 0,
+   "rationale": "An insulator slows heat. The ice lasted longest in the wool sock.",
+   "notes": [
+    "",
+    "Foil only added 5 minutes.",
+    "No wrapping had the shortest time.",
+    "The times were different."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0114",
+   "skill": "science.energy",
+   "diff": 8,
+   "stem": "A roller coaster car goes down a big hill. Where on the hill is the car going fastest?",
+   "choices": [
+    "At the bottom",
+    "At the top",
+    "Halfway up",
+    "It is the same everywhere"
+   ],
+   "answer": 0,
+   "rationale": "Falling turns height into speed. By the bottom, the car has used up its height and moves fastest.",
+   "notes": [
+    "",
+    "The car starts slowly at the top.",
+    "Halfway up has not used all the height.",
+    "Speed changes as it goes down."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0115",
+   "skill": "science.energy",
+   "diff": 9,
+   "stem": "A heavy truck and a small car move at the same speed. Both brake with the same force. Which takes longer to stop, and why?",
+   "choices": [
+    "The truck, because it has more mass",
+    "The car, because it has more mass than the truck",
+    "The car, because it is faster",
+    "They stop at the same time"
+   ],
+   "answer": 0,
+   "rationale": "More mass means more energy of motion at the same speed. The same brakes need more time.",
+   "notes": [
+    "",
+    "The car has less mass.",
+    "They move at the same speed.",
+    "The truck is heavier, so it takes longer."
+   ],
+   "time": 55,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0116",
+   "skill": "science.energy",
+   "diff": 9,
+   "stem": "Bulb A changes 10 of every 100 units of electricity into light, and the rest becomes heat. Bulb B changes 80 of every 100 units into light. Which bulb gets hotter?",
+   "choices": [
+    "Bulb A",
+    "Bulb B",
+    "They get equally hot",
+    "Neither bulb gets warm"
+   ],
+   "answer": 0,
+   "rationale": "Bulb A turns 90 units into heat, and bulb B turns only 20 into heat. So bulb A gets hotter.",
+   "notes": [
+    "",
+    "Bulb B makes less heat.",
+    "A and B make different amounts of heat.",
+    "Both make some heat, but A makes more."
+   ],
+   "time": 55,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0117",
+   "skill": "science.energy",
+   "diff": 9,
+   "stem": "Three runners are timed.\nRunner | Distance | Time\nA | 40 m | 10 s\nB | 60 m | 20 s\nC | 50 m | 10 s\nWho is the fastest?",
+   "choices": [
+    "Runner C",
+    "Runner A",
+    "Runner B",
+    "They are equally fast"
+   ],
+   "answer": 0,
+   "rationale": "A: 40 ÷ 10 = 4 m per second. B: 60 ÷ 20 = 3. C: 50 ÷ 10 = 5. C is fastest.",
+   "notes": [
+    "",
+    "A runs 4 meters each second.",
+    "B runs only 3 meters each second.",
+    "Their speeds are 4, 3, and 5."
+   ],
+   "time": 65,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0118",
+   "skill": "science.energy",
+   "diff": 10,
+   "stem": "A magnet picks up paper clips from different distances.\nDistance | Paper clips\n1 cm | 8\n2 cm | 4\n3 cm | 2\nIf the pattern continues, how many paper clips will it pick up from 4 cm away?",
+   "choices": [
+    "1",
+    "0",
+    "2",
+    "4"
+   ],
+   "answer": 0,
+   "rationale": "Each time the distance goes up by 1 cm, the number is cut in half. Half of 2 is 1.",
+   "notes": [
+    "",
+    "0 would not continue the pattern.",
+    "2 is the amount at 3 cm.",
+    "4 is the amount at 2 cm."
+   ],
+   "time": 60,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0119",
+   "skill": "science.energy",
+   "diff": 10,
+   "stem": "A wind turbine lights bulbs in different winds.\nWind speed | Bulbs lit\n2 m/s | 0\n4 m/s | 1\n6 m/s | 2\n8 m/s | 3\nWhat is the best prediction for 10 m/s?",
+   "choices": [
+    "1 bulb",
+    "3 bulbs",
+    "4 bulbs",
+    "10 bulbs"
+   ],
+   "answer": 2,
+   "rationale": "Each 2 m/s increase lights one more bulb. So 10 m/s should light 4.",
+   "notes": [
+    "1 bulb is the amount at 4 m/s.",
+    "3 bulbs is the amount at 8 m/s.",
+    "",
+    "10 bulbs copies the wind speed, not the pattern."
+   ],
+   "time": 55,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  },
+  {
+   "id": "g3-science-e-0120",
+   "skill": "science.energy",
+   "diff": 10,
+   "stem": "A circuit has a battery, a bulb, wires, and a switch. Where can the switch be placed so it can turn the bulb off?",
+   "choices": [
+    "Anywhere in the loop",
+    "Only next to the battery",
+    "Only next to the bulb",
+    "Only outside the loop"
+   ],
+   "answer": 0,
+   "rationale": "Opening the switch anywhere in the loop breaks the path, and the electricity stops everywhere in the loop.",
+   "notes": [
+    "",
+    "It also works next to the bulb.",
+    "It also works next to the battery.",
+    "A switch outside the loop does nothing."
+   ],
+   "time": 45,
+   "tags": [
+    "grade3",
+    "energy"
+   ]
+  }
+ ]
+}
