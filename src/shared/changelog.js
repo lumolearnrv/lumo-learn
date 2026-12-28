@@ -1,6 +1,15 @@
 // Source of truth for the app version (package.json "version" must match CHANGELOG[0].version).
 export const CHANGELOG = [
   {
+    version: '0.6.0',
+    date: '2026-12-27',
+    changes: [
+      'Two new evolutions! Buddies can now reach stage 4 (Radiant, level 16) and stage 5 (Legend, level 22), with a glow, star crest and rays. They keep their subject form.',
+      '45 new buddy items: hats, glasses, necklaces, backpacks and wings, things to hold, scenes and auras. Some are earned with badges.',
+      '31 new badges: more question, session and streak milestones, subject mastery, skills practiced, evolutions and collecting.',
+    ],
+  },
+  {
     version: '0.5.2',
     date: '2026-12-27',
     changes: [

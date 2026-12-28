@@ -74,7 +74,7 @@ export function checkEvolution(progress) {
   const b = { ...progress.buddy };
   if (want > (b.stage || 1)) {
     b.stage = want;
-    if (want === 3 && !b.form) b.form = strongestDim(progress);
+    if (want >= 3 && !b.form) b.form = strongestDim(progress);
     return { progress: { ...progress, buddy: b }, evolved: want };
   }
   return { progress, evolved: 0 };

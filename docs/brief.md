@@ -138,3 +138,9 @@ After a wrong answer the child can tap **Try a similar question** (a sibling ite
 - A parent can remove a device. Firestore does not re-check an open connection, so the removed device is cut off and wiped the next time it saves or the app starts.
 - The device keeps working offline and syncs when back online (same last-writer-wins rule as before, per document).
 - Needs: Anonymous sign-in switched on in the Firebase console, and the updated `firestore.rules` published. Tests: `npm run test:rules` (21 rules tests including 8 for child devices, plus an end-to-end test with a parent and a child device).
+
+## 13. More to collect (v0.6.0)
+
+- **Evolutions:** 5 stages. Stage 3 at level 12 picks the form from the strongest subject (as before). Stage 4 "Radiant" at level 16 and stage 5 "Legend" at level 22 keep that form and add a glow, a star crest and (stage 5) rays and orbiting stars; each species also gets bigger wings, ears, crests or an extra tail. Thresholds are in `EVOLVE_AT` (src/shared/points.js). Children already past those levels evolve at their next finished session.
+- **Buddy items:** 45 new items (75 total) across hats, faces, necks, backs, held items, scenes and auras. Prices and unlocks in src/shared/creature-data.js; artwork is original SVG in src/app/Buddy.jsx. A test checks every item has artwork and every "earn it" item points to a real badge.
+- **Badges:** 50 in total (31 new), computed from existing progress data, so existing children earn the ones they have already qualified for at their next finished session.

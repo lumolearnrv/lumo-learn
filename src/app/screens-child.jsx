@@ -4,7 +4,7 @@ import { Btn, Card, Pill, Bar, Modal, Radar, Bars, Coin, Confetti, go, fmtDate }
 import { Buddy, AccIcon } from './Buddy.jsx';
 import { DIMENSIONS, DIM_IDS, SKILLS, skillsOf } from '../shared/taxonomy.js';
 import { dimensionScores, shuffleChoices, gradeLabel, START_R } from '../shared/adaptive.js';
-import { levelProgress, levelFromXp, streakStatus, ECON, BADGES, coinsLeftToday, EVOLVE_AT } from '../shared/points.js';
+import { levelProgress, levelFromXp, streakStatus, ECON, BADGES, coinsLeftToday, EVOLVE_AT, MAX_STAGE } from '../shared/points.js';
 import { startMainSession, applyAnswer, applyLearn, planFixRound, planRetry, finishSession } from '../shared/engine.js';
 import { loadBank } from '../shared/bank.js';
 import { getState, setProgress, patchSettings, addRedemption, flagItem, child as getChild } from '../shared/store.js';
@@ -23,7 +23,7 @@ export function Home({ c }) {
   const dims = dimensionScores(p);
   const questDone = p.daily?.date === today && p.daily.questDone;
   const sessionsToday = p.daily?.date === today ? p.daily.sessions : 0;
-  const nextEvo = p.buddy.stage < 3 ? EVOLVE_AT[p.buddy.stage + 1] : null;
+  const nextEvo = p.buddy.stage < MAX_STAGE ? EVOLVE_AT[p.buddy.stage + 1] : null;
   const hour = new Date().getHours();
   const greet = hour < 5 ? 'Hi there' : hour < 12 ? 'Good morning' : hour < 18 ? 'Good afternoon' : 'Good evening';
   const mood = questDone ? 'cheer' : st.atRisk ? 'think' : 'happy';
@@ -34,7 +34,7 @@ export function Home({ c }) {
         <div class="hero-text">
           <p class="eyebrow">{greet}, {c.name}!</p>
           <h1>{questDone ? 'Quest complete — great work! 🎉' : 'Ready for today’s quest?'}</h1>
-          <p class="muted">{p.buddy.name} is {p.buddy.stage === 3 ? 'fully evolved' : `stage ${p.buddy.stage}`}{nextEvo ? ` · evolves at level ${nextEvo}` : ' · legendary form unlocked'}.</p>
+          <p class="muted">{p.buddy.name} is {p.buddy.stage === MAX_STAGE ? 'fully evolved' : `stage ${p.buddy.stage}`}{nextEvo ? ` · evolves at level ${nextEvo}` : ' · legendary form unlocked'}.</p>
           <div class="level-row"><b>Level {lp.level}</b><Bar pct={lp.pct} color="var(--accent)" height={12} label="Level progress" /><small>{lp.into}/{lp.span} XP</small></div>
           <div class="chips"><Coin n={p.coins} /><span class="chip flame" title="Day streak">🔥 <b>{st.count}</b> day{st.count === 1 ? '' : 's'}{st.atRisk ? ' · keep it going!' : ''}</span><span class="chip">⭐ <b>{p.xp}</b> XP</span></div>
           <div class="row">
@@ -264,8 +264,8 @@ function Results({ c, res, sess, index }) {
             {celebrate === 'evolve' ? (
               <>
                 <h2>{p.buddy.name} evolved! 🦋</h2>
-                <p>{SPECIES[p.buddy.species].stages[p.buddy.stage - 1]}{p.buddy.stage === 3 && p.buddy.form ? ` · ${FORMS[p.buddy.form].label}` : ''}</p>
-                {p.buddy.stage === 3 && p.buddy.form && <p class="muted">{FORMS[p.buddy.form].blurb}</p>}
+                <p>{SPECIES[p.buddy.species].stages[p.buddy.stage - 1]}{p.buddy.stage >= 3 && p.buddy.form ? ` · ${FORMS[p.buddy.form].label}` : ''}</p>
+                {p.buddy.stage >= 3 && p.buddy.form && <p class="muted">{FORMS[p.buddy.form].blurb}</p>}
               </>
             ) : <><h2>Level {res.levelUp}! ⭐</h2><p>Your skills are growing.</p></>}
             <Btn onClick={() => setCelebrate(res.evolved && res.levelUp && celebrate === 'evolve' ? 'level' : null)}>Awesome!</Btn>
@@ -314,13 +314,13 @@ export function BuddyRoom({ c }) {
     setMsg(`${acc.name} is yours! 🎉`);
   }
   const items = ACCESSORIES.filter((a) => a.slot === slot);
-  const nextEvo = b.stage < 3 ? EVOLVE_AT[b.stage + 1] : null;
+  const nextEvo = b.stage < MAX_STAGE ? EVOLVE_AT[b.stage + 1] : null;
   return (
     <div class="closet">
       <Card class="closet-stage">
         <Buddy buddy={b} size={280} mood="happy" />
         <div class="name-row"><input value={name} maxLength={16} aria-label="Buddy name" onInput={(e) => setName(e.target.value)} onBlur={() => name.trim() && save({ ...b, name: name.trim() })} /></div>
-        <p class="muted">{SPECIES[b.species].stages[b.stage - 1]} · {b.stage === 3 && b.form ? FORMS[b.form].label : `Stage ${b.stage}`}</p>
+        <p class="muted">{SPECIES[b.species].stages[b.stage - 1]} · {b.stage >= 3 && b.form ? `${FORMS[b.form].label} · Stage ${b.stage}` : `Stage ${b.stage}`}</p>
         {nextEvo ? <p class="evo-hint">🦋 Evolves at level {nextEvo} — you’re level {lv}. {b.stage === 2 ? 'Your strongest subject decides its final form!' : ''}</p> : <p class="evo-hint">🌟 Fully evolved! {b.form && FORMS[b.form].blurb}</p>}
         <div class="hues" role="radiogroup" aria-label="Buddy color">{HUES.map((h2) => <button type="button" role="radio" aria-checked={b.hue === h2.hue} aria-label={h2.label} key={h2.id} class={b.hue === h2.hue ? 'on' : ''} style={{ background: `hsl(${h2.hue} 78% 62%)` }} onClick={() => save({ ...b, hue: h2.hue })} />)}</div>
         <Coin n={p.coins} />
