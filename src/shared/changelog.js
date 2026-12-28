@@ -1,6 +1,14 @@
 // Source of truth for the app version (package.json "version" must match CHANGELOG[0].version).
 export const CHANGELOG = [
   {
+    version: '0.7.0',
+    date: '2026-12-28',
+    changes: [
+      'A quiz now picks up where it left off after a reload, a phone lock or the Back button (same day, within 3 hours).',
+      'In the Parent area the browser Back button now steps through the tabs instead of getting stuck.',
+    ],
+  },
+  {
     version: '0.6.1',
     date: '2026-12-28',
     changes: [

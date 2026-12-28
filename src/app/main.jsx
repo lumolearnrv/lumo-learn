@@ -35,14 +35,14 @@ function ChildShell({ c, route, childDevice }) {
   );
 }
 
-function ParentShell({ p }) {
+function ParentShell({ p, route }) {
   return (
     <div class="shell">
       <header class="topbar">
         <a href="#/parent" class="brand"><Logo size={30} /><b>Lumo</b><small>Parent</small></a>
-        <div class="top-right"><Btn kind="ghost" size="sm" onClick={() => { setAuth(null); go('/'); }}>Lock & leave</Btn></div>
+        <div class="top-right"><Btn kind="ghost" size="sm" onClick={() => { setAuth(null); location.replace('#/'); }}>Lock & leave</Btn></div>
       </header>
-      <main id="main" class="content"><Parent pid={p.id} /></main>
+      <main id="main" class="content"><Parent pid={p.id} route={route} /></main>
     </div>
   );
 }
@@ -54,7 +54,7 @@ function App() {
   if (s.device?.role === 'child') { const kc = getChild(s, s.device.cid); if (!kc) return <Card class="narrow center"><div class="spinner" /><p>Connecting…</p></Card>; return <ChildShell c={kc} route={route} childDevice />; }
   if (!s.household) return <Setup />;
   if (!auth) return <Picker />;
-  if (auth.role === 'parent') { const p = getParent(s, auth.id); if (!p) { setAuth(null); return null; } return <ParentShell p={p} />; }
+  if (auth.role === 'parent') { const p = getParent(s, auth.id); if (!p) { setAuth(null); return null; } if (!route.startsWith('/parent')) { location.replace('#/parent'); return null; } return <ParentShell p={p} route={route} />; }
   const c = getChild(s, auth.id); if (!c) { setAuth(null); return null; }
   return <ChildShell c={c} route={route} />;
 }

@@ -151,3 +151,7 @@ After a wrong answer the child can tap **Try a similar question** (a sibling ite
 - All 1,288 were solved blind by fresh readers (no keys). 7 apparent mismatches, all checked by hand: the keys were right and the readers slipped (five were consecutive items, the usual sign of a misaligned reader). 22 items with a defensible second answer were rejected (src/data/rejected.json).
 - Totals after rejections: grade 4 = 5,848 (math 2,825, reading 848, science 862, reasoning 1,313); grade 3 = 4,097 (math 1,862, reading 718, science 590, reasoning 927).
 - Same limits as before: difficulty is by design, not calibrated on children, and the solvers are the same model family as the authors.
+
+## 15. Resume and Back button (v0.7.0)
+- A quiz in progress is saved on the device only (localStorage `lumo:resume:<childId>`, never synced). Answers are already counted when given, so the snapshot only stores position (main round, check-in question, fix-it round). It is used only for the same child, same practice type, same day and under 3 hours old; it is cleared when the quiz finishes or the child stops with no answers. Logic in `src/shared/resume.js`.
+- The Parent area tab is part of the URL (`#/parent/approvals`), so Back and Forward walk through tabs. A parent signed in is never left on a non-parent URL.

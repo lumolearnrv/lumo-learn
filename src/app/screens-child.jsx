@@ -7,6 +7,7 @@ import { dimensionScores, shuffleChoices, gradeLabel, START_R } from '../shared/
 import { levelProgress, levelFromXp, streakStatus, ECON, BADGES, coinsLeftToday, EVOLVE_AT, MAX_STAGE } from '../shared/points.js';
 import { startMainSession, applyAnswer, applyLearn, planFixRound, planRetry, finishSession } from '../shared/engine.js';
 import { loadBank } from '../shared/bank.js';
+import { saveResume, clearResume, loadResume, stepAfter, answeredCurrent } from '../shared/resume.js';
 import { getState, setProgress, patchSettings, addRedemption, flagItem, child as getChild } from '../shared/store.js';
 import { SPECIES, FORMS, HUES, SLOTS, ACCESSORIES, ACC_BY_ID, accessoryStatus } from '../shared/creature-data.js';
 import { canRedeem, makeRedemption } from '../shared/rewards.js';
@@ -88,6 +89,7 @@ export function Play({ c, dim }) {
   const lock = useRef(false); const nextLock = useRef(false); const finished = useRef(false); // re-entrancy guards: a fast double tap must never act twice
   const [flagged, setFlagged] = useState(false);
   const [retry, setRetry] = useState(null);        // {id, forId}: an on-the-spot similar question after a miss
+  const [autoFinish, setAutoFinish] = useState(false); // a restored quiz that turns out to be already complete
   sessRef.current = sess;
 
   const settings = getState().settings;
@@ -98,6 +100,15 @@ export function Play({ c, dim }) {
     loadBank(c.grade).then((idx) => {
       if (!alive) return; setIndex(idx);
       const cur = getChild(getState(), c.id);
+      const snap = loadResume(c.id, { dim, index: idx });
+      if (snap) { // pick up where the child left off (reload, phone lock, Back button)
+        const counted = snap.phase === 'feedback' && answeredCurrent(snap); // already answered: move on, never count it twice
+        let st = { pos: snap.pos, fix: snap.fix || null, phase: snap.phase === 'fixintro' ? 'fixintro' : 'ask' };
+        if (counted) st = stepAfter(snap, (missed) => planFixRound(idx, cur.progress, missed));
+        setSess(snap.sess); setRetry(st.done || counted ? null : snap.retry || null);
+        if (st.done) { setPos(snap.pos); setAutoFinish(true); return; }
+        setPos(st.pos); setFix(st.fix); setPhase(st.phase); return;
+      }
       const size = dims ? Math.min(10, settings.sessionSize || 12) : (settings.sessionSize || 12);
       const s = startMainSession(idx, cur.progress, { size, dims });
       if (!s.items.length) { setError('No questions available yet.'); return; }
@@ -152,13 +163,16 @@ export function Play({ c, dim }) {
     if (plan.length) { setFix({ list: plan, i: 0 }); setPhase('fixintro'); } else finish();
   }
   function finish() {
-    if (finished.current) return; finished.current = true;
+    if (finished.current) return; finished.current = true; clearResume(c.id);
     const cur = getChild(getState(), c.id).progress;
     const s = sessRef.current;
     const out = finishSession(cur, { ...s, answers: s.answers }, dayKey());
     setProgress(c.id, out.progress); setRes(out.summary); setPhase('results');
   }
-  function quit() { if (sess && sess.answers.length >= 1 && !confirm('Stop now? Your answers so far are saved.')) return; if (sess?.answers.length) finish(); else go('/home'); }
+  function quit() { if (sess && sess.answers.length >= 1 && !confirm('Stop now? Your answers so far are saved.')) return; if (sess?.answers.length) finish(); else { finished.current = true; clearResume(c.id); go('/home'); } }
+
+  useEffect(() => { if (autoFinish && sess) finish(); }, [autoFinish, sess]);
+  useEffect(() => { if (sess && !finished.current && phase !== 'results') saveResume(c.id, { dim, sess, pos, fix, retry, phase }); }, [sess, pos, fix, retry, phase]);
 
   useEffect(() => {
     const k = (e) => {

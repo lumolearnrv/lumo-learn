@@ -217,10 +217,11 @@ function SettingsPane() {
   );
 }
 
-export function Parent({ pid }) {
+export function Parent({ pid, route = '/parent' }) {
   const s = store.getState(); const me = store.parent(s, pid);
   const kids = store.childrenOf(s, pid);
-  const [tab, setTab] = useState('overview'); const [sel, setSel] = useState(kids[0]?.id);
+  const TAB_IDS = ['overview', 'approvals', 'rewards', 'family', 'settings']; const seg = route.split('/')[2]; const tab = TAB_IDS.includes(seg) ? seg : 'overview'; const setTab = (id) => go(`/parent/${id}`); // the tab lives in the URL so the browser Back button walks through tabs
+  const [sel, setSel] = useState(kids[0]?.id);
   const pending = s.redemptions.filter((r) => r.status === 'pending' && kids.some((k) => k.id === r.childId)).length;
   const c = kids.find((k) => k.id === sel) || kids[0];
   const TABS = [['overview', '📊 Overview'], ['approvals', `✅ Approvals${pending ? ` (${pending})` : ''}`], ['rewards', '🎁 Rewards'], ['family', '👨‍👩‍👧 Family'], ['settings', '⚙️ Settings']];
