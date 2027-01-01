@@ -4,7 +4,7 @@ import { Btn, Card, Pill, Bar, Radar, Bars, Coin, Modal, PinPad, go, setAuth, fm
 import { Buddy } from './Buddy.jsx';
 import { DIMENSIONS, DIM_IDS, SKILLS, skillsOf } from '../shared/taxonomy.js';
 import { dimensionScores, gradeLabel, START_R, weakestSkills } from '../shared/adaptive.js';
-import { levelFromXp, streakStatus, ECON } from '../shared/points.js';
+import { levelFromXp, streakStatus, ECON, getDailyCoinCap, COIN_CAP_MIN, COIN_CAP_MAX } from '../shared/points.js';
 import { dayKey } from '../shared/time.js';
 import { SPECIES, SPECIES_IDS } from '../shared/creature-data.js';
 import { freshProgress } from '../shared/engine.js';
@@ -131,7 +131,7 @@ function RewardsEditor() {
       <Card><h3>How the economy works</h3>
         <ul class="plain"><li>Correct answer: +{ECON.XP_CORRECT} XP and +{ECON.COIN_CORRECT} coin (+{ECON.XP_CHALLENGE} XP for challenge questions). Wrong answers never cost anything.</li>
           <li>Session +{ECON.XP_SESSION} XP/+{ECON.COIN_SESSION} coins, daily quest +{ECON.XP_QUEST} XP/+{ECON.COIN_QUEST} coins, fix-it round +{ECON.COIN_FIXIT} coins each.</li>
-          <li>Coins are capped at <b>{ECON.DAILY_COIN_CAP}/day</b> (about {Math.round(ECON.DAILY_COIN_CAP * 7)} per week), so the cheapest 30-minute screen reward takes roughly 2 good days of practice. Adjust costs above to taste.</li></ul></Card>
+          <li>Coins are capped at <b>{getDailyCoinCap()}/day</b> per child (about {getDailyCoinCap() * 7} per week; change it in Settings), so the cheapest 30-minute screen reward takes roughly 2 good days of practice. Adjust costs above to taste.</li></ul></Card>
     </div>
   );
 }
@@ -206,6 +206,8 @@ function SettingsPane() {
       <CloudPanel />
       <Card><h3>Practice settings</h3>
         <label>Questions per quest<select value={set.sessionSize} onChange={(e) => store.patchSettings({ sessionSize: +e.target.value })}>{[8, 10, 12, 16, 20].map((n) => <option value={n} key={n}>{n} questions (~{Math.round(n * 0.9)}–{Math.round(n * 1.4)} min)</option>)}</select></label>
+        <label>Daily coin cap (each child, whole family)<select value={set.dailyCoinCap} onChange={(e) => store.patchSettings({ dailyCoinCap: +e.target.value })}>{[...new Set([40, 60, 80, 100, 120, 150, set.dailyCoinCap])].filter((n) => n >= COIN_CAP_MIN && n <= COIN_CAP_MAX).sort((a, b) => a - b).map((n) => <option value={n} key={n}>{n} coins a day{n === 80 ? ' (default)' : ''}</option>)}</select></label>
+        <p class="muted small">The most coins a child can earn in one day across all their practice. XP still counts after the cap. Applies to linked child devices too.</p>
         <label class="check"><input type="checkbox" checked={set.aiTutor} disabled={!WORKER_URL} onChange={(e) => store.patchSettings({ aiTutor: e.target.checked })} /> <span>“Explain another way” helper (AI) {!WORKER_URL && <small class="muted">— needs the optional helper service; see the setup checklist</small>}</span></label>
         <p class="muted small">When on, only the question text and the answer choices are sent to the helper — never names, profile data, or progress.</p>
       </Card>

@@ -4,13 +4,14 @@
 import { DEFAULT_REWARDS } from './rewards.js';
 import { freshProgress } from './engine.js';
 import { uid } from './crypto.js';
+import { setDailyCoinCap } from './points.js';
 
 const KEY = 'lumo:v1';
 export const STATE_VERSION = 1;
 
 export const emptyState = () => ({
   v: STATE_VERSION, household: null, parents: [], children: [], rewards: DEFAULT_REWARDS.map((r) => ({ ...r })), redemptions: [],
-  settings: { sessionSize: 12, aiTutor: false, sound: true, reducedMotion: false },
+  settings: { sessionSize: 12, dailyCoinCap: 80, aiTutor: false, sound: true, reducedMotion: false },
   flagged: [], removedChildren: [], device: null, updatedAt: 0,
 });
 
@@ -23,6 +24,8 @@ function load() {
 }
 
 let state = load();
+const syncCap = () => setDailyCoinCap(state.settings?.dailyCoinCap);
+syncCap();
 const subs = new Set();
 let saveTimer = null;
 let externalSink = null; // cloud sync registers here
@@ -36,13 +39,13 @@ function persist() {
   saveTimer = setTimeout(() => { if (typeof localStorage === 'undefined') return; try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { console.warn('save failed', e); } }, 150);
 }
 export function setState(next, { silent = false } = {}) {
-  state = { ...next, updatedAt: Date.now() };
+  state = { ...next, updatedAt: Date.now() }; syncCap();
   persist();
   subs.forEach((f) => f(state));
   if (!silent && externalSink) externalSink(state);
 }
 export const update = (fn) => setState(fn(state));
-export function replaceFromCloud(next) { state = { ...next }; persist(); subs.forEach((f) => f(state)); }
+export function replaceFromCloud(next) { state = { ...next }; syncCap(); persist(); subs.forEach((f) => f(state)); }
 export const flushSave = () => { clearTimeout(saveTimer); try { localStorage.setItem(KEY, JSON.stringify(state)); } catch { /* ignore */ } };
 
 // ---------- selectors ----------

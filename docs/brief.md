@@ -155,3 +155,6 @@ After a wrong answer the child can tap **Try a similar question** (a sibling ite
 ## 15. Resume and Back button (v0.7.0)
 - A quiz in progress is saved on the device only (localStorage `lumo:resume:<childId>`, never synced). Answers are already counted when given, so the snapshot only stores position (main round, check-in question, fix-it round). It is used only for the same child, same practice type, same day and under 3 hours old; it is cleared when the quiz finishes or the child stops with no answers. Logic in `src/shared/resume.js`.
 - The Parent area tab is part of the URL (`#/parent/approvals`), so Back and Forward walk through tabs. A parent signed in is never left on a non-parent URL.
+
+## 16. Parent-set daily coin cap (v0.8.0)
+- `settings.dailyCoinCap` (default 80, one value for the whole family, shared with linked child devices through `shared/info`). Clamped to 20–150 in `src/shared/points.js`, so coins always stay capped. XP is not capped.

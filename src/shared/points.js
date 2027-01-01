@@ -40,8 +40,16 @@ export const EVOLVE_AT = { 2: 5, 3: 12, 4: 16, 5: 22 }; // stage -> level requir
 export const MAX_STAGE = 5;
 export const stageForLevel = (lv) => (lv >= EVOLVE_AT[5] ? 5 : lv >= EVOLVE_AT[4] ? 4 : lv >= EVOLVE_AT[3] ? 3 : lv >= EVOLVE_AT[2] ? 2 : 1);
 
+// The daily coin cap is a family-wide parent setting (settings.dailyCoinCap). ECON.DAILY_COIN_CAP is the default.
+// Hard limits keep coins meaningfully capped whatever a parent types.
+export const COIN_CAP_MIN = 20, COIN_CAP_MAX = 150;
+let coinCap = ECON.DAILY_COIN_CAP;
+export const clampCoinCap = (n) => { n = Math.round(Number(n)); return Number.isFinite(n) ? Math.max(COIN_CAP_MIN, Math.min(COIN_CAP_MAX, n)) : ECON.DAILY_COIN_CAP; };
+export const setDailyCoinCap = (n) => { coinCap = n == null ? ECON.DAILY_COIN_CAP : clampCoinCap(n); };
+export const getDailyCoinCap = () => coinCap;
+
 /** Coins that can still be earned today. */
-export const coinsLeftToday = (p, today = dayKey()) => Math.max(0, ECON.DAILY_COIN_CAP - (p.daily?.date === today ? p.daily.coins : 0));
+export const coinsLeftToday = (p, today = dayKey()) => Math.max(0, coinCap - (p.daily?.date === today ? p.daily.coins : 0));
 
 export function freshDaily(today = dayKey()) {
   return { date: today, coins: 0, xp: 0, answered: 0, correct: 0, sessions: 0, questDone: false, streakPaid: false };
@@ -65,7 +73,7 @@ export function scoreAnswer({ correct, rapid, diff, skillR }) {
 /** Apply XP/coins to progress honoring the daily coin cap. Returns {progress, gained:{xp,coins,capped}}. */
 export function award(p, { xp = 0, coins = 0 }, today = dayKey()) {
   const daily = { ...ensureDaily(p, today) };
-  const room = Math.max(0, ECON.DAILY_COIN_CAP - daily.coins);
+  const room = Math.max(0, coinCap - daily.coins);
   const got = Math.min(room, coins);
   daily.coins += got; daily.xp += xp;
   return {

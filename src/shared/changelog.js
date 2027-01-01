@@ -1,6 +1,13 @@
 // Source of truth for the app version (package.json "version" must match CHANGELOG[0].version).
 export const CHANGELOG = [
   {
+    version: '0.8.0',
+    date: '2027-01-01',
+    changes: [
+      'Parents can now set the daily coin cap for the whole family (Settings, 20 to 150 coins a day, default 80).',
+    ],
+  },
+  {
     version: '0.7.0',
     date: '2026-12-28',
     changes: [
